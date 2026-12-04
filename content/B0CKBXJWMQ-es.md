@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bolsillos con solapa en el pecho
-- Panel en el hombro, trabilla tejida
-- Botón a presión en la manga para fijar la vuelta si se desea acortar el largo
 - Cuello de camisa
+- Panel en el hombro, trabilla tejida
+- Bolsillos con solapa en el pecho
+- Botón a presión en la manga para fijar la vuelta si se desea acortar el largo
 - Bajo ligeramente redondeado
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -31,8 +31,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - 100% algodón
 - Una gorra de algodón clásica para los días informales y las actividades al aire libre
 - Provisions Ball Cap es una gorra clásica sin estructura que nunca pasa de moda, con la marca Columbia y que combina fácilmente con una gran variedad de atuendos.
-- Contenido: 1x Columbia Gorra Unisex Provisions, Color: Stone Green, Logo (Verde), Talla: Talla única
 - Con un ajuste posterior de gancho y bucle para un ajuste versátil y regulable, mantendrá tu cabeza a salvo del sol.
+- Contenido: 1x Columbia Gorra Unisex Provisions, Color: Stone Green, Logo (Verde), Talla: Talla única
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D4F98XB5{{</world>}}

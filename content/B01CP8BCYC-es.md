@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Los chicles están formados por una capa crujiente capa exterior y al morderlos se libera una explosión de sabor adicional gracias a su núcleo líquido. Se distingue por su sabor duradero.
-- Descubre más sobre este y otros productos de Mentos más abajo.
+- Frescor al instante y en cualquier contexto, gracias a su práctico envase. Ya sea en la oficina, en el trabajo, en el coche o en el bolso: Los chicles Mentos siempre son parte de la fiesta.
 - Mentos Chicle sin azúcar con sabor a Menta. El producto contiene 10 botes de 30g (15 chicles).
 - Los chicles son buenos para los dientes y ayudan a prevenir su decoloración superficial. También contribuyen a una respiración agradable y una sensación de frescor en la boca en todo momento.
-- Frescor al instante y en cualquier contexto, gracias a su práctico envase. Ya sea en la oficina, en el trabajo, en el coche o en el bolso: Los chicles Mentos siempre son parte de la fiesta.
+- Los chicles están formados por una capa crujiente capa exterior y al morderlos se libera una explosión de sabor adicional gracias a su núcleo líquido. Se distingue por su sabor duradero.
+- Descubre más sobre este y otros productos de Mentos más abajo.
 - Chicles sin azúcar, sin gluten y con té verde.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

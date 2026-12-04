@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Resistente al agua hasta 10 metros
 - Correa de metal: la pulsera de metal de alta calidad garantiza la máxima comodidad en la muñeca con su cierre desplegable plano con barra de seguridad.
+- Resistente al agua hasta 10 metros
 - 43,8 mm x 12,1 mm
 - Carcasa de acero inoxidable: la caja de acero inoxidable es robusta y le da al reloj un brillo plateado noble.
 

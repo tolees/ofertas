@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Botas
-- Poliuretano
 - Parte superior alta
+- Poliuretano
 - Composición del material: 100 % malla
 
 [🛒 Visítala!!!]({{< param buyurl >}})

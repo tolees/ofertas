@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Hecho en: China
 - 99 % algodón, 1 % elastano
-- Pantalón denim de la colección mujer
 - Color: Azul
 - Colección primavera-verano
+- Pantalón denim de la colección mujer
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FGPSSSCV{{</world>}}

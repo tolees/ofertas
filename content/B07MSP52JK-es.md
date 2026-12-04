@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Material exterior: tejido textil.
-- Suela: poliuretano.
-- Tacón: ---
 - Material interior: tejido textil.
 - Tipo de cierre: con cordones.
+- Tacón: ---
+- Suela: poliuretano.
+- Material exterior: tejido textil.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07MSP52JK{{</world>}}

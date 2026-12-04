@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Detalles de la marca PUMA
-- Nivel de amortiguación: Bajo
-- Armazón de TPU fino moldeado
 - Plantilla SoftFoam+
+- Nivel de amortiguación: Bajo
+- Detalles de la marca PUMA
+- Armazón de TPU fino moldeado
 - Tracción gracias a la goma por zonas
 
 [🛒 Visítala!!!]({{< param buyurl >}})

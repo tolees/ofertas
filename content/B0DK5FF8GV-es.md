@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre de botón
-- G-Star Bordado en el pecho
 - Cuello polo
+- G-Star Bordado en el pecho
+- Cierre de botón
 - Aberturas laterales
 - Diseño acanalado en el cuello y los dobladillos de las mangas
 

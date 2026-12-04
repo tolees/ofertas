@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- AEROREADY
-- Corte clásico
 - Logotipo de las 3 bandas
+- Corte clásico
+- AEROREADY
 - Cuello redondo
 - Malla 86% poliéster reciclado / 14% elastán
 

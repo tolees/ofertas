@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Resistente al agua hasta 5 ATM/50 metros/168 pies | Resistencia general a salpicaduras, duchas, períodos cortos de natación, pero no al esnórquel o buceo
-- Caja: titanio/plata/39 mm de diámetro/7 mm de espesor
 - Correa: titanio/plato/176 mm de largo/20 mm de ancho
+- Caja: titanio/plata/39 mm de diámetro/7 mm de espesor
 - Titanium Watch Collection; Titanio ligero y sumamente cómodo; Quartz
+- Resistente al agua hasta 5 ATM/50 metros/168 pies | Resistencia general a salpicaduras, duchas, períodos cortos de natación, pero no al esnórquel o buceo
 - El reloj incluye la caja original de BERING
 - El cristal de zafiro es resistente a golpes y rayaduras
 

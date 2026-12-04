@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Logotipo de la marca Strong Debossed.
 - Ojales hexagonales.
+- Logotipo de la marca Strong Debossed.
 - Robusto ankle-boot.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

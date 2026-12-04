@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Tipo de estiramiento: baja elasticidad
-- Ajuste: Slim Straight
 - Composición: 96 por ciento algodón 4 por ciento elastano
-- Pantalón Largo
+- Ajuste: Slim Straight
 - Instrucciones de cuidado: apto para lavadora
+- Pantalón Largo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D6NLWF6H{{</world>}}

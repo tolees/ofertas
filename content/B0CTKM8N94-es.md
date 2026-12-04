@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Juego de 1000 piezas
-- Momentos de diversión
 - Juego de mesa tipo puzzle
+- Momentos de diversión
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CTKM8N94{{</world>}}

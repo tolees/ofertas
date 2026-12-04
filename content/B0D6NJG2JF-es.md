@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Casual y cómodo
 - Gorro
 - Tipo de estiramiento: no elástico
-- Instrucciones de cuidado: lavable a máquina
 - Composición: 100% algodón
+- Instrucciones de cuidado: lavable a máquina
+- Casual y cómodo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D6NJG2JF{{</world>}}

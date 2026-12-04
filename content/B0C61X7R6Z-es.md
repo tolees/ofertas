@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Boca integrada para un drenaje directo en el fregadero
-- Recipiente para cubiertos extraíble para mayor comodidad
-- Base antideslizante
 - Espigas muy separadas para todo tipo de vajilla
+- Base antideslizante
+- Recipiente para cubiertos extraíble para mayor comodidad
+- Boca integrada para un drenaje directo en el fregadero
 - Base inclinada para evitar la acumulación del agua
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

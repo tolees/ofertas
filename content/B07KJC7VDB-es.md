@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Jersey de Punto || Ajuste normal || Color intenso || Material duradero
-- Jersey de punto con las siguientes características:
-- Básicos
 - Ajuste : Regular
 - Descubre todas las marcas de EMP!
+- Jersey de Punto || Ajuste normal || Color intenso || Material duradero
+- Básicos
+- Jersey de punto con las siguientes características:
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07KJC7VDB{{</world>}}

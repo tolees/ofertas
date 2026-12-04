@@ -28,16 +28,16 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Empeine textil con refuerzos sintéticos
-- Cierre de cordones
-- Forro textil
-- Membrana GORE-TEX
-- Peso: 312 g (talla 38 2/3)
-- Contiene al menos un 20% de material reciclado
-- Mediasuela de EVA
-- Suela Traxion con tacos
-- Drop: 6 mm (talón: 21 mm / antepié: 15 mm)
 - Horma clásica
+- Suela Traxion con tacos
+- Mediasuela de EVA
+- Cierre de cordones
+- Peso: 312 g (talla 38 2/3)
+- Drop: 6 mm (talón: 21 mm / antepié: 15 mm)
+- Contiene al menos un 20% de material reciclado
+- Forro textil
+- Empeine textil con refuerzos sintéticos
+- Membrana GORE-TEX
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CYVTT4Z9{{</world>}}

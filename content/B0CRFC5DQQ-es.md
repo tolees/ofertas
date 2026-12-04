@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Composición: 67 por ciento algodón 32 por ciento lyocell 1 por ciento elastano
 - Instrucciones de cuidado: lavable a máquina
-- Cierre: cremallera y botón
 - Ajuste: ajuste holgado
+- Cierre: cremallera y botón
 - Jeans Pantalones Largos
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

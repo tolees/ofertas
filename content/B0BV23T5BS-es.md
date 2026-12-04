@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Movimiento Cuarzo
-- Resistente al agua: 50m
 - Diámetro caja: 36mm
+- Resistente al agua: 50m
+- Movimiento Cuarzo
 - Brazalete Plateado Acero inoxidable
 - Caja Acero inoxidable, esfera Plateado
 

@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cuentan con un estilo informal
 - Ofrecen una comodidad óptima
+- Cuentan con un estilo informal
 - Transpirables y ligeras
 
 [🛒 Visítala!!!]({{< param buyurl >}})

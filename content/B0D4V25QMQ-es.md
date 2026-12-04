@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Nike FQ8374-002 Zoom Vapor 16 Academy FG/MG Hombre Glacier Blue/Blue Orbit EU 40'
-date: 2026-12-02 10:28:47
+date: 2026-12-03 15:45:08
 image: 'https://m.media-amazon.com/images/I/310Kbs+5RpL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0D4V25QMQ/?tag=tolees-21'
 descuento: '50.01'
-average: '46.43'
+average: '46.19'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

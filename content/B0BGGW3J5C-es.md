@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Forro sintético
-- Cierre de cordones
-- Mediasuela con amortiguación para una pisada cómoda
 - Horma clásica
+- Mediasuela con amortiguación para una pisada cómoda
+- Cierre de cordones
+- Forro sintético
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BGGW3J5C{{</world>}}

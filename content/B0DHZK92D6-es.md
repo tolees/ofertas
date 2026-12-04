@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Membrana impermeable
 - Cierre de cordón elástico con tiras de velcro
+- Membrana impermeable
 - Corte clásico
 - CLIMAWARM+
 - Empeine de tejido ripstop con refuerzos sintéticos

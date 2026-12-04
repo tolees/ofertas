@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Analógico para Hombre
 - 11 milimetros calendario Fecha y mes cierre plegable
+- Analógico para Hombre
 - Wristwatch Modelo Lorus RX308AX9 solar men`s 43mm 10ATM
 
 [🛒 Aquí!!!]({{< param buyurl >}})

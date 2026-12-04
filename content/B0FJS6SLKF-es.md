@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Un ajuste cómodo
 - Cuello Granddad
 - Manga larga
 - Contiene detalles gráficos
 - Cierre de botones
+- Un ajuste cómodo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FJS6SLKF{{</world>}}

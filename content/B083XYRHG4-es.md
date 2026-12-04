@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre: Botón
 - Estilo del cuello: Polo
 - Mangas raglán cortas
-- Cuello de polo con dos botones
 - Material Principal: 100% Poliéster/Puños: Poliéster, Elastano
+- Cierre: Botón
+- Cuello de polo con dos botones
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B083XYRHG4{{</world>}}

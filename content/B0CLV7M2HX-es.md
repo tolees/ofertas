@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Puños redondeados
 - Ajuste normal
 - Cuello de botón hacia abajo
-- Puños redondeados
 - Longitud estándar
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Espuma viscoelástica refrigerada por aire
 - Collab
+- Espuma viscoelástica refrigerada por aire
 - Skech-Air
 - Goldcrown
 

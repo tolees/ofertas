@@ -31,8 +31,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - Apertura con cremallera bidireccional
 - Compartimento delantero con cremallera
 - Bolsillo lateral con cremallera para los zapatos
-- Dimensiones: 32 cm (profundidad) / 29,5 cm (altura)
 - Bolsillo lateral de malla
+- Dimensiones: 32 cm (profundidad) / 29,5 cm (altura)
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D313G6SG{{</world>}}

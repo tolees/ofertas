@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Bosch Tenazas de Carpintero de 200 mm | Accesorios Herramientas Manuales'
-date: 2026-12-02 10:12:40
+date: 2026-12-03 20:18:05
 image: 'https://m.media-amazon.com/images/I/31D63Jnx07L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Funko Pop! Moments: Mandalorian & Grogu - Grogu with Polar Mouse Droid | Merchandising Oficial - Figura de Vinilo Coleccionable para Decoración - Regalo Friki de Cumpleaños'
-date: 2026-11-27 15:58:13
+date: 2026-12-04 06:13:24
 image: 'https://m.media-amazon.com/images/I/41fhsnNlLaL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08HH797BD/?tag=tolees-21'
 descuento: '50.00'
-average: '22.923333333333336'
+average: '21.942500000000003'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

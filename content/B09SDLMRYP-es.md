@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Entresuela y suela acolchada flexible ideal para entrenamiento de fitness
 - Skechers Plantilla acolchada de espuma viscoelástica
+- Entresuela y suela acolchada flexible ideal para entrenamiento de fitness
 - Skechers Detalle del logotipo
 - Parte superior de malla suave con cordones en la parte delantera
 

@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- extra blanda y muy suave
 - forro suave
+- extra blanda y muy suave
 - protege los muebles de la suciedad y del pelo
 
 [🛒 Visítala!!!]({{< param buyurl >}})

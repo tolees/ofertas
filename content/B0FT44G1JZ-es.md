@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Empeine de ante
-- Horma clásica
 - Forro textil
+- Horma clásica
+- Empeine de ante
 - Cierre de cordones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

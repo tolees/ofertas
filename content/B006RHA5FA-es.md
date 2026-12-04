@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LA HISTORIA DE LUZ: El amor no conoce límites'
-date: 2026-04-30 00:18:47
+date: 2026-12-04 01:29:06
 image: 'https://m.media-amazon.com/images/I/51sTWdWFsNL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B006RHA5FA/?tag=tolees-21'
 descuento: '58.40'
-average: '3.655'
+average: '4.086666666666666'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

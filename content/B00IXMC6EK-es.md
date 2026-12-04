@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ideal para la práctica de deporte a nivel profesional
-- Tiene una cintura elástica
 - Fabricados de poliéster 100%
 - Logotipo de Joma en la pierna izquierda
 - Cuenta con la tecnología DRY Mix que aleja el sudor de la piel
+- Tiene una cintura elástica
+- Ideal para la práctica de deporte a nivel profesional
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00IXMC6EK{{</world>}}

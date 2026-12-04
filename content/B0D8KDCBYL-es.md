@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Riñonera clásica Eastpak para aventuras diarias
 - Cinturón ajustable para peinar de diferentes maneras
+- Riñonera clásica Eastpak para aventuras diarias
 - Compartimento principal con un bolsillo trasero con cierre de cremallera
 
 [🛒 Aquí!!!]({{< param buyurl >}})

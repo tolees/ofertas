@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Con cápsula de impacto y hexágono para llave y poder transmitir mayores pares de giro
 - El destorcincel para atornillar, cincelar y escoplear
-- Mango Kraftform ergonómico y unicomponente
 - La punta Wera Black Point ofrece un alojamiento preciso y una mayor protección anticorrosiva
+- Con cápsula de impacto y hexágono para llave y poder transmitir mayores pares de giro
+- Mango Kraftform ergonómico y unicomponente
 - Con varilla hexagonal pasante
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

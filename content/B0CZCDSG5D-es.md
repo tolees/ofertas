@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Talla única
+- Borde con vuelta
 - Tacto suave
 - Diseño clásico
-- Borde con vuelta
+- Talla única
 - Punto 53% poliéster reciclado / 47% acrílico
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

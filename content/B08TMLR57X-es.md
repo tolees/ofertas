@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tecnología Goga Mat
 - Ajuste clásico
+- Tecnología Goga Mat
 - MF refrigerado por aire
 - Goga Mat Arch
 

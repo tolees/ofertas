@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Testado dermatológicamente y ginecológicamente, sin perfumes ni tintas
 - Papel Higiénico 100% Reciclado, Blanco y de 3 capas
 - Paquete de 9 rollos, de 180 servicios cada uno
 - Certificados FSC y EcoLabel
-- Testado dermatológicamente y ginecológicamente, sin perfumes ni tintas
 - Envuelto en papel en vez de plástico
 
 [🛒 Comprar!!!]({{< param buyurl >}})

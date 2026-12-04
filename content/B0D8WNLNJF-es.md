@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Una mirada original
 - Estampado gráfico de G-STAR en la parte delantera
-- Cuello acanalado
 - Proporciona comodidad
+- Una mirada original
+- Cuello acanalado
 - Puños y cintura acanalados
 
 [🛒 Aquí!!!]({{< param buyurl >}})

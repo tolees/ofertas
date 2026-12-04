@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Con un estilo casual
-- Diseño cómodo y ligero
 - Detalles distintivos de la marca
+- Diseño cómodo y ligero
+- Con un estilo casual
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DN6HSDWY{{</world>}}

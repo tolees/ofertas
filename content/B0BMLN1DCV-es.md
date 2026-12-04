@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Este producto es original Levis
 - Un polo refinado con estilo, versátil y todo menos aburrido
 - Fit ajustado para un look informal y desenfadado
-- Acabado en tonos inspirados en los meteoritos
 - Textura de piqué clásico
-- Este producto es original Levis
+- Acabado en tonos inspirados en los meteoritos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BMLN1DCV{{</world>}}

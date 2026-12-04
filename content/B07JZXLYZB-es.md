@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- materialFabricComposition: Outer: 88% Polyester, 12% Viscose; Lining: 100% Polyester; Padding: 100% Polyester
-- Faux Suede Jacket
-- Long Sleeves
 - Care Label:
+- materialFabricComposition: Outer: 88% Polyester, 12% Viscose; Lining: 100% Polyester; Padding: 100% Polyester
+- Long Sleeves
 - Regular Fit
+- Faux Suede Jacket
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07JZXLYZB{{</world>}}

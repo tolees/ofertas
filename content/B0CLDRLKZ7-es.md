@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Longitud corta
 - Bolsillos delanteros
+- Longitud corta
 - Muñeca elástica
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Daemon X Machina: Titanic Scion - PS5'
-date: 2026-12-02 20:35:44
+date: 2026-12-03 20:47:44
 image: 'https://m.media-amazon.com/images/I/41zCraJvSyL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F3KT4FNS/?tag=tolees-21'
 descuento: '40.01'
-average: '39.585000000000008'
+average: '38.518888888888895'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

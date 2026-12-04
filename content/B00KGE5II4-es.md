@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Resistencia a las inclemencias meteorológicas
 - Contenido del paquete: una unidad
+- Resistencia a las inclemencias meteorológicas
 - Fácil de usar
 - Material de calidad profesional
 

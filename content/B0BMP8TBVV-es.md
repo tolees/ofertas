@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Kiehl´s Powerful Strength Line Reducing Concentrate Eye Contorno de ojos con Vitamina C 15 ml'
-date: 2026-12-02 08:54:30
+date: 2026-12-03 22:13:35
 image: 'https://m.media-amazon.com/images/I/31UnyAOrfxL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

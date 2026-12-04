@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cierre joya - Cierre langosta
-- Color de la joyería de oro
-- Tipo de joyería - Pulsera
-- Ocasión- Casual
 - Material de joyería: latón
+- Color de la joyería de oro
+- Cierre joya - Cierre langosta
+- Ocasión- Casual
+- Tipo de joyería - Pulsera
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DQNY31XY{{</world>}}

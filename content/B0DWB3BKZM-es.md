@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Manga: Larga
 - Color: Liso
 - Cuello: Redondo
-- Manga: Larga
 - Tejido con textura
 - Fit: Regular
 

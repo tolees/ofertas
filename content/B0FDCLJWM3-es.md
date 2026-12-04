@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Espuma viscoelástica refrigerada por aire Skechers Air Cooled Memory Foam proporciona alivio de presión, comodidad instantánea y transpirabilidad.
 - Altura del tacón: 3/4 pulgadas
+- Espuma viscoelástica refrigerada por aire Skechers Air Cooled Memory Foam proporciona alivio de presión, comodidad instantánea y transpirabilidad.
 - Parte superior Duraleather con superposiciones de gamuza de piel de cerdo
 - Suela de tracción flexible
 

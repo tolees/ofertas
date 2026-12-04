@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Corto
-- Material: 55% poliéster, 40% poliéster, 5% elastano
-- Elástica
 - Chaqueta de traje
+- Corto
+- Elástica
 - Cierre: semental
+- Material: 55% poliéster, 40% poliéster, 5% elastano
 - Chaqueta informal
 
 [🛒 Comprar!!!]({{< param buyurl >}})

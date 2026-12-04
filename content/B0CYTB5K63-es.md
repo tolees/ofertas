@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Horma clásica
-- Empeine de malla sintética y textil
-- Cierre de cordones
 - Forro textil y sintético
+- Empeine de malla sintética y textil
 - Amortiguación LIGHTMOTION
+- Horma clásica
+- Cierre de cordones
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CYTB5K63{{</world>}}

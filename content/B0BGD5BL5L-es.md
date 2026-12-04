@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Logotipo impreso en el panel del talón y ventana
-- Pestaña con logotipo impreso en la lengüeta
-- Paneles de cuero y gamuza
 - Plantilla moldeada
+- Paneles de cuero y gamuza
+- Pestaña con logotipo impreso en la lengüeta
+- Logotipo impreso en el panel del talón y ventana
 - Cuello y lengüeta acolchados en el tobillo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

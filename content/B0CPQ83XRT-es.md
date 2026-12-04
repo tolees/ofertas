@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Suela suave para un movimiento suave
 - Adecuado para: todas las estaciones
-- Fabricado con materiales sostenibles
 - Tenis de la marca Geox
+- Fabricado con materiales sostenibles
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CPQ83XRT{{</world>}}

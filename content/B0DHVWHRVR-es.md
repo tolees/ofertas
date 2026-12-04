@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Contiene al menos un 20% de material reciclado
-- Puntera Adituff
-- Empeine de piel sintética y malla
-- Diseño transpirable
-- Horma clásica
 - Mediasuela con amortiguación
+- Horma clásica
+- Puntera Adituff
+- Diseño transpirable
+- Contiene al menos un 20% de material reciclado
+- Empeine de piel sintética y malla
 - Suela de goma
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

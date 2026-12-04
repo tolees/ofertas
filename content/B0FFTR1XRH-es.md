@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Polo de manga corta con doble botón en piqué con coloración y lavado pesado
 - Pepe jeans Logotipo de Script en el pecho.
+- Polo de manga corta con doble botón en piqué con coloración y lavado pesado
 - Jersey de punto medio con estampado de la marca interior; d.T.M; botones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

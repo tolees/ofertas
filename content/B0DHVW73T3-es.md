@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Horma clásica
-- Empeine sintético y textil
 - Amortiguación LIGHTMOTION
-- Cierre de cordones
+- Horma clásica
 - Suela de goma Adiwear
-- Refuerzo de goma en el talón
+- Empeine sintético y textil
 - Forro textil
+- Cierre de cordones
+- Refuerzo de goma en el talón
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DHVW73T3{{</world>}}

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Estilo: clásico
 - Material de la suela: goma
-- Marca: SL-Saint
 - Tipo de tacón: cuña
+- Marca: SL-Saint
+- Estilo: clásico
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0B25RJG9N{{</world>}}

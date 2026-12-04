@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Combinación de colores
 - Estampado a rayas
 - Desigual
-- Fit: Regular
 - Cuello: Redondo
+- Combinación de colores
+- Fit: Regular
 - Manga: Larga
 
 [🛒 Visítala!!!]({{< param buyurl >}})

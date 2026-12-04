@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Composición: 98 % algodón
 - Cierre de cremallera y botón
-- Tinte de prenda
+- Composición: 98 % algodón
 - Parches
+- Tinte de prenda
 - 2 % elastano
 
 [🛒 Visítala!!!]({{< param buyurl >}})

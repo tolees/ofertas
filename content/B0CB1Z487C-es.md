@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Panel en los hombros
-- Cuello de camisa
+- Puños con botones a presión
 - Cierre de botones a presión
 - Bolsillos en el pecho con solapa y cierre a presión
-- Puños con botones a presión
+- Cuello de camisa
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CB1Z487C{{</world>}}

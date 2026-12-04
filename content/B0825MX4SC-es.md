@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Camiseta Para hombre
 - Corte normal
-- Cuello redondo y serigrafía estampada en el pecho
 - Clásico
+- Cuello redondo y serigrafía estampada en el pecho
+- Camiseta Para hombre
 - Cómodo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela de goma vulcanizada
-- Empeine de ante
 - Forro textil
+- Empeine de ante
+- Suela de goma vulcanizada
 - Fiel a la talla
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

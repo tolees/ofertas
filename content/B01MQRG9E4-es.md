@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Con factor de protección solar SPF 15
+- Protege la piel, corrige las manchas y cubre por complete
 - También iguala el tono y matifica los brillos
 - BB Cream con una fórmula ligera
-- Protege la piel, corrige las manchas y cubre por complete
 - Proporciona un acabo luminoso y natural
 
 [🛒 Comprar!!!]({{< param buyurl >}})

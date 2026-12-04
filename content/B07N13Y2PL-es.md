@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Código Fabricante: 15901
-- Fijación: Slip On
 - Parte superior: Textil
+- Código Fabricante: 15901
 - Suela: Sintética
+- Fijación: Slip On
 - Forro: Textil
 
 [🛒 Visítala!!!]({{< param buyurl >}})

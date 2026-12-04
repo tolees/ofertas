@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Impresión suave a mano en el bolsillo
+- Cuello:
 - Etiqueta de bandera lateral
 - Pockets: __ Chest Pocket
-- Cuello:
+- Impresión suave a mano en el bolsillo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DPG7R182{{</world>}}

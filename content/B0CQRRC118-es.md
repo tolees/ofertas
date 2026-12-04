@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Logotipo en el talón deportivo inspirado en los archivos
-- Trabilla en el talón
 - Un modelo distintivo
-- Rayas laterales
 - Reebok Zapatillas de tenis unisex REEBOK COURT RETRO NEGRO/BLANCO/UNLEASHEDGREEN
+- Logotipo en el talón deportivo inspirado en los archivos
+- Rayas laterales
+- Trabilla en el talón
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CQRRC118{{</world>}}

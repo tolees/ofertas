@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Forro textil
+- Suela multisuperficie
 - Lengüeta perforada
 - Empeine sintético suave
 - Corte clásico
-- Suela multisuperficie
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DHV17DZC{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Grupo Erik Superman Alfombrilla Ratón XXL - Alfombrilla Escritorio | Mouse Pad Gaming Protector Escritorio Tapete Escritorio Desk Mat DC Comics Regalos Frikis 80x35 cm'
-date: 2026-11-18 22:36:45
+date: 2026-12-04 06:12:05
 image: 'https://m.media-amazon.com/images/I/51Rin98VrqL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FFH11FSF/?tag=tolees-21'
 descuento: '49.87'
-average: '12.47'
+average: '11.852500000000001'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

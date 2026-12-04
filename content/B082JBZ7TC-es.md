@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Levi s Levi s L-Pack Standard Issue Mochila Unisex adulto Negro Regular Black Talla Única'
-date: 2026-07-15 09:21:11
+date: 2026-12-03 20:14:30
 image: 'https://m.media-amazon.com/images/I/31FLuwraKsL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B082JBZ7TC-es Levi s Levi s L-Pack Standard Issue Mochila Unisex adulto...'
 sku: 'B082JBZ7TC-es'
 tags: [ '🇪🇸', ]
-actualPrice: 23.99 EUR
+actualPrice: 19.17 EUR
 currency: EUR
-price: 23.99
-comparePrice: 40.0 EUR
+price: 19.17
+comparePrice: 31.16 EUR
 prodname: 'Levi s Levi s L-Pack Standard Issue Mochila Unisex adulto Negro Regular Black Talla Única'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B082JBZ7TC/?tag=tolees-21'
-descuento: '40.02'
-average: '23.804'
+descuento: '38.48'
+average: '23.514374999999998'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
@@ -28,10 +28,6 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Panel trasero acolchado y correas ajustables para comodidad
-- La L Pack Standard Issue tiene todo lo que necesitas y nada más; es el accesorio adecuado para las 24 horas del día
-- Esta mochila está confeccionada con un tejido duradero y denso de 600 denier y presenta una forma cuadrangular con un espacioso bolsillo frontal con compartimentos organizadores
-- Dispone de compartimento interior para portátil o tableta de 15"
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B082JBZ7TC{{</world>}}

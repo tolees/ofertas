@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tiene detalles distintivos de la marca
 - Material transpirable y resistente
+- Tiene detalles distintivos de la marca
 - Tejido suave
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

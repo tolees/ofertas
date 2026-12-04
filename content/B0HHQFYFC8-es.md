@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Secador de Pelo 160000 RPM 65 m/s 370 g Sin Escobillas | Difusor + Boquilla Magnética 8 Ajustes Pantalla LED 1600 W Bajo Ruido Iónico 220-240V EU Para Viaje Regalo'
-date: 2026-12-03 00:00:21
+date: 2026-12-04 08:02:56
 image: 'https://m.media-amazon.com/images/I/41fGDuQk-rL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

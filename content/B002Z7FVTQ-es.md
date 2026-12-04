@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Fragancia para mujer de Dolce & Gabbana
-- Presentado en una sencilla botella de spray
 - El embalaje puede variar
-- Parte de la gama Anthology
+- Fragancia para mujer de Dolce & Gabbana
 - Un aroma vibrante y enérgico
+- Presentado en una sencilla botella de spray
+- Parte de la gama Anthology
 - Notas exóticas de sandía y kiwi
 
 [🛒 Visítala!!!]({{< param buyurl >}})

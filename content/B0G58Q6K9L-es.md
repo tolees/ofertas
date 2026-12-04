@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Nutrición 100% completa y equilibrada
 - Incluye proteínas de alta calidad, ácidos grasos, vitaminas y minerales
 - La siguiente información se aplica a cada unidad del paquete
+- Nutrición 100% completa y equilibrada
 - Elaborado con ingredientes de calidad seleccionados
 - Contribuye en la salud, la vitalidad y la felicidad de tu gato
 

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Diseño moderno
 - Con el monograma CK en la parte delantera
 - Adecuado para uso diario
-- Diseño moderno
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FDGY9QZN{{</world>}}

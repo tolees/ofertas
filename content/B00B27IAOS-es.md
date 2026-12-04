@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Festival, Ropa casual, Ropa Rockera
-- Pantalones cortos Vintage || Merch para fans y divertido || Patrón: Liso
-- Descubre todas las marcas de EMP!
-- Pantalones cortos con las siguientes características:
 - Medidas: tamaño estándar
+- Pantalones cortos Vintage || Merch para fans y divertido || Patrón: Liso
+- Pantalones cortos con las siguientes características:
+- Descubre todas las marcas de EMP!
+- Festival, Ropa casual, Ropa Rockera
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B00B27IAOS{{</world>}}

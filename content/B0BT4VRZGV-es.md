@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Razer Basilisk V3 X HyperSpeed - Mouse da gioco Wireless personalizzabile Forma ergonomica con 9 controlli personalizzabili HyperSpeed Wireless Bluetooth Sensore Ottico avanzato 5G 18K Nero'
-date: 2026-12-01 17:32:28
+date: 2026-12-03 20:13:28
 image: 'https://m.media-amazon.com/images/I/31lZPsdb8SL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BT4VRZGV/?tag=tolees-21'
 descuento: '50.01'
-average: '50.672962962963027'
+average: '49.936206896551781'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

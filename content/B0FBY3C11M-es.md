@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Diseño clásico de cuello redondo y manga corta
-- Tejido de algodón suave para comodidad diaria
 - Corte entallado
+- Tejido de algodón suave para comodidad diaria
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FBY3C11M{{</world>}}

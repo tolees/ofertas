@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Con detalles moldeados
 - Detalles distintivos de la marca
+- Con detalles moldeados
 - Diseño ligero y cómodo
 
 [🛒 Aquí!!!]({{< param buyurl >}})

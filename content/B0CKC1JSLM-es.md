@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bolsillos en el pecho, uno de ellos doble
-- Botón con ojal en la manga para acortar el largo si se desea
 - Panel en el hombro, pliegue cogido en la costura
+- Bolsillos en el pecho, uno de ellos doble
 - Cuello de camisa
+- Botón con ojal en la manga para acortar el largo si se desea
 - Bajo recto y ligeramente largo por detrás con aberturas
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

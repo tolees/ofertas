@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- An original look
-- Provides comfort
 - A comfortable fit
+- Provides comfort
+- An original look
 - Inset pockets, including coin pocket
 - Button fly
 

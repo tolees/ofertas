@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Producto de alta calidad
 - Pantalla con rejilla metálica, regulable en profundidad
+- Producto de alta calidad
 - Producto útil y práctico
 - Visor con malla
 

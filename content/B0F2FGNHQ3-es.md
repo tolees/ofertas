@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'adidas Mujer Breaknet Sleek Shoes Earth Strata/Clear Pink/Gum 3 38 EU'
-date: 2026-12-03 00:20:34
+date: 2026-12-04 06:51:07
 image: 'https://m.media-amazon.com/images/I/21IdWLEfBSL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F2FGNHQ3/?tag=tolees-21'
 descuento: '38.00'
-average: '38.417999999999992'
+average: '38.214999999999989'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Largo clásico
 - Tres pares por paquete
+- Largo clásico
 - Paneles acolchados en la puntera y el talón
 - Refuerzo en el arco plantar
 - Costuras anatómicas en la puntera

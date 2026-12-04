@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ropa interior con estampados modernos y cintura a la moda
 - Marca francesa
+- Ropa interior con estampados modernos y cintura a la moda
 - Fabricada en algodón elástico para una comodidad y libertad de movimientos óptimas
 
 [🛒 Comprar!!!]({{< param buyurl >}})

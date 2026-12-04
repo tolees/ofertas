@@ -28,15 +28,15 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Botón de bloqueo/desbloqueo con modo de espera de encendido/apagado
-- Interruptor de encendido de botón
-- Ajuste de profundidad suave y preciso, mecanismo de cremallera y piñón
-- Lámpara de advertencia de alta temperatura
-- Portabrocas de 6 / 6,35 mm / ¼"
-- Función antireinicio
-- Capacidad de inmersión de 0 a 42 mm
-- Lámpara LED para indicar el desbloqueo
 - Base cuadrada de plástico transparente para una visión clara del borde a recortar; 82 x 90 mm y carcasa de plástico
+- Lámpara de advertencia de alta temperatura
+- Lámpara LED para indicar el desbloqueo
+- Portabrocas de 6 / 6,35 mm / ¼"
+- Interruptor de encendido de botón
+- Función antireinicio
+- Ajuste de profundidad suave y preciso, mecanismo de cremallera y piñón
+- Botón de bloqueo/desbloqueo con modo de espera de encendido/apagado
+- Capacidad de inmersión de 0 a 42 mm
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D6B9BWX8{{</world>}}

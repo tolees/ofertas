@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- G-STAR Etiqueta de material de papel similar al cuero en la parte trasera
 - Bolsillos reforzados con remaches, bolsillo interior para monedas en la cintura
 - Bolsillos traseros
-- G-STAR Etiqueta de material de papel similar al cuero en la parte trasera
 - Bragueta con cierre de botones
 - Proporciona comodidad
 

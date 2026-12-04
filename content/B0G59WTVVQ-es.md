@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material : Aluminio anodizado
-- Molde redondo extra alto 15 x 10 cm Aluminio anodizado
-- Capacidad : 1,8 l
 - Altura : 10 cm
-- Diámetro : 15 cm
 - Apto para horno
-- Garantía : 2 años
+- Molde redondo extra alto 15 x 10 cm Aluminio anodizado
 - La siguiente información se aplica a cada unidad del paquete
+- Garantía : 2 años
+- Material : Aluminio anodizado
+- Diámetro : 15 cm
+- Capacidad : 1,8 l
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0G59WTVVQ{{</world>}}

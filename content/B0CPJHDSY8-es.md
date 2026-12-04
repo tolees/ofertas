@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Plantilla Goga Mat refrigerada por aire
-- Resistente al agua
-- Nuestro planeta importa: reciclado
 - Amortiguación ultraligera
+- Resistente al agua
 - Sendero
+- Nuestro planeta importa: reciclado
+- Plantilla Goga Mat refrigerada por aire
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CPJHDSY8{{</world>}}

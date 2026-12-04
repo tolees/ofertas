@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Mangas: hombros bajos
 - Detalles: detalle de cordón, interior liso
 - Ajuste: corte normal
-- Mangas: hombros bajos
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CP9XGZLJ{{</world>}}

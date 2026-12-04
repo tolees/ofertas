@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Domina tu magia: Un combate con hechizos, rápido, fluido y en primera persona que es fácil de aprender y satisfactorio de dominar, en el que la magia es el núcleo tanto del ataque como de la defensa
 - Conviértete en mago de combate: Únete a la orden de los Inmortales, adalides de la protección de Lucium, y conviértete en Jak, un magnus triarca de élite
 - Salva un mundo al borde del abismo: Jak, un fortuito, se ve atrapado en la Guerra Perpetua: un conflicto eterno entre Lucium y Rasharn por el control de la magia
+- Domina tu magia: Un combate con hechizos, rápido, fluido y en primera persona que es fácil de aprender y satisfactorio de dominar, en el que la magia es el núcleo tanto del ataque como de la defensa
 - Utiliza tu arsenal de hechizos: desbloquea y mejora más de 25 hechizos y 80 talentos: descubre, mejora y fabrica cientos de piezas de equipamiento mágico
 
 [🛒 Visítala!!!]({{< param buyurl >}})

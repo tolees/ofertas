@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Regular
-- Longitud: hasta el tobillo
 - Ajuste: normal
+- Longitud: hasta el tobillo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B082VWMR34{{</world>}}

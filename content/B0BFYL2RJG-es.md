@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Mangas largas con puños acanalados
 - Los productos internacionales tienen términos separados, se venden desde el extranjero y pueden diferir de los productos locales, incluyendo ajuste, clasificación de edad e idioma del producto, etiquetado o instrucciones.
+- Mangas largas con puños acanalados
 - Ajuste holgado, extremos por encima de la rodilla
 
 [🛒 Visítala!!!]({{< param buyurl >}})

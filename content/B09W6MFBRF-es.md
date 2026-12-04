@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Material interior:
 - Material superior: a continuación
-- Ancho del zapato: estrecho
 - Cierre: sigue
+- Material interior:
+- Ancho del zapato: estrecho
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09W6MFBRF{{</world>}}

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Horma clásica
-- Amortiguación LIGHTMOTION
 - Empeine sintético y textil
-- Forro textil
 - Cierre de cordones
+- Amortiguación LIGHTMOTION
+- Forro textil
+- Horma clásica
 - Suela de goma Adiwear
 - Refuerzo de goma en el talón
 

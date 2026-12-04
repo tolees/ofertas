@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Anillo en D en el cuerpo principal para posibles fijaciones
-- Asas de transporte de cincha, conectables a través de cierre de botón
 - Bolsillo de malla en el lateral
+- Asas de transporte de cincha, conectables a través de cierre de botón
 - Correa de hombro ajustable
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

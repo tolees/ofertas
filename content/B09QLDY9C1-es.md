@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Corte entallado
 - Logotipo impreso en posición en la parte delantera
 - Material sostenible
-- Corte entallado
 - Fabricado con al menos un 70 % de algodón sostenible
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

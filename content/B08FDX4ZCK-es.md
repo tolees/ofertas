@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Compatible con el sistema de limpieza de afeitadoras Quick Clean
 - Pack de 2
+- Compatible con el sistema de limpieza de afeitadoras Quick Clean
 - Hasta 6 meses de afeitado higiénico
 
 [🛒 Comprar!!!]({{< param buyurl >}})

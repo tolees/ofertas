@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Corte regular
-- Impresión de goma de la marca PUMA
 - Cuello redondo acanalado
+- Impresión de goma de la marca PUMA
+- Corte regular
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C4PQJWH3{{</world>}}

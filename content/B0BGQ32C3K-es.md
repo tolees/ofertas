@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cómodo jersey de algodón y poliéster
 - Sudadera con capucha
-- RIB en las mangas y en la parte inferior
-- Bolsillos tipo canguro en la parte delantera
 - Logotipo ROXY en lámina en la parte delantera
+- Bolsillos tipo canguro en la parte delantera
+- RIB en las mangas y en la parte inferior
+- Cómodo jersey de algodón y poliéster
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BGQ32C3K{{</world>}}

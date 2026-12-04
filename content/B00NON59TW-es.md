@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Diseño moderno
 - Calidad alemana
 - Superficie barnizada
+- Diseño moderno
 - Dureza hb
 
 [🛒 Comprar!!!]({{< param buyurl >}})

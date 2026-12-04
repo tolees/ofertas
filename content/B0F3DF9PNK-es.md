@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cintura elástica
-- Tejido Adisoft suave
 - LYCRA ADAPTIV
+- Tejido Adisoft suave
 - Por encima del tobillo
-- 86 % poliéster (reciclado), 14 % elastano
 - Corte ajustado
+- Cintura elástica
+- 86 % poliéster (reciclado), 14 % elastano
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F3DF9PNK{{</world>}}

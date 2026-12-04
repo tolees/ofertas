@@ -29,12 +29,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Tejido oxford 100% algodón
-- Camisa de manga larga con cuello y plumón
-- Camisa oxford
-- camisa bordada
-- Árbol bordado en contraste
 - Ribete a rayas en la parte interior del cuello
+- Camisa de manga larga con cuello y plumón
+- Árbol bordado en contraste
 - Botón nacarado
+- camisa bordada
+- Camisa oxford
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FCMYRLGL{{</world>}}

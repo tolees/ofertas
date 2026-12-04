@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Talla: 42.5 EU Ancho
 - Marca: SL-Saint
-- Tipo de producto: BOTA
 - SL-Saint Botas de trabajo para hombre Soft Moc Toe Clásico Tobillo Moda Casual 6 pulgadas Zapatos de cuña Marrón/Negro
+- Tipo de producto: BOTA
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BTMCTYLF{{</world>}}

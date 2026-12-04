@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Manga : Manga larga
 - Cierre : Cierre de botones
-- Cuello : Cuello abotonado
 - Bolsillos : Bolsillo en la pechera
+- Cuello : Cuello abotonado
 - Artículo : Camisa informal
 - Corte : Corte regular
 

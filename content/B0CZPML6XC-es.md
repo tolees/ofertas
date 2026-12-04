@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 90% algodón / 10% elastano
-- Cintura elástica
 - Corte ajustado
 - Talle alto
+- 90% algodón / 10% elastano
+- Cintura elástica
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZPML6XC{{</world>}}

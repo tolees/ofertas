@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Lavar a máquina
 - La tecnología del material elimina el sudor de la piel
 - 100% poliéster
-- Lavar a máquina
 - Ropa deportiva fabricada con materiales que se adaptan a cualquier actividad deportiva
-- Cierre: Pull on
 - Manga corta
+- Cierre: Pull on
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07WC7RJBB{{</world>}}

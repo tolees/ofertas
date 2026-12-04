@@ -28,15 +28,15 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Sin fluidos: tecnología seca
-- Interruptor marcha/paro
-- 4 modos de funcionamiento: confort, económico, anti hielo, standby
-- 6 elementos
-- Temperatura ajustable de 5 a 35°C
+- Incluye ruedas y soporte de pared
 - Bloqueo del selector
 - Emisor térmico con 1200W de potencia
+- 4 modos de funcionamiento: confort, económico, anti hielo, standby
+- Interruptor marcha/paro
+- Sin fluidos: tecnología seca
+- Temperatura ajustable de 5 a 35°C
 - Programación diaria y semanal
-- Incluye ruedas y soporte de pared
+- 6 elementos
 - Display LCD
 
 [🛒 Comprar!!!]({{< param buyurl >}})

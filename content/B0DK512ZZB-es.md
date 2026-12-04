@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Clásica puntera con forma de T
-- Horma clásica
 - Empeine de piel sintética y ante
 - Suela de goma
+- Horma clásica
+- Clásica puntera con forma de T
 - Cierre de cordones
 
 [🛒 Visítala!!!]({{< param buyurl >}})

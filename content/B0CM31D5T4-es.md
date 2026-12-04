@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- LIBRE DE BPA Fabricado con plásicos de alta calidad libre de BPA y tóxicos
 - Cumple con la normativa de Seguridad en Plásticos
 - CON ROSCA Tapa de cierre con rosca asegurando una mejor conservación de alimentos
-- La siguiente información se aplica a cada unidad del paquete
 - MEDIDAS 12 x 12 x 12,5 cm
+- LIBRE DE BPA Fabricado con plásicos de alta calidad libre de BPA y tóxicos
 - Fabricado en España con sello de garantía TATAY
+- La siguiente información se aplica a cada unidad del paquete
 - APTO Para lavavajillas, nevera, congelador y microondas, desde -40ºC a 100º
 
 [🛒 Comprar!!!]({{< param buyurl >}})

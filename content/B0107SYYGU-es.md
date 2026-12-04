@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Para todo tipo de cables
 - Producto de calidad óptima
+- Para todo tipo de cables
 - Con cubierta de protección
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Mediasuela y suela combinadas de EVA
 - Forro textil
 - Corte clásico
-- Empeine de malla
 - Forro textil
-- Mediasuela y suela combinadas de EVA
+- Empeine de malla
 - Cierre de cordones con correa superior autoadherente
 - Contiene al menos un 20% de material reciclado
 

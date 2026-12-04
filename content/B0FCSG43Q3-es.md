@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Característica interior: cepillada
 - Bolsos: __ Ribbed Collar, Cuff and Bottom Hem
 - Ajuste: __ normal
 - Material: algodón, poliéster
+- Característica interior: cepillada
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FCSG43Q3{{</world>}}

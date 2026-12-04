@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Material de la suela: goma
-- Material externo: piel
 - Color: negro
-- Tacón: tacón mediano
 - Material interior: tela
+- Tacón: tacón mediano
+- Material externo: piel
+- Material de la suela: goma
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B07MZZKH5F{{</world>}}

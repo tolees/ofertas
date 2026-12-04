@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Stand-up collar
 - Provides comfort
-- G-Star Originals label at the chest
 - Padded and quilted design
+- G-Star Originals label at the chest
+- Stand-up collar
 - Zip closure
 
 [🛒 Visítala!!!]({{< param buyurl >}})

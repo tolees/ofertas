@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Headwear
 - Beanie
+- Headwear
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DPB8ZLC6{{</world>}}

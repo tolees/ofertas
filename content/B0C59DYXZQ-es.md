@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Horma clásica
-- Empeine de piel sintética
-- Cierre de cordones
 - Forro textil
+- Cierre de cordones
+- Empeine de piel sintética
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0C59DYXZQ{{</world>}}

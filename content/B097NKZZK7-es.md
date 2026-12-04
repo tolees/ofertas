@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Kit fácil de montar
-- Ayuda a mejorar la paciencia y las habilidades sociales de los niños
 - HGUC
+- Ayuda a mejorar la paciencia y las habilidades sociales de los niños
+- Kit fácil de montar
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B097NKZZK7{{</world>}}

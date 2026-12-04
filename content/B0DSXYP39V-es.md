@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Adecuado para uso diario
 - Manga larga
+- Adecuado para uso diario
 - Cuello redondo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

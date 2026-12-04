@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Material interior: textil
 - Material exterior: lona
-- Ancho del zapato: medio
-- Forma del talón: plano
 - Cierre: goma
+- Forma del talón: plano
+- Ancho del zapato: medio
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B098FG3RVK{{</world>}}

@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Interlock 100% poliéster reciclado
-- AEROREADY
 - Mangas de malla
 - Carta del tamaño: 116,128,140,152,164
+- AEROREADY
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0B4D5HS57{{</world>}}

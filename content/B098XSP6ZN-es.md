@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Paneles laterales y cintura acanalados
-- Puños acanalados, bajo redondeado
-- Bordado de G-STAR en el pecho
-- Proporciona comodidad
 - Cuello redondo de canalé con pieza triangular insertada
+- Puños acanalados, bajo redondeado
+- Proporciona comodidad
+- Bordado de G-STAR en el pecho
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B098XSP6ZN{{</world>}}

@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Cierre de cordones para un ajuste cómodo
-- Cuello acolchado y cosido
 - Diseño de ojal actualizado
+- Cuello acolchado y cosido
 - Superior de cuero
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tipo de talón: Tacón ancho, Altura del talón: 6.50 cm, Tipo de caña: media_pierna, Altura de la caña: 19 cm
+- Material superior: Cuero, Material interno: Sintético, Suela exterior: Caucho
+- Ancho: normal (Normal), Closure type: Sin cordones
 - Tipo de producto: Botas,Botas Chelsea,botas,medias botas,botín,bota de deslizamiento,plano
 - sin plantilla desmontable
-- Ancho: normal (Normal), Closure type: Sin cordones
-- Material superior: Cuero, Material interno: Sintético, Suela exterior: Caucho
+- Tipo de talón: Tacón ancho, Altura del talón: 6.50 cm, Tipo de caña: media_pierna, Altura de la caña: 19 cm
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0956QD5TW{{</world>}}

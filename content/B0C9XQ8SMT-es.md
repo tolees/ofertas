@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Mangas 3/4
 - Vestido
+- Mangas 3/4
 - Cuello en V
 - Composición del material: 100 % algodón orgánico
 

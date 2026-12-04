@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Fácil de aplicar
+- Marca: Delia Cosmetics Delia Cosmetics
 - Para todo tipo de cabello
 - Color intenso y duradero
-- Marca: Delia Cosmetics Delia Cosmetics
-- Fácil de aplicar
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B08HCHD36P{{</world>}}

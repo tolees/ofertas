@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- 32x30cm
 - Ideales para un uso cotidiano
 - Servilletas Blancas
-- Una capa
-- La siguiente información se aplica a cada unidad del paquete
+- 32x30cm
 - 200 unidades
+- La siguiente información se aplica a cada unidad del paquete
+- Una capa
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CN2RX4SP{{</world>}}

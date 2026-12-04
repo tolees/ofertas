@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Fuente rectangular de vidrio templado blanco transparente, modelo OPTIMUM
 - Dimensiones: 35x23x6.5 cm
 - Material saludable e higiénico para la cocina de todos los días
+- Fuente rectangular de vidrio templado blanco transparente, modelo OPTIMUM
 - Apta para horno, frigorífico, congelador, microondas y lavavajillas. Soporta hasta 300 grados Celsius
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

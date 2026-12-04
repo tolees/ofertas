@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cuello : Cuello redondo
 - Manga : Manga larga
 - Corte : Corte relaxed
-- Mangas : Hombros caídos
+- Cuello : Cuello redondo
 - Artículo : Sudadera con capucha
+- Mangas : Hombros caídos
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0C36QS3C7{{</world>}}

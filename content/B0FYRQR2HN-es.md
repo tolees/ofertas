@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'by Amazon Granola 5 Frutas 750g'
-date: 2026-12-02 10:08:14
+date: 2026-12-03 18:37:15
 image: 'https://m.media-amazon.com/images/I/41+fCc-zy-L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

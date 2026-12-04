@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Artículo : Camiseta
-- Modo de vida : Tradicional
-- Corte : Corte regular
-- Manga : Manga corta
-- Mangas : Sisa en disminución
 - Cuello : Cuello redondo
+- Manga : Manga corta
+- Corte : Corte regular
+- Artículo : Camiseta
+- Mangas : Sisa en disminución
+- Modo de vida : Tradicional
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0C36LPVMX{{</world>}}

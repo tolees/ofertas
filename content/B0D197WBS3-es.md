@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'adidas Hombre Essentials Feelcozy Fleece Sweatshirt Black/White L'
-date: 2026-12-01 20:41:53
+date: 2026-12-04 04:22:19
 image: 'https://m.media-amazon.com/images/I/31e1B6osVaL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0D197WBS3/?tag=tolees-21'
 descuento: '42.52'
-average: '23.545666666666666'
+average: '23.5109375'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

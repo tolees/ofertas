@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Braga tipo tanga
 - Diseñadas para ofrecer comodidad
 - Tacto suave
+- Braga tipo tanga
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FJ1GYFN2{{</world>}}

@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Longitud normal
 - Corte normal
+- Longitud normal
 - Cuello redondo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

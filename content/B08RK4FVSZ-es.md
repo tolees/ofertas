@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bolsillos: bolsillos de acceso lateral
-- tejido reciclado: tejido reciclado Super Suede
 - Longitud : longitud de 33 cm
+- tejido reciclado: tejido reciclado Super Suede
+- Bolsillos: bolsillos de acceso lateral
 - Slip interior de malla
 - Bolsillos traseros
 

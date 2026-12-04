@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Hecho de melamina
 - Utensilio de cocina
 - Apto para lavado en lavavajillas
 - Marca de Lacor
+- Hecho de melamina
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B017LTSGPI{{</world>}}

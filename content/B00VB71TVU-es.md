@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Caja redonda de acero inoxidable con esfera negra
 - Resistente al agua hasta 50 m: apto para nadar en aguas poco profundas
+- Caja redonda de acero inoxidable con esfera negra
 - Brazalete de acero inoxidable en color negro
 - Caja de 46 mm, pulsera de 22 mm de ancho, cristal mineral, movimiento de cuarzo con pantalla analógica con cronógrafo, importado
 

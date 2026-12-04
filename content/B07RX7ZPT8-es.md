@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre: Velcro
-- Tipo de tacón: Plano
 - Revestimiento: Tela
+- Tipo de tacón: Plano
+- Cierre: Velcro
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07RX7ZPT8{{</world>}}

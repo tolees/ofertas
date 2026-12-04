@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- De madera certificada PEFC
-- Punta de 10 mm
 - Pinta sobre diversas superficies: cartón, cristal, metal…
+- Punta de 10 mm
+- De madera certificada PEFC
 - Gama de 18 colores
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

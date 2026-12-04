@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Drop de la mediasuela: 10 mm (talón: 32 mm, antepié: 22 mm)
 - Empeine de tejido ripstop con refuerzos
-- Peso: 440 g (talla 42 2/3)
-- Plantilla OrthoLite y membrana de GORE-TEX
-- Cordones
 - Horma clásica
+- Plantilla OrthoLite y membrana de GORE-TEX
 - Suela de goma
+- Cordones
+- Drop de la mediasuela: 10 mm (talón: 32 mm, antepié: 22 mm)
+- Peso: 440 g (talla 42 2/3)
 - Mediasuela de EVA LIGHTMOTION
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

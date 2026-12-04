@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Tipo de estiramiento: alta elasticidad
 - Jeans Pantalones Largos
 - Ajuste: corte bootcut
 - Composición: 78% algodón, 20% poliéster, 2% elastano
 - Instrucciones de cuidado: lavable a máquina
-- Tipo de estiramiento: alta elasticidad
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C9MSH4W8{{</world>}}

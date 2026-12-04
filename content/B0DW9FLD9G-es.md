@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Amortiguación ultraligera
 - Máxima amortiguación
-- Lavable a máquina
 - Tecnología Goga Mat
+- Lavable a máquina
+- Amortiguación ultraligera
 - Tecnología Natural Rocker
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Producto de recreación para uso exterior
-- Estilo deportivo
 - Requiere colocación
+- Estilo deportivo
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08FCC8ZNX{{</world>}}

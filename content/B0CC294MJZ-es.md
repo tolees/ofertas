@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Plantilla acolchada de piel curtida
 - Piso flexible
 - Cierre con hebilla ajustable al tobillo
 - Forro de piel
+- Plantilla acolchada de piel curtida
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CC294MJZ{{</world>}}

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Anchura: estándar
 - Cierre: cierre de cordones
-- Material de la suela: goma
 - Material exterior: sintético suave
+- Material de la suela: goma
+- Anchura: estándar
 - Diseñado para: uso diario
 - Material del forro: textil
 

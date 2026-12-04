@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tres pares por paquete
 - 75% algodón / 22% poliéster reciclado / 2% elastán / 1% nailon reciclado
+- Tres pares por paquete
 - Largo clásico
 
 [🛒 Comprar!!!]({{< param buyurl >}})

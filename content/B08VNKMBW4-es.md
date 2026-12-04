@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Composición: 100% algodón
-- Con tejido de piqué clásico
 - Estilo clásico de polo
+- Con tejido de piqué clásico
+- Composición: 100% algodón
 - Polo de corte entallado
 
 [🛒 Comprar!!!]({{< param buyurl >}})

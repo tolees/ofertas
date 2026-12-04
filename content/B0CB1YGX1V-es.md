@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cuello y puños acanalados
-- Proporciona comodidad
-- Una mirada original
 - Cuello de polo
+- Una mirada original
+- Proporciona comodidad
 - Proporciona comodidad
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

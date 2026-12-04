@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Memoria flash 3D NAND
 - Velocidades de transferencia de hasta 2.000 MB/s
 - Interfaz USB 3.2 Gen 2x2 con el soporte de UASP (protocolo SCSI conectado por USB)
+- Memoria flash 3D NAND
 - Funda de goma de silicona resistente en un verde militar
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

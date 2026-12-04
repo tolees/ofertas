@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Hombres
 - SUMMITS FORTON
-- Parte superior baja
 - 52813 NVY
+- Parte superior baja
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B07FJWCFC5{{</world>}}

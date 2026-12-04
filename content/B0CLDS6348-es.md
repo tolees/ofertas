@@ -29,12 +29,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Bolsillos : Bolsillos delanteros
-- Cierre : Cierre de cremallera
-- Manga : Sin mangas
-- Cuello : Cuello levantado
-- Detalles : El artículo se puede plegar en el bolsillo para facilitar su transporte y almacenamiento
-- Acolchado : Acolchado de plumón de fibra sintética para una mayor sensación de suavidad y calidez
 - Artículo : Chaleco acolchado
+- Detalles : El artículo se puede plegar en el bolsillo para facilitar su transporte y almacenamiento
+- Cuello : Cuello levantado
+- Cierre : Cierre de cremallera
+- Acolchado : Acolchado de plumón de fibra sintética para una mayor sensación de suavidad y calidez
+- Manga : Sin mangas
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CLDS6348{{</world>}}

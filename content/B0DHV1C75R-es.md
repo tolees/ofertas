@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Suela Controlplate multisuperficie
 - Empeine Hybridfeel con elementos Strikescale
 - Forro textil
-- Suela Controlplate multisuperficie
 - Horma clásica
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

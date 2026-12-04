@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Tommy Jeans Vulcanized Sneaker Hombre Archive Y2K Canvas Mix con Logotipo Morado Blue Storm 40'
-date: 2026-12-02 07:50:53
+date: 2026-12-03 19:40:32
 image: 'https://m.media-amazon.com/images/I/31NN+BbwXuL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

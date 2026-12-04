@@ -31,8 +31,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 - Altura de 3 cm
 - Suela Softlight
 - Cierre con cordones
-- Forro textil
 - Plantilla extraible
+- Forro textil
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BTT8DT79{{</world>}}

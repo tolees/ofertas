@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Empeine textil y sintético
-- Suela de goma
 - Horma clásica
+- Empeine textil y sintético
 - Cierre de cordones
 - Mediasuela Bounce
+- Suela de goma
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CYMZPX9M{{</world>}}

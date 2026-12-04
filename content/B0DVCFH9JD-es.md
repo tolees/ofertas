@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material resistente
 - Estructura ligera y flexible
+- Material resistente
 - Comodidad y estilo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

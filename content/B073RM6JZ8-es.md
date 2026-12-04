@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Plantilla moldeada para confort
 - Parte encima de piel suave
 - Logo de archivo y logotipo enmarcado
-- Plantilla moldeada para confort
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B073RM6JZ8{{</world>}}

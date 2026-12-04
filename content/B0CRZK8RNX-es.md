@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Una mirada original
-- Parte trasera con bolsillos con ribete
 - Proporciona comodidad
 - Bolsillos insertados
+- Parte trasera con bolsillos con ribete
+- Una mirada original
 - Cierre de botones y cremallera
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Número limitado de fuentes de proteína animal
-- Con ingredientes cuidadosamente seleccionados
 - Favorece una buena hidratación; como todos los productos de comida húmeda para gatos
+- Con ingredientes cuidadosamente seleccionados
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0C7RRL5CH{{</world>}}

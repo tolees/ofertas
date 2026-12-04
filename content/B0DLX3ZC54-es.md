@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Ribete elástico en el cuello
 - Bolsillos con cremallera
-- Fabricado con contenido reciclado
 - Ribete elástico en puños y dobladillo.
+- Fabricado con contenido reciclado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DLX3ZC54{{</world>}}

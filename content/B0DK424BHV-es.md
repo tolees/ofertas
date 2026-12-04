@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Detalles distintivos de la marca
 - Con tejido ligero y transpirable
+- Detalles distintivos de la marca
 - Ajuste cómodo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

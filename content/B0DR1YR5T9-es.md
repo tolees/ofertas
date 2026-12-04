@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Ajuste: pierna ancha de cintura alta
-- Instrucciones de cuidado: lavable a máquina
-- Tipo de estiramiento: no elástico
 - Jeans Pantalones Largos
+- Instrucciones de cuidado: lavable a máquina
 - Composición: 69 por ciento de algodón 31 por ciento lyocell
+- Tipo de estiramiento: no elástico
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DR1YR5T9{{</world>}}

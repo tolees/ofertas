@@ -28,15 +28,15 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Perfecto para looks casuales inspirados en la moda urbana.
 - Etiqueta con el logotipo tejido en el dobladillo trasero para una marca discreta.
-- Características: Corte ajustado, logotipo bordado, cuello redondo, mangas cortas
-- Material: 100% algodón orgánico
-- Logotipo de Karl Lagerfeld Jeans bordado en el pecho
-- Silueta ajustada para un look moderno y elegante.
-- Mangas cortas para facilitar la superposición de capas y mayor comodidad.
 - Cuello redondo clásico para un estilo atemporal.
+- Características: Corte ajustado, logotipo bordado, cuello redondo, mangas cortas
+- Logotipo de Karl Lagerfeld Jeans bordado en el pecho
 - Color: Blanco
+- Silueta ajustada para un look moderno y elegante.
+- Perfecto para looks casuales inspirados en la moda urbana.
+- Mangas cortas para facilitar la superposición de capas y mayor comodidad.
+- Material: 100% algodón orgánico
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CP4DRTSL{{</world>}}

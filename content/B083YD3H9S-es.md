@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Compartimento principal con cremallera con: bolsillo con cremallera, bolsillo para el móvil, bolsillo para la cartera, presilla para bolis y llavero
 - Correa ajustable para el hombro
-- Bolsillo trasero con cremallera
 - 2 bolsillos frontales con cremallera
+- Bolsillo trasero con cremallera
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B083YD3H9S{{</world>}}

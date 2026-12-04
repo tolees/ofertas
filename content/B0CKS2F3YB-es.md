@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Forro textil
-- Horma clásica
-- Mediasuela Cloudfoam Walk
-- Suela Adiwear
 - Empeine textil
+- Forro textil
+- Suela Adiwear
+- Mediasuela Cloudfoam Walk
+- Horma clásica
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CKS2F3YB{{</world>}}

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- 62% algodón; 38% poliéster
 - Con un vestido de uso diario fácil de usar y elegante, estás lista para el trabajo, la escuela y todo lo demás
+- 62% algodón; 38% poliéster
 - Mangas: mangas con sobre
 
 [🛒 Aquí!!!]({{< param buyurl >}})

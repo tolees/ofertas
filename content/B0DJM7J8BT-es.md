@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- CLIMACOOL
 - Material Principal: 100% Poliéster(100% Reciclado)
 - Capacidad: 8,8 L
+- CLIMACOOL
 - Tamaño: 43,5 cm × 39 cm
 
 [🛒 Aquí!!!]({{< param buyurl >}})

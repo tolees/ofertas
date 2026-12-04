@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- PUMA Orbita 6 MS
 - Color: Puma blanco-puma rojo
+- PUMA Orbita 6 MS
 - Número de modelo: 084335
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

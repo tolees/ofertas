@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Empeine perforado
 - Cierre de cordones
 - Horma clásica
 - Forro textil
+- Empeine perforado
 - Empeine de piel y material sintético
 
 [🛒 Comprar!!!]({{< param buyurl >}})

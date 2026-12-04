@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Envasado en España.
 - Bolsitas de doble cámara.
 - Naturalmente sin cafeína.
+- Envasado en España.
 - Una infusión de manzanilla suave elaborada a partir de Matricaria recutita que aporta un sabor agradable y delicado.
 - Conservar en un lugar fresco y seco. Una vez abierto, conservar en un recipiente hermético. Consumir preferentemente antes del: ver parte superior del envase.
 

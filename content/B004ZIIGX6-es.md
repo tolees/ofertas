@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Peso: 875 gramos
 - Tipo de fuente de energía: eléctrica
+- Peso: 875 gramos
 - Dimensiones del producto : 10.8 x 10.8 x 18.8 cm
 - Tipo de material: acero inoxidable
 

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bolsillos de parche en el pecho con solapa y cierre de botón automático
+- Manga larga con cierre de botón en los puños
 - Este producto es original Levis
 - Bajo ajustable en el lateral
-- Manga larga con cierre de botón en los puños
+- Bolsillos de parche en el pecho con solapa y cierre de botón automático
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B08PDH4Z81{{</world>}}

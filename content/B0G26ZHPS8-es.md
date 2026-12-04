@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'ChromaGun 2: Dye Hard - Switch 2'
-date: 2026-12-01 18:34:08
+date: 2026-12-04 06:45:16
 image: 'https://m.media-amazon.com/images/I/41b7EuHtb8L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0G26ZHPS8/?tag=tolees-21'
 descuento: '40.01'
-average: '36.273124999999986'
+average: '35.903529411764694'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

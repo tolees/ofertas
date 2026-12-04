@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Peso : + de 150 g
-- Color : rubí
 - Tipo : plastilina
+- Peso : + de 150 g
 - Marca : jovi
+- Color : rubí
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B009GGTOO2{{</world>}}

@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Color plata
 - Tipo de cierre: Anillo de resorte
-- Acabado: Pulido
 - Material: Plata de ley
+- Acabado: Pulido
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CSVRL65C{{</world>}}

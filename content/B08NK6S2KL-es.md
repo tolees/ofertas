@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Gabardina.
 - Abrigo extralargo.
+- Gabardina.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08NK6S2KL{{</world>}}

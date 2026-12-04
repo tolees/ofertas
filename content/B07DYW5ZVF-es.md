@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Regular fit
-- Dri-Fit Technology
 - Ribbed crew neck
+- Dri-Fit Technology
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B07DYW5ZVF{{</world>}}

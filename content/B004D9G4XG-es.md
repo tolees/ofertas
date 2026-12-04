@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Revestimiento: Malla
-- Material exterior: Cuero
 - Cierre: Velcro
+- Material exterior: Cuero
+- Revestimiento: Malla
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B004D9G4XG{{</world>}}

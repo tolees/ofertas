@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Corte: corte muy ceñido
-- Absorbe la humedad
 - Tejido:Tejido resistente al agua fabricado con hilo reciclado
 - Protección solar: Protección solar UPF 50
 - Resistente al cloro
+- Absorbe la humedad
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08C9GKV97{{</world>}}

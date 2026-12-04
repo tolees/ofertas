@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Este producto es original Levis
 - Adecuado para días calurosos
-- Presenta el logotipo de la marca
 - Ofrece una comodidad óptima
+- Presenta el logotipo de la marca
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07SNX52PY{{</world>}}

@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Care Label:
-- Sleeveless
 - Regular Fit
+- Sleeveless
 - materialFabricComposition: Outer: 100% Polyester; Padding: 100% Polyester; Lining: 100% Polyester
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - 5 bolsillos
-- Pantalón casual
 - Hecho de la mejor sarga
+- Pantalón casual
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BKH3WTHL{{</world>}}

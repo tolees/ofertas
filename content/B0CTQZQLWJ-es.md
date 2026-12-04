@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - AÑADE nuestra NUEVA Base Cremosa Ceramide Lift and Firm a tu régimen de cuidado de la piel con ceramidas para obtener más poder rejuvenecedor.
 - CERAMIDAS: Fortalecen la barrera de la piel para nutrir, reafirmar y proteger contra la pérdida de humedad.
-- IGUALA instantáneamente el tono de la piel y las manchas oscuras.
 - OFRECE una cobertura de media a completa.
+- IGUALA instantáneamente el tono de la piel y las manchas oscuras.
 - COMPLEJO Triple de Ceramidas: Rellena, levanta y reafirma para una tez suave y uniforme.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

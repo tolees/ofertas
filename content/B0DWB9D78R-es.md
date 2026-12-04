@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cuello: Barco
 - Manga: Larga
-- Fit: Regular
-- Confeccionado con materiales sostenibles
 - Combinación de tejidos
+- Confeccionado con materiales sostenibles
+- Cuello: Barco
+- Fit: Regular
 - Desigual
 
 [🛒 Aquí!!!]({{< param buyurl >}})

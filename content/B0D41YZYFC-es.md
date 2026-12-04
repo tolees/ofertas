@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Dragon Ball Sparking Zero'
-date: 2026-12-01 16:34:31
+date: 2026-12-03 13:10:29
 image: 'https://m.media-amazon.com/images/I/5172dL53YUL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0D41YZYFC/?tag=tolees-21'
 descuento: '41.18'
-average: '36.041764705882414'
+average: '35.411666666666726'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

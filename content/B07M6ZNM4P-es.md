@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Con cordones
+- Suela: goma
 - Material exterior: sintético
 - Material interior: sintético
-- Suela: goma
-- Con cordones
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07M6ZNM4P{{</world>}}

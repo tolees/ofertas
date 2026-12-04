@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Care Label:
 - Slim Fit
-- Normal rise
 - materialFabricComposition: 98% Cotton, 2% Elastane
+- Care Label:
 - Chino trousers
+- Normal rise
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CVVBP8FF{{</world>}}

@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Suela de goma resistente a la abrasión y forro textil
 - Entresuela de EVA
 - Cierre de cordones
+- Suela de goma resistente a la abrasión y forro textil
 - Empeine de piel
 
 [🛒 Visítala!!!]({{< param buyurl >}})

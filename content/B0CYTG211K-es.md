@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Cierre de cordones
 - Suela de goma
-- Forro sintético
 - Horma clásica
+- Forro sintético
 - Empeine sintético
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

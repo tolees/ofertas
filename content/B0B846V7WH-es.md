@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Largo: Corto
-- Fit: Regular
-- Escote pico
 - Estampado digital con flores desenfocadas
+- Escote pico
+- Fit: Regular
+- Largo: Corto
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0B846V7WH{{</world>}}

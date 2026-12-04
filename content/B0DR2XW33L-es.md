@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Suela: 80% EVA, 20% EVA reciclado
 - Color: negro
 - Forro: 63% piel de cerdo - 37% tela (100% poliéster reciclado)
-- Suela: 80% EVA, 20% EVA reciclado
 - Material exterior: 100% piel de vacuno
 
 [🛒 Aquí!!!]({{< param buyurl >}})

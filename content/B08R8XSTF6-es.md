@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Inset pockets
 - Provides comfort
-- An original look
 - Drawstring closure
+- An original look
 - Back pocket
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

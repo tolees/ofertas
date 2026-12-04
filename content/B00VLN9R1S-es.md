@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte cuadrado
 - Ajuste regular
-- Cuello alto con cierre a presión
 - Cómoda capucha para proteger de la lluvia y el viento
+- Corte cuadrado
+- Cuello alto con cierre a presión
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00VLN9R1S{{</world>}}

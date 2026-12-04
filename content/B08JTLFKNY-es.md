@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- 100% nailon
 - Un acabado repelente al agua duradero brinda protección contra la humedad ligera y la saturación de la tela.
 - Bolsillo interno en el pecho
+- 100% nailon
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08JTLFKNY{{</world>}}

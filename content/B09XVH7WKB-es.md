@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Medidas: 16,51 x 10,41 x 1,02 centímetros
+- Videojuego para Switch de la marca Bandai
+- Referencia: S7177675
 - ¡Si lo que quieres es calidad al mejor precio no sigas buscando!
 - Color: Multicolor
-- Referencia: S7177675
-- Videojuego para Switch de la marca Bandai
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09XVH7WKB{{</world>}}

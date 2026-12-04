@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Himalaya Botanique Whitening Toothpaste with Hydroxyapatite 113g'
-date: 2026-11-26 07:18:07
+date: 2026-12-04 07:31:52
 image: 'https://m.media-amazon.com/images/I/41skB+dr92L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DHD3J628/?tag=tolees-21'
 descuento: '43.25'
-average: '8.0533333333333346'
+average: '7.9850000000000012'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

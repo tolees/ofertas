@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Forro textil
-- Suela Sprintplate 360 para césped natural seco / multisuperficie
 - Horma clásica
+- Suela Sprintplate 360 para césped natural seco / multisuperficie
 - Empeine HybridTouch
 
 [🛒 Comprar!!!]({{< param buyurl >}})

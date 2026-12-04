@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- 5 pockets
 - Provides comfort
 - Zip fly
+- 5 pockets
 - An original look
 - G-Star label at the back
 

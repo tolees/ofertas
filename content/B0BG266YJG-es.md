@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Skechers SUMMITS-AZE DESPLAZANTE
 - Parte superior baja
 - 149937 NVPR
+- Skechers SUMMITS-AZE DESPLAZANTE
 - Mujer
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

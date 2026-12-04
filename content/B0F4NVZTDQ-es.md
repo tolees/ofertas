@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierres con botones en la parte delantera
-- Monograma bordado
 - Manga larga
+- Monograma bordado
+- Cierres con botones en la parte delantera
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F4NVZTDQ{{</world>}}

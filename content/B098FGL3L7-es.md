@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Ancho del zapato: medio
-- Cierre: goma
-- Material interior: textil
 - Material exterior: lona
+- Cierre: goma
+- Ancho del zapato: medio
+- Material interior: textil
 - Forma del talón: plano
 
 [🛒 Visítala!!!]({{< param buyurl >}})

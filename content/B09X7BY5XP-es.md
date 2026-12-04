@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Sin sulfatos
-- Libre de crueldad
-- Sin sulfatos
 - Hecho en Australia
 - Vegana
+- Libre de crueldad
+- Sin sulfatos
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B09X7BY5XP{{</world>}}

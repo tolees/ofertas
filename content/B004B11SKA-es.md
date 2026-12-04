@@ -31,8 +31,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - Toques de rico y suave chocolate con naranja
 - De color dorado
 - Aromas afrutados a naranja de naranja dulce y melocotón
-- Se puede usar para preparar cócteles
 - Notas de mazapán y nueces
+- Se puede usar para preparar cócteles
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B004B11SKA{{</world>}}

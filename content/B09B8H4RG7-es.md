@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Montura de calidad
+- Gafas de sol de forma cuadrada
 - Producto fabricado por Alpina
 - El diseño se caracteriza por lentes espejadas
-- Gafas de sol de forma cuadrada
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09B8H4RG7{{</world>}}

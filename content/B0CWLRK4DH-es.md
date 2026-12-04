@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEDUNI Ventilador con Luz 72W 7590lm Ventilador Invisible Ultra Silencioso con Mando a Distancia y Palas Retráctiles Decoración Luz Fría/Neutra/Cálida Interiores Blanco Liso'
-date: 2026-12-02 13:45:09
+date: 2026-12-04 10:33:20
 image: 'https://m.media-amazon.com/images/I/31MmzfcCCvL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CWLRK4DH/?tag=tolees-21'
 descuento: '42.17'
-average: '41.892105263157866'
+average: '41.792499999999969'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

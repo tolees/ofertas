@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Figura coleccionable
 - Muñeco articulado
 - El juguete ayuda a los más pequeños a inventar todo tipo de historias
+- Figura coleccionable
 - Este juguete está inspirado en el personaje Greef serie Star Wars
 
 [🛒 Comprar!!!]({{< param buyurl >}})

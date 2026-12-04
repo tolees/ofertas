@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Muy bien encolado, de grano ligero
 - Su elevado gramaje lo convierte en un papel todoterreno de resistencia a cualquier técnica húmeda
-- El auténtico papel de pintura
 - Papel de color blanco natural de 370 g/m²
+- El auténtico papel de pintura
+- Muy bien encolado, de grano ligero
 - Idóneo para acuarela escolar, témpera y gouache
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

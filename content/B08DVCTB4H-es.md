@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Alto rendimiento para el hogar o comerciante
 - Tecnología Milwaukee
+- Alto rendimiento para el hogar o comerciante
 - Construcción ligera de tan solo 0,8 kg
 
 [🛒 Comprar!!!]({{< param buyurl >}})

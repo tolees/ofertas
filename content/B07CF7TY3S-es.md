@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Nuevo color
 - 80 hojas con cuadrícula 4mm x 4mm con margen
 - Tapa plástico, resistencia y ligereza en uno. Cantos romos para evitar que las tapas se deterioren
-- Espiral simple negra
-- Nuevo color
 - Formato Fº
+- Espiral simple negra
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07CF7TY3S{{</world>}}

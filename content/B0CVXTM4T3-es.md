@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Ausschnitt: default
 - Mannschaft: default
 - Extras: default
 - Futter: default
-- Ausschnitt: default
 - Gattung: Handschuh
 
 [🛒 Aquí!!!]({{< param buyurl >}})

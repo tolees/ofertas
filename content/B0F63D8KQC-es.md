@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre de cordones
-- Textura gruesa en la entresuela
 - Suela de goma
+- Textura gruesa en la entresuela
+- Cierre de cordones
 - Revestimiento de ante
 - Horma estándar
 

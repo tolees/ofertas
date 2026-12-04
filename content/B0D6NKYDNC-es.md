@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tipo de estiramiento: no elástico
-- Ajuste: recto regular
-- Composición: 100% algodón
-- Instrucciones de cuidado: apto para lavadora
 - Jeans Pantalones Largos
+- Instrucciones de cuidado: apto para lavadora
+- Tipo de estiramiento: no elástico
+- Composición: 100% algodón
+- Ajuste: recto regular
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D6NKYDNC{{</world>}}

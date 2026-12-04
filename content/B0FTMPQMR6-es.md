@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Banda de rodadura adherente y resistente a la abrasión
 - punta perforada
+- Banda de rodadura adherente y resistente a la abrasión
 - Parte superior fina hecha de una mezcla de cueros
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

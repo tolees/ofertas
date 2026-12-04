@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Pantalones ajustados
 - Tapeta con botones en la costura del hombro para poner y quitar fácilmente (para tallas 62-86)
-- Parte superior de corte estándar
 - Cuello redondo, puños y cinturilla de canalé
+- Pantalones ajustados
+- Parte superior de corte estándar
 - Al comprar productos de algodón de PUMA, apoyas un cultivo de algodón más sostenible. Más información en PUMA.COM/FOREVERBETTER
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Forro textil
-- Suela Controlplate para todo tipo de superficies
 - Empeine Hybridfeel con elementos Strikescale
 - Horma clásica
+- Suela Controlplate para todo tipo de superficies
+- Forro textil
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DHTZ6L93{{</world>}}

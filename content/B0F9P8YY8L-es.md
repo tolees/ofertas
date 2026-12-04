@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Fabricado en poliéster para mayor durabilidad y ligereza.
+- Corte ergonómico para una mayor libertad de movimiento.
 - Diseño con media cremallera para una ventilación personalizable.
 - Ideal para correr y actividades de entrenamiento.
-- Corte ergonómico para una mayor libertad de movimiento.
-- Fabricado en poliéster para mayor durabilidad y ligereza.
 - Tecnología Dri-FIT para mantenerte seco y cómodo.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

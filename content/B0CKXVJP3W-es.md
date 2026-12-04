@@ -28,15 +28,15 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Peso: 248 g (talla 38 2/3)
-- Empeine de malla
-- Forro textil
-- Cierre de cordones
 - Drop: 9 mm (talón: 31 mm / antepié: 22 mm)
-- Plantilla OrthoLite
 - Suela Adiwear
-- Mediasuela Cloudfoam
+- Forro textil
+- Empeine de malla
+- Plantilla OrthoLite
 - Horma ancha
+- Mediasuela Cloudfoam
+- Cierre de cordones
+- Peso: 248 g (talla 38 2/3)
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CKXVJP3W{{</world>}}

@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Suela de goma flexible
-- Forma de memoria
 - Plantilla de espuma viscoelástica refrigerada por aire
+- Forma de memoria
+- Suela de goma flexible
 - Lavable a
 
 [🛒 Visítala!!!]({{< param buyurl >}})

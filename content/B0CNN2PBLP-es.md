@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Long Sleeves
+- Jacket
 - materialFabricComposition: Outer: 100% Polyester; Coating: 100% Polyurethane; Lining: 100% Polyester; Padding: 100% Polyester
 - Hood
-- Jacket
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CNN2PBLP{{</world>}}

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Con apertura de pierna pitillo
 - Diseño de cinco bolsillos
 - Este producto es original Levis
-- Con apertura de pierna pitillo
 - Corte ajustado en los muslos
 
 [🛒 Comprar!!!]({{< param buyurl >}})

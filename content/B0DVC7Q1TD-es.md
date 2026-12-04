@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bolsillos para las manos
 - 58% algodón/23% viscosa/19% poliéster. Bolsillo delantero: 100% algodón; Cintura: 49 % viscosa/47 % algodón/4 % spandex.
-- Lavar a máquina
 - Detalles sobre el producto
+- Lavar a máquina
+- Bolsillos para las manos
 - Cintura elástica con cordón redondo en el exterior.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

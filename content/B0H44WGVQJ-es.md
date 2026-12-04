@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Elden Ring Tarnished Edition'
-date: 2026-12-01 15:05:12
+date: 2026-12-03 10:19:31
 image: 'https://m.media-amazon.com/images/I/41TCU6K+EpL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H44WGVQJ/?tag=tolees-21'
 descuento: '35.18'
-average: '69.612753623188453'
+average: '68.92985915492963'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

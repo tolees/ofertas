@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Práctico y cómodo
-- Zapatillas deportivas para tenis
-- Calzado deportivo de la marca Reebok
 - Microburbujas DMX en la entresuela
+- Práctico y cómodo
+- Calzado deportivo de la marca Reebok
+- Zapatillas deportivas para tenis
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0B1N3DZHR{{</world>}}

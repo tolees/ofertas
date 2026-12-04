@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cuello redondo
 - Manga corta
+- Cuello redondo
 - Estilo informal
 
 [🛒 Aquí!!!]({{< param buyurl >}})

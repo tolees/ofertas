@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Pantalones cortos para hombre
 - Cómodos de llevar
 - Material de calidad
+- Pantalones cortos para hombre
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0C9QX9FZG{{</world>}}

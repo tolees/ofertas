@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Para snorkeling
 - Máscara Salina
+- Para snorkeling
 - Tubo Bora HD
 
 [🛒 Comprar!!!]({{< param buyurl >}})

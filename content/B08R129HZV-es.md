@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Tejido: tejido suave, elástico y resistente
-- Tiene manga corta
 - De secado rápido
+- Tiene manga corta
 - Serigrafía estampada en el pecho
 
 [🛒 Comprar!!!]({{< param buyurl >}})

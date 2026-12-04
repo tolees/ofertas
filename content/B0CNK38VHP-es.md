@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Fabricados con nuestro elástico cómodo que cuenta con la cantidad de elasticidad necesaria para ir cómodamente durante todo el día
 - Un lienzo en blanco para personalizarlo y expresar tu estilo
 - Nuestro característico corte recto
+- Fabricados con nuestro elástico cómodo que cuenta con la cantidad de elasticidad necesaria para ir cómodamente durante todo el día
 - Los jeans azules originales
 
 [🛒 Aquí!!!]({{< param buyurl >}})

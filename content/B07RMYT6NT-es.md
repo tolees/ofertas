@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- ¡Sentirás que tienes poderes mágicos con esta grandiosa pijama!
 - Mercancía con licencia oficial de Disney.
+- ¡Sentirás que tienes poderes mágicos con esta grandiosa pijama!
 - La camiseta viene en conjunto con pantalones largos de pijama con el eslogan “Say the magic words” y el estampado de la icónica lámpara del genio con pretina elástica para mayor comodidad.
 - El top viene con el Genio de la película animada del año 1992, y el eslogan “Your wihs is my command” junto a detalles azules oscuros en el cuello.
 - Pijama para hombres de Aladdin de Disney.

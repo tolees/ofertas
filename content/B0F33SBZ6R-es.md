@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela de goma
-- Empeine de piel sintética
-- Cierre autoadherente
-- Plantilla textil
 - Horma clásica
+- Cierre autoadherente
+- Empeine de piel sintética
+- Suela de goma
+- Plantilla textil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F33SBZ6R{{</world>}}

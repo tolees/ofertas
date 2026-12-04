@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Detalles distintivos de la marca
 - Diseño ligero y cómodo
+- Detalles distintivos de la marca
 - Ofrecen una tracción óptima
 
 [🛒 Comprar!!!]({{< param buyurl >}})

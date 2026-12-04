@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cinta Chevron
 - Corte normal
-- Impresión a base de agua
 - Tejido de jersey
+- Impresión a base de agua
 - Ajuste normal - ADULT
+- Cinta Chevron
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0C599CXLP{{</world>}}

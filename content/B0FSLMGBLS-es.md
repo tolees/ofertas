@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Aroma frutal y notas cítricas
-- Cerveza lager especial de baja fermentación; como recién salida del tanque
 - Para consumirla, girar la botella (no agitar) para despertar la levadura en suspensión
 - Naturalmente turbia sin proceso de filtración según el método tradicional conservando toda la levadura de la cerveza
 - Sabor característico a malta caramelo y de amargor suave por la mezcla de lúpulos lemondrop y Perlé
+- Cerveza lager especial de baja fermentación; como recién salida del tanque
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FSLMGBLS{{</world>}}

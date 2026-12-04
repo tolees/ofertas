@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Cordones
 - Sole: goma
-- Material exterior: lona
 - Material interior: sintético
+- Material exterior: lona
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08GPRCHBQ{{</world>}}

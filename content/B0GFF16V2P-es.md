@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- EN CABELLO HÚMEDO O SECO: Aceite versátil que realza la textura del cabello y la barba en seco o húmedo.
-- PARA HOMBRE: Un aceite para cabello y barba para hombre que cuida todo tipo de cabello.
 - AROMA ENERGIZANTE: Formulado con una estimulante fragancia de bergamota y pimienta rosa para hombre.
-- HIDRATACIÓN Y PROTECCIÓN: Ultra hidratante y ultra protector con el cabello, para una creatividad sin límites.
 - ACEITE PARA CABELLO Y BARBA: Sebastian Professional Groom es un aceite de cabello y barba para hombre que suaviza, define y aporta brillo.
+- EN CABELLO HÚMEDO O SECO: Aceite versátil que realza la textura del cabello y la barba en seco o húmedo.
+- HIDRATACIÓN Y PROTECCIÓN: Ultra hidratante y ultra protector con el cabello, para una creatividad sin límites.
+- PARA HOMBRE: Un aceite para cabello y barba para hombre que cuida todo tipo de cabello.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0GFF16V2P{{</world>}}

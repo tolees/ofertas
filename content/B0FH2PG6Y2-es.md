@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Cinturón
 - Composición: 100% Cuero
 - Instrucciones de mantenimiento: limpiar con un paño húmedo
-- Cinturón
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FH2PG6Y2{{</world>}}

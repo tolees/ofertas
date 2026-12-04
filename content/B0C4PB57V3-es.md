@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Capó con cordón ajustable, también en el dobladillo
 - Bolsos con cremalleras y forro de malla E.Dye
+- Capó con cordón ajustable, también en el dobladillo
 - Buena relación calidad-precio
 
 [🛒 Aquí!!!]({{< param buyurl >}})

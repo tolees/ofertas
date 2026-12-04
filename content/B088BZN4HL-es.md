@@ -28,17 +28,17 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Wrinkle-free stretch cotton blend fabric
-- Pantalones chinos refinados con tecnología antiarrugas
 - Tejido de mezcla de algodón elástico sin arrugas
-- Bragueta con cremallera
-- Zip fly
-- Signature Khaki Slim
-- Slim fit
 - Welt pockets
 - Signature Khaki Slim
-- Refined chino pants with no wrinkle technology
+- Wrinkle-free stretch cotton blend fabric
+- Slim fit
+- Zip fly
+- Pantalones chinos refinados con tecnología antiarrugas
+- Signature Khaki Slim
+- Bragueta con cremallera
 - Cuenta con un bolsillo de seguridad con cremallera oculto y un compartimento para monedas
+- Refined chino pants with no wrinkle technology
 - Slim fit
 
 [🛒 Comprar!!!]({{< param buyurl >}})

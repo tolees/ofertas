@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cintura elástica
 - Estampado a base de agua
+- Cintura elástica
 - Corte regular
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

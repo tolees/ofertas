@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Forro textil
-- Empeine de Fiberskin con estampado Sprintgrid
 - Horma clásica
 - Suela de goma para césped artificial
+- Forro textil
+- Empeine de Fiberskin con estampado Sprintgrid
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DHSNY5P7{{</world>}}

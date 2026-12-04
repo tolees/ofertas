@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Bolsillos: bolsillo frontal de canguro
-- Manga larga
 - Sudadera con capucha para hombre
 - Con logotipo impreso en el pecho en la parte delantera
+- Manga larga
 - Composición del material: 70 % algodón, 30 % poliéster
+- Bolsillos: bolsillo frontal de canguro
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BGM793PW{{</world>}}

@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Jeans azules originales desde 1873
-- Un lienzo en blanco para la expresión propia
 - Este producto es original Levis
+- Un lienzo en blanco para la expresión propia
 - Con su emblemático corte recto y su característica bragueta con botones
 
 [🛒 Aquí!!!]({{< param buyurl >}})

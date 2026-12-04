@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Arishi V4 W
 - Cierre con cordones para un ajuste seguro.
+- Arishi V4 W
 - Amortiguación de entresuela Fresh Foam diseñada para proporcionar una pisada ligera y amortiguada.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

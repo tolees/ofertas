@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- lápiz labial con perfecta distribución de color
 - 165 Rosy Kiss
 - Perfect Mat Lipstick Nº 165
+- lápiz labial con perfecta distribución de color
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B01AV0UJ9U{{</world>}}

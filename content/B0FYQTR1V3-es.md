@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Cierre de velcro
 - Brooklyn LS está inspirado en los clásicos de Vans con una influencia de estilo de zapatos de cancha. Cuenta con una puntera deportiva y una forma más cómoda para la fila de ojos.
 - Panel deportivo en la puntera
-- Cierre de velcro
 - Suela original de gofre
 - TEXTIL - FIBRA VEGETAL
 

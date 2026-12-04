@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello escotado de punto
-- Parte superior de malla ligera
 - MG: Césped artificial/suelo duro
-- Piel GripControl
 - Suela exterior ligera de TPU con múltiples tachuelas
+- Piel GripControl
+- Parte superior de malla ligera
+- Cuello escotado de punto
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09YHZ8XJ6{{</world>}}

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello alzado acanalado por dentro
 - Bolsillos en la cintura cubiertos con cinta y cierre de botón a presión
 - Bolsillo y trabilla en el interior
-- Bajo y puños elásticos
 - Cierre de cremallera
+- Bajo y puños elásticos
+- Cuello alzado acanalado por dentro
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CRZQ97K1{{</world>}}

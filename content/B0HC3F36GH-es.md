@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Two Point Hospital: Full Health Collection - Switch 2'
-date: 2026-12-02 08:17:16
+date: 2026-12-03 11:05:57
 image: 'https://m.media-amazon.com/images/I/51v8ajBLsNL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0HC3F36GH/?tag=tolees-21'
 descuento: '36.23'
-average: '33.62166666666667'
+average: '32.461428571428577'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

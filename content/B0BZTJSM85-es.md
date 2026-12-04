@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Vaqueros Pantalones Largos
-- Instrucciones de cuidado: apto para lavadora
 - Ajuste: corte de pierna ancha
+- Vaqueros Pantalones Largos
 - Composición: 69 por ciento Bci Cotton 31 por ciento Lyocell
 - Cierre: cierre de cremallera y botón
+- Instrucciones de cuidado: apto para lavadora
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BZTJSM85{{</world>}}

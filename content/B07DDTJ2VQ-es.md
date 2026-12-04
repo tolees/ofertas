@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Bordes abiertos en la parte inferior
 - Pierna estrecha y cintura media
-- Vaqueros tobilleros ajustados
+- Bordes abiertos en la parte inferior
 - Vaqueros clásicos de 5 bolsillos
+- Vaqueros tobilleros ajustados
 - Calidad probada
 
 [🛒 Visítala!!!]({{< param buyurl >}})

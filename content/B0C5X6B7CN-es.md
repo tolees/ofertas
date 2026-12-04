@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Pantalones deportivos
 - logotipo de Nike
 - Amplia libertad de movimiento
+- Pantalones deportivos
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0C5X6B7CN{{</world>}}

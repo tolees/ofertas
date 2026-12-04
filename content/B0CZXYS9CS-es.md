@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- 100% algodón
-- Contiene al menos un 70% de material reciclado y renovable
 - Camiseta: cuello redondo
+- Contiene al menos un 70% de material reciclado y renovable
+- 100% algodón
 - Corte clásico
 - Pantalón corto: cintura elástica
 

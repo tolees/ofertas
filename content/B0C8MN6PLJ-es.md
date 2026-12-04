@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Insignia de Tommy en la parte delantera
-- Cuello redondo
 - Espalda redonda
+- Cuello redondo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0C8MN6PLJ{{</world>}}

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Acabado: cepillado
+- Color: oro rosa
 - Medidas: 7.4 mm x 7.4 mm x 2.5 mm
 - Tipo de cierre: publicación
-- Color: oro rosa
+- Acabado: cepillado
 - Material: Acero inoxidable
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

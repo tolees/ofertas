@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - La siguiente información se aplica a cada unidad del paquete
-- Cubiertas con una cáscara crujiente
 - Cacahuetes seleccionados de alta calidad
 - Mantener en un lugar fresco y seco
+- Cubiertas con una cáscara crujiente
 - Con delicioso chocolate con leche
 - Ideal para compartir
 

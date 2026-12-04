@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Logitech G G305 Lightspeed Ratón Gaming Inalámbrico Hero 12K Negro | 12.000 DPI ratón con botones laterales batería de 250 h 6 botones programables memoria integrada PC/Mac 1 ms 99 g'
-date: 2026-12-02 10:21:28
+date: 2026-12-04 03:50:55
 image: 'https://m.media-amazon.com/images/I/21jWsSL5HmL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07CGPZ3ZQ/?tag=tolees-21'
 descuento: '41.67'
-average: '39.362727272726502'
+average: '39.336385542167911'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Puños con cremallera
 - Tecnología transpirable AEROREADY
-- 100% poliéster (reciclado)
 - Compra 1 talla más grande
+- 100% poliéster (reciclado)
+- Puños con cremallera
 - Puños con cremallera
 - Bolsillos en las costuras laterales
 

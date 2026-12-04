@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Alta pigmentación que garantiza gran luminosidad y opacidad
-- Gama de 60 colores
 - Trazo seco
 - Lápiz de color tiza-pastel
+- Gama de 60 colores
+- Alta pigmentación que garantiza gran luminosidad y opacidad
 - Los asteriscos indican la resistencia a la luz
 
 [🛒 Visítala!!!]({{< param buyurl >}})

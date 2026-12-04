@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - 43 mm x 11 mm
-- Carcasa de acero inoxidable: la caja de acero inoxidable es robusta y le da al reloj un brillo plateado noble.
 - Resistente al agua hasta 10 metros
+- Carcasa de acero inoxidable: la caja de acero inoxidable es robusta y le da al reloj un brillo plateado noble.
 - Correa de metal: la pulsera de metal de alta calidad garantiza la máxima comodidad en la muñeca con su cierre desplegable plano con barra de seguridad.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

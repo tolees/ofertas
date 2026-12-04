@@ -28,16 +28,16 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Su luz te acompañará durante 50.000 horas
-- Tiene un IRC mayor de 80, lo cual hacen que reproduzcan los colores de las cosas fielmente tal y como son ( la luz de sol tiene un IRC de 100 )
-- Ideales para crear o mejorar diferentes estilos decorativos
-- Medidas: 11 x 6 x 6 cm
-- Garantía de 2 años
-- Casquillo E27, 20W y 2500 Lúmenes
-- 240º de ángulo de iluminación
-- Bombilla LED de bajo consumo con tecnología SMD de 4000K (luz blanca)
-- Estilo clásico y decorativo
 - Bombillas indicadas solamente para uso de interior
+- Medidas: 11 x 6 x 6 cm
+- Tiene un IRC mayor de 80, lo cual hacen que reproduzcan los colores de las cosas fielmente tal y como son ( la luz de sol tiene un IRC de 100 )
+- Estilo clásico y decorativo
+- Ideales para crear o mejorar diferentes estilos decorativos
+- Bombilla LED de bajo consumo con tecnología SMD de 4000K (luz blanca)
+- Casquillo E27, 20W y 2500 Lúmenes
+- Su luz te acompañará durante 50.000 horas
+- 240º de ángulo de iluminación
+- Garantía de 2 años
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08PC1X64W{{</world>}}

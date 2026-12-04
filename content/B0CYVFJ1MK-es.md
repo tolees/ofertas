@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Mediasuela de EVA
+- El empeine contiene al menos un 50% de material reciclado
 - Tecnología RAIN.RDY y acabado que repele el agua
+- Horma clásica
 - Empeine de malla con refuerzos sintéticos para una mayor resistencia al desgaste
 - Lengüeta reforzada
-- Mediasuela de EVA
-- Horma clásica
-- El empeine contiene al menos un 50% de material reciclado
 - Suela Traxion
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

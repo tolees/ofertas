@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Detalles : Detalle en encaje
 - Cuello : Cuello redondo
-- Forro : Forro de poliéster para una apariencia no transparente
-- Artículo : Blusa
-- Corte : Corte regular
+- Detalles : Detalle en encaje
 - Manga : Manga corta
+- Artículo : Blusa
+- Forro : Forro de poliéster para una apariencia no transparente
+- Corte : Corte regular
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0C5YP9S2T{{</world>}}

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Formulada con ácido hialurónico, niacinamida y vitamina E, impulsa la hidratación de la piel
 - Óptima cobertura y sensación ligera
-- Resistente al sudor, calor y la humedad; con SPF20
 - Óptima duración; piel óptima hasta 35 horas
+- Resistente al sudor, calor y la humedad; con SPF20
+- Formulada con ácido hialurónico, niacinamida y vitamina E, impulsa la hidratación de la piel
 - Fórmula clean y vegana
 
 [🛒 Aquí!!!]({{< param buyurl >}})

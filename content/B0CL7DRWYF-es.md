@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Plantilla cómoda
 - Suela de tracción flexible
+- Plantilla cómoda
 - Entresuela acolchada
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- PEPE JEANS SLIM JEANS LW DENIM Ladies 25
 - Corte entallado
 - Estilo de talle bajo
-- PEPE JEANS SLIM JEANS LW DENIM Ladies 25
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CSPJ7PRL{{</world>}}

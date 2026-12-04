@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Práctico clip y forma plana, perfecto para viajes
-- Diseño elegante en colaboración con la conocida diseñadora Marina Hoermanseder
 - Set y embalaje fabricados con cartón con certificado FSC
+- Diseño elegante en colaboración con la conocida diseñadora Marina Hoermanseder
 - Tecnología STABILO Anti-secado: Hasta 4 horas destapado sin secarse
 - 2 anchos de trazo: 1 + 4 mm
 

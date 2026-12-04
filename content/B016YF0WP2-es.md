@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Hecho de materiales suaves y duraderos.
 - Camisetas versátiles para cualquier ocasión
-- Disponible en varios colores y diseños
 - Cómodo cuello redondo.
+- Disponible en varios colores y diseños
+- Hecho de materiales suaves y duraderos.
 - Ideal para combinar con vaqueros o pantalones cortos.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

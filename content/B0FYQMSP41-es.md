@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Flamingueo Tipi Infantil - Tienda Campaña Infantil - Suelo Acolchado - Diseño a Rayas - Poliéster - para Interiores - Bolsa Transporte Incluida - Rosa'
-date: 2026-11-30 20:45:07
+date: 2026-12-03 17:42:41
 image: 'https://m.media-amazon.com/images/I/21BRQQxcnbL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

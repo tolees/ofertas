@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Estructura de cinco paneles
-- Cierre ajustable en la nuca
-- Visera curvada
 - 100% poliéster (reciclado)
+- Cierre ajustable en la nuca
 - Cinta transpirable para el sudor de la frente
+- Estructura de cinco paneles
 - CLIMACOOL
+- Visera curvada
 - Talla única
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

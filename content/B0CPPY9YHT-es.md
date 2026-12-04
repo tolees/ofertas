@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Transpirable
 - Cierre de velcro individual y cordones elásticos
 - Zapatillas informales y transpirables de corte bajo para niñas
+- Transpirable
 - Rápido y fácil de poner
 
 [🛒 Comprar!!!]({{< param buyurl >}})

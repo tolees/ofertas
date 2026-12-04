@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Mediasuela REPETITOR
 - Horma clásica
+- Suela de goma
 - Forro textil
 - Empeine textil
-- Suela de goma
+- Mediasuela REPETITOR
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DHXDJJD2{{</world>}}

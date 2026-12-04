@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Skechers Plantilla acolchada de espuma viscoelástica
 - Skechers Detalle del logotipo
 - Parte superior de malla geométrica con cordones elásticos
+- Skechers Plantilla acolchada de espuma viscoelástica
 - Entresuela ligera y flexible que absorbe los golpes
 
 [🛒 Aquí!!!]({{< param buyurl >}})

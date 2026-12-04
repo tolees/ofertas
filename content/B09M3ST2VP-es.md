@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cremallera frontal completa, ligeramente entallada
 - Bolsillos laterales
+- Cremallera frontal completa, ligeramente entallada
 - Chaleco acolchado sin mangas para mujer, cuello alto y capucha con elástico
 
 [🛒 Visítala!!!]({{< param buyurl >}})

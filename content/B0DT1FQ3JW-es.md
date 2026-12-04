@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Tommy Hilfiger Sudadera Hombre con Capucha Negro Black S'
-date: 2026-12-01 09:01:49
+date: 2026-12-03 21:45:36
 image: 'https://m.media-amazon.com/images/I/31i9iXZaRUL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DT1FQ3JW/?tag=tolees-21'
 descuento: '55.01'
-average: '44.707499999999996'
+average: '42.955999999999996'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

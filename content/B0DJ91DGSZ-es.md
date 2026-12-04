@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- FUTURE 8 PLAY IT Jr
 - Ligeros y acolchados
+- FUTURE 8 PLAY IT Jr
 - Materiales transpirables
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

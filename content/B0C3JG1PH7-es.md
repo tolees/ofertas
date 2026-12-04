@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Forro textil
-- Suela y mediasuela de EVA
-- Contiene al menos un 20% de material reciclado
 - Compra 1 talla más pequeña
+- Forro textil
+- Contiene al menos un 20% de material reciclado
+- Suela y mediasuela de EVA
 - Suela sintética
 - Parte superior de piel sintética
 

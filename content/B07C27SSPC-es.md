@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Durabilidad con material sostenible
-- Sudadera de ajuste regular
-- Manga larga
 - Con capucha
-- Con bolsillo frontal
+- Sudadera de ajuste regular
 - JACK & JONES apoya la iniciativa Better Cotton usando algodón orgánico o reciclado
+- Con bolsillo frontal
+- Manga larga
+- Durabilidad con material sostenible
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07C27SSPC{{</world>}}

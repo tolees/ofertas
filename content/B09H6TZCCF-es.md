@@ -30,10 +30,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Apoya a Better Cotton Initiative
 - Bolsillo canguro
-- Apoya a Better Cotton Initiative
-- 70% algodón / 30% poliéster (reciclado)
 - Puños y dobladillo de canalé
+- 70% algodón / 30% poliéster (reciclado)
 - Corte clásico
+- Apoya a Better Cotton Initiative
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09H6TZCCF{{</world>}}

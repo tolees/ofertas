@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Corte clásico
 - Puños de canalé
 - Cuerpo: 55% Algodón / 36% Poliéster(100% Reciclado) / 9% Viscosa
-- Corte clásico
 - Cierre de cordón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

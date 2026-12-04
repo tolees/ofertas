@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tejido suave
 - Se adapta a tu silueta
+- Tejido suave
 - Adecuado para uso diario
 
 [🛒 Comprar!!!]({{< param buyurl >}})

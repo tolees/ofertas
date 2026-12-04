@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Parte superior de ante, malla y piel lisa.
 - Forro interior de poliéster
+- Parte superior de ante, malla y piel lisa.
 - Suela de plataforma para un toque moderno.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

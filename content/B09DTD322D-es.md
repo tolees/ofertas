@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Con botones
-- Cuello de camisa
 - Corte ajustado
-- Manga larga
+- Cuello de camisa
 - Camisa Oxford clásica con bolsillo en el pecho
+- Manga larga
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09DTD322D{{</world>}}

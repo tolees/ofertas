@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela de goma
 - Exterior de piel sintética
+- Suela de goma
 - Detalles de la marca PUMA en el exterior, el talón y la lengüeta
 - Entresuela de goma
 - Formstrip de PUMA en el lateral interior y exterior

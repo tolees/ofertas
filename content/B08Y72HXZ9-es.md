@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ajuste: corte normal
-- Camiseta clásica y sencilla
 - Cuello: redondo
+- Camiseta clásica y sencilla
+- Ajuste: corte normal
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08Y72HXZ9{{</world>}}

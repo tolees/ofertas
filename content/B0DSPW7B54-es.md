@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - GORE-TEX laminado de 2 capas con membrana ePE libre de PFC
 - Porcentaje de poliéster reciclado
-- Cremallera frontal resistente al agua
 - Capucha con ajuste de un punto
+- Cremallera frontal resistente al agua
 - 2 bolsillos frontales con cremallera
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Skechers Espuma viscoelástica refrigerada por aire
-- Skechers Detalle del logotipo
 - Suela de tracción flexible
+- Skechers Detalle del logotipo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CNY7JT4G{{</world>}}

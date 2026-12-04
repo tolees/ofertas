@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'REVLON Illuminance Serum Tint Sérum Con Color Tono 209 Buff Beige | Sérum con color unifica el tono y mejora la apariencia de la piel al instante. Reduce visiblemente las manchas con el tiempo'
-date: 2026-12-02 18:03:47
+date: 2026-12-03 20:35:22
 image: 'https://m.media-amazon.com/images/I/41HFDQPzt5L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

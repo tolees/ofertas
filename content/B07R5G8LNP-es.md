@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Producto de calidad óptima
 - Apto para lavavajillas
+- Producto de calidad óptima
 - Superficie antiadherente
 
 [🛒 Aquí!!!]({{< param buyurl >}})

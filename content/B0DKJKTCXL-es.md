@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Corte: estándar
+- Material principal: tejido spacer
 - Cierre: de cremallera
 - Largo: chaqueta estándar
-- Material principal: tejido spacer
 - Manga corta
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

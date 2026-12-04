@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'UA BGS Surge 5'
-date: 2026-12-01 23:12:33
+date: 2026-12-03 09:41:52
 image: 'https://m.media-amazon.com/images/I/4191BDDxXmL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Juega con o sin cordones
-- Empeine de malla suave y ligera con cuello de punto elástico para mejorar el ajuste, la comodidad y la sujeción
 - Suela de TPU ligera, de perfil bajo y con múltiples tacos
+- Empeine de malla suave y ligera con cuello de punto elástico para mejorar el ajuste, la comodidad y la sujeción
+- Juega con o sin cordones
 - La cinta de soporte en el mediopié proporciona sujeción y estabilidad para mejorar el rendimiento
 - Las líneas de malla en relieve ofrecen un mayor agarre y control del balón para mejorar el toque y la conducción
 

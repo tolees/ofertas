@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Horma clásica
 - Forro textil
 - Empeine de material sintético
+- Horma clásica
 - Cordones
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

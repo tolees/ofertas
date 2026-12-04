@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Material de calidad
+- Sudadera con capucha para hombre
 - Lavar a máquina
 - Material: 64% algodón y 36% acrílico
-- Sudadera con capucha para hombre
-- Material de calidad
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0B28YDLPW{{</world>}}

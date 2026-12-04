@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Short de natación para hombre
-- Bolsillos de acceso lateral
-- Longitud 38 cm - corto
 - Bolsillo trasero
+- Longitud 38 cm - corto
+- Bolsillos de acceso lateral
 - Slip interior de malla y cordón de ajuste en la cintura
+- Short de natación para hombre
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08284QQBN{{</world>}}

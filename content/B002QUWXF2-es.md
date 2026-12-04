@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Participa en el metabolismo muscular
 - Apto para veganos, vegetarianos y kosher
 - No contiene azúcares, sal ni almidón
 - Aminoácido no esencial
+- Participa en el metabolismo muscular
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B002QUWXF2{{</world>}}

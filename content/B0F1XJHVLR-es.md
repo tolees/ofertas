@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Empeine textil
-- Suela de goma
 - Cierre de cordones
-- Mediasuela REPETITOR
 - Forro textil
+- Suela de goma
+- Empeine textil
 - Horma clásica
+- Mediasuela REPETITOR
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F1XJHVLR{{</world>}}

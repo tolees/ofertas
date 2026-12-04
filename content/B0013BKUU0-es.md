@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Productos para tu cuidado personal, para tu dieta, para tu salud y para la higiene personal
-- 75ml
 - Dentífrico Eucaliptus Urterkam
+- 75ml
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0013BKUU0{{</world>}}

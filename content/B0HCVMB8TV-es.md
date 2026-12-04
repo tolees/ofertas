@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Cecotec Cepillo moldeador de pelo con aire AirGlisse 8in1 CottonCandy | Tecnología coanda Todo tipo de peinados con aire 8 accesorios 110.000 RPM 1400W'
-date: 2026-11-27 20:31:53
+date: 2026-12-03 11:30:42
 image: 'https://m.media-amazon.com/images/I/313cDKd82BL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0HCVMB8TV/?tag=tolees-21'
 descuento: '52.76'
-average: '74.675000000000011'
+average: '71.54'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

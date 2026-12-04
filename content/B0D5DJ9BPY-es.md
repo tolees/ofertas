@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Empeine de malla con detalles de ante y material sintético
-- Mediasuela Cloudfoam
-- Forro textil
 - Cierre de cordones
+- Empeine de malla con detalles de ante y material sintético
 - Horma clásica
+- Forro textil
+- Mediasuela Cloudfoam
 - Suela sintética
 
 [🛒 Comprar!!!]({{< param buyurl >}})

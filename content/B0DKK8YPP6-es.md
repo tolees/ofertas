@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Forro : Forro de nailon para mayor suavidad
 - Cierre : Cierre de cremallera
-- Artículo : Chaqueta corta acolchada
 - Cuello : Cuello levantado
+- Artículo : Chaqueta corta acolchada
 - Manga : Manga larga
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

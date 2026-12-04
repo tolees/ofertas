@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ajuste: corte regular
-- Camiseta informal
-- Instrucciones de cuidado: lavable a máquina
 - Color: negro
 - Composición: 100% algodón
+- Camiseta informal
+- Instrucciones de cuidado: lavable a máquina
+- Ajuste: corte regular
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C9TNHHM8{{</world>}}

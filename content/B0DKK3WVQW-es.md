@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cintura : Tiro bajo
-- Klavado/acabado : Lavado a la piedra para un acabado desgastado y desteñido
-- Modo de vida : Tradicional
 - Cierre : Bragueta con cremallera
 - Corte : Vaqueros ajustados con talla media, muslo fino, rodilla fina, apertura ajustada en la pierna
+- Klavado/acabado : Lavado a la piedra para un acabado desgastado y desteñido
+- Modo de vida : Tradicional
 - Artículo : Jeans de corte slim
+- Cintura : Tiro bajo
 - Bolsillos : Bolsillos traseros, Bolsillo relojero, Bolsillos delanteros
 
 [🛒 Aquí!!!]({{< param buyurl >}})

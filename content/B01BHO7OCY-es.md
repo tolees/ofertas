@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - El juego cuenta con mecánicos para construir, luchar y volar a través de la galaxia
 - Plataforma del juego: Nintendo 3DS
+- Los jugadores se pondrán en el papel de los héroes de la película
 - Utiliza los elementos del medio ambiente para cubrir en las intensas batallas con blasters
 - Tipo de producto: videojuego
-- Los jugadores se pondrán en el papel de los héroes de la película
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B01BHO7OCY{{</world>}}

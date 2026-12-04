@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Lavado gris desteñido
 - Pantalones de mezclilla ajustados de cintura alta
+- Lavado gris desteñido
 - 92 % algodón, 6 % poliéster, 2 % elastano
 
 [🛒 Visítala!!!]({{< param buyurl >}})

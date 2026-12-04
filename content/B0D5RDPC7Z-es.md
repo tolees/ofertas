@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Para uso diario
 - Tiene detalles distintivos de la marca "Under Armour"
 - Pantalón corto
-- Para uso diario
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D5RDPC7Z{{</world>}}

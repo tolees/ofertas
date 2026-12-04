@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cierre de cordones
 - Mediasuela Bounce
-- Horma clásica
 - Suela de goma
+- Cierre de cordones
+- Horma clásica
 - Empeine textil y sintético
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

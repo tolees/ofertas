@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Corte: normal
 - Largo: normal
-- Manga larga
 - Material principal: felpa
+- Manga larga
 - Con capucha
 
 [🛒 Visítala!!!]({{< param buyurl >}})

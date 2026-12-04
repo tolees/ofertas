@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Desigual
 - Grandes bolsillos en las perneras
 - Fit: Cargo
-- Desigual
 - Bolsillos laterales
 - Color: Liso
 - Cierre: de cremallera y botón

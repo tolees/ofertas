@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Corte: normal
+- Material principal: tejido spacer
 - Con capucha
 - Largo: normal
-- Material principal: tejido spacer
-- Corte: normal
 - Manga larga
 
 [🛒 Aquí!!!]({{< param buyurl >}})

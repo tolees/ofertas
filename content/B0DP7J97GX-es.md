@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre adaptable
-- Lavable a máquina
 - Tenis de malla Gore And Strap
+- Lavable a máquina
 - Skech-Lite
+- Cierre adaptable
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DP7J97GX{{</world>}}

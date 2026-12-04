@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Estuche plumier de 2 pisos que permite mantener el material escolar siempre ordenado y de fácil acceso.
-- Un estampado creado con una paleta de tonalidades azules, mostaza y rosa.
 - Composición tejido: poliéster. Medidas: 19,5 x 13 x 5 cm.
 - Serie especial Roller 2, una colección con un diseño inspirado en los patines retro de 4 ruedas.
 - Material incluido: 2 gomas de borrar (4024 y Nata blue), 1 sacapuntas AFILA, 1 lápiz de grafito HB, 1 bolígrafo P1 tinta azul, 1 regla triangular de 15 cm, 12 lápices de colores triangulares y 18 rotuladores de punta cónica.
+- Un estampado creado con una paleta de tonalidades azules, mostaza y rosa.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DSLMP7KX{{</world>}}

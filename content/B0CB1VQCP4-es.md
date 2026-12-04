@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Puños con cierre de botón sin ojales
-- Cuello de camisa con trabilla en el interior
 - Proporciona comodidad
+- Cuello de camisa con trabilla en el interior
 - Una mirada original
 - Proporciona comodidad
+- Puños con cierre de botón sin ojales
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CB1VQCP4{{</world>}}

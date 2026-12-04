@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Largo clásico
-- 75% algodón / 22% poliéster reciclado / 2% elastán / 1% nailon reciclado
-- Tres pares por paquete
 - Puños de canalé
+- Tres pares por paquete
+- 75% algodón / 22% poliéster reciclado / 2% elastán / 1% nailon reciclado
 - Amortiguación en la puntera y el talón
 
 [🛒 Aquí!!!]({{< param buyurl >}})

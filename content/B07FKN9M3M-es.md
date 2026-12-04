@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Tiene detalles distintivos de la marca
-- Tejido elástico para mayor comodidad
 - El diseño otorga libertad a los movimientos
+- Tejido elástico para mayor comodidad
 - Equipación deportiva de la marca Joma
 
 [🛒 Aquí!!!]({{< param buyurl >}})

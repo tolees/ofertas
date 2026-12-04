@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte regular
-- Pantalones de jogging informales de BENLEE
 - Estampado llamativo en el pecho con aspecto agrietado
+- Pantalones de jogging informales de BENLEE
 - Numerosos bolsillos
+- Corte regular
 - Fabricados en puro algodón y poliéster
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

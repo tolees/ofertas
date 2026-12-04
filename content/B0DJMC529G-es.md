@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Mediasuela Cloudfoam
 - Fiel a la talla
+- Mediasuela Cloudfoam
 - Empeine textil y sintético
 - Forro textil
 

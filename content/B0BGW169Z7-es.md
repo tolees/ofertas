@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tejido Fleece de mezcla de algodón ultrasuave con interior cepillado para una mayor calidez
-- Puños y bajo acanalados
 - Bolsillo delantero tipo canguro
+- Puños y bajo acanalados
+- Tejido Fleece de mezcla de algodón ultrasuave con interior cepillado para una mayor calidez
 - Lavar a máquina en agua fría con prendas de colores similares. No usar lejía. Secar en secadora a baja temperatura. No planchar. No utilizar suavizantes. No limpiar en seco
 - Este diseño resulta perfecto para cualquier actividad, ya que es cálido, ligero y cómodo, y cuenta con un interior supersuave
 

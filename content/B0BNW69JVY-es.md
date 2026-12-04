@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Accesorios pequeños
 - Suministros escolares
 - BILLABONG - Talla única, color gris
+- Accesorios pequeños
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BNW69JVY{{</world>}}

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Parte superior de malla atlética suave
 - Suela de tracción de goma súper flexible
+- Parte superior de malla atlética suave
 - Entresuela Flex Lite que absorbe los golpes
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

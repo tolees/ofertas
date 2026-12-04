@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Parte superior de cuero, nobuck y/o ante
 - Forro de malla
-- Suela de goma resistente a la abrasión
+- Parte superior de cuero, nobuck y/o ante
 - Construcción de copa envolvente
+- Suela de goma resistente a la abrasión
 - Lengüeta acolchada de espuma y entrada para mayor comodidad y apoyo
 
 [🛒 Visítala!!!]({{< param buyurl >}})

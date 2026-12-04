@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Tecnología Dri-Fit
 - Ajuste regular
 - Ropa deportiva
-- Tecnología Dri-Fit
 - Logotipo de Nike en la parte delantera
 
 [🛒 Visítala!!!]({{< param buyurl >}})

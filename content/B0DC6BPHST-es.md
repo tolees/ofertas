@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Composición: 64% viscosa, 31% poliéster, 5% elastano
-- Cierre de gancho y ojal con cremallera
 - Rejuvenecido
 - Pantalones chinos
+- Cierre de gancho y ojal con cremallera
+- Composición: 64% viscosa, 31% poliéster, 5% elastano
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DC6BPHST{{</world>}}

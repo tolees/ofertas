@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- SNEAKERS
 - V-25
-- MUJER
+- SNEAKERS
 - Sneakers Xti 143645 Mujer Blanco
+- MUJER
 - BLANCO
 
 [🛒 Visítala!!!]({{< param buyurl >}})

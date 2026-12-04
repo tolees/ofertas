@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Camiseta deportiva
 - Manga corta
 - camiseta
+- Camiseta deportiva
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08T9HFHT3{{</world>}}

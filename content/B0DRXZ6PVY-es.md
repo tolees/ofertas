@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Ecover ZERO Lavavajillas - Lavavajillas a mano con ingredientes biodegradables a base de plantas contiene 0% de fragancia y 0% de colorante hipoalergénico y vegano - 450 ml Paquete de 2'
-date: 2026-11-12 09:46:13
+date: 2026-12-03 21:15:49
 image: 'https://m.media-amazon.com/images/I/41tgUX9BkrL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

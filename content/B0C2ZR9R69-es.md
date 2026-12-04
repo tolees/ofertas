@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bolsillos con solapa y cierre de velcro en los gemelos
 - Bragueta de cremallera
-- Bolsillos cargo en el muslo y cierre de cremallera en el interior de uno de ellos
+- Bolsillos con solapa y cierre de velcro en los gemelos
 - Bolsillos traseros con entrada y botón a presión ocultos
+- Bolsillos cargo en el muslo y cierre de cremallera en el interior de uno de ellos
 - Bolsillos insertados con esquinas reforzadas
 
 [🛒 Comprar!!!]({{< param buyurl >}})

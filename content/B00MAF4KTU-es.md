@@ -28,16 +28,16 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Biodegradable
-- Listo para usar
 - 100% sin aceite
 - Ideal para utilizar en televisión, teatro, escenario y discoteca
-- Inodoro
 - Cantidad 10 l
-- Fabricado en Alemania
-- No perjudicial para la salud
-- Líquido especial de base acuosa de muy alta calidad para máquinas de neblina
 - Excelente comportamiento en la reflexión
+- Biodegradable
+- Líquido especial de base acuosa de muy alta calidad para máquinas de neblina
+- Inodoro
+- No perjudicial para la salud
+- Fabricado en Alemania
+- Listo para usar
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00MAF4KTU{{</world>}}

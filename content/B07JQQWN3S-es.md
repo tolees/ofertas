@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Mezcla para difusión - Meditación
 - Déjate seducir por la intensidad de los olores del Nardo y del Incienso, venerados desde la Antigüedad. Fragancia que te invita a la meditación, al crecimiento personal y a la apertura mental en búsqueda del equilibrio
 - 100% aceites esenciales ecológicos*: Naranja dulce, Lima, Pachuli, Bergamota, Incienso, Canela de Ceilán, Nardo del Himalaya
-- El encuentro entre la amargura espiritual del nardo y el frescor de los cítricos, elevado por notas especiadas y misteriosas
 - Utilizar solamente difusores que funcionen en frío. Depositar entre 3 y 5 gotas para una habitación de entre 9 y 15 m² (Ver modo de empleo del difusor utilizado)
+- Mezcla para difusión - Meditación
+- El encuentro entre la amargura espiritual del nardo y el frescor de los cítricos, elevado por notas especiadas y misteriosas
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07JQQWN3S{{</world>}}

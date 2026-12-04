@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Sandals
 - Sandal básica
+- Sandals
 - BILLABONG - Talla para hombre, color azul
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

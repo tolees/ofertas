@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Zapatillas unisex
-- Plantilla extraíble
 - Softlight
 - Suelas flexibles y mayor comodidad
+- Plantilla extraíble
+- Zapatillas unisex
 - Forro de Microfibra
 
 [🛒 Comprar!!!]({{< param buyurl >}})

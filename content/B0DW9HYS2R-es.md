@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cuello: Barco
-- Confeccionado con materiales sostenibles
-- Combinación de tejidos
 - Manga: Larga
-- Desigual
+- Cuello: Barco
+- Combinación de tejidos
 - Fit: Regular
+- Desigual
+- Confeccionado con materiales sostenibles
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DW9HYS2R{{</world>}}

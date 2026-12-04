@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Instrucciones de cuidado: lavable a máquina
-- Tipo de estiramiento: no elástico
-- Camisa vaquera
-- Ajuste: regular
 - Composición: 100% algodón
+- Camisa vaquera
+- Instrucciones de cuidado: lavable a máquina
+- Ajuste: regular
+- Tipo de estiramiento: no elástico
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D6WZKP1R{{</world>}}

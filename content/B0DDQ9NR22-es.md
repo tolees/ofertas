@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Vegano
-- Lavable a máquina
 - Espuma de felpa
+- Lavable a máquina
 - Slip-Ins
+- Vegano
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DDQ9NR22{{</world>}}

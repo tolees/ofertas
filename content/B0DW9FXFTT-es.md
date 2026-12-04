@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Sin mangas
-- Fit: Regular
+- Estampado en la parte frontal
 - Estampado de paisaje marino
 - Cuello: Redondo
+- Sin mangas
 - Desigual
-- Estampado en la parte frontal
+- Fit: Regular
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DW9FXFTT{{</world>}}

@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Manga corta
-- Proporciona comodidad
-- Largo regular
 - Corte relajado
 - Bajo curvado
+- Proporciona comodidad
+- Largo regular
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B082M4KHL3{{</world>}}

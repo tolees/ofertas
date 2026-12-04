@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Fabricado en inox
 - Capacidad 150 ml
 - Fácil de usar
-- Fabricado en inox
 - Instrucciones de cuidado: fabricante
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

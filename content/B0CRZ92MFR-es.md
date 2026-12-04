@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Con biopéptidos, vitaminas C y E, revitaliza y nutre la piel
-- Fórmula vegana
-- Acabado radiante e impecable
 - Prebase, potenciador de brillo e iluminador 3 en 1
+- Con biopéptidos, vitaminas C y E, revitaliza y nutre la piel
 - Viene con un gran aplicador de tacto suave para una aplicación fácil e impecable
+- Acabado radiante e impecable
+- Fórmula vegana
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CRZ92MFR{{</world>}}

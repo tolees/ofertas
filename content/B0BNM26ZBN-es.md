@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cintura elástica con cordón
-- Pantalones largos deportivos
-- Fabricados en material cómodo
 - Bolsillos laterales
+- Pantalones largos deportivos
+- Cintura elástica con cordón
+- Fabricados en material cómodo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BNM26ZBN{{</world>}}

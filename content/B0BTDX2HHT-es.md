@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Joma Bermuda Championship VII Negro Rojo'
-date: 2026-12-02 15:52:20
+date: 2026-12-04 09:24:06
 image: 'https://m.media-amazon.com/images/I/41rZ5bYvcKL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

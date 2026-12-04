@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Soporte TV Sobremesa 600x400 Fullmotion 32´´-65´´ Negro'
-date: 2026-11-30 07:07:15
+date: 2026-12-03 17:35:30
 image: 'https://m.media-amazon.com/images/I/310BaG5WzOL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CNWRPKCT/?tag=tolees-21'
 descuento: '61.43'
-average: '40.942666666666653'
+average: '40.311874999999986'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

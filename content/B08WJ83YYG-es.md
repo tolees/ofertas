@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Carcasa
 - - Cristal: Cristal Mineral
-- - Forma de la Carcasa: Redondo
 - - Material de la Carcasa: Acero inoxidable
+- Carcasa
+- - Forma de la Carcasa: Redondo
 - - Color de la caja: Plata
 
 [🛒 Aquí!!!]({{< param buyurl >}})

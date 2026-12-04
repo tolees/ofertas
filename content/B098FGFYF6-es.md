@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Cierre: goma
 - Forma del talón: plano
-- Ancho del zapato: medio
-- Material interior: textil
 - Material exterior: lona
+- Material interior: textil
+- Ancho del zapato: medio
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B098FGFYF6{{</world>}}

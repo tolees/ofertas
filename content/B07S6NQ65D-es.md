@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Mid waist
-- materialFabricComposition: 77% Cotton, 15% Recycled Cotton, 6% Polyester, 2% Elastane
 - Skinny Fit
+- materialFabricComposition: 77% Cotton, 15% Recycled Cotton, 6% Polyester, 2% Elastane
 - Care Label:
+- Mid waist
 - Skinny fit jeans
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

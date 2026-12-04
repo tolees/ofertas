@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Horma clásica
-- Talón acolchado
-- Empeine de material sintético con textura
-- Lengüeta perforada y acolchada
 - Suela específica para campos de césped artificial de 2.ª y 3.ª generación
+- Horma clásica
+- Lengüeta perforada y acolchada
+- Empeine de material sintético con textura
+- Talón acolchado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DHTZR1HJ{{</world>}}

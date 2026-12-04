@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Altura cuña interna: 3 cm.
-- Glamour y comodidad
-- Zapatilla cuña interna
 - Material : piel
+- Zapatilla cuña interna
+- Glamour y comodidad
+- Altura cuña interna: 3 cm.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DTYSNJXX{{</world>}}

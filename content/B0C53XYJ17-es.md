@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Forro textil
-- Mediasuela con amortiguación
-- Parte de ante
 - Horma clásica
+- Parte de ante
+- Mediasuela con amortiguación
+- Forro textil
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0C53XYJ17{{</world>}}

@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Pockets: __ Kangaroo Pocket
+- Rib at Cuff and Bottom Hem
 - Ajuste normal: Ajuste normal
 - Material: 60% algodón, 40% poliéster, 230 g/m2
-- Rib at Cuff and Bottom Hem
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DP9G3TMZ{{</world>}}

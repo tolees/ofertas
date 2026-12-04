@@ -28,15 +28,15 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Contiene al menos un 70 % de material reciclado y renovable
-- Media cremallera y cuello corto
-- Corte clásico
-- Refuerzos en la sisa
-- Freshrite Polygiene que evita el mal olor
-- Tecnología transpirable
-- CLIMACOOL
 - Factor de protección solar (FPS)
 - 100 % poliéster (71 % reciclado)
+- Media cremallera y cuello corto
+- CLIMACOOL
+- Contiene al menos un 70 % de material reciclado y renovable
+- Refuerzos en la sisa
+- Corte clásico
+- Tecnología transpirable
+- Freshrite Polygiene que evita el mal olor
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZ9H56WG{{</world>}}

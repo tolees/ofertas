@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- G-Star Originals label
-- Reinforced stitching
-- Cargo pockets with zippers
 - Zip & button closure
+- Reinforced stitching
+- G-Star Originals label
+- Cargo pockets with zippers
 - Provides comfort
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

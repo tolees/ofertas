@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Comodidad
-- Transpirable
 - Regulación de la humedad
+- Transpirable
 - 0 unidades
+- Comodidad
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CMTLRBP6{{</world>}}

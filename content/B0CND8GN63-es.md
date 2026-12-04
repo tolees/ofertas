@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - - Producto: Cadena de cuello
-- - Embalaje: Embalaje Original con Documentos
 - Piedra
-- Otros detalles
 - Material
+- - Embalaje: Embalaje Original con Documentos
+- Otros detalles
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CND8GN63{{</world>}}

@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Horma clásica
 - Forro textil
-- Parte de ante
 - Mediasuela con amortiguación
+- Parte de ante
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0C53YT1VW{{</world>}}

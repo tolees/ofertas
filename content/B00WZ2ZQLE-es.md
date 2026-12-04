@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Incluye parasol extraíble
 - Enfoque manual
-- Compatible con filtros de 67mm
 - Montura para Nikon AE
-- Con revestimiento UMC anti-reflectante
+- Incluye parasol extraíble
 - Para cámaras con sensor Full Frame como APS-C
+- Con revestimiento UMC anti-reflectante
+- Compatible con filtros de 67mm
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B00WZ2ZQLE{{</world>}}

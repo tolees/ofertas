@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Labios a prueba de todo en 2 pasos: paso 1, tinta líquida, paso 2, bálsamo hidratante
+- Color e hidratación de optimo impacto
 - A prueba de roces, besos y cenas
 - Brillo e hidratación para una sensación de confort en los labios
-- Color e hidratación de optimo impacto
+- Labios a prueba de todo en 2 pasos: paso 1, tinta líquida, paso 2, bálsamo hidratante
 - Hasta 16 horas de color inalterable
 
 [🛒 Comprar!!!]({{< param buyurl >}})

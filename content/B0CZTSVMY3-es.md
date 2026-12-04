@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Bolsillos frontales
 - Cintura elástica
-- Refuerzo de malla en la entrepierna
+- Bolsillos frontales
 - 100% poliéster (reciclado)
-- CLIMACOOL
+- Refuerzo de malla en la entrepierna
 - Corte clásico
+- CLIMACOOL
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CZTSVMY3{{</world>}}

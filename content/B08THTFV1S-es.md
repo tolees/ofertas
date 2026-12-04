@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Amplia libertad de movimiento
-- Tela suave
-- Detalles distintivos de la marca
 - Ajuste regular
+- Amplia libertad de movimiento
+- Detalles distintivos de la marca
+- Tela suave
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B08THTFV1S{{</world>}}

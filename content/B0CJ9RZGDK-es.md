@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Gafas de sol para protección ocular
 - Gafas de sol
+- Gafas de sol para protección ocular
 - Elemento de protección
 
 [🛒 Comprar!!!]({{< param buyurl >}})

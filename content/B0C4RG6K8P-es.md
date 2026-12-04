@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Ligeras
 - Cierre adaptable
 - Tenis Gore & Strap con pared lateral temática
-- Temático
-- Ligeras
 - Lavable a máquina
+- Temático
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C4RG6K8P{{</world>}}

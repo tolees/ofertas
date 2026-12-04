@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Compra una talla más grande
-- Parte superior de lona
 - Horma clásica
 - Plantilla Cloudfoam
-- Cierre de cordones
 - Forro textil
+- Compra una talla más grande
+- Cierre de cordones
+- Parte superior de lona
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0C2QLJPSX{{</world>}}

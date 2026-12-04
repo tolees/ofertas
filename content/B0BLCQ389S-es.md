@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tacón extragrueso
 - Perforaciones en la puntera
+- Tacón extragrueso
 - Plantilla cómoda diseñada para proporcionar una amortiguación suave
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cuello: Redondo
-- Manga: Larga
 - Largo: Corto
 - Apliques de lentejuelas
 - Desigual
+- Manga: Larga
 - Color: Liso
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

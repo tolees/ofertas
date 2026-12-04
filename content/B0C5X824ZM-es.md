@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Amplia libertad de movimiento
 - Pantalones deportivos
 - logotipo de Nike
+- Amplia libertad de movimiento
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0C5X824ZM{{</world>}}

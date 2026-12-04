@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Suela de interior de perfil bajo en goma que no deja marcas y entresuela de EVA
-- Cierre: de cordones
 - Ancho: estándar
 - Tipo de puntera: redondeada
+- Cierre: de cordones
 - Tipo de talón: plano
 
 [🛒 Visítala!!!]({{< param buyurl >}})

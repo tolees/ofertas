@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'MAESTRO - Nintendo Switch'
-date: 2026-12-02 11:48:09
+date: 2026-12-04 11:49:48
 image: 'https://m.media-amazon.com/images/I/41h4xIVgCEL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0H5S3JRDN-es MAESTRO - Nintendo Switch'
 sku: 'B0H5S3JRDN-es'
 tags: [ '🇪🇸', ]
-actualPrice: 24.9 EUR
+actualPrice: 24.99 EUR
 currency: EUR
-price: 24.9
+price: 24.99
 comparePrice: 39.99 EUR
 prodname: 'MAESTRO - Nintendo Switch'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H5S3JRDN/?tag=tolees-21'
-descuento: '37.73'
-average: '27.497142857142862'
+descuento: '37.51'
+average: '27.183750000000003'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

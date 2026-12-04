@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Camiseta deportiva
+- Logo de la marca en el frente
 - Para ambos géneros
 - Mangas cortas
-- Logo de la marca en el frente
+- Camiseta deportiva
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09XMW1MY2{{</world>}}

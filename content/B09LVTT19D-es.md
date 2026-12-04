@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Apto para todo tipo de piel
 - Fácil de aplicar
 - Ofrece una cobertura óptima
+- Apto para todo tipo de piel
 - Marca: Max Factor
 
 [🛒 Comprar!!!]({{< param buyurl >}})

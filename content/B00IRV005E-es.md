@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LaCie Rugged Mini 2TB disco duro externo portátil 2.5" para PC Mac iPad & iPhone Data Rescue Services LAC9000298'
-date: 2026-11-03 17:38:17
+date: 2026-12-04 07:37:21
 image: 'https://m.media-amazon.com/images/I/3157AYuH7+L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B00IRV005E/?tag=tolees-21'
 descuento: '35.87'
-average: '101.689375'
+average: '103.50055555555555'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Correas de talón giratorias para un ajuste más seguro
 - Personalizables con dijes Jibbitz
-- Iconic Crocs Comfort: ligero. Flexibles. Comodidad de 360 grados.
 - Fáciles de limpiar
+- Iconic Crocs Comfort: ligero. Flexibles. Comodidad de 360 grados.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D2NWR49R{{</world>}}

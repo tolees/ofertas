@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Horma clásica
 - Forro textil
 - Cierre de cordones
-- Horma clásica
 - Empeine textil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

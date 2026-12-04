@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Duck down 60/40 480FP
-- Helly Tech construction
 - Waterproof, windproof and breathable
+- Helly Tech construction
+- Duck down 60/40 480FP
 - Allied traceable European dow
 
 [🛒 Visítala!!!]({{< param buyurl >}})

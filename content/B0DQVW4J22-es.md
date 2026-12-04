@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Felpa
-- Cierre de cremallera
-- Con capucha
-- Largo estándar
 - Corte estándar
+- Largo estándar
+- Felpa
+- Con capucha
+- Cierre de cremallera
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DQVW4J22{{</world>}}

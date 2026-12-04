@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Nueva costura de hombro curvada
-- Cuello y puños de canalé de punto
-- 52% algodón, 45% poliéster, 3% elastano
 - Ajuste y apariencia contemporáneos
+- Cuello y puños de canalé de punto
+- Nueva costura de hombro curvada
 - Etiqueta principal tejida en la parte posterior del cuello
+- 52% algodón, 45% poliéster, 3% elastano
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07X12TZFN{{</world>}}

@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - UPPER LIMPIO: Diseño minimalista que combina fácilmente con cualquier atuendo.
-- CIERRE DE CORDONES: Ajuste seguro con cordones tradicionales para comodidad durante todo el día.
 - SILUETA INSPIRADA EN LA CANCHA: Diseño clásico de tenis para un look elegante y atemporal.
+- CIERRE DE CORDONES: Ajuste seguro con cordones tradicionales para comodidad durante todo el día.
 - SUPERPOSICIÓN EN EL TALÓN: Proporciona soporte y un área sutil para acentos de color.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

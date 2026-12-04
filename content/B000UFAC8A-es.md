@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Dri-Fit Technology
 - Raglan sleeves
+- Dri-Fit Technology
 - Stretch fabric
 
 [🛒 Aquí!!!]({{< param buyurl >}})

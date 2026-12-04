@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello: Redondo
-- Largo: Largo
-- Manga: Larga
 - Fit: Slim
+- Largo: Largo
+- Cuello: Redondo
 - Color: Multicolor
+- Manga: Larga
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FPDFQZFS{{</world>}}

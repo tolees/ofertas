@@ -31,8 +31,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 - PUMA Detalles de la marca
 - Bajos por encima de la rodilla
 - Corte estándar
-- Corte ergonómico
 - Cintura alta
+- Corte ergonómico
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DN32FN9V{{</world>}}

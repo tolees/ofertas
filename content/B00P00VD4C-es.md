@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Caja de 46 mm, pulsera de 20 mm de ancho, cristal mineral, movimiento de cuarzo con pantalla analógica con cronógrafo, importado
-- Caja redonda de acero inoxidable con esfera negra
 - Resistente al agua hasta 50 m: apto para nadar en aguas poco profundas
+- Caja redonda de acero inoxidable con esfera negra
+- Caja de 46 mm, pulsera de 20 mm de ancho, cristal mineral, movimiento de cuarzo con pantalla analógica con cronógrafo, importado
 - Brazalete de acero inoxidable en tono dorado
 
 [🛒 Comprar!!!]({{< param buyurl >}})

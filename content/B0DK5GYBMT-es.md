@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bolsillos traseros cuadrados con cierre de botones
-- Pliegues en el frente
-- Trabillas para cinturón en la cintura, trabilla horizontal trasera
 - Bragueta con cremallera
+- Pliegues en el frente
+- Bolsillos traseros cuadrados con cierre de botones
+- Trabillas para cinturón en la cintura, trabilla horizontal trasera
 - Bolsillos moldeados, bolsillo para monedas en la costura
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

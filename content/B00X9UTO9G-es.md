@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Protección 48h
 - Suave con la piel
+- Protección 48h
 - 0% alcohol
 - Fragancia fresca a limones
 

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Cuello redondo
+- Compra una talla más pequeña
+- 100% algodón
 - Corte clásico
 - Estampado de adidas Sportswear serigrafiado
-- Cuello redondo
-- 100% algodón
-- Compra una talla más pequeña
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C543RFBT{{</world>}}

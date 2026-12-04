@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Tipo de tacón: plano
 - Material exterior: cuero
 - Material de la suela: goma
-- Revestimiento: sintético
 - Composición: LEDer
 - Estilo más adecuado para: female
 - Cierre: cordones
-- Tipo de tacón: plano
+- Revestimiento: sintético
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B077MTLT8Y{{</world>}}

@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Nike
-- Sportware
 - Training
+- Sportware
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07W82SVDZ{{</world>}}

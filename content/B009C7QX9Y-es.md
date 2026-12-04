@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Sin Gluten
 - Fabricado en una empresa, que tambien manipula derivados lacteos
+- Sin Gluten
 - País de origen: España
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Blazer de un solo pecho con solapa que cae
-- Bolsillos con solapa y un solo bolsillo en el pecho
 - Se cierra con dos botones
+- Bolsillos con solapa y un solo bolsillo en el pecho
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BS4PG6DR{{</world>}}

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Corte ajustado
 - AEROREADY
+- Corte ajustado
 - 70% poliéster (reciclado) / 30% algodón
 
 [🛒 Aquí!!!]({{< param buyurl >}})

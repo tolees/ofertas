@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Funko POP! Animation: Netflix Netflix Kpop Demon Hunters - Rumi with Chase | Merchandising Oficial - Figura de Vinilo Coleccionable para Decoración - Regalo Friki de Cumpleaños'
-date: 2026-12-01 16:17:32
+date: 2026-12-03 19:05:21
 image: 'https://m.media-amazon.com/images/I/415rC19M-uL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

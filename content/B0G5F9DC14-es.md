@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Seguridad: protección contra goteo de agua
 - La siguiente información se aplica a cada unidad del paquete
 - Pulsador pared: medidas: 65 x 65 x 34,5 mm. (ancho, alto, fondo)
+- Seguridad: protección contra goteo de agua
 - Pulsador empotrable: la instalación se hace directamente sobre el muro, sin necesidad de hacer agujero para su montaje
 - Pulsador: interruptor pulsador iluminable de superficie de la gama forix en color blanco
 - Pulsador eléctrico: datos eléctricos: 6a, 230v

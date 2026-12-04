@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Camiseta deportiva de manga corta
 - Corte clásico
+- Camiseta deportiva de manga corta
 - Tejido transpirable y suave
 
 [🛒 Visítala!!!]({{< param buyurl >}})

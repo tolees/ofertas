@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Cada bolsita ofrece una experiencia de sabor única, con el sello de confianza de Lipton.
 - Su sabor afrutado la convierte en una alternativa sin cafeína perfecta para cualquier hora.
-- Perfecto para disfrutar en casa, en el trabajo o en cualquier momento del día.
 - Ideal para tomar sola o como bebida refrescante preparada en frío.
 - Infusiones y tés elaborados con ingredientes naturales de alta calidad.
+- Perfecto para disfrutar en casa, en el trabajo o en cualquier momento del día.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DJMRQ1GR{{</world>}}

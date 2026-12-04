@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- cierre cremallera
 - Bota tipo cowboy
 - Altura tacón: 5,5cm
 - Plantilla acolchada
+- cierre cremallera
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DTV179F9{{</world>}}

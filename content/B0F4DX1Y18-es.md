@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Capacidad: 60,6 L
 - Dimensiones: 330 mm × 629 mm
-- Confección en ripstop
 - Material Principal: 100% Poliéster(100% Reciclado) / Forro: 100% Poliéster(100% Reciclado) / Acolchado: 100% Polietileno
+- Capacidad: 60,6 L
+- Confección en ripstop
 - Refuerzos para mayor resistencia al desgaste en zonas estratégicas
 
 [🛒 Aquí!!!]({{< param buyurl >}})

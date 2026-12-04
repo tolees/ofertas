@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Parafarmacia
-- 0
 - BEXIDENT PACK BLANQ. COLUTORIO 20% ISDIN
+- Parafarmacia
 - Higiene
+- 0
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B07JK3WX5X{{</world>}}

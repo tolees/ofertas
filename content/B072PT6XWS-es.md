@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Resistente al agua hasta 5000 mm con costuras selladas y también es resistente al viento; transpirable hasta 5000 mvp.
 - Con capucha ajustable.
 - Solapa frontal interna de longitud completa.
 - Puños elásticos y dos bolsillos.
+- Resistente al agua hasta 5000 mm con costuras selladas y también es resistente al viento; transpirable hasta 5000 mvp.
 - Canesú trasero ventilado y cremalleras de contraste con perfil bajo.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

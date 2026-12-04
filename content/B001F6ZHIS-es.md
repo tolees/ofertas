@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Colores arcoíris
+- Airplane safe - equilibrio automático de la presión de la tinta para evitar pérdidas durante el vuelo
 - Con gran depósito de tinta para resultados de resaltado de máxima duración, para papel, fax y fotocopias, secado rápido, capuchón giratorio para una fácil abertura
 - Punta biselada ultrasuave 1-5 mm aproximadamente, rellenable con el cargador 488 64
-- Airplane safe - equilibrio automático de la presión de la tinta para evitar pérdidas durante el vuelo
+- Colores arcoíris
 - nk Jet Safe - no emborrona las impresiones inkjet ni los textos manuscritos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

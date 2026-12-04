@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Cierre: de Cremallera
 - Bolsillo exterior
-- Logo efecto 3D
 - Color: Liso
+- Logo efecto 3D
 - Acabado metalizado
 
 [🛒 Visítala!!!]({{< param buyurl >}})

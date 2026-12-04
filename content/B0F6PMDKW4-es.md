@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Cinta adhesiva en la nuca
-- Tommy Hilfiger Bandera bordada en el pecho
 - Tommy Hilfiger Marca:
+- Tommy Hilfiger Bandera bordada en el pecho
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F6PMDKW4{{</world>}}

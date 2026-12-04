@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Talle medio
 - Puños elásticos
+- Cintura elástica con cordón
 - Bolsillos frontales
 - Corte clásico
 - 55% algodón / 36% poliéster (reciclado) / 9% viscosa
-- Cintura elástica con cordón
-- Talle medio
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZXTMPBF{{</world>}}

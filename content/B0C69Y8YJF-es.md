@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Base redondeada de la camiseta
 - Manga corta enrollada
 - Camiseta mujer de algodón Regular fit
 - Estampado ROXY en la parte delantera del pecho
+- Base redondeada de la camiseta
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C69Y8YJF{{</world>}}

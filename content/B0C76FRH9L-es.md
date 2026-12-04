@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre de encaje
 - Logotipo de la marca
 - Punta redonda
+- Cierre de encaje
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0C76FRH9L{{</world>}}

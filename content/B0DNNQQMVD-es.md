@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- SKECHERS COLLAB HARRY KANE
+- Parte superior de cuero y gamuza
 - Cierre de cordones
 - Skechers Plantilla acolchada de espuma viscoelástica refrigerada por aire
-- Parte superior de cuero y gamuza
-- SKECHERS COLLAB HARRY KANE
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DNNQQMVD{{</world>}}

@@ -28,15 +28,15 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cintura elástica con cordón
+- CLIMACOOL
 - Tejido transpirable
+- Puños y dobladillo de canalé
 - Chaqueta con bolsillos tipo canguro y pantalón con bolsillos laterales
 - 100% poliéster (reciclado)
-- Puños y dobladillo de canalé
-- CLIMACOOL
-- Cierre de cremallera y cuello alzado
-- Diseño con bloques de color
 - Corte clásico con talle medio
+- Diseño con bloques de color
+- Cierre de cremallera y cuello alzado
+- Cintura elástica con cordón
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DJFH678V{{</world>}}

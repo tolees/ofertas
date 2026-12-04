@@ -29,11 +29,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cierre : Bragueta de botones
-- Corte : Ajuste regular con cintura media, muslo regular y parte baja regular
-- Klavado/acabado : Rasgaduras sutiles con arreglos
 - Artículo : Shorts de ajuste regular
-- Cintura : Talle medio
 - Bolsillos : Bolsillos traseros, Bolsillo relojero, Bolsillos delanteros
+- Klavado/acabado : Rasgaduras sutiles con arreglos
+- Corte : Ajuste regular con cintura media, muslo regular y parte baja regular
+- Cintura : Talle medio
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D1CQVVYM{{</world>}}

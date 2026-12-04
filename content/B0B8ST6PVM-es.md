@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Freshly - Aceite Corporal Natural Golden Radiance Body Oil - Hidratante y Reafirmante - Con 12 Aceites Vegetales - Ideal para Estrías y Cicatrices - Apto Embarazo - 200 ml'
-date: 2026-12-01 10:39:37
+date: 2026-12-03 21:12:10
 image: 'https://m.media-amazon.com/images/I/31+uvS2P4tL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

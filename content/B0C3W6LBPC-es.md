@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Para uso diario
 - Prenda de vestir
+- Para uso diario
 - Estilo deportivo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Talón y ojal moldeados
 - Goma de longitud completa
 - Puntera redondeada
+- Talón y ojal moldeados
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DJ9BCKDB{{</world>}}

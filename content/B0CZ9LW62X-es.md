@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- 100% poliéster (reciclado)
-- Cuello redondo de canalé
-- AEROREADY
-- Corte entallado
 - Coderas acolchadas
+- Corte entallado
+- 100% poliéster (reciclado)
+- AEROREADY
+- Cuello redondo de canalé
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CZ9LW62X{{</world>}}

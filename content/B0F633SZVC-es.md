@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre: Sin cordones
-- Ancho: estándar
 - Tipo de talón: plano
+- Ancho: estándar
+- Cierre: Sin cordones
 - Perforaciones en la plantilla que aportan mayor ventilación
 - Tipo de puntera: abierta
 

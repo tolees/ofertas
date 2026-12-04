@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Diseño de ajuste regular
-- Tela suave
 - Fabricada en material cómodo
+- Tela suave
 - Detalles distintivos de la marca
 
 [🛒 Aquí!!!]({{< param buyurl >}})

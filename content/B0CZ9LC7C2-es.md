@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - 100% poliéster (reciclado)
 - AEROREADY
-- Corte clásico
 - Cuello redondo de canalé
+- Corte clásico
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CZ9LC7C2{{</world>}}

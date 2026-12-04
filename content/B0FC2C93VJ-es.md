@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Parte superior sintética para mayor durabilidad.
 - Diseño ligero que promueve la libertad de movimiento.
+- Parte superior sintética para mayor durabilidad.
 - Amortiguación Air Zoom para una excelente capacidad de respuesta.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

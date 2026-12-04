@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Forro textil
-- Horma clásica
 - Suela de goma
+- Horma clásica
 - Empeine de piel
 
 [🛒 Comprar!!!]({{< param buyurl >}})

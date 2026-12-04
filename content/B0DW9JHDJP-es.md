@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Abotonadura frontal
+- Cuello: en V
 - Color: Liso
+- Abotonadura frontal
 - Manga: Larga
 - Desigual
-- Cuello: en V
 - Fit: Balloon
 
 [🛒 Comprar!!!]({{< param buyurl >}})

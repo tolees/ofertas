@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Con cordones
-- Forro de malla
+- Suela de goma
 - Corte estándar
 - Parte superior de ante
-- Suela de goma
+- Forro de malla
+- Con cordones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CKJB4VN1{{</world>}}

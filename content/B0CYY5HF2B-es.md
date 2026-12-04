@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Bolsillos laterales
 - Cierre de cremallera y cuello alzado
-- Corte clásico
 - Tejido polar 100% poliéster reciclado
+- Corte clásico
+- Bolsillos laterales
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CYY5HF2B{{</world>}}

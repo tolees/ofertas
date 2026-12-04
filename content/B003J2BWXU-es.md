@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- gofrado adicional
+- con cuero artificial de alta calidad
 - álbum para enchufar de gran valor
+- gofrado adicional
 - con capacidad para 300 fotos en el formato 10x15 cm
 - con el bolsillo archivo para un CD o las tiras de negativos
-- con cuero artificial de alta calidad
 - espacio para etiquetado
 
 [🛒 Visítala!!!]({{< param buyurl >}})

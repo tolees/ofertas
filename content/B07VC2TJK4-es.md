@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Velocidades de lectura de hasta 320mb/s
 - Interfaz super speed us3.0
+- Velocidades de lectura de hasta 320mb/s
 - Contenido: intenso 1,8" external ssd premium edition 512 g
 - Bajo consumo de energía; resistente a los golpes, funcionamiento silencioso (0db)
 - Compacto y ligero: dimensiones del producto 9 x 5,4 x 0,9 cm

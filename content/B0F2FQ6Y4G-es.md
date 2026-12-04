@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Horma clásica
-- Cierre de cordones
 - Forro textil
 - Empeine de piel
+- Cierre de cordones
 - Suela de goma
 
 [🛒 Comprar!!!]({{< param buyurl >}})

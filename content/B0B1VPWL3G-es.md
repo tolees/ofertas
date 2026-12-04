@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- CREMALLERA YKK
-- Artículos entregados: 1x Helly Hansen Womens W Maud Pile Jacket - Midlayer CREAM XS
 - Contenido reciclado
+- Artículos entregados: 1x Helly Hansen Womens W Maud Pile Jacket - Midlayer CREAM XS
+- CREMALLERA YKK
 - Bolsillos
 - Logo de Helly Hansen (HH) bordado
 

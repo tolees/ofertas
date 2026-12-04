@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Solapa del talón de ante
-- Silueta de bota baja
 - Perforación en la puntera
-- Parte superior sintética
 - Cierre de encaje
+- Parte superior sintética
+- Silueta de bota baja
+- Solapa del talón de ante
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B082SCZF8G{{</world>}}

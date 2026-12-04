@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Skinny Fit
 - materialFabricComposition: 86% Cotton, 7% Polyester, 5% Recycled Cotton, 2% Elastane
-- Low rise
 - Skinny fit jeans
+- Skinny Fit
+- Low rise
 - Care Label:
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

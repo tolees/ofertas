@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- 11 Fps
-- Formato Dx
 - 209 Puntos Enfoque
+- 11 Fps
 - Video 4K
 - 125 Minutos Grabacion
+- Formato Dx
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0B5FCK2KN{{</world>}}

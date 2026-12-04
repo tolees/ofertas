@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Enfoque manual
-- Campo de visión en diagonal de 180 grados en sensores de formato completo (formato 24 x 36mm)
-- Incluye parasol extraíble
 - Ultra gran angular para cámaras con sensor Full Frame, Ojo de pez
+- Enfoque manual
+- Incluye parasol extraíble
+- Campo de visión en diagonal de 180 grados en sensores de formato completo (formato 24 x 36mm)
 - Recubrimiento de alta calidad anti-reflexión NCS de nanocristales
 - Montura para Fuji X
 

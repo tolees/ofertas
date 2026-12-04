@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- CLIMAPROOF
-- Dobladillo con cordón elástico ajustable
-- Bolsillos para las manos con cremallera
-- Cierre de cremallera, cuello alto y capucha
-- Corte clásico
 - Exterior: 100% poliéster (reciclado); Interior: 100% poliéster (reciclado)
+- Corte clásico
+- CLIMAPROOF
+- Bolsillos para las manos con cremallera
+- Dobladillo con cordón elástico ajustable
+- Cierre de cremallera, cuello alto y capucha
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D17QSRDZ{{</world>}}

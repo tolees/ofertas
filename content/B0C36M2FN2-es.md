@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Manga larga
-- Corte ajustado
-- Camisa
 - Composición: 100% algodón
+- Manga larga
+- Camisa
+- Corte ajustado
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0C36M2FN2{{</world>}}

@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Hard disk.size : 512.0 GB
+- Human interface input : touch screen
 - Display.size : 16.0 inches
 - 16GB 512GB 16IN W11PRO
-- Human interface input : touch screen
 - Item dimensions : 0.0 inches
 
 [🛒 Comprar!!!]({{< param buyurl >}})

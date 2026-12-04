@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cremallera completa
 - Chaqueta acolchada de corte regular
 - Ajuste regular
-- Cremallera completa
 - Forro polar interior
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

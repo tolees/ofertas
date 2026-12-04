@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Diseño de cuello en V para un aspecto clásico
 - Ajuste cómodo para actividades atléticas
 - PUMA logotipo para reconocimiento de marca
+- Diseño de cuello en V para un aspecto clásico
 - Jersey adecuado para uso en días de partido
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

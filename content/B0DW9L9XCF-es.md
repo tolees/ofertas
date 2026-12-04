@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - CHROME FREE INTERIOR
 - Forro de Microfibra
-- REMOVABLE MICROFIBER INSOLE
 - Línea con plataforma que recoge su inspiración en el espíritu urbano, libre e inconformista que la marca siempre ha tenido. Su comodidad y ligereza se convierten en el máximo protagonista gracias a nuestro material ultraligero SOFTLIGHT. Suela y plantilla elaborados con este material hacen que con cada zapato sea un placer para caminar. Brighton es la demostración de que funcionalidad y diseño nunca deben estar reñidos con la comodidad.
+- REMOVABLE MICROFIBER INSOLE
 - Suelas flexibles y mayor comodidad
 
 [🛒 Comprar!!!]({{< param buyurl >}})

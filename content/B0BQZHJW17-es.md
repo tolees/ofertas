@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Marca Big N
 - Marca lineal ubicada en el centro con el texto "New Balance"
 - Suela acolchada inspirada en las zapatillas de trail running 355
+- Marca Big N
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BQZHJW17{{</world>}}

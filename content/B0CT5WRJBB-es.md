@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela: 100% caucho vulcanizado
-- Material exterior: 81% piel de cerdo - 19% piel de vaca
-- Color: beige medio
 - Forro: 78% tejido (100% PET reciclado) - 22% piel de vaca
+- Material exterior: 81% piel de cerdo - 19% piel de vaca
 - Better Leather
+- Suela: 100% caucho vulcanizado
+- Color: beige medio
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CT5WRJBB{{</world>}}

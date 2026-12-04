@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Chanclas para la piscina o la playa
 - Tiene detalles distintivos de la marca
+- Chanclas para la piscina o la playa
 - Resistentes al agua
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Consumirla entre 0 y 3 grados C para obtener sus máximas cualidades
-- Ingredientes: agua, malta de CEBADA, lúpulo, maiz y levadura
-- De color rubio pajizo y espuma consistente Con ligero aroma frutal y sabor balanceado de dulce de malta y amargor suave
 - La siguiente información se aplica a cada unidad del paquete
+- De color rubio pajizo y espuma consistente Con ligero aroma frutal y sabor balanceado de dulce de malta y amargor suave
 - Cerveza estilo pilsen
+- Consumirla entre 0 y 3 grados C para obtener sus máximas cualidades
 - Con 4.8% de alcohol en volumen
+- Ingredientes: agua, malta de CEBADA, lúpulo, maiz y levadura
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DP4YVSDX{{</world>}}

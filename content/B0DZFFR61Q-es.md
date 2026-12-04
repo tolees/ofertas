@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Chaqueta: Algodón Pearl Weave de 450 gsm, Pantalones: Algodón ripstop de 10 oz
-- Refuerzos en puntos estratégicos de la chaqueta y los pantalones
 - Pre-encogido
 - Lavar en frío, nunca secar en secadora.
+- Refuerzos en puntos estratégicos de la chaqueta y los pantalones
 - Aberturas en la cintura de la chaqueta para libertad de movimiento
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

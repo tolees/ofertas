@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- mandos a distancia
 - Pilas de litio de larga duración
+- mandos a distancia
 - Especial: Cámara
 - Se adapta a esos pequeños aparatos que hacen la vida diaria mas cómoda
 

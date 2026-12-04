@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Modo LowBlue y visualización agradable para la vista y sin parpadeos
 - Alto rango dinámico (HDR) para imágenes más realistas y coloridas
 - Altavoces estéreo integrados para multimedia
-- Modo LowBlue y visualización agradable para la vista y sin parpadeos
 - Tecnología IPS LED de gran angular para precisión de imagen y color
 - Modo EasyRead para una experiencia de lectura similar al papel
 

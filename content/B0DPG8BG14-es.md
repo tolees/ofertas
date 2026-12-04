@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Etiqueta sellada con calor en el cuello
 - Serigrafía frontal y trasera de tacto suave
+- Etiqueta sellada con calor en el cuello
 - Manga corta
 
 [🛒 Comprar!!!]({{< param buyurl >}})

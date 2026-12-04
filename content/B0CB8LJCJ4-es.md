@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Parte superior en piel
 - Suela exterior de goma muy resistente al desgaste
 - Punta redonda
 - Entresuela resistente de goma
+- Parte superior en piel
 - Sensación suave
 
 [🛒 Comprar!!!]({{< param buyurl >}})

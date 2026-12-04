@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Slim Fit
 - Twill with stretch for movement
-- Welt pocket
 - Zip fly
 - Original Chino Slim
+- Welt pocket
 - Dockers Herren ORIGINAL CHINO SLIM PANTS
-- Slim Fit
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0B1LRTGB9{{</world>}}

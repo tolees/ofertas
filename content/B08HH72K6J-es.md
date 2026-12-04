@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Funko POP! Star Wars: Mandalorian & Grogu - Grogu with Food | Merchandising Oficial - Figura de Vinilo Coleccionable para Decoración - Regalo Friki de Cumpleaños'
-date: 2026-11-29 17:44:45
+date: 2026-12-04 09:50:12
 image: 'https://m.media-amazon.com/images/I/41-r9FCJznL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08HH72K6J/?tag=tolees-21'
 descuento: '50.00'
-average: '9.58'
+average: '9.185'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

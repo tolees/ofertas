@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Parte superior de piel sintética
 - Horma clásica
-- Forro textil
 - Cierre de cordones
+- Forro textil
+- Parte superior de piel sintética
 - Panel acolchado en el tobillo
 
 [🛒 Aquí!!!]({{< param buyurl >}})

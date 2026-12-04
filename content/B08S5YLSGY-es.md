@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Parte de tela con revestimientos sintéticos
 - Una zapatilla inspirada en nuestros archivos con toques de color
+- Parte de tela con revestimientos sintéticos
 - Forro de tela con cierre de cordones
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

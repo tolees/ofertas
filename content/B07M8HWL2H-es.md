@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Skinny Fit
-- Care Label:
 - High rise
+- Skinny Fit
 - materialFabricComposition: 69% Cotton, 29% Recycled Polyester, 2% Elastane
 - Skinny fit jeans
+- Care Label:
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07M8HWL2H{{</world>}}

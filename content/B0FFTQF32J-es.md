@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Polo de piqué liso, cuello y puños acanalados con detalle de contraste
-- Pequeña marca en la manga; ajuste regular
 - Marca en el interior de la solapa central
+- Pequeña marca en la manga; ajuste regular
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FFTQF32J{{</world>}}

@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Slip interior de malla y cordón de ajuste en la cintura
-- Bolsillo trasero
 - Tipo de fábrica: 100% Poliéster
-- Short de natación para hombre
+- Bolsillo trasero
+- Slip interior de malla y cordón de ajuste en la cintura
 - Bolsillos de acceso lateral
 - Longitud 38 cm - corto
+- Short de natación para hombre
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08284RBLC{{</world>}}

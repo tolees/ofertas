@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Carretera
 - Zapatilla trail
-- Material superior: Material textil
+- Carretera
 - Material suela: Rubber
+- Material superior: Material textil
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DMTZT53K{{</world>}}

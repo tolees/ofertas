@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Puños y dobladillo acanalados
-- Corte regular
-- Bordado gráfico GANT en el pecho
 - Cuello con media cremallera
+- Bordado gráfico GANT en el pecho
+- Corte regular
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BG5BST7L{{</world>}}

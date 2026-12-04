@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Entresuela sintética
-- Cierre de cordones
 - Suela de goma
 - Ajuste regular;Parte superior de nailon
 - Superposiciones de gamuza
+- Entresuela sintética
+- Cierre de cordones
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DJC5MSK9{{</world>}}

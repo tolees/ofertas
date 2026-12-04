@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Pantalones Cargo con las siguientes características:
 - Descubre todas las marcas de EMP!
-- Básicos, Ropa casual, Ropa de Calle
 - Ajuste : Ajustado
 - Pantalones de carga || Longitud: Normal || altura de la cintura: Talla Mediana
+- Básicos, Ropa casual, Ropa de Calle
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0786ZHWYK{{</world>}}

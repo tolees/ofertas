@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Reebok Nano X5 Edge - Zapatillas de Entrenamiento Unisex Ligeras para Crossfit Fitness & Training'
-date: 2026-11-25 12:44:40
+date: 2026-12-03 16:26:04
 image: 'https://m.media-amazon.com/images/I/31BK4sfWt1L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

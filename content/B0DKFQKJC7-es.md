@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Un clásico cónico para todos los días
 - Fabricado en mezclilla elástica en un lavado vintage desgastado con un tinte
+- Un clásico cónico para todos los días
 - Nuestro ajuste más versátil con una pierna aerodinámica y cónica se ajusta perfectamente a la cintura
 
 [🛒 Visítala!!!]({{< param buyurl >}})

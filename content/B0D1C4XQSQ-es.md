@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre : Cierre de botones
 - Cuello : Cuello cubano
-- Manga : Manga corta
 - Corte : Corte relaxed
+- Manga : Manga corta
+- Cierre : Cierre de botones
 - Artículo : Camisa
 
 [🛒 Comprar!!!]({{< param buyurl >}})

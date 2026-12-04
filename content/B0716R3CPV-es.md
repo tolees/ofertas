@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Khôl y delineador de ojos 2 en 1 que enfatiza perfectamente la mirada
-- Color intenso y ahumado con una fácil y suave aplicación
 - Fórmula enriquecida con pigmentos suaves para un resultado intenso desde la primera pasada
+- Color intenso y ahumado con una fácil y suave aplicación
 - Hipoalergénico, fórmula agradable para los ojos enriquecida con cera natural y vitamina E
+- Khôl y delineador de ojos 2 en 1 que enfatiza perfectamente la mirada
 - Hasta 16 horas de duración
 
 [🛒 Aquí!!!]({{< param buyurl >}})

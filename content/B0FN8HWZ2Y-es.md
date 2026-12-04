@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- La Evercade VS-R es la nueva versión de la galardonada consola retro, ahora con un nuevo diseño. Hecha para uso en TVs desde casa, incluye un mando y tiene soporte para hasta cuatro.
 - Compatible con todo el ecosistema Evercade, que incluye más de 600 juegos de 60+cartuchos, cubriendo las 5 décadas de arcade, consola y juegos de ordenador de sobremesa.
+- La Evercade VS-R es la nueva versión de la galardonada consola retro, ahora con un nuevo diseño. Hecha para uso en TVs desde casa, incluye un mando y tiene soporte para hasta cuatro.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FN8HWZ2Y{{</world>}}

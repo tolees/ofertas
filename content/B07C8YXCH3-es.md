@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Revestimiento: Tela
 - Cierre: Cordones
 - Material exterior: Cuero
-- Revestimiento: Tela
 - Tipo de tacón: Plano
 - Material de la suela: Goma
 

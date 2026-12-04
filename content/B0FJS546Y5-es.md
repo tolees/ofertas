@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Un ajuste cómodo
 - Detalles gráficos en el pecho
+- Cuello redondo
 - Manga corta
 - Una mirada original
-- Cuello redondo
+- Un ajuste cómodo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FJS546Y5{{</world>}}

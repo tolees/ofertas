@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Proporciona comodidad
-- Estampado gráfico en la parte delantera
-- Etiqueta de G-STAR Originals tejida en la costura lateral inferior
-- Una mirada original
 - Cuello acanalado
+- Estampado gráfico en la parte delantera
+- Proporciona comodidad
+- Una mirada original
+- Etiqueta de G-STAR Originals tejida en la costura lateral inferior
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D1Y3JTJP{{</world>}}

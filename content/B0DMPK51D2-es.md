@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Suela de goma duradera
-- Empeine de piel
 - Logotipo de archivo y caja de ventana
 - Perfil de corte bajo
+- Empeine de piel
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DMPK51D2{{</world>}}

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Muy práctico gracias al cuello americano y a los broches a presión en la entrepierna
 - Lote de 3 bodies en costa, material icónico de Petit Bateau
+- Muy práctico gracias al cuello americano y a los broches a presión en la entrepierna
 - Algodón procedente de la agricultura biológica, garantizando un cultivo respetuoso con el suelo sin OGM
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Borde en el cuello
-- Etiqueta tejida G-Star Originals en la parte inferior de la parte delantera
-- G-Star Bordado RAW en el pecho
-- Un ajuste cómodo
 - Costura vertical en la parte delantera
+- G-Star Bordado RAW en el pecho
+- Borde en el cuello
+- Un ajuste cómodo
+- Etiqueta tejida G-Star Originals en la parte inferior de la parte delantera
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DK5CHRD8{{</world>}}

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tres pares por paquete
-- Refuerzo en el arco plantar
 - Paneles acolchados en la puntera y el talón
 - Costuras anatómicas en la puntera
+- Tres pares por paquete
+- Refuerzo en el arco plantar
 - Largo clásico
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

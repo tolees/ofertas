@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Parte de nobuk sintético
 - Tirador de tela en el talón
-- Suela de goma de aspecto vulcanizado
 - Horma clásica
+- Suela de goma de aspecto vulcanizado
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BPDZXD7S{{</world>}}

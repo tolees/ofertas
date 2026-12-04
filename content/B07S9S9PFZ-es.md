@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela de goma para mayor agarre.
+- Logotipo de PUMA Cat en la puntera y la lengüeta.
+- Bota baja
 - Entresuela de EVA para mayor comodidad
 - Parte superior de malla ADN de Anzarun
-- Bota baja
-- Logotipo de PUMA Cat en la puntera y la lengüeta.
+- Suela de goma para mayor agarre.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07S9S9PFZ{{</world>}}

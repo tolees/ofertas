@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Tejido vaquero elástico
 - Tiro alto y ceñido en la pantorrilla
-- 5 bolsillos
 - Tiro alto
+- 5 bolsillos
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09KH7NXMQ{{</world>}}

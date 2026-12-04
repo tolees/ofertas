@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Perfume de Borotalco
-- Eficacia 48 h
 - 0% alcohol; dermatológicamente probado
+- Eficacia 48 h
+- Perfume de Borotalco
 - -32% de sudor después de 24h*
 
 [🛒 Aquí!!!]({{< param buyurl >}})

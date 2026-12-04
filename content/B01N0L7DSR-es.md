@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Logo de archivo y logotipo enmarcado
 - Parte encima de piel suave
+- Logo de archivo y logotipo enmarcado
 - Plantilla moldeada para confort
 
 [🛒 Visítala!!!]({{< param buyurl >}})

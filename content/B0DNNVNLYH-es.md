@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Rimmel London | Thrill Seeker Lip Latex | Labial Líquido | Tono Sassy 100 | 6ml'
-date: 2026-11-22 22:19:51
+date: 2026-12-04 11:59:13
 image: 'https://m.media-amazon.com/images/I/3129eB5RN+L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DNNVNLYH/?tag=tolees-21'
 descuento: '72.12'
-average: '4.59'
+average: '4.5939999999999994'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- ge recomendado por el fabricante: 14 años o más
 - Fabricado en:- China
-- Color: negro
 - Coche miniatura de la colección
+- ge recomendado por el fabricante: 14 años o más
+- Color: negro
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07LBK56HD{{</world>}}

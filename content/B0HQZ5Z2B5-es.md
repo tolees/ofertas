@@ -1,19 +1,19 @@
 ---
 layout: post
-title: 'KLONA Limpiador a vapor hogar portátil limpiador con 10 accesorios | para alfombras cortinas sofás cocina baño y más | presión: 3 5 bar | potencia: 1050W | sin químicos'
-date: 2026-12-02 20:39:13
+title: 'KLONA Limpiador a vapor de mano limpiador a vapor para el hogar limpiador a vapor multifuncional con 10 accesorios para alfombras cortinas sofás cocina baño etc'
+date: 2026-12-03 20:43:32
 image: 'https://m.media-amazon.com/images/I/41k5QKS7h7L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B0HQZ5Z2B5-es KLONA Limpiador a vapor hogar portátil limpiador con 10...'
+slug: 'B0HQZ5Z2B5-es KLONA Limpiador a vapor de mano limpiador a vapor para el...'
 sku: 'B0HQZ5Z2B5-es'
 tags: [ '🇪🇸', ]
 actualPrice: 50.34 EUR
 currency: EUR
 price: 50.34
 comparePrice: 79.99 EUR
-prodname: 'KLONA Limpiador a vapor hogar portátil limpiador con 10 accesorios | para alfombras cortinas sofás cocina baño y más | presión: 3 5 bar | potencia: 1050W | sin químicos'
+prodname: 'KLONA Limpiador a vapor de mano limpiador a vapor para el hogar limpiador a vapor multifuncional con 10 accesorios para alfombras cortinas sofás cocina baño etc'
 country: 'es'
 flag: '🇪🇸'
 brand: ''

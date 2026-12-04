@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Tommy Jeans Polo Hombre Tipped Regular Fit Morado Blue Storm XS'
-date: 2026-11-27 13:06:06
+date: 2026-12-03 18:09:14
 image: 'https://m.media-amazon.com/images/I/41f1YKmw1wL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

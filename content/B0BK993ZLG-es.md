@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Entresuela de goma
 - Suela de goma
-- PUMA Formstrip en los lados medial y lateral
 - PUMA No.1 Logo en la lengüeta
+- PUMA Formstrip en los lados medial y lateral
+- Entresuela de goma
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BK993ZLG{{</world>}}

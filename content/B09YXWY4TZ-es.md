@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre de gancho y bucle
 - Entresuela de goma
-- Parte superior de cuero sintético
-- Suela de goma
 - Franja característica de PUMA en los lados medial y lateral
+- Cierre de gancho y bucle
+- Suela de goma
+- Parte superior de cuero sintético
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09YXWY4TZ{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Crema de manos Moroccanoil | Hidratación de hasta 24 horas* de rápida absorción y no graso ácido hialurónico y aceite de argán'
-date: 2026-12-02 09:48:08
+date: 2026-12-03 09:54:37
 image: 'https://m.media-amazon.com/images/I/31BF-F-PktL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

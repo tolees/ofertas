@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre: de Botón
 - Cuello: Redondo
-- Manga: Larga
 - Desigual
+- Cierre: de Botón
 - Fit: Regular
+- Manga: Larga
 - Estampado Arty
 
 [🛒 Aquí!!!]({{< param buyurl >}})

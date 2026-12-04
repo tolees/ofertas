@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Parte superior de forro polar
 - Capa exterior
+- Parte superior de forro polar
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FD4D64KZ{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Giotto Cera Ceras Lavables Diámetro 8.5mm Colores Surtidos 12 unidades'
-date: 2026-10-19 07:52:44
+date: 2026-12-03 16:03:41
 image: 'https://m.media-amazon.com/images/I/41q1fWS1KAL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B004WSZBKU/?tag=tolees-21'
 descuento: '50.59'
-average: '1.90931818181818'
+average: '1.8993478260869545'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Relleno en guata CMP Feel Warm Flat
-- Impermeables WP 10000
-- Costuras encintadas
 - Cortaviento y respirable MVP 5000
+- Impermeables WP 10000
 - Tejido super élastico sin PFC
+- Costuras encintadas
+- Relleno en guata CMP Feel Warm Flat
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0795B7HTG{{</world>}}

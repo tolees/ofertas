@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- No contiene
-- Bolivia
 - Harina de arroz* (75%), harina de quinoa real* (25%)
+- Bolivia
+- No contiene
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B073WG4PY9{{</world>}}

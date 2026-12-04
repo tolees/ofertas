@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cuello alto para mayor protección contra el frío.
+- Tela elástica para comodidad adicional y flexibilidad.
 - Costuras planas para evitar rozaduras al moverse.
 - Material de forro polar aislante para calidez ligera.
-- Tela elástica para comodidad adicional y flexibilidad.
-- Cuello alto para mayor protección contra el frío.
 - Fácil de usar en capas o por sí solo.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

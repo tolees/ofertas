@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Acción larga duración, gracias a su fórmula micro-encapsulée.
 - Listo para su uso
 - Es adecuado también para un uso exterior.
-- Acción larga duración, gracias a su fórmula micro-encapsulée.
 - Para todo tipo de insectos.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

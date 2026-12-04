@@ -29,14 +29,14 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Capacidad: 2 litros
+- Apagado automático
+- Potencia: 12 W
+- Velocidad del motor: 30 rpm
 - Preparación rápida: 30-40 minutos
 - Cuenco extraíble
 - Tapa transparente con apertura
-- Velocidad del motor: 30 rpm
-- 8 a 12 horas en el congelador
-- Apagado automático
 - Cuerpo de acero inoxidable
-- Potencia: 12 W
+- 8 a 12 horas en el congelador
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B096KTC6VW{{</world>}}

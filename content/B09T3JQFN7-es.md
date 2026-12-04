@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- 100% poliéster interlock
 - Short con cintura elástica ajustable mediante cordón
 - Set de dos piezas
-- 100% poliéster interlock
 - Camiseta de manga corta con contraste de color en hombros y cuello
 
 [🛒 Visítala!!!]({{< param buyurl >}})

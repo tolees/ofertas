@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela: goma
 - Parte superior: sintética
+- Suela: goma
 - Cierre: cordones
 
 [🛒 Comprar!!!]({{< param buyurl >}})

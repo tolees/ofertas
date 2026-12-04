@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Desafía al destino que te retiene
 - Un mundo natural dibujado con el "Atmospheric Shader
 - Vive la historia de dos pueblos enfrentados
-- Desafía al destino que te retiene
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07TGVZ1N8{{</world>}}

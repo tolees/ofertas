@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- ¡Cremallera para no perder los bolis
 - Altura: 6.5 cm Ancho: 21.5 cm
+- ¡Cremallera para no perder los bolis
 - Fondo: 7 cm
 - Peso: 50g
 

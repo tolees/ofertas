@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Este es un producto auténtico y original PUMA
-- Este estilo ha sido producido de manera sostenible
 - asegura un ajuste óptimo
 - Ideal para todas las ocasiones y estaciones
+- Este es un producto auténtico y original PUMA
+- Este estilo ha sido producido de manera sostenible
 - Cómodo de llevar
 
 [🛒 Comprar!!!]({{< param buyurl >}})

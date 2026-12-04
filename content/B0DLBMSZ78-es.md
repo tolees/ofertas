@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Una zapatilla con puntera asimétrica y capa superior.
 - Logotipo de FILA sellado en el panel lateral.
 - Webbing as lace-loops, and nice, round laces.
+- Una zapatilla con puntera asimétrica y capa superior.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DLBMSZ78{{</world>}}

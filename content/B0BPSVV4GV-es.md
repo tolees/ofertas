@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tres pares por paquete
-- Refuerzo en el arco plantar
-- Largo hasta el tobillo
 - Puntera sin costuras
+- Tres pares por paquete
+- Largo hasta el tobillo
+- Refuerzo en el arco plantar
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BPSVV4GV{{</world>}}

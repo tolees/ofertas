@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Atuendo: atuendo casual
 - Adecuado para: clima frío
+- Atuendo: atuendo casual
 - Suéter fabricado por Tommy Hilfiger
 
 [🛒 Visítala!!!]({{< param buyurl >}})

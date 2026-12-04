@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Corte entallado
-- Punto 93% algodón / 7% elastán
-- 3 bandas estampadas
 - Escote redondo
+- 3 bandas estampadas
 - Largo por encima de la cintura
+- Punto 93% algodón / 7% elastán
+- Corte entallado
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CKFGLGK2{{</world>}}

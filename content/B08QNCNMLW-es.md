@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre : Cierre de cremallera
 - Manga : Manga larga
+- Detalles : Detalle de cremallera
 - Cuello : Cuello italiano
 - Artículo : Chaqueta bomber
-- Detalles : Detalle de cremallera
+- Cierre : Cierre de cremallera
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08QNCNMLW{{</world>}}

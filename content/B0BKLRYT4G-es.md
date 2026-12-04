@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Mentonera anti-rozaduras
 - Bolsillos para las manos con cremallera YKK
 - Bolsillo en el pecho con cremallera YKK
-- Mentonera anti-rozaduras
-- Polartec
 - Construcción híbrida de tejido Micro Fleece
+- Polartec
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BKLRYT4G{{</world>}}

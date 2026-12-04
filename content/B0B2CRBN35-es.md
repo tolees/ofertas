@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cuello redondo
-- Camiseta masculina
 - Producto de calidad
 - Color: negro
+- Camiseta masculina
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0B2CRBN35{{</world>}}

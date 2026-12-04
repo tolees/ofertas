@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Banda de rodadura adherente y resistente a la abrasión
-- parte superior delgada hecha de una mezcla de cueros
 - punta perforada
+- parte superior delgada hecha de una mezcla de cueros
+- Banda de rodadura adherente y resistente a la abrasión
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D1LPQFJD{{</world>}}

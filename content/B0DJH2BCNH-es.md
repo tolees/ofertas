@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Logo Rigby Go bordado ubicado en pecho izquierdo.
-- Acabados acanalados en cuello, puños y cintura confeccionado en suave algodón.
 - Jersey básico para hombre de cuello de pico.
+- Acabados acanalados en cuello, puños y cintura confeccionado en suave algodón.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DJH2BCNH{{</world>}}

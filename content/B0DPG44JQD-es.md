@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Impresión de pantalla en chest
-- Tejido de algodón reciclado
 - Quiksilver woven label at sleeve.
+- Tejido de algodón reciclado
+- Impresión de pantalla en chest
 - Cuello de la pluma
 
 [🛒 Comprar!!!]({{< param buyurl >}})

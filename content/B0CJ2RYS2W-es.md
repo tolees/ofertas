@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - DETALLE 3: Parka
-- DETALLE 2: Parches bordados
 - DETALLE 1: Expedición polar con cuello de piel sintética desmontable
 - FIT: Regular Fit
 - Chaqueta de invierno para hombre
+- DETALLE 2: Parches bordados
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CJ2RYS2W{{</world>}}

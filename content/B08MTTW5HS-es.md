@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Pantalones chinos de corte estándar
 - Ofrece comodidad y libertad de movimiento
-- Bragueta de botones
 - Pantalones cortos
-- JACK & JONES apoya la iniciativa Better Cotton usando algodón orgánico o reciclado
 - Composición del material: 98 % algodón, 2 % elastano
+- Pantalones chinos de corte estándar
+- JACK & JONES apoya la iniciativa Better Cotton usando algodón orgánico o reciclado
+- Bragueta de botones
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B08MTTW5HS{{</world>}}

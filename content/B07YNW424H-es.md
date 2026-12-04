@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Producto oficial del laboratorio Halibut
 - Halibut Dermoh crema pañal pack duplo 2x45gr
+- Producto oficial del laboratorio Halibut
 - Productos para cuidar tu cuerpo y sentirte bien contigo mismo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

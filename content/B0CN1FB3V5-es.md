@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'JATA HOGAR HACC4554 - Centrifugadora de Ensalada 3L Escurridor de Verduras Manual con Manivela Secador de Lechuga Sin BPA Fácil Limpieza'
-date: 2026-12-02 21:52:09
+date: 2026-12-04 07:29:32
 image: 'https://m.media-amazon.com/images/I/31f6MMbkjNL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CN1FB3V5/?tag=tolees-21'
 descuento: '41.75'
-average: '7.49'
+average: '7.3900000000000006'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

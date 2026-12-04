@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Aceite de motor antifricción semisintético
-- Modelo adecuado para vehículos sin filtro de partículas de hollín
 - Probado en turbocompresores y catalizadores
+- Modelo adecuado para vehículos sin filtro de partículas de hollín
+- Aceite de motor antifricción semisintético
 - Para motores de gasolina y motores diésel
 
 [🛒 Aquí!!!]({{< param buyurl >}})

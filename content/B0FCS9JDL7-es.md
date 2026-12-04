@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Corte holgado
 - Placa metálica con la marca
 - __Tejido:__ doble gasa de algodón
-- Corte holgado
 - Cuello con base
 - Placa metálica con la marca
 

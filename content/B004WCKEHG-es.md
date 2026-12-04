@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Incluye conexión de grifos y filtro previo
-- Tiempo de riego máximo de 120 min
 - Proporciona riego preciso según demanda
+- Tiempo de riego máximo de 120 min
 - Con pantalla extraíble para una programación conveniente
 
 [🛒 Comprar!!!]({{< param buyurl >}})

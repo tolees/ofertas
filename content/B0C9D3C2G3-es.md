@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Escote: cuello redondo
-- Camiseta de gran tamaño
-- Longitud: regular
 - Impresión frontal significativa
 - Gran comodidad
+- Camiseta de gran tamaño
+- Longitud: regular
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C9D3C2G3{{</world>}}

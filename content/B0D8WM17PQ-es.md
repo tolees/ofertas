@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Bolsillos en las costuras laterales, bolsillos de parche en la cintura
+- Bolsillos con solapa y botones a presión en la parte posterior
 - Bragueta de cremallera
 - Cinturón
-- Bolsillos con solapa y botones a presión en la parte posterior
 - Pliegue en el bajo de la pernera, bajo de ancho ajustable con lengüeta
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Detalles de la marca Puma
 - Ofrece comodidad
 - Zapatilla deportiva
-- Detalles de la marca Puma
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F6393YXK{{</world>}}

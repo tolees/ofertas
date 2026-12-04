@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Corte normal
-- Cinturilla elástica con cordón de ajuste
 - Poliéster 100 %
 - dryCELL: La denominación de PUMA para las propiedades repelentes de la humedad que ayudan a que la piel permanezca seca y cómoda
 - Logotipo del PUMA estampado por transferencia de calor en la pierna izquierda
+- Cinturilla elástica con cordón de ajuste
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08Z3FXS9H{{</world>}}

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Regular Fit
-- Care Label:
+- Slim fit jeans
 - Mid waist
 - materialFabricComposition: 64% Cotton, 22% Polyester, 12% Viscose, 2% Elastane
-- Slim fit jeans
+- Care Label:
+- Regular Fit
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B01LZS9JAX{{</world>}}

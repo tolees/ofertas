@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- En la parte interior de la portada encontramos una cuadrícula pensada para anotar en ella el horario del curso escolar.
-- Libreta A4 con encuadernación grapada, con 48 hojas pautadas en su interior.
 - Cuenta con la certificación FSC, que garantiza que ha sido fabricada con papel proveniente de bosques gestionados de forma responsable.
+- Libreta A4 con encuadernación grapada, con 48 hojas pautadas en su interior.
+- En la parte interior de la portada encontramos una cuadrícula pensada para anotar en ella el horario del curso escolar.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FCFWRHMX{{</world>}}

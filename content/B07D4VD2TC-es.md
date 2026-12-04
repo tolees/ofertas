@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Mayor de Castilla Roble Vino Tinto D.O Ribera del Duero - Caja de 6 Botellas x 750 ml'
-date: 2026-11-20 22:04:41
+date: 2026-12-04 08:04:06
 image: 'https://m.media-amazon.com/images/I/51Kv6b70ptL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07D4VD2TC/?tag=tolees-21'
 descuento: '46.15'
-average: '24.546774193548455'
+average: '24.331818181818246'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Top
-- manga corta
-- Corte normal
 - Composición: 75% viscosa, 20% poliéster, 5% elastano
+- Corte normal
+- manga corta
+- Top
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B06XRFXXWY{{</world>}}

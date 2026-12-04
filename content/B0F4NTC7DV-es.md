@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Acabado impermeable
-- Cierre de cremallera
 - Capucha opcional en el cuello
+- Cierre de cremallera
+- Acabado impermeable
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F4NTC7DV{{</world>}}

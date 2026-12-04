@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Apto para pieles sensibles. Producto hipoalergénico, no comedógenico con fórmula Vegan Friendly
 - Protector Solar antiedad ultrafluido acuoso SPF 50+ que proporciona una delicada sensación de frescor con un acabado invisible, sedoso y mate
 - Formulado con Ácido Hialurónico, que produce una acción hidratante; Schisandra Chinensis que ofrece un efecto antiedad y la Vitamina E posee una acción antioxidante
 - Aydua a prevenir la aparición de manchas y a proteger la piel de la radiación y del fotoenvejecimiento
-- Apto para pieles sensibles. Producto hipoalergénico, no comedógenico con fórmula Vegan Friendly
 - Con color y protección SPF 50+ que ayuda a proteger la piel de la exposición al sol y de los efectos dañinos provocados por los rayos UVA/UVB
 
 [🛒 Comprar!!!]({{< param buyurl >}})

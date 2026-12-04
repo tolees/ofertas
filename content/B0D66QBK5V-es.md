@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Forro de tela
 - Plantilla moldeada por inyección de una pieza con talón y contorno de arco
+- Forro de tela
 - Material exterior: material exterior sintético
 - Suela exterior: suela exterior optimizada diseñada para flexibilidad y agarre
 

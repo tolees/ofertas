@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Clásico
-- Cuello redondo y serigrafía estampada en el pecho
-- Camiseta Para hombre
-- Cómodo
 - Corte normal
+- Camiseta Para hombre
+- Cuello redondo y serigrafía estampada en el pecho
+- Clásico
+- Cómodo
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0825N3QGV{{</world>}}

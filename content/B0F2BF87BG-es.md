@@ -28,15 +28,15 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Suela de goma
-- Cordones
-- Logotipo de Sportswear en la lengüeta
-- Empeine textil y sintético
-- Mediasuela LIGHTMOTION
-- Empeine de malla técnica
 - Refuerzos de ante
+- Suela de goma
+- Empeine de malla técnica
+- Cordones
+- Empeine textil y sintético
 - Horma clásica
+- Mediasuela LIGHTMOTION
 - Plantilla textil
+- Logotipo de Sportswear en la lengüeta
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F2BF87BG{{</world>}}

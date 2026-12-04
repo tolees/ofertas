@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Lavado enzimático para mayor suavidad
 - Composición del material: 78% algodón, 20% algodón reciclado, 2% elastano
 - El porcentaje elástico garantiza una gran comodidad
+- Lavado enzimático para mayor suavidad
 - Pantalones chinos ajustados
 
 [🛒 Aquí!!!]({{< param buyurl >}})

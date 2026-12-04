@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Suela de goma
+- Horma clásica
+- Contiene al menos un 20% de material reciclado
+- Empeine de malla acolchada
 - Amortiguación LIGHTMOTION
 - Cierre de cordones
-- Horma clásica
-- Empeine de malla acolchada
-- Suela de goma
-- Contiene al menos un 20% de material reciclado
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CYM8JBCV{{</world>}}

@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cuña medial y clip en el talón de TPU para estabilidad y soporte
 - Entresuela Floatride completa
 - Recomendadas para: sesiones de running intensas
+- Cuña medial y clip en el talón de TPU para estabilidad y soporte
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CB8NVS18{{</world>}}

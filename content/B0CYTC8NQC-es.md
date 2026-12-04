@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Forro textil
-- Empeine de piel
 - Horma clásica
 - Cierre de cordones
+- Empeine de piel
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CYTC8NQC{{</world>}}

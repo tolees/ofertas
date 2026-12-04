@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Bolsillos con solapa y botones en el pecho
+- Cierre de botones
 - Cuello de camisa
+- Bolsillos con solapa y botones en el pecho
 - Cinta en la cintura
 - Bolsillos en las costuras laterales
-- Cierre de botones
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D8WLHTRW{{</world>}}

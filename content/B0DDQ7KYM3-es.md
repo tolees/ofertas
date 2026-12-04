@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Marca Nº1 en Europa
-- Innovadora, juvenil y llena de vida
 - 以下の情報は単品あたりの情報です。
 - Productos de calidad a precio reducido
+- Marca Nº1 en Europa
+- Innovadora, juvenil y llena de vida
 - La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Aquí!!!]({{< param buyurl >}})

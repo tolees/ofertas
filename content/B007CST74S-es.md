@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Secador de viaje compacto de 1400 vatios de potencia
 - 2 temperaturas y 2 velocidades
+- Secador de viaje compacto de 1400 vatios de potencia
+- Incluye un concentrador
 - Mango plegable para facilitar su almacenamiento
 - Dispone de gancho para colgar, rejilla trasera desmontable y cable de 1.8 metros; voltaje universal dual
-- Incluye un concentrador
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B007CST74S{{</world>}}

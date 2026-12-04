@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ocasión: ideal para uso informal, deportes, estilo urbano, paseos, vacaciones, fiesta en el club, etc.
-- Cárdigan de punto grueso para hombre, con cremallera frontal completa, manga larga, jersey de punto 100% poliéster
-- Instrucciones de cuidado: se recomienda limpiar en seco, no usar lejía, colgar para secar, planchar a baja temperatura si es necesario, colgar del traje cuando no lo uses.
 - Chaqueta de punto con punto grueso. Elegante diseño de patrón de bloque de color con 2 bolsillos. El diseño exquisito te hace destacar entre la multitud.
+- Instrucciones de cuidado: se recomienda limpiar en seco, no usar lejía, colgar para secar, planchar a baja temperatura si es necesario, colgar del traje cuando no lo uses.
+- Cárdigan de punto grueso para hombre, con cremallera frontal completa, manga larga, jersey de punto 100% poliéster
+- Ocasión: ideal para uso informal, deportes, estilo urbano, paseos, vacaciones, fiesta en el club, etc.
 - En los días más fríos se puede combinar la chaqueta de punto con una camisa o suéter y se siente cómodo gracias al agradable confort de uso.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

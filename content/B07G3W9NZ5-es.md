@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Material elástico
 - Trabillas para
+- Material elástico
 - Cierre delantero
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

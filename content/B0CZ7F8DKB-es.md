@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Bolsillos frontales
 - 70% algodón / 30% poliéster (reciclado)
 - Capucha
-- Bolsillos frontales
 - Corte clásico
 
 [🛒 Aquí!!!]({{< param buyurl >}})

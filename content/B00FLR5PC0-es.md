@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Alta calidad
 - Unisex niños
+- Alta calidad
 - Hummel
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

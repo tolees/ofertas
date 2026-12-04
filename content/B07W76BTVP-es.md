@@ -31,8 +31,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - Colchon ultraconfortable incluido. Desenfundable para facil limpieza. Sistema de anclaje a la cama sencillo y seguro.
 - La minicuna colecho Ibaby permite inclinación para evitar el reflujo y ayuda al bebé respirar mejor.
 - Minicuna colecho Ibaby. La minicuna colecho mas adaptable del mercado. Altura regulable multiples posiciones. Compatible con todas las camas.
-- Dos ruedas con freno y antideslizante. Incluye bolsa de transporte.
 - Ventana lateral de malla para mejor visibilidad y transpirabilidad.
+- Dos ruedas con freno y antideslizante. Incluye bolsa de transporte.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07W76BTVP{{</world>}}

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Diseno funcional
+- Brand: Joma
 - Rib en puños, cuello, cintura y bajo para un ajuste más óptimo
 - Tipo de fábrica: 100% poliester
-- Brand: Joma
-- Diseno funcional
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08YZ9DZFP{{</world>}}

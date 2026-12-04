@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela de tracción de goma flexible
-- Lavable a máquina
 - Diseño de tenis de entrenamiento atlético con cordones
-- Malla atlética y parte superior sintética
+- Suela de tracción de goma flexible
 - Tacón de 1 1/4 pulgadas
+- Lavable a máquina
+- Malla atlética y parte superior sintética
 - Skechers Plantilla acolchada de espuma viscoelástica
 
 [🛒 Comprar!!!]({{< param buyurl >}})

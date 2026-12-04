@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Camiseta con logotipo impreso en el pecho
 - 100 % algodón
+- Camiseta con logotipo impreso en el pecho
 - Algodón de manga larga ajustada
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Con tejido de piqué clásico
 - Polo de corte entallado
-- Composición: 100% algodón
 - Estilo clásico de polo
+- Composición: 100% algodón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0C36JQQVF{{</world>}}

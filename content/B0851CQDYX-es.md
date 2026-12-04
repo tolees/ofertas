@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Incluye un soporte para teléfono desmontable para tener la pantalla del teléfono a la vista
+- Puede utilizarse con todos los portátiles de hasta 17,3 pulgadas; ajusta el ángulo en 5 pasos, hasta 190 mm de alto
 - 5 ventiladores con iluminación az(1 x 130 mm, 4 x 50 mm)
 - Aumenta el rendimiento del portátil y consigue una mejor altura y ángulo de visualización
-- Puede utilizarse con todos los portátiles de hasta 17,3 pulgadas; ajusta el ángulo en 5 pasos, hasta 190 mm de alto
+- Incluye un soporte para teléfono desmontable para tener la pantalla del teléfono a la vista
 - Diseño prémium con una resistente placa superior de rejilla de aluminio
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

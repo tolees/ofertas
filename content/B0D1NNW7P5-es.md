@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 84 % poliéster (reciclado), 16 % elastano
-- AEROREADY
 - Cintura elástica
+- AEROREADY
+- 84 % poliéster (reciclado), 16 % elastano
 - Ajustadas
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

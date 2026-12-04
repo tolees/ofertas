@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'IBILI - Vajilla de 12 Piezas Armonia Azul Platos de Porcelana para 4 personas'
-date: 2026-11-11 05:41:54
+date: 2026-12-03 21:08:59
 image: 'https://m.media-amazon.com/images/I/51XfF0apk6L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

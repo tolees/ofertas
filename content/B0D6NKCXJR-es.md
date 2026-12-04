@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Se trata de un producto original y original. Geox
 - Este estilo ha sido producido de forma sostenible
+- Se trata de un producto original y original. Geox
 - Cómodo de llevar
 - asegura un ajuste óptimo
 

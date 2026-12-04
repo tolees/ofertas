@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Diesel reloj Spiked para hombre movimiento cronógrafo de cuarzo con correa de acero inoxidable Tono plateado y azul claro'
-date: 2026-11-30 09:53:09
+date: 2026-12-04 09:28:16
 image: 'https://m.media-amazon.com/images/I/41Me4L1WLkL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Pantalones chinos para hombre
 - Forma de pierna cónica
 - Con un ajuste estrecho
+- Pantalones chinos para hombre
 - Corte delgado en el muslo sin que quede demasiado apretado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

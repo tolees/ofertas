@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Con pinza de sujeción resistente
+- Grosor: 2 mm
 - Grado de dureza: B
 - Cuerpo hexagonal con ranuras ergonómicas para el agarre
-- Grosor: 2 mm
+- Con pinza de sujeción resistente
 - Para dibujar, escribir y esbozar
 
 [🛒 Visítala!!!]({{< param buyurl >}})

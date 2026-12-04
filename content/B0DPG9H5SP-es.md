@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - __Otros:__ bolsillo interior con estampado Denim Story
-- __Tejido:__ mezcla de algodón y elastano [15 oz.]
 - __Lavado:__ azul medio conseguido a través de múltiples procesos para un look vintage
 - __Marca:__ etiqueta en el bolsillo para billetes, parche de cuero en la parte posterior de la cintura, etiqueta con el logo en el bolsillo trasero
+- __Tejido:__ mezcla de algodón y elastano [15 oz.]
 - __Corte:__ corte recto ligeramente con volumen
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

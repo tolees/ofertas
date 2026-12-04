@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- 2442B001
 - Original
 - Transparente
+- 2442B001
 - 191 ml
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Desigual
 - Largo: Corto
 - Fit: Regular
-- Desigual
 - Fit: Regular
-- Cuello: en V
 - Manga: Larga
+- Cuello: en V
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DWBHWGV7{{</world>}}

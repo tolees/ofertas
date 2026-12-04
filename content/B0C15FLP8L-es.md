@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Peso ligero
-- Detalle del logotipo
 - Espuma viscoelástica
+- Detalle del logotipo
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C15FLP8L{{</world>}}

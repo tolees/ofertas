@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Adecuado para una amplia variedad de aplicaciones de encolado
 - Cómodo de usar
 - Repara madera, plástico y metal
-- Adecuado para una amplia variedad de aplicaciones de encolado
 - Barras de cola termofusible dual 10cm con diámetro de 11,3mm
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

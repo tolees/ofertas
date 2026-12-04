@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Artículos entregados: 1x Helly Hansen Mujer Sudadera Crew,M,Azul marino
 - Una sudadera de cuello redondo de algodón orgánico suave para mujer con un ajuste cómodo y un logotipo HH en la manga
-- Exterior: 100% algodón orgánico
 - Confeccionada con suave algodón orgánico French Terry, nuestra sudadera para mujer es el epítome de la comodidad; óptima para estar activa o descansar
+- Exterior: 100% algodón orgánico
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07ZHNM8C6{{</world>}}

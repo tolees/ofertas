@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Corte holgado
-- Composición del material: 61% poliéster, 39% algodón
-- Sudadera
 - Manga larga
+- Sudadera
+- Composición del material: 61% poliéster, 39% algodón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D99DG6KT{{</world>}}

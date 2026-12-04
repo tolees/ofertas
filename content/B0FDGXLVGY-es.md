@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cierre con cremallera
 - Con el monograma CK en la parte delantera
+- Cierre con cremallera
 - Diseño moderno
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

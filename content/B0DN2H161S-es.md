@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Wilson Balón Baloncesto MVP Marrón Talla 7 | Pelota de baloncesto goma duradera para rendimiento en todas las superficies agarre y control mejorados'
-date: 2026-11-30 23:15:25
+date: 2026-12-03 16:03:51
 image: 'https://m.media-amazon.com/images/I/51T+pCe9QwL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

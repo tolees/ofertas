@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Naturalmente bajo en grasas
-- Fue especialmente creado para ser puesto en el café
 - Fuente de calcio. Contiene vitaminas B2, B12 y D
+- Fue especialmente creado para ser puesto en el café
+- Naturalmente bajo en grasas
 - Bebida de avena barista con calcio y vitaminas añadidas
 - Es 100% natural y vegetal, para contribuir a un planeta sostenible
 

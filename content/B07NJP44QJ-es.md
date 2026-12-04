@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Material exterior: Lona
-- Cierre: Cordones
-- Revestimiento: Tela
 - Material de la suela: Goma
+- Revestimiento: Tela
+- Cierre: Cordones
 - Tipo de tacón: Plano
 
 [🛒 Comprar!!!]({{< param buyurl >}})

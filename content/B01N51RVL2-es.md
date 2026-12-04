@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - La punta flexible se ajusta al ángulo de aplicación y evita que la cinta se rompa
-- Cartucho de recambio para el rodillo corrector Pritt Refill Flex Roller Midway 9H PRR4H y 9H PRR4M
 - Correcciones precisas en ambos lados gracias a la función push & pull: pull para corregir frases enteras, push para corregir letras individuales
 - Punta retráctil para una mayor duración
+- Cartucho de recambio para el rodillo corrector Pritt Refill Flex Roller Midway 9H PRR4H y 9H PRR4M
 - Volumen de suministro práctico: cartucho de recambio para el rodillo corrector Pritt Refill Flex Roller Midway; anchura 4,2 mm, longitud 12 m
 
 [🛒 Visítala!!!]({{< param buyurl >}})

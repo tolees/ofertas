@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Material exterior: nubuck
-- Material interior: sintético
 - Cierre: cordones
+- Material interior: sintético
 - Suela: Caucho
+- Material exterior: nubuck
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B08N6BRWHG{{</world>}}

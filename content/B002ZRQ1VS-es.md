@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Silicona platino 100%
 - Adaptable a varios diámetros debido a su flexibilidad
+- Silicona platino 100%
 - Cierra de manera compacta para prolongar la conservación de alimentos
 - Se puede usar en lavavajillas
 

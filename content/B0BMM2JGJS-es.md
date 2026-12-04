@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Clarks Shoes, Courtlite2 Run, Grey Nubuck, 9 (Men)
 - Plantilla acolchada de contorno extraíble
+- Clarks Shoes, Courtlite2 Run, Grey Nubuck, 9 (Men)
 - Talón de goma y clip de talón de TPU
 
 [🛒 Visítala!!!]({{< param buyurl >}})

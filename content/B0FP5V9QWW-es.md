@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Perfiles muy finos
 - Logotipo Lacoste ampliado en ambas patillas para un look más sofisticado.
-- Nueva interpretación del concepto de rayas y ribetes con rayas de colores muy finas en ambas patillas, que encarnan verdaderamente el ADN de Lacoste.
-- Longitud de la patilla: 145 milímetros; Ancho del puente: 21 milímetros
 - Forma redonda fácil de llevar.
+- Longitud de la patilla: 145 milímetros; Ancho del puente: 21 milímetros
+- Nueva interpretación del concepto de rayas y ribetes con rayas de colores muy finas en ambas patillas, que encarnan verdaderamente el ADN de Lacoste.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FP5V9QWW{{</world>}}

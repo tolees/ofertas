@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Forma del talón: plano
-- Material exterior: lona
-- Cierre: goma
-- Ancho del zapato: medio
 - Material interior: textil
+- Material exterior: lona
+- Ancho del zapato: medio
+- Forma del talón: plano
+- Cierre: goma
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B098FF64MG{{</world>}}

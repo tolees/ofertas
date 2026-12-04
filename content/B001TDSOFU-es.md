@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Polvo compacto translucido para un acabado delicado
-- Matiza la piel y fija el maquillaje sin aportar color
-- Con pigmentos que reflejan la luz e ocultan las imperfecciones
 - Es apto para todos los tipos de piel
+- Con pigmentos que reflejan la luz e ocultan las imperfecciones
+- Matiza la piel y fija el maquillaje sin aportar color
+- Polvo compacto translucido para un acabado delicado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B001TDSOFU{{</world>}}

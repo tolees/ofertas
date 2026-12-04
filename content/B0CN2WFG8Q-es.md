@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- abrigo
 - Cuello de solapa
+- abrigo
 - Composición: 100% poliéster
 
 [🛒 Aquí!!!]({{< param buyurl >}})

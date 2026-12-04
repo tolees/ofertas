@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Anchura de llave 1: 10 mm
-- Forjado en caliente
 - Hecho de acero al cromo vanadio
-- Cromado, cabezas pulidas
-- Salida: hexagonal
+- Forjado en caliente
 - Anchura de llave 2: 11 mm
+- Anchura de llave 1: 10 mm
+- Salida: hexagonal
+- Cromado, cabezas pulidas
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B003LMG0S0{{</world>}}

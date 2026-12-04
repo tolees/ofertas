@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'REVLON ColorStay Overtime Pintalabios Larga Duración Color Always Sienna 2 ml'
-date: 2026-12-02 20:36:29
+date: 2026-12-03 21:00:07
 image: 'https://m.media-amazon.com/images/I/41smw7NfTfL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Grupo Erik Stitch Boligrafo Multicolor 3D - Boli Multicolor 10 Colores | Boligrafo 3D para Niños Retractil Cosas de Stitch Material Escolar y Papeleria Bonita Regalo Cumpleaños'
-date: 2026-12-02 17:10:40
+date: 2026-12-03 20:48:03
 image: 'https://m.media-amazon.com/images/I/314GwbTYeqL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

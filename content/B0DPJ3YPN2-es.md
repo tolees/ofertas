@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Textura cremosa
-- Con brocha aplicadora
-- 2 coloretes, 1 iluminador
-- Brillante, luminoso, reluciente, escarchado
 - Nos oponemos a los experimentos con animales; cosnova aparece internacionalmente con essence y CATRICE tanto en PETA Alemania como en PETA
+- 2 coloretes, 1 iluminador
+- Con brocha aplicadora
+- Brillante, luminoso, reluciente, escarchado
+- Textura cremosa
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DPJ3YPN2{{</world>}}

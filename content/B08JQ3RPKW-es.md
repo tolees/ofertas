@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Etiqueta en el lomo para consultar el contenido de forma rápida y sencilla.
-- Lomo de 70 mm con una capacidad de 56 mm: puede contener hasta 560 hojas.
-- Pack surtido de colores pastel: rosa pastel, azul pastel y verde pastel.
 - Tamaño A4, ideal para archivar informes o guardar documentos.
+- Pack surtido de colores pastel: rosa pastel, azul pastel y verde pastel.
+- Lomo de 70 mm con una capacidad de 56 mm: puede contener hasta 560 hojas.
 - Archivador de Palanca en colores pastel, fabricado con cartón laminado recubierto de papel laminado para mayor durabilidad.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

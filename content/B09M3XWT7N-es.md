@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Lavado a maquina
-- Material sostenible
-- Ajuste regular en la cintura
 - Vaqueros acampanados
+- Ajuste regular en la cintura
+- Material sostenible
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09M3XWT7N{{</world>}}

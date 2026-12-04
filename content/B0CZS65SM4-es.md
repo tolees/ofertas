@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Dimensiones: 20 cm x 45 cm x 23 cm
 - Capacidad: 24 l
 - Exterior: 100% poliéster (reciclado); Interior: 100% elastómero termoplástico
+- Dimensiones: 20 cm x 45 cm x 23 cm
 - Bolsillos laterales y en los extremos con cremallera
 
 [🛒 Comprar!!!]({{< param buyurl >}})

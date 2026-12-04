@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Acabado liso
 - Cierre de cremallera
+- Acabado liso
 - Bolso bandolera
 
 [🛒 Aquí!!!]({{< param buyurl >}})

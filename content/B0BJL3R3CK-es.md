@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Parte de nobuk sintético
-- Horma clásica
 - Forro textil
 - Mediasuela de aspecto vulcanizado
+- Parte de nobuk sintético
+- Horma clásica
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BJL3R3CK{{</world>}}

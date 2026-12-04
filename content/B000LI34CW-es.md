@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- color: blanco
+- con etiqueta
 - material: plástico
 - colador malla poliéster ø7 cms
-- con etiqueta
+- color: blanco
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B000LI34CW{{</world>}}

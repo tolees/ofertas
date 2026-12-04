@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Con detalle de la marca en el centro de la cintura
 - Cintura expuesta
+- Con detalle de la marca en el centro de la cintura
 - Tiro bajo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

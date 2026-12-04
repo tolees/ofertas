@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Ligero
-- CUSHIONING
-- Ajuste fácil
-- Flexible
 - RECYCLED
+- Ajuste fácil
+- CUSHIONING
+- Ligero
+- Flexible
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09NQQR2HH{{</world>}}

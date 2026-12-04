@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- 92 % poliéster (reciclado), 8 % elastano
 - Cierre ajustable
+- 92 % poliéster (reciclado), 8 % elastano
 - Borde precurvado
 
 [🛒 Comprar!!!]({{< param buyurl >}})

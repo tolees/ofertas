@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Camisa || Mangas Enrollables || Cuello Redondo Cuello Camiseta || Material duradero
 - Ajuste : Estrechos
 - Descubre todas las marcas de EMP!
-- Camisa || Mangas Enrollables || Cuello Redondo Cuello Camiseta || Material duradero
 - Ropa Rockera
 - Manga Larga con las siguientes características:
 

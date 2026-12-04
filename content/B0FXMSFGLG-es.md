@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Correas de hombro ajustables
-- Compartimento principal con cierre de cremallera
 - Forro interior
+- Compartimento principal con cierre de cremallera
+- Correas de hombro ajustables
 - Mochila de textura suave de peluche
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

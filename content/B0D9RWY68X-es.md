@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Diámetro caja: 32MM
-- Correa material/color: Acero inoxidable / Gris
 - Caja material/color: Resina / Gris
+- Correa material/color: Acero inoxidable / Gris
+- Diámetro caja: 32MM
 - Espectacular producto de la marca CASIO, modelo AQ-800EB-2AEF.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Vino tinto Gran Reserva monovarietal de Tempranillo, elaborado en Haro, Rioja Alta.
-- Notas de cata: frutos negros maduros, violetas, tostados, balsámico y mineral.
-- Viñedos seleccionados: fincas Cuervo 4, Vicuana y Zaco, con orientación sur y suelos calcáreos.
 - Crianza prolongada: 24 meses en barricas de roble francés y 36 meses en botella.
+- Notas de cata: frutos negros maduros, violetas, tostados, balsámico y mineral.
 - Maridaje ideal: carnes rojas, caza, quesos curados y platos de cuchara.
+- Viñedos seleccionados: fincas Cuervo 4, Vicuana y Zaco, con orientación sur y suelos calcáreos.
+- Vino tinto Gran Reserva monovarietal de Tempranillo, elaborado en Haro, Rioja Alta.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B004BENIEG{{</world>}}

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Capucha opcional en el cuello
 - Cierre de cremallera
 - Acabado impermeable
-- Capucha opcional en el cuello
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F4NVKHPY{{</world>}}

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Vermiculita
 - Fuente de alimentación: CA
+- Vermiculita
 - Componente ideal para espaciar las aplicaciones de fertilizantes
 - Fabricado en España
 - La vermiculita además de retención de agua fácilmente asimilable aporta una excelente relación de retención de nutrientes fácilmente asimilables

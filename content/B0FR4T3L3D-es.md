@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Dragon Quest VII: Reimagined'
-date: 2026-11-27 01:03:48
+date: 2026-12-03 13:08:03
 image: 'https://m.media-amazon.com/images/I/51-S1jqGgML._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FR4T3L3D/?tag=tolees-21'
 descuento: '55.56'
-average: '44.345945945946134'
+average: '43.712307692307874'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

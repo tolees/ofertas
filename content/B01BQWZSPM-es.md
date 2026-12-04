@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cintura elástica con cordón para un ajuste óptimo
 - Tiene detalles distintivos de la marca
 - Pantalón pirata de equipamiento
+- Cintura elástica con cordón para un ajuste óptimo
 - Hecho de 100 poliéster
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

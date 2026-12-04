@@ -29,11 +29,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Mediasuela con amortiguación
-- Forro textil
-- Contiene al menos un 20% de material reciclado
 - Suela de goma vulcanizada
-- Parte superior de ante
 - Horma clásica
+- Contiene al menos un 20% de material reciclado
+- Forro textil
+- Parte superior de ante
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0C53WXX7B{{</world>}}

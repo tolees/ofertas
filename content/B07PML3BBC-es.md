@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Básicos
 - Pantalones cortos || Merch para fans y divertido || Patrón: Liso
-- Descubre todas las marcas de EMP!
 - Pantalones cortos con las siguientes características:
 - Medidas: tamaño estándar
+- Básicos
+- Descubre todas las marcas de EMP!
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07PML3BBC{{</world>}}

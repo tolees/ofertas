@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Primegreen
-- 100% algodón
+- Estampado de adidas engomado multicolor en el pecho
 - Cuello redondo
 - Corte clásico
-- Estampado de adidas engomado multicolor en el pecho
+- Primegreen
+- 100% algodón
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DP4QDNWN{{</world>}}

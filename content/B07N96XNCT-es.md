@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Corte clásico recto más estrecho en las piernas
 - Longitud 53.3 cm - corto
+- Bolsillo lateral en la parte delantera
 - Cintura fija con cierre de cremallera y botón
 - Dos bolsillos con ribete cilíndrico y solapa En La parte trasera
-- Bolsillo lateral en la parte delantera
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07N96XNCT{{</world>}}

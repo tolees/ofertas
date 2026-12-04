@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Sistema Torsion
-- Horma clásica
 - Cierre de cordones
-- Empeine textil y de malla
+- Horma clásica
 - Forro textil
+- Empeine textil y de malla
+- Sistema Torsion
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DL7P4NTD{{</world>}}

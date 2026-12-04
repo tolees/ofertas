@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Größe: Tasche
-- Futter: default
-- Ausschnitt: default
 - Gattung: Tasche
+- Futter: default
+- Größe: Tasche
+- Ausschnitt: default
 - Extras: default
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

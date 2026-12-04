@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre con cordones
 - Diseño bajo
+- Cierre con cordones
 - Suela de goma
 
 [🛒 Visítala!!!]({{< param buyurl >}})

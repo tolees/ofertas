@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Tapa cierre rosca
-- La siguiente información se aplica a cada unidad del paquete
 - Recomendado lavar a mano
 - Reciclable , Ecológico , 100% higiénico
+- La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0G5DNGD6W{{</world>}}

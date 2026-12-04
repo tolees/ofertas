@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Instrucciones de cuidado: lavable a máquina
 - Cierre: cremallera y botón
+- Instrucciones de cuidado: lavable a máquina
 - Ajuste: recto
 - Composición: 78% algodón, 20% poliéster, 2% elastano
 - Pantalones vaqueros, pantalones largos

@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Refuerzo de goma en el talón
-- Suela Adiwear
-- Forro textil
+- Amortiguación LIGHTMOTION
 - Horma clásica
 - Empeine de malla
-- Amortiguación LIGHTMOTION
+- Suela Adiwear
+- Refuerzo de goma en el talón
+- Forro textil
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DHZGD8JB{{</world>}}

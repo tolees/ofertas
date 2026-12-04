@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Largo: Corto
-- Cuello: en V
 - Estampado floral
 - Manga: Larga
-- Fit: Loose
 - Desigual
+- Largo: Corto
+- Cuello: en V
+- Fit: Loose
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DW9H1RRX{{</world>}}

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Gel textura aceite no graso para cuerpo y rostro, hidratante, reparador y regenerador de la piel seca. Uso indicado para mujer y hombre.
-- Apto para pieles sensibles. No incluye conservantes, parabenos ni ftalatos. Producto no comedogénico.
 - Favorece el tratamiento de la sequedad que causa la dermatitis atópica, psoriasis, ictiosis, eccemas, etc.
 - Uso diario, en cuerpo y rostro. Puedes aplicarlo las veces que sean necesarias.
+- Apto para pieles sensibles. No incluye conservantes, parabenos ni ftalatos. Producto no comedogénico.
+- Gel textura aceite no graso para cuerpo y rostro, hidratante, reparador y regenerador de la piel seca. Uso indicado para mujer y hombre.
 - Para una máxima absorción, debe aplicarse sobre la piel limpia después de la ducha.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

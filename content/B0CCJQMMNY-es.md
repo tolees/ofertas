@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Capacidad: 4,3 litros.
-- Sartén freidora con tapa de 24x24x9,5 cm.
 - Revestimiento interior de marmol antiadherente.
+- Capacidad: 4,3 litros.
 - 5 funciones en 1: hornear, freír, asar, saltear y estofar.
 - Material: aluminio prensado.
+- Sartén freidora con tapa de 24x24x9,5 cm.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CCJQMMNY{{</world>}}

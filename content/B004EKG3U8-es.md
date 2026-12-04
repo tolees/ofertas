@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- vienen en paquete de 32 unidades
 - pilas alcalinas duraderos
+- vienen en paquete de 32 unidades
 - recomendado para dispositivos de bajo consumo de batería / uso constante
 - producto de alta calidad
 

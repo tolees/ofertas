@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Este producto es original Levis
 - Tacto suave y agradable
 - Elástico añadido para proporcionar una mayor comodidad
-- Largo justo por encima de la rodilla
+- Este producto es original Levis
 - Chino Short de corte estándar
+- Largo justo por encima de la rodilla
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0B29NZXQG{{</world>}}

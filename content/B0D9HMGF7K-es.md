@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Diseño estilizado disponible en varios estampados.
-- Material de secado rápido para fácil transición del agua a tierra.
 - Cintura elástica para un ajuste cómodo y seguro.
+- Material de secado rápido para fácil transición del agua a tierra.
+- Diseño estilizado disponible en varios estampados.
 - Ligero y transpirable para días calurosos.
 - Múltiples bolsillos para guardar lo esencial.
 

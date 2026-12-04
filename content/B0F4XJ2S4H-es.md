@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Manga larga
 - Bragueta de botones
+- Manga larga
 - Cuello de camisa
 
 [🛒 Comprar!!!]({{< param buyurl >}})

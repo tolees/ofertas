@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ajuste: corte regular
 - Jersey
-- Mangas largas
-- Composición: 100% algodón
+- Ajuste: corte regular
 - Instrucciones de cuidado: lavable a máquina
+- Composición: 100% algodón
+- Mangas largas
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CRFSBQ6P{{</world>}}

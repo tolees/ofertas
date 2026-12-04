@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Triple costura superior en las costuras laterales
-- Cintura de doble capa
-- Corte regular
 - Bolsillos laterales y bolsillos traseros ribeteados
+- Cintura de doble capa
+- Triple costura superior en las costuras laterales
+- Corte regular
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CB4D7Y6V{{</world>}}

@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Puños y dobladillo de canalé
-- Contiene al menos un 70% de material reciclado y renovable
-- Capucha con cordón ajustable
 - Felpa 70% algodón / 30% poliéster reciclado
-- Interior cepillado
+- Capucha con cordón ajustable
 - Bolsillo canguro
 - Corte holgado
+- Puños y dobladillo de canalé
+- Interior cepillado
+- Contiene al menos un 70% de material reciclado y renovable
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CYY6NGPX{{</world>}}

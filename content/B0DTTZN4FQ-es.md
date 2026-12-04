@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material : piel
-- cierre cremallera
 - punta redonda
+- Material : piel
 - Plantilla acolchada
+- cierre cremallera
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DTTZN4FQ{{</world>}}

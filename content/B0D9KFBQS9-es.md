@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cómodo jersey de algodón con porcentaje de elastano
-- Cintura media
 - Cintura elástica visible
+- Cintura media
+- Cómodo jersey de algodón con porcentaje de elastano
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D9KFBQS9{{</world>}}

@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - revitalizante
 - Frasco de al menos un 90% de plástico reciclado
-- Aceite de cardo y aroma a flor de cerezo
 - Vegano
+- Aceite de cardo y aroma a flor de cerezo
 - Etiqueta de plástico 100 % reciclado (de los cuales 50% residuos industriales)
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

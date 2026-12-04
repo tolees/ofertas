@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Nuestro característico estampado de escudo pequeño bordado en el pecho
 - Solapa de un botón con dos botones, aberturas laterales cortas
+- Nuestro característico estampado de escudo pequeño bordado en el pecho
 - Este modelo ajustado se presenta con el tradicional cuello de punto plano
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

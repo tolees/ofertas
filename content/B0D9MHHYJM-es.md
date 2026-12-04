@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Patchwork
 - Bolsillo exterior trasero con cremallers
-- Efecto piel
 - Cierre: de cremallera
 - Cintura elástica
+- Patchwork
+- Efecto piel
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D9MHHYJM{{</world>}}

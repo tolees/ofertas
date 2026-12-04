@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela exterior de goma
 - Entresuela de EVA
 - Archivos
+- Suela exterior de goma
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CMR2QWQ9{{</world>}}

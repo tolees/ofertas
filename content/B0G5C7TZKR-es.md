@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cuidado de la piel DESOD FA SP 150 SPORT de Fa
-- Los productos de la marca Fa están fabricados con ingredientes de la mejor calidad.
 - La siguiente información se aplica a cada unidad del paquete
+- Los productos de la marca Fa están fabricados con ingredientes de la mejor calidad.
+- Cuidado de la piel DESOD FA SP 150 SPORT de Fa
 - Productos de Cuidado de la piel para Unisex Adulto
 
 [🛒 Visítala!!!]({{< param buyurl >}})

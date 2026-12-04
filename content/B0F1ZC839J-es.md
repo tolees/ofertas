@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Artículo: MW0MW37235
-- Modelo: Sudaderas
-- Color: azul
-- Marca: Tommy Hilfiger
 - Material: algodón
+- Modelo: Sudaderas
+- Artículo: MW0MW37235
+- Marca: Tommy Hilfiger
+- Color: azul
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F1ZC839J{{</world>}}

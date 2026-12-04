@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Empeine de piel sintética y ante
 - Horma clásica
 - Cierre de cordones
 - Forro textil
+- Empeine de piel sintética y ante
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DK6Q2D2G{{</world>}}

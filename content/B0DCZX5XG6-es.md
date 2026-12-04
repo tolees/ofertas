@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cómoda de llevar
-- Sudadera deportiva
 - Protege del frío
+- Sudadera deportiva
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DCZX5XG6{{</world>}}

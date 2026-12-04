@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela de goma
 - La parte superior contiene al menos un 50% de material reciclado
-- Forro textil
 - Cierre de cordones
 - Parte superior de nobuk sintético
 - Mediasuela de aspecto vulcanizado
 - Horma clásica
+- Forro textil
+- Suela de goma
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F336MNQR{{</world>}}

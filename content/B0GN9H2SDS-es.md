@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Rayman: 30th Anniversary Edition - PS5'
-date: 2026-12-01 18:03:30
+date: 2026-12-03 15:43:33
 image: 'https://m.media-amazon.com/images/I/5124P46+YVL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GN9H2SDS/?tag=tolees-21'
 descuento: '43.13'
-average: '26.660799999999917'
+average: '26.40076923076915'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

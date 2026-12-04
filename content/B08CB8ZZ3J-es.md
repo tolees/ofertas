@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tejido:Tejido resistente al agua fabricado con hilo reciclado
-- Resistente al cloro
-- Corte: corte muy ceñido
-- Absorbe la humedad
 - Protección solar: Protección solar UPF 50
+- Tejido:Tejido resistente al agua fabricado con hilo reciclado
+- Absorbe la humedad
+- Corte: corte muy ceñido
+- Resistente al cloro
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08CB8ZZ3J{{</world>}}

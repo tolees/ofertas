@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Cuello: de camisa
 - Cierre de cremallera
 - Múltpiles bolsillos interiores
-- Color liso
 - De tirantes
-- Cuello: de camisa
+- Color liso
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D9MF72L4{{</world>}}

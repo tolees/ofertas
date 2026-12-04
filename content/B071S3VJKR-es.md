@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- No se requiere proceso de quemado
-- Pasta de modelar secado al aire
-- Similar a la arcilla
 - Disponible en 3 colores básicos
+- Pasta de modelar secado al aire
+- No se requiere proceso de quemado
+- Similar a la arcilla
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B071S3VJKR{{</world>}}

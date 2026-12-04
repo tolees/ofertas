@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Plantilla moldeada
-- Mediasuela Cloudfoam
 - Empeine de piel
-- Consulte la siguiente guía de tallas
-- Suela sintética
 - Diseño sin cordones
+- Mediasuela Cloudfoam
+- Plantilla moldeada
+- Suela sintética
+- Consulte la siguiente guía de tallas
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CYLZZ2B3{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Razer Huntsman Mini Red Switch - Teclado Gaming Compacto para Juegos del 60% con interruptores opto-mecánicos Tapas de Teclas PBT Cable USB-C Desmontable QWERTY Teclado ES | Negro'
-date: 2026-12-01 21:35:48
+date: 2026-12-04 07:42:31
 image: 'https://m.media-amazon.com/images/I/41IBSkugYsL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B097F2PD7Q/?tag=tolees-21'
 descuento: '59.32'
-average: '89.725625000000022'
+average: '86.083888888888922'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

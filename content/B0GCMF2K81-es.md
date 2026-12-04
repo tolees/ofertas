@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Dekuri Secador Pelo Profesional de Salón Secadores Iónico Cabello Sin Encrespamiento Secado Rápido con Difusor y Boquillas 3 Temperaturas y 2 Velocidades para Mujeres y Hombres'
-date: 2026-12-02 07:45:16
+date: 2026-12-03 18:51:17
 image: 'https://m.media-amazon.com/images/I/410nN0vrGyL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GCMF2K81/?tag=tolees-21'
 descuento: '71.44'
-average: '96.488749999999499'
+average: '90.209999999999553'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

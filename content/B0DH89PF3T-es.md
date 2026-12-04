@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Largo/talla : Caña alta
+- Forro : Forro de microfibra
 - Artículo : Botas
 - Suela : Suela de goma
-- Largo/talla : Caña alta
 - Puntera : Punta redonda
 - Cierre : Con cordones
-- Forro : Forro de microfibra
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DH89PF3T{{</world>}}

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Talle medio
-- Corte ajustado
-- 93% algodón / 7% elastano
 - Cintura elástica
+- Talle medio
+- 93% algodón / 7% elastano
+- Corte ajustado
 - Contienen al menos un 70% de material reciclado y renovable
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

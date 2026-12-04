@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Fácil de aplicar
-- Producto de calidad óptima
 - Tratamiento anti acné
+- Producto de calidad óptima
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0C4FSJ5VB{{</world>}}

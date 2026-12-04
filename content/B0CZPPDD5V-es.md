@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Corte clásico
+- Tiro medio
+- Puños y dobladillo de canalé
+- 100% poliéster (reciclado)
 - Cintura elástica con cordón
 - Bolsillos frontales en la chaqueta y el pantalón
 - Cierre de cremallera y cuello alzado
-- Puños y dobladillo de canalé
-- 100% poliéster (reciclado)
-- Corte clásico
-- Tiro medio
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZPPDD5V{{</world>}}

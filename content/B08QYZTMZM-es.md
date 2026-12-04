@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ajuste regular
-- Tecnología Dri-Fit
 - Capucha con cordón
 - Ofrece comodidad y libertad de movimiento
+- Tecnología Dri-Fit
+- Ajuste regular
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08QYZTMZM{{</world>}}

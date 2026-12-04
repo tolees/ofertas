@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Plantilla extraíble
 - Rápido y fácil de poner
+- Plantilla extraíble
 - Con práctico cierre de velcro doble
 
 [🛒 Comprar!!!]({{< param buyurl >}})

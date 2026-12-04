@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Natural, se puede pintar y teñir
-- Viene en caja de tamaño 10,5 cm x 10,5 cm
 - Cada pieza varía en tamaño aprox. 2,5 cm
-- 1 caja que contiene 45 adornos de madera en forma de casa
 - Con adornos de madera "Casas"
+- 1 caja que contiene 45 adornos de madera en forma de casa
+- Viene en caja de tamaño 10,5 cm x 10,5 cm
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B007N2MQQO{{</world>}}

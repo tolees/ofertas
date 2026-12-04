@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - especialmente gruesas para un mayor tiempo de masticado
-- ref. 313261 y 313271 a granel
 - Piel bovina recubierta con filetes de pollo.3 Denta Fun rollo Masticable, Pollo, 28 cm, 250 g .3 Denta Fun rollo Masticable, Pollo, 28 cm, 250 g .
+- ref. 313261 y 313271 a granel
 - piel natural cubierta de filete de pollo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

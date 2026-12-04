@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Escudo de metal de doble cara
 - Producto de calidad óptima
 - Retenedores de acero
-- Escudo de metal de doble cara
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B004KSRYQ6{{</world>}}

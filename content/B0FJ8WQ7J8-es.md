@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre con botones
 - Ofrece comodidad
+- Cierre con botones
 - Camisa de manga larga
 
 [🛒 Aquí!!!]({{< param buyurl >}})

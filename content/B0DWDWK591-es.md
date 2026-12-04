@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Star Wars Pack de Combate: Soldados Clon del 327 Cuerpo Estelar 75431 | Juguetes para niños de 7+ años set de colección con 4 minifiguras 3 droides y AT-RT regalo de cumpleaños 258 piezas'
-date: 2026-11-28 06:36:16
+date: 2026-12-03 11:34:44
 image: 'https://m.media-amazon.com/images/I/51QWYPoipGL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DWDWK591/?tag=tolees-21'
 descuento: '37.51'
-average: '30.63'
+average: '30.373636363636361'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

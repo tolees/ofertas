@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bolsillos laterales
 - Proporciona un uso cómodo
+- Bolsillos laterales
 - Capucha y dobladillo con cordón de ajuste
 
 [🛒 Comprar!!!]({{< param buyurl >}})

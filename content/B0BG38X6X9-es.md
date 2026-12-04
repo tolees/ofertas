@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuello redondo con puños acanalados: cómodo y estable
 - Corte ajustado: acentúa la forma del cuerpo y ofrece un aspecto moderno
+- Cuello redondo con puños acanalados: cómodo y estable
 - Camiseta de manga corta: ideal para días cálidos y actividades deportivas
 
 [🛒 Comprar!!!]({{< param buyurl >}})

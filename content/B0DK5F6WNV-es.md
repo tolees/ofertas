@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello de polo
-- Diseño acanalado en cuello y dobladillos
-- Aberturas laterales
-- Cierre de botón
 - G-Star Bordado RAW en el pecho
+- Diseño acanalado en cuello y dobladillos
+- Cuello de polo
+- Cierre de botón
+- Aberturas laterales
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DK5F6WNV{{</world>}}

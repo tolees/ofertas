@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cierre de encaje
-- Solapa del talón de ante
 - Perforación en la puntera
+- Solapa del talón de ante
 - Parte superior sintética
+- Cierre de encaje
 - Silueta de bota baja
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

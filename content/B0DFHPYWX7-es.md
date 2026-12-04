@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Artículo : Camiseta
-- Cuello : Cuello redondo
-- Manga : Manga corta
 - Corte : Corte relaxed
+- Artículo : Camiseta
+- Manga : Manga corta
+- Cuello : Cuello redondo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DFHPYWX7{{</world>}}

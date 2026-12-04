@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Alta calidad
-- Aspecto y tacto clásicos
-- Clarks Collection Sandals, Nerisa West, Black Nubuck, 5 (Women)
-- Cojín suave
 - Flexibles
+- Clarks Collection Sandals, Nerisa West, Black Nubuck, 5 (Women)
+- Aspecto y tacto clásicos
+- Cojín suave
+- Alta calidad
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D81JSWM4{{</world>}}

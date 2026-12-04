@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Masculino
-- 58360 BKW
 - Producto para todo el año
 - Parte superior baja
+- 58360 BKW
+- Masculino
 - DYNAMIGHT
 
 [🛒 Visítala!!!]({{< param buyurl >}})

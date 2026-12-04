@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Detalles tallados
 - PUMA Detalles de la marca
 - Puma Espuma ligera para mayor comodidad
-- Detalles tallados
 - Nivel de amortización: medio
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

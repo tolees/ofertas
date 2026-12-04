@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'WOLTU Librería Infantil Pared Estantería Infantil de 4 Niveles Estanteria Montessori de Libros Organizador de Libros y Juguetes Madera Gris 60x98x14 5 cm'
-date: 2026-12-02 09:05:44
+date: 2026-12-03 09:53:27
 image: 'https://m.media-amazon.com/images/I/41Hdu5T2+7L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

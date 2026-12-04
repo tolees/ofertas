@@ -31,8 +31,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - Cortador de titanio de máxima calidad
 - 3 veces más resistente que el acero convencional
 - 10 cm
-- 25 años de garantía
 - Acero inoxidable
+- 25 años de garantía
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B005IUSBOE{{</world>}}

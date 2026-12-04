@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Para unos labios suaves
 - Fragancia de té verde matcha
 - Exfoliante nutritivo para labios
-- Para unos labios suaves
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D6NF6WSM{{</world>}}

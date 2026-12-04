@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cada caja se puede personalizar con el nombre del invitado
 - Caja regalo idónea para las fiestas para niños
 - Cada set contiene 10 cajas regalo de 4 ceras Giotto
-- Cada caja se puede personalizar con el nombre del invitado
 - Descubre los otros productos Party Gifts: Acuarelas, Rotuladores, Lápices
 - Las ceras Giotto son redondas, de colores vivos y cubrientes
 

@@ -1,8 +1,8 @@
 ---
 layout: post
 title: 'OPI Nail Envy Fortalecedor de Uñas Fortalecedor original con una fórmula vegana que fortalece y protege las uñas 15ml'
-date: 2026-10-26 07:56:03
-image: 'https://m.media-amazon.com/images/I/41wkHL-9vEL._SL500_._SL400_.jpg'
+date: 2026-12-03 13:04:36
+image: 'https://m.media-amazon.com/images/I/31UMcMRx+7L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'

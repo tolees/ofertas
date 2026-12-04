@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Estampado : Estampa en la parte delantera del producto
-- Corte : Corte loose
-- Artículo : Sudadera
 - Cuello : Cuello béisbol
 - Manga : Manga larga
+- Corte : Corte loose
+- Estampado : Estampa en la parte delantera del producto
+- Artículo : Sudadera
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DZD7R5X3{{</world>}}

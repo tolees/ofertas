@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Diseño ligero
 - Entresuela amortiguadora
+- Diseño ligero
 - Suela de tracción flexible
 
 [🛒 Aquí!!!]({{< param buyurl >}})

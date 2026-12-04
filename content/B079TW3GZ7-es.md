@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Permite ahorrar espacio en la casa
-- El producto dispone de 4 pisos
 - Dimensiones del producto: 60 x 16 x 95 cm
+- El producto dispone de 4 pisos
+- Permite ahorrar espacio en la casa
 - Es fácil de montar
 
 [🛒 Visítala!!!]({{< param buyurl >}})

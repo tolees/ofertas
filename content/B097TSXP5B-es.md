@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- OrthoLite - Plantilla acolchada
 - Parte superior de piel nobuck y malla
+- OrthoLite - Plantilla acolchada
 - Botones de goma en la suela exterior para mayor agarre
 - Entresuela Unilite para una comodidad y apoyo ligeros
 

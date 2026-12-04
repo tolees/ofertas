@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Hombros con la costura caída
+- Puños y dobladillo de canalé
 - Corte clásico
 - Dobladillo trasero ligeramente más corto
-- Bolsillo canguro
-- Contiene al menos un 70% de material reciclado y renovable
 - 55% algodón / 36% poliéster (reciclado) / 9% viscosa
-- Puños y dobladillo de canalé
+- Contiene al menos un 70% de material reciclado y renovable
+- Bolsillo canguro
+- Hombros con la costura caída
 - Capucha con cordón ajustable
 
 [🛒 Comprar!!!]({{< param buyurl >}})

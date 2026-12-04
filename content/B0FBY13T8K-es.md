@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Corte entallado
-- Diseño clásico de cuello redondo y manga corta
 - Tejido de algodón suave para comodidad diaria
+- Diseño clásico de cuello redondo y manga corta
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FBY13T8K{{</world>}}

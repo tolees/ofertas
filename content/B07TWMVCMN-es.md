@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Ideales para un uso cotidiano
-- 200 unidades
-- Una capa
 - Servilletas Blancas
 - 32x30cm
+- Una capa
+- 200 unidades
+- Ideales para un uso cotidiano
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07TWMVCMN{{</world>}}

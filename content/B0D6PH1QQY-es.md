@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Refrigerado por aire
-- Ajuste de arco
-- Malla diseñada
-- Vegano
 - Lavable a máquina
+- Vegano
+- Ajuste de arco
+- Refrigerado por aire
+- Malla diseñada
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D6PH1QQY{{</world>}}

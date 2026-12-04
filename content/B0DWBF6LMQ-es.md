@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - CHROME FREE INTERIOR
 - Una de las líneas que utilizan la fabricación de alta calidad Goodyear. Con pisos firmes y con carácter, realizados a partir del material ligero y resistente softlight. De estilo urbano y versátil para sorprender con nuestros looks.
-- REMOVABLE MICROFIBER INSOLE
 - Suelas flexibles y mayor comodidad
+- REMOVABLE MICROFIBER INSOLE
 - Construcción: Cosido 360º
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

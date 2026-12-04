@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- __Suela:__ EVA reciclada
 - __Plantilla:__ EVA reciclada de doble densidad con gráfico
 - __Parte superior:__ tiras de TR con logo metálico
-- __Suela:__ EVA reciclada
 - Fabricado con materiales sin PVC
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

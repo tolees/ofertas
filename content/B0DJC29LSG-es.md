@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Parte superior de piel sintética
 - Puma Tira de forma en los lados lateral y medial
+- Parte superior de piel sintética
 - Entresuela y suela de goma
 
 [🛒 Comprar!!!]({{< param buyurl >}})

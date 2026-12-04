@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Fabricado en Italia
 - Tamaño del rompecabezas: 70 x 50 cm
 - Diviértete con los puzles de Bing y sus amigos
+- Fabricado en Italia
 - De cartón resistente acoplado
 
 [🛒 Comprar!!!]({{< param buyurl >}})

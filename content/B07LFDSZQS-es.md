@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Ajuste regular
-- Chaqueta acolchada de corte cuadrado
 - Cremallera completa
 - Estampado de logotipo integral
+- Ajuste regular
+- Chaqueta acolchada de corte cuadrado
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07LFDSZQS{{</world>}}

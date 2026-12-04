@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Logo reflectante para aumentar la visibilidad con poca luz
 - Gorra de running, protección optima contra el sol
-- Protección UPF 50 contra los rayos ultravioleta y tecnología antisudoral
 - Optimo para runners
+- Protección UPF 50 contra los rayos ultravioleta y tecnología antisudoral
 - La humedad del cuerpo se expulsa a través del tejido para evitar sobrecalentamiento y optimizar el confort
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Diseño moderno
 - Hecho de material duradero y ligero
 - Jersey de punto
-- Diseño moderno
 - Ajuste cómodo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

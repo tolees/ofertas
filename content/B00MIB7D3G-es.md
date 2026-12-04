@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Altura máxima (columna desplegada) 160 cm
 - Tamaño plegado: 59 cm
+- Altura máxima (columna desplegada) 160 cm
+- Peso soportado: 15 kg
 - Altura mínima: 9 cm
 - Peso: 2 kg
-- Peso soportado: 15 kg
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00MIB7D3G{{</world>}}

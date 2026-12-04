@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Tipo de deporte: Fitness y ejercicio
-- Stretch fabric
 - Dri-Fit Technology
+- Stretch fabric
 - Raglan sleeves
 
 [🛒 Aquí!!!]({{< param buyurl >}})

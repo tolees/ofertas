@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre de botón
 - Bolsillos delanteros
+- Cierre de botón
 - Puños abotonados
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- großer front Print
 - normale Passform
 - Material: 100% Baumwolle
+- großer front Print
 - Pflegehinweis: Maschinenwäsche linksrum 30°
 
 [🛒 Comprar!!!]({{< param buyurl >}})

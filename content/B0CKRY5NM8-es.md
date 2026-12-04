@@ -29,11 +29,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Giro de 360 grados con base sólida sobre 5 ruedas
-- Base de nailon de alta calidad (350mm)
-- Las almohadillas son extraíbles
+- Elevación de gas nivel 4
 - Altura e inclinación ajustables
 - Reposabrazos fijos
-- Elevación de gas nivel 4
+- Las almohadillas son extraíbles
+- Base de nailon de alta calidad (350mm)
 - Producto de alta calidad con peso recomendado hasta 130kg
 
 [🛒 Aquí!!!]({{< param buyurl >}})

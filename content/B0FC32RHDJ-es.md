@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Final Fantasy Tactics: Ivalice Chronicles'
-date: 2026-11-30 12:22:38
+date: 2026-12-03 09:27:50
 image: 'https://m.media-amazon.com/images/I/51MO3ogUzaL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FC32RHDJ/?tag=tolees-21'
 descuento: '59.83'
-average: '32.898518518518586'
+average: '32.3468965517242'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

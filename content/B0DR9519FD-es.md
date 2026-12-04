@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tiene detalles distintivos de la marca "NIKE"
 - Prenda de vestimenta
+- Tiene detalles distintivos de la marca "NIKE"
 - Para uso diario
 
 [🛒 Comprar!!!]({{< param buyurl >}})

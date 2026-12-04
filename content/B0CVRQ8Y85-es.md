@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Diversión única en las carreras en casa
-- Para los niños
 - RC
+- Diversión única en las carreras en casa
 - Carrera RC
+- Para los niños
 - Para grandes y pequeños
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

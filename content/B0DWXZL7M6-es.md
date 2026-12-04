@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- PRO OR ARCADE EXPERIENCE
 - NEW DISCIPLINES TO MASTER YOUR CRAFT
-- RIDE, CREATE, INSPIRE: MAKE YOUR MARK ON MotoGP
 - A DEEPER CAREER TO FORGE YOUR LEGACY
+- RIDE, CREATE, INSPIRE: MAKE YOUR MARK ON MotoGP
+- PRO OR ARCADE EXPERIENCE
 - FEEL EVERY DETAIL OF THE 2025 SEASON
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

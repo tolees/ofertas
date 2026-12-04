@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Parte de malla acolchada
-- Horma clásica
 - Forro textil
+- Horma clásica
 - Amortiguación LIGHTMOTION
+- Parte de malla acolchada
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0C3JZZ41C{{</world>}}

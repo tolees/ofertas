@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Básicos, Ropa de Calle
-- Manga larga || Mangas Normales || Cuello Redondo Sin cuello || Material duradero
-- Ajuste : Regular
 - Descubre todas las marcas de EMP!
+- Ajuste : Regular
 - Camiseta Manga Larga con las siguientes características:
+- Manga larga || Mangas Normales || Cuello Redondo Sin cuello || Material duradero
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00LLYHDWW{{</world>}}

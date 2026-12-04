@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Detalles bordados
-- Botones
-- Ojetes bordados
 - Composición: 100 % algodón
+- Detalles bordados
+- Ojetes bordados
+- Botones
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DKXYTXTD{{</world>}}

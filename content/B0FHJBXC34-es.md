@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Horma estándar
+- Cierre de cordones
 - Textura gruesa en la entresuela
 - Suela de goma
 - Revestimiento de ante
-- Cierre de cordones
+- Horma estándar
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FHJBXC34{{</world>}}

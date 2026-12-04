@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Incluye un escáner de huellas dactilares en pantalla que funciona como un monitor de frecuencia cardíaca
 - Tamaño de la pantalla: 6.4 "
 - Carga hasta el 50 % en 15 minutos
+- Incluye un escáner de huellas dactilares en pantalla que funciona como un monitor de frecuencia cardíaca
 - Estabilización de imagen óptica y electrónica
 
 [🛒 Comprar!!!]({{< param buyurl >}})

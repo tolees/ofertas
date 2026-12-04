@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Mattel Disney Frozen Elsa Muñeca de Moda con Vestido Azul Frozen 1 | Muñeca articulada con vestido azul capa falda zapatos y trenza inspirada en Disney Frozen HLW47'
-date: 2026-11-27 21:17:22
+date: 2026-12-03 22:52:15
 image: 'https://m.media-amazon.com/images/I/41Je644gPGL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0B2BPFHNG/?tag=tolees-21'
 descuento: '36.69'
-average: '10.257674418604601'
+average: '10.223555555555508'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

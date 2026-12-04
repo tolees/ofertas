@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Camiseta individual
 - Ajuste regular
+- Camiseta individual
 - Ropa interior para hombre
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Empeine de ante y material sintético
 - Suela de goma
 - Cordones
-- Empeine de ante y material sintético
 - Plantilla textil
 - Horma clásica
 

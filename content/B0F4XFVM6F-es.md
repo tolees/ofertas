@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bolsillos ocultos
-- 3 bandas inclinadas
 - 100% poliéster (100% reciclado)
+- 3 bandas inclinadas
 - Corte clásico
+- Bolsillos ocultos
 - Bolsillo trasero con cremallera
 - Cordón
 - Tecnología CLIMA365

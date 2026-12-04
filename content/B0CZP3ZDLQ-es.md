@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Material Principal: 100% Algodón / Parte Del Cordoncillo: 95% Algodón / 5% Elastano
 - Cuello redondo
 - Corte clásico
-- Material Principal: 100% Algodón / Parte Del Cordoncillo: 95% Algodón / 5% Elastano
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CZP3ZDLQ{{</world>}}

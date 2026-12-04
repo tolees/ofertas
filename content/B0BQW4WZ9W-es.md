@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - AEROREADY
 - Compra 1 talla más pequeña
-- Diseño New Lift
 - Tejido calado 100% poliéster reciclado
+- Diseño New Lift
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BQW4WZ9W{{</world>}}

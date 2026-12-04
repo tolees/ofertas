@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cinturilla elástica
 - Bolsillos en las costuras laterales
 - Bolsillo trasero con velcro
-- Cinturilla elástica
 - Cierre con cordón para un ajuste a medida
 - Diseño con estampado integral
 

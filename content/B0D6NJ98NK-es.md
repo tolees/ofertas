@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ajuste: normal
 - Composición: 55% algodón, 30% lyocell, 13% poliéster, 2% elastano
+- Ajuste: normal
 - Instrucciones de cuidado: lavable a máquina
 - Tipo elástico: alta elasticidad
 - Pantalones vaqueros, pantalones largos

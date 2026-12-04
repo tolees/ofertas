@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Parte superior de malla transpirable diseñada
-- GEL en el talón para mayor estabilidad articular
 - Suela resistente para deportes escolares
 - Ideal para niños y niñas activos
+- GEL en el talón para mayor estabilidad articular
 - Amortiguación AMPLIFOAM para una comodidad que dura todo el día
 
 [🛒 Comprar!!!]({{< param buyurl >}})

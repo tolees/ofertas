@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Capacidad: 350 ml
 - Incluye packaging de cajita blanca.
-- Taza de regalo original para cualquier ocasión: San Valentín, Cumpleaños, Amigo Invisible con diseño divertido de UO.
 - Taza de cerámica apata para microondas y lavavajillas.
+- Taza de regalo original para cualquier ocasión: San Valentín, Cumpleaños, Amigo Invisible con diseño divertido de UO.
+- Capacidad: 350 ml
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BYHTCQMN{{</world>}}

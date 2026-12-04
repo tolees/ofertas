@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Forro: tela
-- Material exterior: Caucho
 - Material de la suela: goma
+- Material exterior: Caucho
+- Forro: tela
 - Cierre: sin cierre
 
 [🛒 Visítala!!!]({{< param buyurl >}})

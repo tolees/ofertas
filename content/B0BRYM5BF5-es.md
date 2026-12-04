@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello alzado
+- Bolsillo y trabilla en el interior
 - Bolsillos con solapa en el pecho, bolsillos laterales con botón a presión oculto
 - Bajo recto con cordón ajustable en el interior
-- Bolsillo y trabilla en el interior
+- Cuello alzado
 - Manga larga con puños elásticos
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

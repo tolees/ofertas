@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material de la suela: Goma
-- Cierre: Cordones
 - Revestimiento: Sintético
 - Composición: Sintético
 - Material exterior: Sintético
+- Cierre: Cordones
+- Material de la suela: Goma
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B078KKQ4TB{{</world>}}

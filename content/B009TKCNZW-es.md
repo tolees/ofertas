@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuello redondo
 - Camiseta con estampado de logotipo
+- Cuello redondo
 - Transpirable y suave
 - Suave banda para cuello
 

@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Hood with lanyard
-- Full-length front zip and side pockets
 - Regular fit
+- Full-length front zip and side pockets
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07SZK6FN8{{</world>}}

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Manga corta
 - Estilo informal
+- Manga corta
 - Cuello tipo polo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

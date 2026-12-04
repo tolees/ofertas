@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Parte superior en piel de estilo vintage
 - Reebok Marca
 - Suela exterior de goma para durabilidad
+- Parte superior en piel de estilo vintage
 - Peso ligero
 - Cierre de cordones
 

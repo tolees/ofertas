@@ -1,7 +1,7 @@
 ---
 layout: post
-title: 'ANXRE 180cm Magnético Palo Selfie Trípode para Móvil con Remoto Recargable'
-date: 2026-10-14 08:19:15
+title: 'ANXRE 180cm Magnético Palo Selfie Trípode para Móvil con Remoto Recargable | Portátil & Compacto Rotación de 360° Tripe Telemovel para Viajes/Grabación de Vídeo/Filmación Compatible con iPhone Android'
+date: 2026-12-03 18:11:52
 image: 'https://m.media-amazon.com/images/I/310ng1YV9wL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0GX1G31S7-es ANXRE 180cm Magnético Palo Selfie Trípode para Móvil con...'
 sku: 'B0GX1G31S7-es'
 tags: [ '🇪🇸', ]
-actualPrice: 23.74 EUR
+actualPrice: 19.71 EUR
 currency: EUR
-price: 23.74
+price: 19.71
 comparePrice: 36.99 EUR
-prodname: 'ANXRE 180cm Magnético Palo Selfie Trípode para Móvil con Remoto Recargable'
+prodname: 'ANXRE 180cm Magnético Palo Selfie Trípode para Móvil con Remoto Recargable | Portátil & Compacto Rotación de 360° Tripe Telemovel para Viajes/Grabación de Vídeo/Filmación Compatible con iPhone Android'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GX1G31S7/?tag=tolees-21'
-descuento: '35.82'
-average: '23.74'
+descuento: '46.72'
+average: '21.724999999999998'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Soporte MIMO multiusuario
 - La banda de 5 GHz permite reproducir contenidos 4K en streaming y disfrutar de gaming online
-- Soporte OS: Windows 10, Windows 8.1, Windows 8, Windows 7, Mac OS X 10.7 a 10.12
-- Permite permanecer conectado al portátil mientras está en la funda de transporte
 - Dos bandas seleccionables con 300 Mbps/867 Mbps de ancho de banda
+- Permite permanecer conectado al portátil mientras está en la funda de transporte
+- Soporte MIMO multiusuario
+- Soporte OS: Windows 10, Windows 8.1, Windows 8, Windows 7, Mac OS X 10.7 a 10.12
 - Tasa de transferencia (máximo): 867 Mbit/s
 
 [🛒 Comprar!!!]({{< param buyurl >}})

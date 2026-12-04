@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Contiene cera de carnauba
-- Envase en spray para una cómoda aplicación
 - Recomendado para usar sobre: carrocería, aluminios y fibra de carbono
+- Envase en spray para una cómoda aplicación
+- Contiene cera de carnauba
 - No deja marcas
 - Deja un acabado brillante
 

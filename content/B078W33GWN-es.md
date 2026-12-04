@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Material exterior: Cuero
-- Cierre: Cordones
 - Revestimiento: Tela
+- Tipo de tacón: Plano
 - Anchura del zapato: Regular
+- Cierre: Cordones
+- Material exterior: Cuero
 - Composición: textil
 - Material de la suela: Goma
-- Tipo de tacón: Plano
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B078W33GWN{{</world>}}

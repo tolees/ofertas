@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Siguiendo los éxitos de nuestro juego Jurassic Park chess Jurassic, ofrecemos estos dinosaurios de la popular serie Universal City Studios & Amblin.
 - The Noble Collection is pleased to announce these additions to our Jurassic Park range of collectibles.
+- Siguiendo los éxitos de nuestro juego Jurassic Park chess Jurassic, ofrecemos estos dinosaurios de la popular serie Universal City Studios & Amblin.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09RWVZDVM{{</world>}}

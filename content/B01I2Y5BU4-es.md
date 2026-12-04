@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Nos fijamos estándares de calidad extremadamente altos y un gran espíritu de iniciativa en la investigación y el desarrollo de materias primas y proveedores.
 - Pinza depilar punta
+- Nos fijamos estándares de calidad extremadamente altos y un gran espíritu de iniciativa en la investigación y el desarrollo de materias primas y proveedores.
 - De forma punta
 - Material: acero inoxidable
 

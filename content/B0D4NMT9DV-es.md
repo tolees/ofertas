@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Plantilla de espuma viscoelástica refrigerada por aire
 - Colaboración James Goldcrown
+- Plantilla de espuma viscoelástica refrigerada por aire
 - Goldcrown - Tenis de moda con estampado de entresuela
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Elástico adicional
 - Cinco bolsillos
 - Vaqueros de corte holgado
-- Elástico adicional
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09Y8X11ZW{{</world>}}

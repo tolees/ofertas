@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- __Visera:__ visera curva
+- __Medidas:__ 53 cm
 - __Tejido:__ tejido de poliéster
+- __Visera:__ visera curva
 - __Cierre:__ Cierre trasero ajustable
 - __Marca:__ logo serigrafiado Roxy
-- __Medidas:__ 53 cm
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0GH8HZVLL{{</world>}}

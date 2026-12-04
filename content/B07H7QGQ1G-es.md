@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- En tarjeta blíster. Tamaño: 21 x 28 cm
-- Cada juego incluye: 1 brújula, 1 binocular y 1 linterna
-- Batería: la linterna necesita 2 piezas AAA x 1,5 V (batería no incluida)
 - Paw Patrol - Juego de aventuras de 3 piezas
+- Cada juego incluye: 1 brújula, 1 binocular y 1 linterna
+- En tarjeta blíster. Tamaño: 21 x 28 cm
+- Batería: la linterna necesita 2 piezas AAA x 1,5 V (batería no incluida)
 - Un regalo divertido para los pequeños héroes de aventura
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

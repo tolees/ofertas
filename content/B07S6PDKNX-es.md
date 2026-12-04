@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela de goma que no deja marcas
-- Parte superior de malla con superposiciones sintéticas
 - PUMA Tira en el lateral
 - PUMA Logotipo de gato en la lengüeta, talón y puntera
+- Suela de goma que no deja marcas
+- Parte superior de malla con superposiciones sintéticas
 - PUMA Estilo de bebés: recomendado para niños pequeños de 0 a 4 años
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

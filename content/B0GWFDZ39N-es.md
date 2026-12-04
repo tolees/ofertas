@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Incluye cinturón de canvas.
-- Bermuda de hombre lisa de tejido 97% algodón y 3% elastán.
 - Corte Regular Fit, cierre mediante cremallera oculta por tapeta y botón.
+- Bermuda de hombre lisa de tejido 97% algodón y 3% elastán.
 - Tiene dos bolsillos laterales y bolsillos traseros.Trabillas para el cinturón y tiene el chapón del logo cosido encima del bolsillo trasero.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

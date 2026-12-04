@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Práctica funda de transporte con asa para un fácil transporte.
-- Incluye 2 baquetas.
 - 25 teclas (con un rango g5-g7).
+- Incluye 2 baquetas.
 - Teclas metálicas de colores.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

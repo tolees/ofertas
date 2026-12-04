@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Beats Solo 4 - Auriculares Wireless Bluetooth on-Ear compatibles con Apple y Android con hasta 50 Horas de batería - Nergo Mate'
-date: 2026-11-25 14:48:37
+date: 2026-12-03 21:17:35
 image: 'https://m.media-amazon.com/images/I/31YmH44MUIL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CZPMXGSH/?tag=tolees-21'
 descuento: '52.60'
-average: '142.76769230769307'
+average: '140.35571428571498'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Pattex SP101 Original adhesivo sellador para interiores y exteriores polímero sellador marrón multimaterial sellador de juntas en cartucho 1 x 280 ml'
-date: 2026-11-24 06:03:12
+date: 2026-12-03 20:18:15
 image: 'https://m.media-amazon.com/images/I/31jmFYiOFIL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B014WLHCSA/?tag=tolees-21'
 descuento: '58.72'
-average: '5.318'
+average: '5.2871428571428574'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'RSLOVE Medias autoadherentes para mujer sexys de encaje medias de liguero de nailon con silicona antideslizante Negro Talla única'
-date: 2026-12-02 14:03:30
+date: 2026-12-04 10:44:57
 image: 'https://m.media-amazon.com/images/I/31TyO9HJckL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0D5HNK63L/?tag=tolees-21'
 descuento: '35.74'
-average: '8.1033333333333335'
+average: '8.3250000000000011'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

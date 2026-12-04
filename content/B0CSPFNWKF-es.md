@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte recto
 - Fabricado con al menos un 50% de algodón sostenible
+- Corte recto
 - Estilo de tiro medio
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

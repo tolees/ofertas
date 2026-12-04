@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Color: Multicolor
-- Zapatillas Deportivas Mujer de la marca Skechers
 - Medidas: 17,38 x 32,91 x 14,62 centímetros
+- Color: Multicolor
 - Referencia: S64144702
+- Zapatillas Deportivas Mujer de la marca Skechers
 - ¡Si lo que quieres es calidad al mejor precio no sigas buscando!
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

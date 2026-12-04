@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- N/D
+- Tiro medio
 - 100% poliéster (reciclado)
+- Puños elásticos
+- N/D
+- Corte clásico
 - Cintura elástica con cordón
 - Forro de malla
-- Puños elásticos
-- Corte clásico
-- Tiro medio
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CZPCY8WD{{</world>}}

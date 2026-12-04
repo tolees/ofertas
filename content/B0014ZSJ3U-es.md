@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cumple ASTM D4269
-- Permanencia: A / Opacidad: Transparente
 - Contiene un tubo de 1.25 oz / 37 ml de Óleo de secado rápido Winsor & Newton Griffin Alkyd
+- Permanencia: A / Opacidad: Transparente
 - Un color al óleo de secado rápido ideal para sesiones de corta duración ya que seca en menos de 24 horas
+- Cumple ASTM D4269
 - Serie: 1 / Código de Color: 480 / Índice de Color: PR209
 
 [🛒 Aquí!!!]({{< param buyurl >}})

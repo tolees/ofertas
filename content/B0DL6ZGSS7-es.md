@@ -30,11 +30,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Contiene al menos un 20% de material reciclado
 - Empeine textil y de malla
-- Suela con compuesto de caucho Continental
-- Amortiguación Lightstrike
-- Sistema Torsion
-- Horma clásica
 - Forro textil
+- Horma clásica
+- Suela con compuesto de caucho Continental
+- Sistema Torsion
+- Amortiguación Lightstrike
 - Cierre de cordones
 
 [🛒 Visítala!!!]({{< param buyurl >}})

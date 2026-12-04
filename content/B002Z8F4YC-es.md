@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Longitud 70 mm
-- Producto que combina tradición e innovación
-- Caja de 1
 - Tipo de fábrica: Metal
 - Tamaño 18 mm
+- Producto que combina tradición e innovación
+- Caja de 1
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B002Z8F4YC{{</world>}}

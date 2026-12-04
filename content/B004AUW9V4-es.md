@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Están hechos de neopreno
 - Guantes de entrenamiento de natación
+- Están hechos de neopreno
 - Tienen detalles distintivos de la marca
 - Fáciles de usar
 

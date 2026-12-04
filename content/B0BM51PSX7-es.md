@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Cierre: pull-on
 - Parte superior: cuero
+- Forma del tacón: sin tacón
 - Suela: etilvinilacetato
 - Material interior: N/A
-- Cierre: pull-on
-- Forma del tacón: sin tacón
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BM51PSX7{{</world>}}

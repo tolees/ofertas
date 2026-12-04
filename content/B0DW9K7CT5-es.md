@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Manga: Larga
 - Abotonadura frontal
-- Estampado a cuadros
 - Fit: Regular
 - Desigual
 - Cuello: de Camisa
-- Manga: Larga
+- Estampado a cuadros
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DW9K7CT5{{</world>}}

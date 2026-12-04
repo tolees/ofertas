@@ -28,13 +28,13 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Manga : Manga corta
-- Artículo : Camisa
-- Corte : Corte regular
 - Modo de vida : Tradicional
-- Cuello : Cuello de camisa
+- Corte : Corte regular
 - Estampado : Estampado que se repite en toda la superficie del artículo
 - Cierre : Cierre de botones
+- Manga : Manga corta
+- Artículo : Camisa
+- Cuello : Cuello de camisa
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F8J6F8D7{{</world>}}

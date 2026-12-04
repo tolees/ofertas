@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello : Cuello redondo
-- Artículo : Camiseta
-- Corte : Corte standard
 - Estampado : Estampado de goma para un tacto suave
+- Artículo : Camiseta
+- Cuello : Cuello redondo
+- Corte : Corte standard
 - Manga : Manga corta
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

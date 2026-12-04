@@ -29,13 +29,13 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Espalda con escote medio
-- Forro de punto
-- Compra 1 talla más grande
-- Pernera de corte medio
-- 78% nailon (reciclado) / 22% elastán
-- Tejido ultraplano y suave
-- Tejido ultraplano y suave
 - Tejido Infinitex Fitness Eco resistente al cloro
+- 78% nailon (reciclado) / 22% elastán
+- Forro de punto
+- Pernera de corte medio
+- Compra 1 talla más grande
+- Tejido ultraplano y suave
+- Tejido ultraplano y suave
 - Espalda con escote medio
 
 [🛒 Visítala!!!]({{< param buyurl >}})

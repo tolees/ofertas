@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Manga : Manga corta
-- Artículo : Camiseta
-- Corte : Corte wide
 - Estampado : Estampado de goma para un tacto suave
+- Manga : Manga corta
 - Cuello : Cuello redondo
+- Corte : Corte wide
+- Artículo : Camiseta
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CL7ZCCZJ{{</world>}}

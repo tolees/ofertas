@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Disponible en una amplia gama de colores que puedes divertirte combinando con accesorios de tu perro
-- Correa para perros con cordón extensible hasta 5 metros de longitud, indicado para perros con un peso máximo de 15 kg
-- Botón de tres funciones: deslizamiento libre, bloqueo temporal y bloqueo permanente a la longitud deseada
 - Dimensiones totales: 14 x 3,6 x h 12 cm
 - Robusto y preciso mecanismo interno, deslizamiento del cordón fluido y silencioso y cómoda empuñadura ergonómica y botón de tacto suave
+- Botón de tres funciones: deslizamiento libre, bloqueo temporal y bloqueo permanente a la longitud deseada
+- Correa para perros con cordón extensible hasta 5 metros de longitud, indicado para perros con un peso máximo de 15 kg
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00SKU7Z6O{{</world>}}

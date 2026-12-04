@@ -28,15 +28,15 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cordones
+- Suela con compuesto de caucho Continental
 - Calzado con tecnología GORE-TEX
 - Peso: 431,4 g
-- Empeine sintético y textil
-- Amortiguación Lightmotion
-- Drop de la mediasuela: 12 mm (talón: 32 mm / antepié: 20 mm)
 - Horma clásica
+- Amortiguación Lightmotion
+- Cordones
+- Drop de la mediasuela: 12 mm (talón: 32 mm / antepié: 20 mm)
+- Empeine sintético y textil
 - Plantilla textil
-- Suela con compuesto de caucho Continental
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F2GL3J7X{{</world>}}

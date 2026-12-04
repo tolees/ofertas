@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Pantalones cortos para hombre
 - Con tejido Nike Dry
-- Tienen ajuste regular
 - Cinturilla elástica con cordón
+- Tienen ajuste regular
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07W4SXS2N{{</world>}}

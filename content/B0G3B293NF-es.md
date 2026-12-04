@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Una historia de emoción frente a razón
-- Un camino marcado por la venganza
 - Un sistema de combate espectacular
+- Un camino marcado por la venganza
+- Una historia de emoción frente a razón
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0G3B293NF{{</world>}}

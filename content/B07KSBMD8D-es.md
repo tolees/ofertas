@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Gattung: Hose
+- Extras: Kordelzug
+- Futter: default
 - Mannschaft: default
 - Ausschnitt: default
-- Gattung: Hose
-- Futter: default
-- Extras: Kordelzug
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07KSBMD8D{{</world>}}

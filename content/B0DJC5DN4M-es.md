@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Plantilla cómoda diseñada para proporcionar una amortiguación suave gracias a su talón extragrueso
 - PUMA Logotipo en la lengüeta
+- Plantilla cómoda diseñada para proporcionar una amortiguación suave gracias a su talón extragrueso
 - PUMA Tira en los laterales
 
 [🛒 Comprar!!!]({{< param buyurl >}})

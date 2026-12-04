@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Bordes abiertos en la parte inferior
-- Pierna estrecha y cintura media
 - Vaqueros clásicos de 5 bolsillos
 - Calidad probada
+- Pierna estrecha y cintura media
 - Vaqueros tobilleros ajustados
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

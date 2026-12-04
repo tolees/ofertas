@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cintura: Media
 - Longitud del tamaño: hasta el tobillo
+- Cintura: Media
 - Detalles de las piernas: dobladillos para voltear
 
 [🛒 Aquí!!!]({{< param buyurl >}})

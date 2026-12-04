@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Control Ultimate Edition - SPA'
-date: 2026-12-02 08:12:17
+date: 2026-12-04 10:09:56
 image: 'https://m.media-amazon.com/images/I/51d5FGpHw4L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H1N7YF14/?tag=tolees-21'
 descuento: '50.15'
-average: '21.59'
+average: '20.926'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

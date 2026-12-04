@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cárdigan
 - holgado
+- Cárdigan
 - Botones
 - Tejido grueso
 

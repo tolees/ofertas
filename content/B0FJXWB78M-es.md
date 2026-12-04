@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Battlefield 6 Standard Edition PS5 | Videojuegos | Castellano'
-date: 2026-12-01 20:19:37
+date: 2026-12-04 11:44:47
 image: 'https://m.media-amazon.com/images/I/513I4bzeyFL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FJXWB78M/?tag=tolees-21'
 descuento: '58.83'
-average: '39.621282051282037'
+average: '39.248249999999992'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

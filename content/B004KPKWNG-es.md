@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Conjunto de 3 piezas, incluye corona y cetro plateados
-- Traje lavable en lavadora y accesorios que se limpian en la superficie
-- Bonito vestido satinado con volantes y detalles reales
 - Vestido confeccionado con materiales resistentes, lavables en la lavadora.
+- Bonito vestido satinado con volantes y detalles reales
+- Traje lavable en lavadora y accesorios que se limpian en la superficie
+- Conjunto de 3 piezas, incluye corona y cetro plateados
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B004KPKWNG{{</world>}}

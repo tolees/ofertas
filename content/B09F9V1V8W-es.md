@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Posee un color oro cálido. En nariz, representa una explosión de fruta fresca con jugosa manzana roja, grosella negra y ralladura de limón, complementada con notas dulces de vainilla, toffee y un toque a nueces
-- Whisky escocés: elaborado en Escocia a partir de cebada malteada y grano
-- Dulce y cremoso en boca. Notas de tarta de manzana casera y natillas de vainilla, entralazadas con cuajada de limón, caramelo y toffee. Posee un retro gusto dulce y suave.
-- Declaración de edad de 10 años, que aporta profundidad y carácter
-- Contenido de alcohol (alc/vol): 40.0 percent by volume
 - Madurado exclusivamente en barricas de roble americano que anteriormente han contenido whisky americano
+- Declaración de edad de 10 años, que aporta profundidad y carácter
+- Whisky escocés: elaborado en Escocia a partir de cebada malteada y grano
+- Contenido de alcohol (alc/vol): 40.0 percent by volume
+- Posee un color oro cálido. En nariz, representa una explosión de fruta fresca con jugosa manzana roja, grosella negra y ralladura de limón, complementada con notas dulces de vainilla, toffee y un toque a nueces
+- Dulce y cremoso en boca. Notas de tarta de manzana casera y natillas de vainilla, entralazadas con cuajada de limón, caramelo y toffee. Posee un retro gusto dulce y suave.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B09F9V1V8W{{</world>}}

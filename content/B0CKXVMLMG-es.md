@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Forro textil
 - Cierre con correas autoadherentes
 - Forro textil
 - Horma clásica
+- Forro textil
 - Empeine sintético
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

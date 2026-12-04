@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Fit: Loose
 - Desigual
+- Color: Liso
 - Detalle de volante en el cuello
 - Manga: Larga
-- Color: Liso
 - Escote en V
 
 [🛒 Comprar!!!]({{< param buyurl >}})

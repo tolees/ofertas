@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Liquido
-- Con 30 aceites esenciales
 - Elimina olor y perfumador
+- Con 30 aceites esenciales
 - Aroma fresco con fragancia Flor Azul
 
 [🛒 Comprar!!!]({{< param buyurl >}})

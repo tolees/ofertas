@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- __Colección: __ Colección Lineguide
-- Material: tela 100% poliéster reciclado
-- Compartimento más pequeño con posibilidad de organización
 - Compartimentos: compartimento principal grande
+- __Colección: __ Colección Lineguide
+- Compartimento más pequeño con posibilidad de organización
+- Material: tela 100% poliéster reciclado
 - __Caídas: __ Tirantes acolchados ajustables
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'PLAYMOBIL Dollhouse 70985 Casa Muñecas Maletín con Mango Plegable Juguetes para niños a Partir de 4 años'
-date: 2026-12-01 02:17:17
+date: 2026-12-03 17:08:56
 image: 'https://m.media-amazon.com/images/I/51gNb90guYL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09KHF5YJ1/?tag=tolees-21'
 descuento: '50.01'
-average: '29.871917808218967'
+average: '29.608399999999794'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Cordones
-- Forro textil
 - Horma clásica
+- Forro textil
 - Empeine textil
 
 [🛒 Visítala!!!]({{< param buyurl >}})

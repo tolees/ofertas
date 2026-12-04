@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ligeras y flexibles
 - Fáciles de limpiar
+- Ligeras y flexibles
 - Comodidad de 360 grados
 
 [🛒 Aquí!!!]({{< param buyurl >}})

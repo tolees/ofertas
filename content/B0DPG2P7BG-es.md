@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cuffs
 - Rib at Collar
 - Material: algodón, poliéster, 280 g/m2
 - Ajuste normal: Ajuste normal
+- Cuffs
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DPG2P7BG{{</world>}}

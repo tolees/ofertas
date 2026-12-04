@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cuello redondo
-- Corte clásico
 - Puños y dobladillo de canalé
-- 70% algodón / 30% poliéster (reciclado)
-- Dobladillo trasero ligeramente más corto
+- Corte clásico
 - Contiene al menos un 70% de material reciclado y renovable
+- Dobladillo trasero ligeramente más corto
 - Hombros con la costura caída
+- Cuello redondo
+- 70% algodón / 30% poliéster (reciclado)
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CZTYXN13{{</world>}}

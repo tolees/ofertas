@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Desigual
 - Abotonadura frontal
-- Cuello: de Camisa
-- Estampado floral
 - Manga: Larga
 - Fit: Regular
-- Desigual
+- Estampado floral
+- Cuello: de Camisa
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DW9JD8YV{{</world>}}

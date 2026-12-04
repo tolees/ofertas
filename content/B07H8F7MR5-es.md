@@ -1,8 +1,8 @@
 ---
 layout: post
 title: 'Pyramid International Super Mario - Caja Regalo Mario'
-date: 2026-12-02 08:45:41
-image: 'https://m.media-amazon.com/images/I/417mfw-LbwL._SL500_._SL400_.jpg'
+date: 2026-12-03 12:37:09
+image: 'https://m.media-amazon.com/images/I/414fWuPlEcL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07H8F7MR5/?tag=tolees-21'
 descuento: '49.04'
-average: '9.7568000000000126'
+average: '9.744444444444456'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

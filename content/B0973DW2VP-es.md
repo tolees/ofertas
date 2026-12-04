@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'HARIBO FUNKY MIX 1 x 1 Kg | Surtido de Caramelos de Goma y Regaliz Distintas Texturas y Sabores Incluye Ositos de Oro Huevos Fritos y Fresones'
-date: 2026-12-01 09:23:54
+date: 2026-12-03 11:50:26
 image: 'https://m.media-amazon.com/images/I/51O5z6Z0VsL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0973DW2VP/?tag=tolees-21'
 descuento: '49.12'
-average: '7.0576923076923057'
+average: '7.0187499999999981'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

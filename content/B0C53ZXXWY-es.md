@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Forro textil
 - Parte superior de piel
+- Forro textil
 - Horma clásica
 - Cierre de cordones
 

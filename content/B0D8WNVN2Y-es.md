@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Shirt collar
-- Lightweight fabric
-- Provides comfort
 - Button fly
+- Provides comfort
+- Lightweight fabric
 - Long sleeves
+- Shirt collar
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D8WNVN2Y{{</world>}}

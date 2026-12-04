@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Futter: default
-- Mannschaft: default
-- Gattung: Unterwäsche
 - Ausschnitt: Stehkragen
+- Mannschaft: default
 - Extras: default
+- Gattung: Unterwäsche
+- Futter: default
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B08LNZV6GN{{</world>}}

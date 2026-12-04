@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ajuste: __ Slightly floose
 - Bottom curved
 - Cuello:
+- Ajuste: __ Slightly floose
 - Material: algodón y poliéster slub
 
 [🛒 Comprar!!!]({{< param buyurl >}})

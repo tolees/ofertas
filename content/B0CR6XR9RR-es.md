@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- La montura RXable permite el uso de lentes graduadas
+- Elegante y glamurosa forma de mariposa
 - El material de acetato garantiza ligereza, comodidad y durabilidad
 - Patillas ajustables con bisagra de 5 cilindros para mayor estabilidad de la montura
-- Elegante y glamurosa forma de mariposa
-- La montura RXable permite el uso de lentes graduadas
 - Tamaño grande y ajuste global
 
 [🛒 Comprar!!!]({{< param buyurl >}})

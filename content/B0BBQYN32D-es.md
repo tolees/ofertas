@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Topfinel Cortinas Salon 2 Piezas para Ventana Visillos De Anillos De Barra 140x225 Cortina Translucida para La Habitacion De Matriomonio Visillo Beis De Dormitorios Y Comedor Decoracion La Casa'
-date: 2026-12-02 09:25:23
+date: 2026-12-04 07:38:35
 image: 'https://m.media-amazon.com/images/I/41v1kmQ5f6L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

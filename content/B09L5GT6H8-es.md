@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Perfil bajo
 - Exterior de piel flexible con capas de ante superpuestas
+- Perfil bajo
 - Entresuela de goma de perfil bajo
 
 [🛒 Aquí!!!]({{< param buyurl >}})

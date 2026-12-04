@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Fuerte
-- Flexible
 - Transparente
+- Flexible
+- Fuerte
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B009NVT4PY{{</world>}}

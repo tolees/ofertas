@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Amortiguación AMPLIFOAM para mayor comodidad
 - Suela con agarre seguro en superficies mojadas
-- GORE-TEX impermeable y transpirable
 - Ideal para correr por senderos en condiciones climáticas adversas
+- Amortiguación AMPLIFOAM para mayor comodidad
+- GORE-TEX impermeable y transpirable
 - GEL en el talón para absorber el impacto
 
 [🛒 Comprar!!!]({{< param buyurl >}})

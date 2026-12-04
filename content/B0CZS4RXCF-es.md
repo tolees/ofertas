@@ -28,15 +28,15 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Empeine de malla con acabado que repele el agua y detalles reflectantes
-- Suela Adiwear
-- Banda de refuerzo
-- Mediasuela Cloudfoam
-- Cierre de cordones
-- Horma clásica
-- Peso: 301 g (talla 42 2/3)
-- Drop: 10 mm (talón: 34 mm / antepié: 24 mm)
 - Forro textil
+- Cierre de cordones
+- Empeine de malla con acabado que repele el agua y detalles reflectantes
+- Drop: 10 mm (talón: 34 mm / antepié: 24 mm)
+- Horma clásica
+- Banda de refuerzo
+- Peso: 301 g (talla 42 2/3)
+- Suela Adiwear
+- Mediasuela Cloudfoam
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZS4RXCF{{</world>}}

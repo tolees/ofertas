@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Conjunto Poké Ball con dos Pokémon construibles y dos Poké Ball
+- Incluye los populares Pokémon Pikachu y Ditto
 - Officially licensed by The Pokémon Company International
 - Las piezas pueden combinarse con todos los conjuntos de construcción de Pokémon de MEGA y son compatibles con las principales marcas
-- Incluye los populares Pokémon Pikachu y Ditto
 - Ideales a partir de 7 años, estos juguetes de construcción ayudan a fomentar la creatividad y a desarrollar la capacidad de resolución de problemas
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

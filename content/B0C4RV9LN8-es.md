@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Plantilla ligera y acolchada y cómoda
 - Estilo de meter con un cierre de empeine ajustable
+- Plantilla ligera y acolchada y cómoda
 - Suela de tracción flexible
 
 [🛒 Aquí!!!]({{< param buyurl >}})

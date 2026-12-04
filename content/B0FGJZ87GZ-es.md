@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Color: Negro
-- Colección primavera-verano
-- Vestido manga larga de la colección mujer
 - Hecho en: China
+- Vestido manga larga de la colección mujer
+- Colección primavera-verano
 - 100 % viscosa
 
 [🛒 Visítala!!!]({{< param buyurl >}})

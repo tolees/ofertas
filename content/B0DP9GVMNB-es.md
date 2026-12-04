@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'Quiksilver MW Neps SS - Camiseta para Hombre Paquete de 1'
-date: 2026-07-22 08:50:31
+title: 'QuiksilverMw Neps - Camiseta de Manga Corta - Hombre - Azul.'
+date: 2026-12-03 11:36:43
 image: 'https://m.media-amazon.com/images/I/31YYFRMRJ9L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B0DP9GVMNB-es Quiksilver MW Neps SS - Camiseta para Hombre Paquete de 1'
+slug: 'B0DP9GVMNB-es QuiksilverMw Neps - Camiseta de Manga Corta - Hombre - Azul.'
 sku: 'B0DP9GVMNB-es'
 tags: [ '🇪🇸', ]
-actualPrice: 15.0 EUR
+actualPrice: 10.5 EUR
 currency: EUR
-price: 15.0
+price: 10.5
 comparePrice: 25.0 EUR
-prodname: 'Quiksilver MW Neps SS - Camiseta para Hombre Paquete de 1'
+prodname: 'QuiksilverMw Neps - Camiseta de Manga Corta - Hombre - Azul.'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DP9GVMNB/?tag=tolees-21'
-descuento: '40.00'
-average: '15.0'
+descuento: '58.00'
+average: '12.75'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
@@ -28,10 +28,6 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Quiksilver woven label at side seam
-- Cuello:
-- Logotipo embroidery on chest
-- Material: algodón, poliéster nep jersey fabric [160 g/m2]
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DP9GVMNB{{</world>}}

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Diseño ligero y flexible
 - Detalles distintivos de la marca
 - Con un ajuste cómodo
+- Diseño ligero y flexible
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DJ9LTDZ4{{</world>}}

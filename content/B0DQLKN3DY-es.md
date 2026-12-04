@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Suela de espuma ligera
 - Tenis con combinaciones de materiales
 - Banda en contraste con logotipo clásico
-- Suela de espuma ligera
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DQLKN3DY{{</world>}}

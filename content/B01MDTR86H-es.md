@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Correa de piel gruesa
+- Logotipo estampado en el extremo
 - Proporciona comodidad
 - Una mirada original
-- Logotipo estampado en el extremo
 - Hebilla de metal pintado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

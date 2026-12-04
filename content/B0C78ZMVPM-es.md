@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Lencería
 - Pure Micro N Café Latte
 - Para mujer
-- Lencería
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C78ZMVPM{{</world>}}

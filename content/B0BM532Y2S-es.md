@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre: cremallera
 - Suela: Caucho
-- Forma del talón: plano
+- Cierre: cremallera
 - Parte superior: cuero
+- Forma del talón: plano
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BM532Y2S{{</world>}}

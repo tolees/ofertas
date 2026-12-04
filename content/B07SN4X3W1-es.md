@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Adecuado para días calurosos
 - Ofrece una comodidad óptima
-- Este producto es original Levis
 - Presenta el logotipo de la marca
+- Este producto es original Levis
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07SN4X3W1{{</world>}}

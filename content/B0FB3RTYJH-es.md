@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Cómoda cuña
-- Fabricada en material efecto piel y tejido
 - Sandalia de mujer con tiras cruzadas
+- Fabricada en material efecto piel y tejido
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FB3RTYJH{{</world>}}

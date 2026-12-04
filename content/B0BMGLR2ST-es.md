@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Puños : Puños acanalados
 - Cuello : Cuello redondo
-- Corte : Corte regular
 - Artículo : Jersey de punto
+- Puños : Puños acanalados
+- Corte : Corte regular
 - Manga : Manga larga
 
 [🛒 Visítala!!!]({{< param buyurl >}})

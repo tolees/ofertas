@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ranuras laterales
-- G-Star RAW bordado en el pecho
-- Escote acanalado y inserto
-- Etiqueta tejida G-Star Originals en la costura lateral inferior
 - Puños acanalados
+- Etiqueta tejida G-Star Originals en la costura lateral inferior
+- Escote acanalado y inserto
+- G-Star RAW bordado en el pecho
+- Ranuras laterales
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DSWJHBQW{{</world>}}

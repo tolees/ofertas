@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Cuello : Cuello italiano
 - Detalles : Detalle de cremallera
 - Artículo : Chaqueta bomber
-- Cuello : Cuello italiano
 - Cierre : Cierre de cremallera
 - Manga : Manga larga
 

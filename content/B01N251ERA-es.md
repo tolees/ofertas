@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Se puede montar fácilmente
 - Amortigua el sonido
 - Sordina para violín
+- Se puede montar fácilmente
 - Metálico con apagador de plástico
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

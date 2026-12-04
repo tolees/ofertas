@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Forro Shearling
 - Cordones redondos
-- Logotipo de metal
-- Ojales de
 - Mezcla de piel nobuck y nailon balístico
+- Ojales de
+- Logotipo de metal
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07DGGL7QM{{</world>}}

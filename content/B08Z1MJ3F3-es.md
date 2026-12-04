@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Máxima comodidad
 - Tipo de fábrica: 100% Poliester
+- Máxima comodidad
 - Rib en puños, cuello, cintura y bajo para un ajuste más óptimo
 - Producto de alta calidad
 - Producto que combina tradición e innovación

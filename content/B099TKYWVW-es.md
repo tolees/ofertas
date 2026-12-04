@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Logotipo N de gran tamaño
 - Parte superior de gamuza y malla sin respaldo
 - Punta de goma asimétrica
 - Entresuela de EVA
-- Logotipo N de gran tamaño
 - Suela ondulada a gran escala con texto de la marca
 
 [🛒 Comprar!!!]({{< param buyurl >}})

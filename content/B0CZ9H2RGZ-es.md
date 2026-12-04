@@ -28,13 +28,13 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- 100% poliéster (reciclado)
-- Diseño de secado rápido
-- Costuras de los hombros desplazadas hacia atrás
-- Tejido transpirable
 - Refuerzos bajo las sisas
-- Corte clásico
 - CLIMACOOL
+- Costuras de los hombros desplazadas hacia atrás
+- 100% poliéster (reciclado)
+- Corte clásico
+- Tejido transpirable
+- Diseño de secado rápido
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CZ9H2RGZ{{</world>}}

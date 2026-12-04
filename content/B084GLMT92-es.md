@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- El sacapuntas dispone de una cuchilla de acero afilada y resistente, ideal para todo tipo de lápices.
+- Sacapuntas con cuchilla de seguridad: este sistema evita que se pueda separar la hoja del cuerpo del sacapuntas.
 - Combinación de goma de borrar y sacapuntas doble (uno estándar y otro MAXI) con depósito. Diseño COMPACT serie Sunset.
 - Gomas de borrar de recambio disponibles (modelo 430).
 - Diseño original creado por el departamento de I+D de MILAN.
-- Sacapuntas con cuchilla de seguridad: este sistema evita que se pueda separar la hoja del cuerpo del sacapuntas.
-- El sacapuntas dispone de una cuchilla de acero afilada y resistente, ideal para todo tipo de lápices.
 - Goma cuadrada suave de caucho sintético tipo miga de pan.
 - Colores: lila, verde y amarillo.
 

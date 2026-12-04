@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'OAEBLLE Microscopio para Niños Microscopio Digital Infantil 4K Pantalla IPS 2.4" Zoom 1000X Lupa Portátil 8 LED y Cámara Vídeo Juguetes Stem Regalo Cumpleaños Niño y Niña 3-12 Años - Mandarina'
-date: 2026-12-02 08:40:20
+date: 2026-12-03 18:37:26
 image: 'https://m.media-amazon.com/images/I/51KUAYLtgRL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FGJ9LC6J/?tag=tolees-21'
 descuento: '38.64'
-average: '39.788'
+average: '38.266666666666666'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

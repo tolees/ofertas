@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Parte superior de lona 170 g
-- Logotipo impreso HD
 - Suela de goma pegajosa resistente a la abrasión
 - Construcción vulcanizada
+- Logotipo impreso HD
+- Parte superior de lona 170 g
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00L9DUBNI{{</world>}}

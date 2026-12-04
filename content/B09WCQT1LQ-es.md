@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Mannschaft: default
 - Ausschnitt: default
 - Futter: default
 - Extras: Schild gebogen
+- Mannschaft: default
 - Gattung: Mütze
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

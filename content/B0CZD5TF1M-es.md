@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bolsillos laterales con cremallera compatibles con mochila
-- Corte clásico
 - Cierre de cremallera, cuello alto y capucha
 - Puños semielásticos
+- Corte clásico
 - 87% poliéster (reciclado) / 13% elastano
+- Bolsillos laterales con cremallera compatibles con mochila
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZD5TF1M{{</world>}}

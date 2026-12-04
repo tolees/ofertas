@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - GARANTÍA DE CINCO AÑOS: Para mayor tranquilidad, el compresor incluye una garantía de cinco años, que abarca mano de obra, transporte, eliminación y reposición de gas, mantenimiento general y gastos de servicio
 - DISEÑO OPTISPACE: Ofrece montones de opciones de almacenamiento y abundante espacio entre estantes y los cajones del congelador pueden ponerse y quitarse fácilmente, facilitando un almacenamiento cómodo y sin esfuerzo
-- PUERTA REVERSIBLE: Para que lo puedas colocar en cualquier espacio de tu cocina y se adapte por completo a tus necesidades
 - CAJÓN MAXIBOX: El congelador viene con un cajón MaxiBox extragrande con más espacio para toda tu comida congelada, puedes extraerlo completamente y permanece asegurado en su posición
+- PUERTA REVERSIBLE: Para que lo puedas colocar en cualquier espacio de tu cocina y se adapte por completo a tus necesidades
 - CONGELADOR LOWFROST: Minimiza la acumulación de escarcha con circuitos de refrigeración ocultos que facilitan la descongelación y reducen la frecuencia del deshielo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

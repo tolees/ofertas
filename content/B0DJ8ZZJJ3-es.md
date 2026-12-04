@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Con una suela flexible
-- Detalles distintivos de la marca
 - Diseño ligero y cómodo
+- Detalles distintivos de la marca
+- Con una suela flexible
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DJ8ZZJJ3{{</world>}}

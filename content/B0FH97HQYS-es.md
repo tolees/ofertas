@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Redkey W15 Aspiradora Fregadora Sin Cable en Seco y Húmedo 26.000 Pa Autolimpieza y Fregado 910ml Doble Depósito 3 Modos 6mm Limpieza de Bordes Pantalla LED para Pelos de Mascotas y Suelos'
-date: 2026-12-02 14:26:40
+date: 2026-12-03 20:15:50
 image: 'https://m.media-amazon.com/images/I/311omeZSS8L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

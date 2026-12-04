@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela de goma helada para una tracción y agarre en varias ficies
 - Entresuela de EVA cortada para una amortiguación ligera
+- Suela de goma helada para una tracción y agarre en varias ficies
 - Parte de cuero
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- No es resistente al agua
 - Clarks Detalles de la marca
+- No es resistente al agua
 - Puntera cerrada
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- CLIMACOOL
+- Visera curvada
 - Cierre autoadherente ajustable en la nuca
 - Cinta transpirable para el sudor de la frente
 - Talla única
-- Visera curvada
+- CLIMACOOL
 - 100% poliéster (reciclado)
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

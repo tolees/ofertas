@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Un lienzo en blanco para la expresión propia
-- Un icono del estilo estadounidense
-- Este producto es original Levis
 - Vaqueros azules originales desde 1873
+- Este producto es original Levis
+- Un icono del estilo estadounidense
 - Corte recto original
 
 [🛒 Aquí!!!]({{< param buyurl >}})

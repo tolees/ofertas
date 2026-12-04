@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuello: en V
+- Estampado Paisley
+- Manga: Larga
 - Desigual
 - Cierre: de botones
-- Manga: Larga
+- Cuello: en V
 - Fit: Balloon
-- Estampado Paisley
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DW9HBDKQ{{</world>}}

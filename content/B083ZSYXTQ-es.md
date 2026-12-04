@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Durabilidad con material sostenible
-- Hecho de algodón suave
-- De manga corta
 - Camiseta con cuello dividido para hombre
+- De manga corta
+- Hecho de algodón suave
+- Durabilidad con material sostenible
 - Tela elástica para mayor comodidad
 
 [🛒 Aquí!!!]({{< param buyurl >}})

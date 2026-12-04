@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - 100% poliéster (reciclado)
-- Corte clásico
 - Aberturas laterales
+- Corte clásico
 - Cintura elástica con cordón
 
 [🛒 Comprar!!!]({{< param buyurl >}})

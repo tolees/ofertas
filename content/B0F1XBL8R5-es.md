@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cordones
-- Suela de goma
 - Plantilla textil
+- Suela de goma
 - Empeine de piel sintética
 - Horma clásica
 

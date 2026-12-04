@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Steelbook
-- Figura de Jin (25 cm)
-- Placa metálica
 - Anillo de metal de Leroy Smith
 - Pegatinas, cartas coleccionables y ficha de arcade
+- Placa metálica
+- Steelbook
+- Figura de Jin (25 cm)
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CGDTQRFV{{</world>}}

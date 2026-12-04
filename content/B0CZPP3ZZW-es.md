@@ -29,11 +29,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Tiro medio
-- Bolsillos frontales en la chaqueta y el pantalón
 - Cierre de cremallera y cuello alzado
+- 100% poliéster (reciclado)
 - Cintura elástica con cordón
 - Corte clásico
-- 100% poliéster (reciclado)
+- Bolsillos frontales en la chaqueta y el pantalón
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CZPP3ZZW{{</world>}}

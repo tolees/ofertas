@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Polo clásico liso
+- Con discreto logotipo bordado en el pecho tono sobre tono
 - Corte entallado
 - Hecho de algodón puro
-- Con discreto logotipo bordado en el pecho tono sobre tono
-- Polo clásico liso
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DFRH58YY{{</world>}}

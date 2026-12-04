@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Daypack
-- Tejido de poliéster reciclado 600D
 - Organizador de accesorios en el interior
+- Tejido de poliéster reciclado 600D
 - 2 compartimentos principales
 - Gran logotipo serigrafiado en la parte delantera o impresión de superficie completa
 

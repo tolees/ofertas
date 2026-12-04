@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Cuidara la piel de su perro
 - Pienso natural , sino conservantes , colorantes o saborizantes
 - Monoprotéico y hipoalergénico
-- Cuidara la piel de su perro
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00O4BSYLS{{</world>}}

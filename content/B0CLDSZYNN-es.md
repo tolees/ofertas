@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Forro : Forro de poliéster para una sensación cómoda
-- Artículo : Abrigo de lana
-- Cuello : Cuello alto
-- Cierre : Cierre de botones
-- Largo/talla : Corto
 - Puños : Puños abotonados
-- Funcionalidad : Resistente al viento
+- Cuello : Cuello alto
 - Bolsillos : Bolsillos delanteros
+- Funcionalidad : Resistente al viento
+- Cierre : Cierre de botones
+- Forro : Forro de poliéster para una sensación cómoda
+- Largo/talla : Corto
+- Artículo : Abrigo de lana
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CLDSZYNN{{</world>}}

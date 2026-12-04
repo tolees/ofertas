@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Para género femenino
 - Fragancia personal
+- Para género femenino
 - Producto número: 1127774
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre autoadherente
-- Suela de goma que no deja marcas
 - Horma clásica
+- Cierre autoadherente
 - Forro textil
+- Suela de goma que no deja marcas
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CN78HYRD{{</world>}}

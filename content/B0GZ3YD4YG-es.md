@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Eastpak Mochila Pak r Acolchada : icónica Mochila de Uso Diario con Bolsillos Acolchados en la Parte Trasera y Delantera Capacidad 24 L 40 x 30 x 18 cm - Brize Retro Navy'
-date: 2026-12-02 09:49:18
+date: 2026-12-03 20:04:42
 image: 'https://m.media-amazon.com/images/I/41OF-KeK0cL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

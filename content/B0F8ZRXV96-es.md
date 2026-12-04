@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- La marca inglesa para toda la familia
 - Consigue el look NEXT
 - NEXT - la marca inglesa para el hogar y la familia
+- La marca inglesa para toda la familia
 - Básicos atemporales
 - Looks a la última
 

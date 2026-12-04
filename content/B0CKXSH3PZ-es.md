@@ -28,15 +28,15 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Horma clásica
-- Empeine textil con puntera reforzada
-- Contiene al menos un 20% de material reciclado y renovable
-- Drop: 10 mm (talón: 27 mm / antepié: 17 mm)
 - Peso: 390 g (talla 42 2/3)
 - RAIN.RDY
-- Suela Traxion
-- Mediasuela de EVA
+- Empeine textil con puntera reforzada
+- Horma clásica
+- Contiene al menos un 20% de material reciclado y renovable
 - Forro textil
+- Mediasuela de EVA
+- Suela Traxion
+- Drop: 10 mm (talón: 27 mm / antepié: 17 mm)
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CKXSH3PZ{{</world>}}

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Puños y dobladillo elásticos
-- 100% poliéster (reciclado)
 - Bolsillos frontales de ojal
-- Compra 1 talla más grande
 - Tejido transpirable AEROREADY
+- Compra 1 talla más grande
+- 100% poliéster (reciclado)
+- Puños y dobladillo elásticos
 - Puños y dobladillo elásticos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Loose Fit
+- Chest pocket
 - Rib knit cuffs
+- Loose Fit
 - Rib knit crew neck
 - Long Sleeve
-- Chest pocket
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B078HPTRGG{{</world>}}

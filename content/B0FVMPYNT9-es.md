@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Estampado gráfico en el pecho
+- Bajo recto
 - Cuello redondo
 - Largo regular
-- Bajo recto
 - Corte regular
 
 [🛒 Comprar!!!]({{< param buyurl >}})

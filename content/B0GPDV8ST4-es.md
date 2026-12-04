@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Drasanvi Colageno Complex + Acido Hialuronico Vitamina C Biotina | Colágeno Marino Hidrolizado 5 tipos |Acción Completa Piel-Uñas-Cabello-Articulaciones-Huesos | Multi Colageno 60 Comprimidos'
-date: 2026-12-01 16:10:37
+date: 2026-12-03 17:17:17
 image: 'https://m.media-amazon.com/images/I/41a3cveGXCL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GPDV8ST4/?tag=tolees-21'
 descuento: '54.54'
-average: '11.653'
+average: '11.41818181818182'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

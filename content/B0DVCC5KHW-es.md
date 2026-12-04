@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Logo bordado en el pecho
-- Cuello: Redondo
-- Mangas con acabados rib
-- Manga: Larga
-- Colección AW25
 - Desigual
+- Colección AW25
+- Cuello: Redondo
+- Manga: Larga
+- Mangas con acabados rib
+- Logo bordado en el pecho
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DVCC5KHW{{</world>}}

@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Parte superior de piel
-- Suela de goma vulcanizada
 - Horma clásica
+- Parte superior de piel
+- Cierre de cordones
 - Forro textil
 - Mediasuela con amortiguación
-- Cierre de cordones
+- Suela de goma vulcanizada
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DK6VGWC8{{</world>}}

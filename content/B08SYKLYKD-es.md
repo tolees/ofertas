@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- 29 cm de altura x 41 cm de ancho x 16 cm de profundidad
 - 100% poliamida
 - Bolsa para portátil
-- 29 cm de altura x 41 cm de ancho x 16 cm de profundidad
 - Peso de 0,81 kg y volumen de 18,5 l
 - Repelente al agua
 

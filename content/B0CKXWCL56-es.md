@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Gattung: Handschuh
 - Ausschnitt: default
 - Mannschaft: default
-- Futter: default
-- Gattung: Handschuh
 - Extras: default
+- Futter: default
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CKXWCL56{{</world>}}

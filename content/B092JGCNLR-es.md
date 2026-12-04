@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Super Dux Tech Canvas DWR
-- Tafetán elástico acolchado
 - Rugged Flex – Facilita el movimiento
 - Rain Defender - Acabado duradero repelente al agua
+- Tafetán elástico acolchado
+- Super Dux Tech Canvas DWR
 - Ajuste relajado
 
 [🛒 Visítala!!!]({{< param buyurl >}})

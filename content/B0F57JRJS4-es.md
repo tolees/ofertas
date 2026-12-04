@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Sudadera de cuello redondo de tejido cepillado con pequeños gráficos en el pecho
 - Gran obra de arte en la parte posterior y etiqueta tejida con logotipo insertado en la costura lateral
+- Sudadera de cuello redondo de tejido cepillado con pequeños gráficos en el pecho
 - Acabado en carbono capturado
 
 [🛒 Comprar!!!]({{< param buyurl >}})

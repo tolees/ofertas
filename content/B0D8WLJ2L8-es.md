@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Cuello acanalado
 - Puños y cintura acanalados
-- Cierre de cremallera
 - Bolsillos de parche en la cintura, botón a presión oculto
 - Bolsillo interior
+- Cierre de cremallera
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D8WLJ2L8{{</world>}}

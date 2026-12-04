@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Tamaño Cuchara: 140 mm
 - Acero Inoxidable 18/10 y espesor 2,5 mm
-- Juego Cucharas Café
 - Monoblock de una pieza
 - 6 cucharas envuelta en un display
+- Juego Cucharas Café
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00J3ZVMCS{{</world>}}

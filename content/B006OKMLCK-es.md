@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Descubre todas las marcas de EMP!
-- Ajuste : Ancho
-- Festival, Ropa casual
 - Pantalones || Longitud: Normal || altura de la cintura: Talla Mediana
+- Festival, Ropa casual
+- Ajuste : Ancho
 - Pantalones Cargo con las siguientes características:
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

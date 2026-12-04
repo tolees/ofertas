@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Camiseta de manga corta de 100% algodón
+- Detalles distintivos de la marca
 - Tejido ligero y suave
 - Amplia libertad de movimiento
-- Detalles distintivos de la marca
-- Camiseta de manga corta de 100% algodón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BTMPXZ16{{</world>}}

@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tiene detalles distintivos de la marca
-- Pantalones térmicos
 - Ofrece comodidad y libertad de movimiento
+- Pantalones térmicos
+- Tiene detalles distintivos de la marca
 - Tejido transpirable
 
 [🛒 Aquí!!!]({{< param buyurl >}})

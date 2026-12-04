@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Material interior: sintético
-- Forma del tacón: sin tacón
 - Suela: Caucho
+- Forma del tacón: sin tacón
+- Material interior: sintético
 - Material exterior: poliéster
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

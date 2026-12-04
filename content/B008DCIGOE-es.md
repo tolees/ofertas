@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Producto que combina tradición e innovación
-- Papel A4
-- 100 hojas
 - 80 g
+- 100 hojas
+- Papel A4
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B008DCIGOE{{</world>}}

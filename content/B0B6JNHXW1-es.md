@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte grande con hombros superpuestos
-- Bolsillo interior y ribetes
-- Corte largo
-- Hecho de poliéster con forro de tafetán
 - Abrigo clásico de hombre con cuello de solapa
+- Corte largo
+- Bolsillo interior y ribetes
+- Corte grande con hombros superpuestos
+- Hecho de poliéster con forro de tafetán
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0B6JNHXW1{{</world>}}

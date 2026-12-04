@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Camiseta de manga corta
 - Estilo informal
+- Camiseta de manga corta
 - Cuello redondo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

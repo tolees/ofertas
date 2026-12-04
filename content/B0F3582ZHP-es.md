@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Lave la prenda del revés con colores similares
+- Use solo blanqueador sin cloro cuando sea necesario
 - Tejido muy suave de mezcla de algodón que proporciona comodidad durante todo el día
 - Cuello acanalado
 - Confección con material elástico en 4 direcciones que permite una mayor movilidad en cualquier dirección
-- Lave la prenda del revés con colores similares
-- Use solo blanqueador sin cloro cuando sea necesario
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F3582ZHP{{</world>}}

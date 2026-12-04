@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Deliciosas y esponjosas nubes
+- Sin gluten
+- Un aperitivo divertido para personas de todas las edades
 - Espumas dulces
 - Irresistible mix de sabores
-- Un aperitivo divertido para personas de todas las edades
-- Sin gluten
-- Deliciosas y esponjosas nubes
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0117PKFY2{{</world>}}

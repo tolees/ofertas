@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Pantalones cortos || Merch para fans y divertido || Patrón: Liso
 - Descubre todas las marcas de EMP!
 - Medidas: tamaño estándar
-- Ropa de Calle
-- Pantalones cortos || Merch para fans y divertido || Patrón: Liso
 - Pantalones cortos con las siguientes características:
+- Ropa de Calle
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08TLMC4QZ{{</world>}}

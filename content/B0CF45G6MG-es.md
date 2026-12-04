@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Marca: JARSEEN
-- Tipo de producto: SOCKS
 - Tamaño: 36-42
+- Tipo de producto: SOCKS
+- Marca: JARSEEN
 - JARSEEN 3 Caja Regalo Navidad Calcetines Dia de san Valentin Super Suaves Cómodos Calentar Mujer DIY Rosa, Amarillo, Morado, EU 36-42
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Camiseta algodón manga larga
-- Corte Slim
 - Cuello redondo
+- Corte Slim
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09RMNGK22{{</world>}}

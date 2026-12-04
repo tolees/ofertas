@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- De secado rápido
 - Tela elástica
-- La base para look
-- Pack de 1 para hombre
+- De secado rápido
 - Rematado con la icónica marca PUMA
+- Pack de 1 para hombre
+- La base para look
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D8VT79HC{{</world>}}

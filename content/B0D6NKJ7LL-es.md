@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Composición: 100 % algodón
 - Instrucciones de cuidado: lavable a máquina
 - Ajuste: recto regular
-- Composición: 100 % algodón
 - Pantalones vaqueros, pantalones largos
 - Tipo elástico: no elástico
 

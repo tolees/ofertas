@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- De Joumma Bags.
 - Organiza todos los accesorios de manera práctica y accesible para tenerlos siempre a mano cuando más lo necesites. Asa lateral para colgarlo fácilmente o llevarlo de la mano cómodamente.
 - Tres compartimentos independientes con cierre de cremallera para una organización óptima. Guarda lápices, bolígrafos, rotuladores y otros accesorios escolares.
+- De Joumma Bags.
 - Estuche de 22cm x 10cm x 9cm fabricado en Poliéster.
 - Tamaño compacto y ligero, ideal para llevarlo en la mochila escolar, carterón o bolso sin ocupar espacio extra.
 

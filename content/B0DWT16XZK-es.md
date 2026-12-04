@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Diseño moderno
 - Bolso de mano
+- Diseño moderno
 - Producto de cálida óptima
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'POP Funko Animation: Netflix Netflix KPOP Demon Hunters - Mira | Merchandising Oficial - Figura de Vinilo Coleccionable para Decoración - Regalo Friki de Cumpleaños'
-date: 2026-12-01 09:12:51
+date: 2026-12-04 11:17:02
 image: 'https://m.media-amazon.com/images/I/41ckht0z0pL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0G369FC5R/?tag=tolees-21'
 descuento: '50.00'
-average: '10.370000000000001'
+average: '9.58'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

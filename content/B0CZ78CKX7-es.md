@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Forro en la entrepierna
-- Tejido Infinitex
 - Corte ajustado
-- 78% poliamida (reciclada) / 22% elastano
+- Forro en la entrepierna
 - Pernera de corte medio
+- 78% poliamida (reciclada) / 22% elastano
+- Tejido Infinitex
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CZ78CKX7{{</world>}}

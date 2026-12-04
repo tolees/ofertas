@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cordones
-- Empeine de material sintético
+- Diseño en T
 - Suela de goma
+- Cordones
 - Diseño de perfil fino
 - Plantilla textil
-- Diseño en T
+- Empeine de material sintético
 - Horma clásica
 
 [🛒 Comprar!!!]({{< param buyurl >}})

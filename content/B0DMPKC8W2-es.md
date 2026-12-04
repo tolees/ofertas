@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Leather upper
 - Lace closure
+- Leather upper
 - EVA midsole
 - High-abrasion-resistant rubber outsole Textile lining
 

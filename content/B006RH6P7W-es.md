@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- - Bandeja inclinable: 39 x 29 cm.
-- Trípode extremadamente resistente.
-- Color: negro.
-- - Diámetro del trípode: 35 mm.
 - Altura regulable, fácil de transportar.
+- Trípode extremadamente resistente.
+- - Diámetro del trípode: 35 mm.
+- Color: negro.
+- - Bandeja inclinable: 39 x 29 cm.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B006RH6P7W{{</world>}}

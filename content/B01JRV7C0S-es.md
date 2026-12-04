@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Nombre del departamento: Unisex
 - Tipo de deporte: No aplicable (colecciones de temporada)
 - 100% poliéster tejido en marrón del equipo oficial
+- Nombre del departamento: Unisex
 - Corona contorneada ajustada con visera curvada frontal
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

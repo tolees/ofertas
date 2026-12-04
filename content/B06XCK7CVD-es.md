@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tipo de producto - Moldeador
 - Producto de buena calidad
+- Tipo de producto - Moldeador
 - Género - Unisex
 
 [🛒 Visítala!!!]({{< param buyurl >}})

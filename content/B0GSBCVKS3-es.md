@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Flamingueo - Tumbona Plegable - Silla Playa Plegable - Reclinable 5 Posiciones - Asa Fácil Transporte - Resistente al Agua - Tejido Poliéster - 97 x 50 x 8 cm'
-date: 2026-12-02 08:35:36
+date: 2026-12-03 10:42:19
 image: 'https://m.media-amazon.com/images/I/31TazmXIGyL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

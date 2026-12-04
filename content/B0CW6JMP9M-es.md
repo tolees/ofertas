@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Textil
+- Clarks Sandals, Saltway Trail, Dark Brown Lea, 9 (Men)
 - Velcro
 - Plano
-- Clarks Sandals, Saltway Trail, Dark Brown Lea, 9 (Men)
-- Textil
 - Caucho
 
 [🛒 Comprar!!!]({{< param buyurl >}})

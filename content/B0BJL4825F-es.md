@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Mediasuela de aspecto vulcanizado
+- Parte de nobuk sintético
 - Horma clásica
 - Forro textil
-- Parte de nobuk sintético
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BJL4825F{{</world>}}

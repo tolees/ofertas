@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela de goma para mayor agarre
 - Puma Logotipo de gato en la puntera y la lengüeta
+- Suela de goma para mayor agarre
 - Bota baja
 
 [🛒 Comprar!!!]({{< param buyurl >}})

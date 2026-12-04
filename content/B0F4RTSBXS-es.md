@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela de goma
 - Tommy Hilfiger Logotipo en relieve en el talón
 - Tommy Hilfiger Logotipo en el lateral y la lengüeta
+- Suela de goma
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F4RTSBXS{{</world>}}

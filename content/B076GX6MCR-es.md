@@ -31,8 +31,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - 100% poliamida
 - Repele el agua
 - Mochila mediana (con cordón)
-- 0,24 kg de peso y 15 L de volumen
 - 45 cm de alto x 39,5 cm de ancho x 0 cm de profundidad
+- 0,24 kg de peso y 15 L de volumen
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B076GX6MCR{{</world>}}

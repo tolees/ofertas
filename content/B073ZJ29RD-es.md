@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Conector USB-C y USB 3.0
-- Color plata
-- Capacidad de 32 GB
 - Gracias a USB 3.0, el stick alcanza tasas de transferencia de datos de hasta 70 MB / s
+- Capacidad de 32 GB
+- Color plata
+- Conector USB-C y USB 3.0
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B073ZJ29RD{{</world>}}

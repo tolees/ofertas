@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Diseño deportivo con cordones
-- Entresuela Flex Lite que absorbe los golpes
 - Parte superior de malla atlética suave
+- Entresuela Flex Lite que absorbe los golpes
+- Diseño deportivo con cordones
 - Suela de tracción de goma súper flexible
 - Skechers Plantilla acolchada de espuma viscoelástica refrigerada por aire
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Tommy Hilfiger Pantalón de Tela Mujer Washed Cotton Pernera Ancha Verde Woodridge 32W/32L'
-date: 2026-12-02 07:02:24
+date: 2026-12-04 11:45:01
 image: 'https://m.media-amazon.com/images/I/31Jq4Dio5lL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

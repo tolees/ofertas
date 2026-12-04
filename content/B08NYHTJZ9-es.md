@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tejido transpirable
 - Material resistente y duradero
 - Ofrece comodidad y libertad de movimiento
 - Cinturilla de tiro medio con cordón
+- Tejido transpirable
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08NYHTJZ9{{</world>}}

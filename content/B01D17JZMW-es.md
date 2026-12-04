@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Materiales resistentes a la intemperie: poliuretano duradero y poliéster.
 - Correas para mochila ergonómicas y acolchadas.
-- Bolso de viaje/mochila con 2 ruedas 55 (equipaje de mano: 2 días de viaje): 40 x 25 x 55 cm - 51 l - 2,4 kg.
-- Compartimento principal con correas cruzadas.
 - Paradiver Light: variada mezcla de modelos, desde equipaje de gran volumen hasta mochilas diarias.
+- Compartimento principal con correas cruzadas.
+- Bolso de viaje/mochila con 2 ruedas 55 (equipaje de mano: 2 días de viaje): 40 x 25 x 55 cm - 51 l - 2,4 kg.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B01D17JZMW{{</world>}}

@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Amortiguación
 - Comodidad
 - Zapatos deportivos
+- Amortiguación
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B078BMX92L{{</world>}}

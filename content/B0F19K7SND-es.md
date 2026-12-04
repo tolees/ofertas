@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Armor All Podium Series™ Hanging Car Air Freshener – Logo Fragancia Lights Out™ Eliminador de Olores para Coche Hasta 40 Días de Frescura Desarrollado en Colaboración con Oracle Red Bull Racing'
-date: 2026-11-25 01:06:20
+date: 2026-12-04 07:30:30
 image: 'https://m.media-amazon.com/images/I/41zUkhvnvOL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F19K7SND/?tag=tolees-21'
 descuento: '74.94'
-average: '1.0'
+average: '0.8'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

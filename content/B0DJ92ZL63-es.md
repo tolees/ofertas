@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ancho normal
 - Parte superior textil
 - Detalles de la marca PUMA
+- Ancho normal
 - Cierre con cordón
 
 [🛒 Aquí!!!]({{< param buyurl >}})

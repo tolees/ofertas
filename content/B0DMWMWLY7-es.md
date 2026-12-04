@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Con un estilo casual
 - Detalles distintivos de la marca
 - Diseño cómodo y ligero
+- Con un estilo casual
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DMWMWLY7{{</world>}}

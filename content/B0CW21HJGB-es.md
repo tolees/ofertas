@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Farming Simulator Kids presenta a la nueva generación el colorido y divertido mundo de la agricultura y la naturaleza floreciente, educándolos y entreteniéndolos en un entorno amigable y protegido en Nintendo Switch.
 - El juego es un cupón Code in a Box, no incluye un cartucho.
+- Farming Simulator Kids presenta a la nueva generación el colorido y divertido mundo de la agricultura y la naturaleza floreciente, educándolos y entreteniéndolos en un entorno amigable y protegido en Nintendo Switch.
 - Los niños exploran ubicaciones agrícolas para cultivar y cosechar cultivos saludables, plantar árboles altos y hermosos, o cuidar de adorables animales de granja como vacas, pollos o gansos en sus establos.
 - Con una estética encantadora, Farming Simulator Kids invita a los jóvenes jugadores a vivir una vida acogedora en la granja.
 

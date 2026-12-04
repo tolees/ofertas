@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Cinta distintiva en la parte interior del cuello
-- Tapeta de dos botones
 - Piqué de algodón elástico
+- Tapeta de dos botones
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FDL4CPPF{{</world>}}

@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Bolsa de gimnasio para llevar lo esencial
-- Construcción de tela duradera
 - PUMA Marca teamGOAL para mayor estilo
+- Construcción de tela duradera
 - Cierre de cordón para un fácil acceso
 
 [🛒 Comprar!!!]({{< param buyurl >}})

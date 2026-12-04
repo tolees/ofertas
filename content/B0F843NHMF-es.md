@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Corte: estándar
-- Cuello: cuello alto
 - Material principal: Tricot
-- Cierre: Con cremallera
+- Cuello: cuello alto
 - Manga larga
+- Cierre: Con cremallera
+- Corte: estándar
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F843NHMF{{</world>}}

@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Altura tacón: 2,5 cm.
-- Tachas
 - Mocasin gioseppo
+- Tachas
 - planta acolchada
 
 [🛒 Aquí!!!]({{< param buyurl >}})

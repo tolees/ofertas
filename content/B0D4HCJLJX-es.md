@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- NRT: Tecnología Natural Rocker para transiciones suaves del talón a los dedos.
 - Acolchado ligero y sensible de la entresuela ultraligera.
+- NRT: Tecnología Natural Rocker para transiciones suaves del talón a los dedos.
 - Las Skechers Max Cushioning están diseñadas para proporcionar un confort y apoyo excepcionales.
 - Plantilla transpirable Skechers Air-Cooled Goga Mat con acolchado de alto rebote.
 - Lavar a máquina, secar al aire.

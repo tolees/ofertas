@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Logotipos de adidas
-- Horma clásica
-- Plantilla textil
 - Suela de goma
+- Plantilla textil
 - Empeine de ante y material sintético
+- Horma clásica
 - Cordones
 
 [🛒 Comprar!!!]({{< param buyurl >}})

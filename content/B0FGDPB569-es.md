@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Punto fino
-- Cierre de botones en la parte delantera
-- Corte recto
-- Manga larga
 - Cárdigan con escote en v
-- Detalles con hilos metalizados
+- Corte recto
 - Punto acanalado
 - Escote en v
+- Manga larga
+- Detalles con hilos metalizados
+- Cierre de botones en la parte delantera
+- Punto fino
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FGDPB569{{</world>}}

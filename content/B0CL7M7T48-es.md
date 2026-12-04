@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Cintura : Talle medio
-- Artículo : Pantalones de ajuste relajado
 - Corte : Corte loose
+- Artículo : Pantalones de ajuste relajado
 - Bolsillos : Bolsillos traseros, Bolsillos delanteros, Bolsillos laterales
 - Cierre : Bragueta con cremallera
 

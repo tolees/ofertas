@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Empeine de piel
 - Suela de goma
-- Forro de material sintético
 - Cierre de cordones
+- Forro de material sintético
 - Corte clásico
+- Empeine de piel
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F2GNTSSG{{</world>}}

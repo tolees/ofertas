@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Descubre todas las marcas de EMP!
 - Camiseta con las siguientes características:
 - Camiseta || Mangas Raglan || Cuello Redondo || Material duradero
-- Básicos, Ropa de Calle
+- Descubre todas las marcas de EMP!
 - Ajuste : Regular
+- Básicos, Ropa de Calle
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B077TX1F4Z{{</world>}}

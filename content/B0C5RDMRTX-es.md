@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Brabantia Make & Take Bento Box Fiambrera Dark Grey 2L | Espaciosa Compartimentos Individuales Cierre con Clips Con Separador Apta para Microondas y Lavavajillas Sin BPA'
-date: 2026-12-02 09:36:29
+date: 2026-12-03 23:00:42
 image: 'https://m.media-amazon.com/images/I/41pMInZLelL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

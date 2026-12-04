@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - 100% algodón
 - Cuello redondo de canalé
-- Hombros con las costuras caídas
 - Corte clásico
+- Hombros con las costuras caídas
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZXP9YPP{{</world>}}

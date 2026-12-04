@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- GORE Selected Fabrics: Transporte rápido de la humedad y extremadamente transpirable
 - Corte recto/Específico para runners, Detalles reflectantes
 - GORE R5 Camiseta, Talla: XXL, Color: negro, 100614
+- GORE Selected Fabrics: Transporte rápido de la humedad y extremadamente transpirable
 - Confección confortable, Diseño versátil, Sumamente cómodo
 - Camiseta de running para clima templado
 

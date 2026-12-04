@@ -30,11 +30,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Lavado a máquina
 - Un suéter versátil para todos los días
-- 94% algodón 4% poliamida 2% elastano
-- Con nuestro famoso logotipo Housemark
-- Ajuste estándar
 - Puños y dobladillo acanalados
+- Con nuestro famoso logotipo Housemark
 - Cuello redondo
+- 94% algodón 4% poliamida 2% elastano
+- Ajuste estándar
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D54J73GK{{</world>}}

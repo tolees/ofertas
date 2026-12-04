@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material revestido
 - Detalles icónicos de color y parche de goma con el logo
+- Material revestido
 - Tejido interior fabricado con botellas PET recicladas empleando nuestro material tecnológico Recyclex
 
 [🛒 Comprar!!!]({{< param buyurl >}})

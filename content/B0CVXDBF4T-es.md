@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- De 5 etapas (3/8", 7/16", 1/2", 16 y 21 mm)
 - Acero de cromo-vanadio
+- De 5 etapas (3/8", 7/16", 1/2", 16 y 21 mm)
 - Para carracas de 1/2"
 
 [🛒 Comprar!!!]({{< param buyurl >}})

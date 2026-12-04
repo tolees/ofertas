@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- púas redondeadas, cuidado delicado del pelo
-- asa plástico, agarre antideslizante de goma
 - para cuidado especial del subpelo
+- asa plástico, agarre antideslizante de goma
 - 2 cm de longitud de las púas
+- púas redondeadas, cuidado delicado del pelo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0029EUYKQ{{</world>}}

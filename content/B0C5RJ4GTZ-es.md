@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Calcetines elásticos
 - Puños acanalados
+- Calcetines elásticos
 - logotipo de adidas
 
 [🛒 Comprar!!!]({{< param buyurl >}})

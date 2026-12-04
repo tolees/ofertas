@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'BRA Daily Pro | Sartén 18 cm Inducción | Negro y amarillo aluminio fundido Antiadherente tricapa apta para todo tipo de cocinas inlcuida inducción'
-date: 2026-11-14 15:26:29
+date: 2026-12-04 07:33:07
 image: 'https://m.media-amazon.com/images/I/21aLL4H2VdL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

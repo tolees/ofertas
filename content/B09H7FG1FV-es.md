@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Formulado con ácido hialurónico de 3 pesos moleculares que garantiza una hidratación profunda y prolongada, para un tratamiento eficaz a largo plazo
 - Aplicar la crema Hydrotenseur por la mañana y por la noche en tu rutina de cuidado facial, después del Hydrotenseur Sérum. Indicado para todo tipo de pieles
 - Indicado para prevenir y tratar los primeros signos de envejecimiento cutáneo especialmente en pieles secas
+- Formulado con ácido hialurónico de 3 pesos moleculares que garantiza una hidratación profunda y prolongada, para un tratamiento eficaz a largo plazo
 - Contrarresta las arrugas y devuelve el grado óptimo de elasticidad a la piel, aportando un efecto antiedad
 - Crema hidratante con alto poder nutritivo que ejerce una acción reafirmante, reparadora y antiarrugas intensiva
 

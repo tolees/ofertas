@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Parte superior de piel sintética
 - Perforación en la puntera
+- Parte superior de piel sintética
 - Solapa de gamuza en el tal
 
 [🛒 Visítala!!!]({{< param buyurl >}})

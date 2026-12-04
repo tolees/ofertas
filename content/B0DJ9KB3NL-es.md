@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Adecuadas para uso diario
 - Cierre con cordones
+- Adecuadas para uso diario
 - Zapatillas deportivas
 
 [🛒 Aquí!!!]({{< param buyurl >}})

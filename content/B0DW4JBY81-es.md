@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Comodidad de 360 grados
 - Correa de talón ajustable
+- Comodidad de 360 grados
 - Ligeras y flexibles
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

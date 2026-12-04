@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Suela Controlplate multisuperficie
 - Forro textil
-- Horma clásica
 - Empeine Hybridfeel con elementos Strikescale
 - Lengüeta plegable
+- Horma clásica
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DHV46PQM{{</world>}}

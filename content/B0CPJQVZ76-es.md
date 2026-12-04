@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Muy cómodas
-- Muy elegante
 - Producto de alta calidad
+- Muy elegante
+- Muy cómodas
 - Muy prácticos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

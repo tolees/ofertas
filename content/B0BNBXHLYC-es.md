@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ajuste cómodo
 - Material: 95% algodón, 5% elastano
+- Ajuste cómodo
 - Jeans casuales
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

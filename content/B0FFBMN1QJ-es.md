@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Grupo Erik Snoopy Estuche Escolar 2 Compartimentos | Material escolar y papeleria Back To Shoool Estuche colores para Colegio Con asa y Cremallera'
-date: 2026-12-03 00:34:23
+date: 2026-12-04 09:37:50
 image: 'https://m.media-amazon.com/images/I/412KAwCZgNL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

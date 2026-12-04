@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Apple Funda de Silicona con MagSafe para el iPhone 15 - Negro '
-date: 2026-12-02 09:09:09
+date: 2026-12-03 17:43:36
 image: 'https://m.media-amazon.com/images/I/31r6kaAWikL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Material de calidad
 - Detalles distintivos de la marca
+- Material de calidad
 - Ofrece comodidad y libertad de movimiento
 - Pantalones para niños
 

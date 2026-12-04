@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Estética retro
 - Diseño híbrido de carreteras y senderos
 - Sistema de amortiguación de última generación
+- Estética retro
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B093QJWW64{{</world>}}

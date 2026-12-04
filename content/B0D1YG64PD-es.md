@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Bota baja
-- Plantilla Softfoam Plus
 - Puma Detalles de la marca
+- Plantilla Softfoam Plus
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D1YG64PD{{</world>}}

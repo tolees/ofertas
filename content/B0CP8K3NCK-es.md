@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Placa protectora flexible
 - Incluyen unas medias de compresión
 - Exterior: 100% resina moldeada por inyección
-- Placa protectora flexible
 - Refuerzo interior de EVA moldeada
 
 [🛒 Aquí!!!]({{< param buyurl >}})

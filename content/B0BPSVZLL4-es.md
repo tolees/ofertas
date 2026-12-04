@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- 68% algodón / 29% poliéster reciclado / 2% elastán / 1% nailon reciclado
 - Tres pares por paquete
+- 68% algodón / 29% poliéster reciclado / 2% elastán / 1% nailon reciclado
 - Tejido fino y ligero
-- Puños de canalé
 - Largo hasta el tobillo
+- Puños de canalé
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BPSVZLL4{{</world>}}

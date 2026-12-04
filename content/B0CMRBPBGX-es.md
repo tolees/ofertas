@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Acolchado por zonas en 90% poliéster reciclado para mantenerse abrigado incluso en climas húmedos
 - Aislamiento del torso hecho de una mezcla 50/50 de plumón de aves acuáticas reciclado de relleno 600 y poliéster reciclado
+- Acolchado por zonas en 90% poliéster reciclado para mantenerse abrigado incluso en climas húmedos
 - Acabados DWR sin PFC para una mayor protección contra el agua
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

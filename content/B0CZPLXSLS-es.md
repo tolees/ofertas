@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'adidas Women s Essentials 3-Stripes Cotton Leggings Black/White M M'
-date: 2026-12-02 10:16:48
+date: 2026-12-03 20:45:21
 image: 'https://m.media-amazon.com/images/I/31z7cUMO2HL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CZPLXSLS/?tag=tolees-21'
 descuento: '43.37'
-average: '18.57'
+average: '18.44846153846154'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

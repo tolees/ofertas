@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'KitchenAid Batidora Amasadora Bowl-Lift 5.2L Heavy Duty Cuerpo y Engranajes Metálicos 11 Velocidades Flex Edge 67 Puntos de Contacto Blanco'
-date: 2026-09-19 17:12:47
+date: 2026-12-03 21:17:28
 image: 'https://m.media-amazon.com/images/I/31GHkWHdEvL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

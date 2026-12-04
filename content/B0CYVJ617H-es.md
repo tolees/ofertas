@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Empeine de malla con refuerzos sintéticos
 - Plantilla OrthoLite
-- Horma clásica
 - Amortiguación LIGHTMOTION
 - Cierre de cordones
+- Horma clásica
+- Empeine de malla con refuerzos sintéticos
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CYVJ617H{{</world>}}

@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - cierra con cremallera
-- 24 x 15 x 8 centímetros
 - un bolsillo frontal abierto
+- 24 x 15 x 8 centímetros
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BNNPGN2H{{</world>}}

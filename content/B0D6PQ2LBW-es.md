@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Muy elegante
-- Muy cómodas
 - Producto de alta calidad
+- Muy cómodas
 - Muy prácticos
 
 [🛒 Visítala!!!]({{< param buyurl >}})

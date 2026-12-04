@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Capucha con cordón
+- Bolsillo canguro
 - Tejido suave y cálido
 - Ajuste regular
-- Bolsillo canguro
+- Capucha con cordón
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08R67WH2T{{</world>}}

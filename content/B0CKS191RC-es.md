@@ -28,15 +28,15 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Plantilla OrthoLite
-- Forro textil
-- Empeine de malla
-- Cierre de cordones
 - Suela Adiwear
+- Forro textil
+- Peso: 304 g (talla 42 2/3)
+- Empeine de malla
 - Horma clásica
 - Mediasuela Cloudfoam
-- Peso: 304 g (talla 42 2/3)
 - Drop: 10 mm (talón: 33 mm / antepié: 23 mm)
+- Plantilla OrthoLite
+- Cierre de cordones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CKS191RC{{</world>}}

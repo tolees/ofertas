@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Collab
 - Slip-Ins
+- Collab
 - Snoop Dogg
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Corte entallado que abraza el cuerpo
-- Cuello abatible
-- Mezclilla elástica
-- Se puede cerrar con botones
 - Chaqueta vaquera clásica para mujer de la marca. Only
+- Se puede cerrar con botones
+- Corte entallado que abraza el cuerpo
+- Mezclilla elástica
+- Cuello abatible
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BBH3CW2J{{</world>}}

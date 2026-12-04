@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Comprometidos con el abastecimiento ético de café al 100% en colaboración con Conservation International
 - Con un sabor suave y ligero, se trata del tostado de café delicado; disfruta del café Starbucks en casa; tu café favorito sin salir de casa
+- Café con cuerpo y suaves toques de cacao y frutos secos tostados que equilibran la suave sensación en boca
 - STARBUCKS Pike Place Roast Café en Grano, suave y con un toque de chocolate
 - STARBUCKS Blonde Espresso Roast Café en Grano, suave y envolvente
-- Café con cuerpo y suaves toques de cacao y frutos secos tostados que equilibran la suave sensación en boca
-- Comprometidos con el abastecimiento ético de café al 100% en colaboración con Conservation International
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CHB6RT8K{{</world>}}

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Hecho de jersey aireado de calidad
 - Manga corta
+- Hecho de jersey aireado de calidad
 - Cuello redondo suave
 - Estampado gráfico Hurley en el pecho
 

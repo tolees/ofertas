@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Recambio para cepillo de lavado giratorio WB 130 Home y Garden Kärcher
-- Incluido en la entrega: un recambio del cepillo de lavado giratorio WB 130 Home y Garden Kärcher
 - Las cerdas negras del cepillo de lavado giratorio WB 130 Home y Garden son más robustas que las transparentes del accesorio intercambiable Universal
 - Para limpiar superficies insensibles como piedra, metal o plástico
+- Incluido en la entrega: un recambio del cepillo de lavado giratorio WB 130 Home y Garden Kärcher
+- Recambio para cepillo de lavado giratorio WB 130 Home y Garden Kärcher
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09TRSRW1N{{</world>}}

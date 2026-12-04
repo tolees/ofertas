@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Caña media
-- Plantilla SoftFoam que proporciona comodidad y amortiguación
 - Empeine de piel sintética con TPU
+- Plantilla SoftFoam que proporciona comodidad y amortiguación
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B081R1SJPP{{</world>}}

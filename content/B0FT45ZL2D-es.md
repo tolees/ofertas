@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Forro textil
-- Empeine de piel y material sintético
-- Empeine perforado
 - Horma clásica
+- Empeine de piel y material sintético
 - Cierre de cordones
+- Empeine perforado
+- Forro textil
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FT45ZL2D{{</world>}}

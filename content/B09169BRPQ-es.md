@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Corte normal
-- Bolsillos con cremallera
-- Cierre de cremallera completo con cuello alzado
 - Contiene material reciclado: Producto elaborado con fibras recicladas. Una de las soluciones de PUMA para reducir el impacto ambiental
+- Cierre de cremallera completo con cuello alzado
+- Bolsillos con cremallera
+- Corte normal
 - dryCELL: La denominación de PUMA para las propiedades repelentes de la humedad que ayudan a que la piel permanezca seca y cómoda
 
 [🛒 Comprar!!!]({{< param buyurl >}})

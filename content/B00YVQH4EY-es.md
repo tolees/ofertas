@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Producto de alta calidad
-- Folio
 - Cartón forrado
+- Folio
+- Producto de alta calidad
 - Cartón forrado
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Nuestra icónica cintura media, ajuste delgado en un vaquero elástico azul oscuro fabricado con prácticas y materiales sostenibles
-- AZUL MEDIO
 - Fabricado con prácticas y materiales sostenibles
+- AZUL MEDIO
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0B649KVPK{{</world>}}

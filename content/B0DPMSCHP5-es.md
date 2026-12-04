@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- __Talla:__ S [51-55 cm], M [56-58 cm], L [59-62 cm]
-- __Corte:__ sistema ajustable
 - __Protección:__ El sistema MIPS de protección para el cerebro reduce la fuerza de rotación causada por impactos inclinados en la cabeza.
-- __Para cualquier temporada:__ adecuado para snowparks, parques de skate y ciclismo
 - __TECNOLOGÍA DE LA PARTE EXTERIOR:__ construcción en ABS para una mejor protección contra impactos y mayor durabilidad
+- __Talla:__ S [51-55 cm], M [56-58 cm], L [59-62 cm]
+- __Para cualquier temporada:__ adecuado para snowparks, parques de skate y ciclismo
+- __Corte:__ sistema ajustable
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DPMSCHP5{{</world>}}

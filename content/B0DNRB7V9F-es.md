@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Cintura elástica con cordón
+- Corte clásico
 - 100% poliéster (reciclado)
 - Tejido elástico
-- Corte clásico
-- Cintura elástica con cordón
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DNRB7V9F{{</world>}}

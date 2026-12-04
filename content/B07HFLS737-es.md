@@ -31,8 +31,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 - De madera con certificado PEFC
 - HB (con 2, 2 mm de diámetro
 - Estrecho vástago
-- Triangular ergonómica de lápiz para diestros
 - Antideslizante mango
+- Triangular ergonómica de lápiz para diestros
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07HFLS737{{</world>}}

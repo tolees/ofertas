@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Colores intensos.
 - Diámetro de la mina: 2,8 mm.
+- Efectos de color increíbles
 - Disponible en 36 colores.
 - Lápices de colores de alta calidad con agua
-- Colores intensos.
-- Efectos de color increíbles
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B081NRZ67M{{</world>}}

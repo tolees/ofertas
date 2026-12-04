@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tejido LYCRA ADAPTIV
+- 80% poliéster (reciclado) / 20% elastano
 - Talle alto
 - Cintura elástica
+- Tejido LYCRA ADAPTIV
 - Corte ajustado
 - Tejido suave Adisoft
 - CLIMACOOL
-- 80% poliéster (reciclado) / 20% elastano
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F3DH2SS6{{</world>}}

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Aromas de especias dulces de canela y clavo. Fondo de frutas pasificadas. Boca cremosa y fresca con final herbáceo.
+- Origen: Zona/Región vinícola Tarragona
 - Ideal para combinar con embutidos, quesos y snacks salados. Servir frío.
 - Ideal acompañado con una rodaja de naranja.
-- Origen: Zona/Región vinícola Tarragona
+- Aromas de especias dulces de canela y clavo. Fondo de frutas pasificadas. Boca cremosa y fresca con final herbáceo.
 - Graduación: 18% vol.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

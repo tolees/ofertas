@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Suela anatómica y flexible
 - Sandalia abierta ligera y transpirable
+- Suela anatómica y flexible
 - Diseño contemporáneo y glamuroso
 
 [🛒 Aquí!!!]({{< param buyurl >}})

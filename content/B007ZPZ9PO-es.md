@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Producto de calidad
 - Producto creado tanto para aficionados como para profesionales
+- Producto de calidad
 - Fácil de usar
 - Material duradero
 

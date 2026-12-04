@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Forro de malla
 - Empeine de ante
+- Forro de malla
 - Horma estándar
-- Cierre de cordones
 - Suela de goma
+- Cierre de cordones
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F62YS5BS{{</world>}}

@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- El modelo mide 177 cm y lleva la talla 26/32 (contorno de pecho 79 cm, contorno de cintura 59 cm, contorno de cadera 90 cm)
 - Proporciona comodidad
-- Bragueta con cremallera
-- Un aspecto original
 - G-STAR Etiqueta de material de papel similar al cuero en la parte trasera
 - 5 bolsillos, incluyendo bolsillo para monedas
+- Bragueta con cremallera
+- El modelo mide 177 cm y lleva la talla 26/32 (contorno de pecho 79 cm, contorno de cintura 59 cm, contorno de cadera 90 cm)
+- Un aspecto original
 - Correa trasera ajustable en la cintura
 - Un ajuste cómodo
 

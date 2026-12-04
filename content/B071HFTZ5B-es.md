@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Proporciona comodidad
-- Cuello ribeteado
-- Sisa ribeteada
 - Bajo recto
+- Cuello ribeteado
+- Proporciona comodidad
 - Bordado de G-Star RAW en el pecho
+- Sisa ribeteada
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B071HFTZ5B{{</world>}}

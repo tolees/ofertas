@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Líneas y proporciones voluminosas en el tallo
 - Plantilla textil
+- Líneas y proporciones voluminosas en el tallo
 - Suela de goma
 
 [🛒 Visítala!!!]({{< param buyurl >}})

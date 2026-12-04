@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Frecuencia 460 - 790 mhz
-- Compatible 4g; ancho de banda adaptado al nuevo standard uhf
+- Capuchón aislante extraíble para toma f; alimentación 230v50hz/ 12v
 - Esta antena amplificada posee una banda pasante adaptada al nuevo standard uhf (ancho de banda uhf más corto). Permite la recepción de señal tdt reduciendo las perturbaciones potenciales asociadas al 4g
 - Super discreta con sólo 11, 5cm de grosor pasará desapercibida en tu balcón
-- Dimensiones ancho=13cm x profundo=11, 5cm x alto=59cm
-- Capuchón aislante extraíble para toma f; alimentación 230v50hz/ 12v
-- Para instalar en mástil o en la barra del balcón
 - Fijación brida y horquilla
+- Compatible 4g; ancho de banda adaptado al nuevo standard uhf
+- Frecuencia 460 - 790 mhz
+- Dimensiones ancho=13cm x profundo=11, 5cm x alto=59cm
+- Para instalar en mástil o en la barra del balcón
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00D3JO9X4{{</world>}}

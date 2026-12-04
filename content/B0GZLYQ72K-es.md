@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cultivo de asiento aclarando a 30 cm de distancia
 - La siguiente información se aplica a cada unidad del paquete
-- Siembra en primavera
 - Cosecha cuando se observe la aparición de las primeras flores en junio a septiembre
+- Siembra en primavera
+- Cultivo de asiento aclarando a 30 cm de distancia
 - Planta aromática, usada principalmente como condimento culinario
 
 [🛒 Visítala!!!]({{< param buyurl >}})

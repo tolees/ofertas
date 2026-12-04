@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Slim fit jeans
 - materialFabricComposition: 82% Cotton, 10% Organic Cotton, 6% Elastomultiester, 2% Elastane
-- Care Label:
 - Low rise
+- Slim fit jeans
+- Care Label:
 - Slim Fit
 
 [🛒 Aquí!!!]({{< param buyurl >}})

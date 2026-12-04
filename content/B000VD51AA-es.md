@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Material duradero
-- Producto de calidad
 - Producto creado tanto para aficionados como para profesionales
+- Producto de calidad
+- Material duradero
 - Fácil de usar
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

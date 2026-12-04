@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Batería Externa Power Bank Ksix 5.000mAh 10W + Cable USB A - USB C Negro'
-date: 2026-12-02 21:16:55
+date: 2026-12-04 11:41:05
 image: 'https://m.media-amazon.com/images/I/31O1cQgcf-L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

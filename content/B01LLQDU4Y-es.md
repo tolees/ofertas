@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Válidas para horno e inducción.
 - Fácil limpieza.
 - Sin PFOA.
-- Válidas para horno e inducción.
 - Acero carbonatado con antiadherente gris: 2 capas interior, 1 capa exterior.
 - Aptas para lavavajillas.
 

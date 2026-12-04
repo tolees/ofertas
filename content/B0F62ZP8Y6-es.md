@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tipo de talón: plano
 - Ancho: estándar
-- Obermaterial: Synthetik; Futter: Textil; Einlegesohle: Textil; Laufsohle: Gummi
 - Tipo de puntera: redondeada
+- Tipo de talón: plano
+- Obermaterial: Synthetik; Futter: Textil; Einlegesohle: Textil; Laufsohle: Gummi
 - Cierre: de cordones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

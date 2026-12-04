@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Elástico
 - Pantalones cortos de mezclilla sostenibles
+- Elástico
 - Cómoda
 
 [🛒 Visítala!!!]({{< param buyurl >}})

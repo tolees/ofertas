@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Instrucciones claras para facilitar el montaje
-- Óptimo para fans del anime y del modelismo japonés
-- Inspirado en el personaje de Dragon Ball Z
 - Construye a Piccolo con bloques en miniatura
+- Óptimo para fans del anime y del modelismo japonés
 - Figura compacta y detallada para regalar o coleccionar
+- Inspirado en el personaje de Dragon Ball Z
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07NVD3L9C{{</world>}}

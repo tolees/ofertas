@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Horma clásica
 - Mediasuela con amortiguación
 - Forro textil
+- Horma clásica
 - Parte superior de piel
 - Suela de goma vulcanizada
 

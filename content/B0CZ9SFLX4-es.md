@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cintura elástica con cordón
-- Corte clásico
-- 100% poliéster (reciclado)
 - AEROREADY
+- 100% poliéster (reciclado)
+- Corte clásico
+- Cintura elástica con cordón
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZ9SFLX4{{</world>}}

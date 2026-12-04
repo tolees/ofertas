@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Taylor Basic W - Tenis vulcanizados de corte bajo con parte superior de diseño monocolor, algodón fino sostenible
 - Cuello acolchado, talón y puntera de goma reforzados, ojales metálicos
+- Taylor Basic W - Tenis vulcanizados de corte bajo con parte superior de diseño monocolor, algodón fino sostenible
 - Cordones de colores a juego con el color superior, suela de goma personalizada y logotipo clásico en el lateral
 
 [🛒 Visítala!!!]({{< param buyurl >}})

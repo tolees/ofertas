@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Espalda de malla transpirable para ventilación
-- Visera curvada para protección solar
-- Parte delantera con paneles con acabado vaquero
 - Cierre con clip ajustable, para un ajuste seguro
+- Parte delantera con paneles con acabado vaquero
+- Visera curvada para protección solar
 - Marca G-STAR Originals en la parte delantera
 
 [🛒 Aquí!!!]({{< param buyurl >}})

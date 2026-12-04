@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- ¡Una combinación perfecta de estilo y eco-responsabilidad, este nuevo Dunk podrá realzar tus looks más bellos!
 - La parte superior de las Nike Dunk Low Next Nature Light Curry está hecha de poliéster reciclado.
+- ¡Una combinación perfecta de estilo y eco-responsabilidad, este nuevo Dunk podrá realzar tus looks más bellos!
 - La lengüeta del talón y los cordones son negros.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

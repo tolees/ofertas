@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Moda asequible
+- Elástico
 - Lavable a máquina
 - Manga larga
-- Elástico
+- Moda asequible
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B096QPVQRX{{</world>}}

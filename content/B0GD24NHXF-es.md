@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Correa de hombro ajustable: 53-61 cm
+- 25,4 cm de ancho x 18,4 cm de alto x 12 cm de profundidad
 - Altura del asa: 8,9 cm
 - Bolso
-- 25,4 cm de ancho x 18,4 cm de alto x 12 cm de profundidad
 - Detalles metálicos de color dorado
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -29,14 +29,14 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Una pierna estrecha desde el muslo hasta la rodilla
-- Jeans Pantalones Largos
-- Composición: 80% algodón, 18% poliéster, 2% elastano
-- Número de modelo: W28BJX386
 - Tipo de estiramiento: elasticidad media
-- Ropa EarthWash
 - Ajuste: Bootfit
-- Instrucciones de cuidado: lavable a máquina
+- Composición: 80% algodón, 18% poliéster, 2% elastano
 - Tobillo clásico Bootcut
+- Número de modelo: W28BJX386
+- Jeans Pantalones Largos
+- Instrucciones de cuidado: lavable a máquina
+- Ropa EarthWash
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CB1F7FQJ{{</world>}}

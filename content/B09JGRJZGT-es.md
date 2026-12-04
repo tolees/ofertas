@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- __Cuello:__ cuello redondo
-- __Corte:__ corte normal, clásico, cómodo
 - Etiqueta de la marca en el lateral
+- __Corte:__ corte normal, clásico, cómodo
+- __Cuello:__ cuello redondo
 - __Tejido:__ Tejido de algodón [160 g / m2]
 - Etiqueta gráfica en el bolsillo del pecho
 

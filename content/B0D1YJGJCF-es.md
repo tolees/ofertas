@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Detalles moldeados
 - PUMA Detalles de la marca
+- Detalles moldeados
 - Ajuste de alto rendimiento
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

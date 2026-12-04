@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Nacon - Mando XBOX Pro Compact Negro'
-date: 2026-12-02 09:53:27
+date: 2026-12-03 14:06:57
 image: 'https://m.media-amazon.com/images/I/31OtkocFYbL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08X6X3WBW/?tag=tolees-21'
 descuento: '59.94'
-average: '26.675666666666661'
+average: '26.257812499999993'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

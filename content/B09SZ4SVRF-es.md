@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Confeccionado en 100% poliéster interlock reciclado
-- Cremallera en el bajo del pantalón para quitar y poner con facilidad
 - Cintura ajustable mediante cordón
+- Cremallera en el bajo del pantalón para quitar y poner con facilidad
 - Conjunto de chaqueta y pantalón
 - La chaqueta tiene bolsillos con cremallera y puños y bajos en rib para mejorar el ajuste
 

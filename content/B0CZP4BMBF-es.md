@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Logotipo de las 3 bandas en el pecho
-- 93% algodón / 7% elastano
 - Corte entallado
+- Logotipo de las 3 bandas en el pecho
 - Cuello redondo
+- 93% algodón / 7% elastano
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZP4BMBF{{</world>}}

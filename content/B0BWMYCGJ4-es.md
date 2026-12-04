@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Crea más espacio de almacenamiento teniendo esta estantería en tu habitación.
-- Dimensiones del producto: 23,62 x 30,48 x 106,17 cm
 - Diseño elegante y versátil que combina fácilmente con cualquier otro estilo de muebles. Se adapta al espacio, se adapta al presupuesto.
+- Crea más espacio de almacenamiento teniendo esta estantería en tu habitación.
 - Fabricado con madera compuesta de grado CARB.
+- Dimensiones del producto: 23,62 x 30,48 x 106,17 cm
 - Cuenta con 3 estantes abiertos para exhibición y almacenamiento. Armario cerrado en la parte inferior para mantener tu habitación lejos del desorden. Cada estante soporta hasta 7 kg.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

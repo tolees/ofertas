@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Llano
-- Logotipo bordado en 3D
 - 100% algodón
+- Logotipo bordado en 3D
+- Llano
 - Logo multicolor
 
 [🛒 Aquí!!!]({{< param buyurl >}})

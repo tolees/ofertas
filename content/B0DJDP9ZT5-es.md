@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Manga corta
 - Corte regular
+- Manga corta
 - PUMA Detalles de la marca
 - Cuello redondo
 - Longitud regular

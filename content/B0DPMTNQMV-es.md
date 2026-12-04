@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Diseño exterior de bajo perfil
 - __Corte:__ sistema ajustable integrado en el interior del cuello para máxima comodidad
-- __Talla:__ S / 53-55 cm
+- Diseño exterior de bajo perfil
 - __PROTECCIÓN:__
+- __Talla:__ S / 53-55 cm
 - __TECNOLOGÍA DE LA PARTE EXTERIOR:__ La construcción de In-Mold fusiona la carcasa y la espuma EPS para un diseño de una sola pieza, ligero y duradero.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

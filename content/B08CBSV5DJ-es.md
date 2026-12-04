@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Cordon interior para ajuste óptimo
 - Sin bolsillos
-- Pantalón largo deportivo
 - Tiene detalles distintivos de la marca
+- Pantalón largo deportivo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B08CBSV5DJ{{</world>}}

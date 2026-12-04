@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello en V
 - Manga larga
-- Tejer costilla
-- Corte ajustado
+- Cuello en V
 - Malla fina
+- Corte ajustado
+- Tejer costilla
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07V2HF21D{{</world>}}

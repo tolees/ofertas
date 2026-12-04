@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela de goma
 - Logotipo de New Balance en el lateral y la espalda.
+- Suela de goma
 - Fabricado con materiales de alta calidad.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Faber-Castell Pitt Artist Pen Manga - Rotulador color/modelo surtido | Tinta de dibujo resistente al agua y a la luz para manga e ilustraciones'
-date: 2026-12-03 00:39:16
+date: 2026-12-04 11:21:17
 image: 'https://m.media-amazon.com/images/I/41VYPwkV8VL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Puños : Puños acanalados
-- Largo/talla : Corto
 - Detalles : Insignia
 - Cuello : Cuello levantado
-- Manga : Manga larga
 - Modo de vida : Al aire libre
+- Puños : Puños acanalados
+- Manga : Manga larga
 - Artículo : Chaqueta softshell
+- Largo/talla : Corto
 - Bolsillos : Bolsillo en el pecho con cierre de cremallera, Bolsillos frontales con cierre de botón
 
 [🛒 Comprar!!!]({{< param buyurl >}})

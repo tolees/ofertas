@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Inspirada en los modelos de running de los años 70
 - Amortiguación cómoda
+- Inspirada en los modelos de running de los años 70
 - Para uso cotidiano
 
 [🛒 Visítala!!!]({{< param buyurl >}})

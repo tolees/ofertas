@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Material: 80% Algodón orgánico, 20% Poliéster Reciclado
 - Pull on cierre
 - Lavado a máquina
-- Material: 80% Algodón orgánico, 20% Poliéster Reciclado
 - Llano tejido
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

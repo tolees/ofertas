@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Malla transpirable y parte superior sintética
 - Plantilla acolchada y cómoda
+- Malla transpirable y parte superior sintética
 - Diseño ligero de tenis con cordones
 - Suela de tracción flexible
 

@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'PRANAROM - Pachuli Hoja - Aceite Esencial - AEQT - 5ml'
-date: 2026-10-17 16:42:40
+title: 'PRANAROM - Pachuli Hoja - Aceite Esencial - AEQT - 5ml | Fragancia característica que favorece la comodidad circulatoria. Diluir antes de la aplicación. 100 % puro y natural.'
+date: 2026-12-04 03:15:21
 image: 'https://m.media-amazon.com/images/I/31a1QRmbU3L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B07P8N35YQ-es PRANAROM - Pachuli Hoja - Aceite Esencial - AEQT - 5ml'
+slug: 'B07P8N35YQ-es PRANAROM - Pachuli Hoja - Aceite Esencial - AEQT - 5ml |...'
 sku: 'B07P8N35YQ-es'
 tags: [ '🇪🇸', ]
-actualPrice: 4.16 EUR
+actualPrice: 3.82 EUR
 currency: EUR
-price: 4.16
+price: 3.82
 comparePrice: 10.01 EUR
-prodname: 'PRANAROM - Pachuli Hoja - Aceite Esencial - AEQT - 5ml'
+prodname: 'PRANAROM - Pachuli Hoja - Aceite Esencial - AEQT - 5ml | Fragancia característica que favorece la comodidad circulatoria. Diluir antes de la aplicación. 100 % puro y natural.'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07P8N35YQ/?tag=tolees-21'
-descuento: '58.44'
-average: '4.19'
+descuento: '61.84'
+average: '4.0666666666666673'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

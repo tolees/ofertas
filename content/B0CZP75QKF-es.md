@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 71% algodón / 29% poliéster (reciclado)
-- Corte clásico
 - Diseño con capucha
+- Corte clásico
+- 71% algodón / 29% poliéster (reciclado)
 - Bolsillo canguro
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,15 +28,15 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Tejido Twistknit
 - CLIMACOOL
 - 100% poliéster (71% reciclado)
 - Protección contra los rayos UV
-- Corte clásico
 - Cremallera hasta el pecho y cuello corto
-- Tejido Twistknit
 - Refuerzos bajo las sisas
-- Contiene al menos un 70% de material reciclado y renovable
 - Tecnología Freshrite Polygiene que evita el mal olor
+- Contiene al menos un 70% de material reciclado y renovable
+- Corte clásico
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZ9LVRXK{{</world>}}

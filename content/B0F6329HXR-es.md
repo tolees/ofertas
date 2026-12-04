@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Adecuadas para uso diario
-- Estilo deportivo
 - Cierre con cordones
+- Estilo deportivo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F6329HXR{{</world>}}

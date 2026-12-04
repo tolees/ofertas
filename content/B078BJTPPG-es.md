@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Encontrarás miles de camisetas estampadas, pero ninguna como las de Under Armour
-- El tejido que utilizamos cuenta con una confección ligera, suave y de secado rápido
-- Tejido Charged Cotton que ofrece la comodidad del algodón, pero se seca más rápidamente
 - 60 % algodón/40 % poliéster
+- El tejido que utilizamos cuenta con una confección ligera, suave y de secado rápido
 - Confección con material elástico en 4 direcciones que permite una mayor movilidad en cualquier dirección
+- Tejido Charged Cotton que ofrece la comodidad del algodón, pero se seca más rápidamente
+- Encontrarás miles de camisetas estampadas, pero ninguna como las de Under Armour
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B078BJTPPG{{</world>}}

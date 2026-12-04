@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Disponible en 4 colores vivos y de fácil difuminado
 - Larga duración
 - Formula 100% vegana que incluye ácido hialurónico, escualeno y un complejo hidratante
+- Disponible en 4 colores vivos y de fácil difuminado
 - Nuevo colorete que cuida y mejora tu piel
 - Acabado radiante y natural
 

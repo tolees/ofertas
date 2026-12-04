@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- La montura RXable permite montar lentes graduadas
-- Tamaño extragrande y ajuste universal
 - Glamorosa y elegante forma de ojo de gato
 - Varillas ajustables para un ajuste perfecto
+- Tamaño extragrande y ajuste universal
+- La montura RXable permite montar lentes graduadas
 - La comodidad y el diseño se combinan en el material de resina vegetal, una alternativa más limpia a los plásticos estándar
 
 [🛒 Comprar!!!]({{< param buyurl >}})

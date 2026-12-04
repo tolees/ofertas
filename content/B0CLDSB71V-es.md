@@ -28,16 +28,16 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Puños : Puños con ribetes elásticos
-- Cierre : Cierre de cremallera
-- Artículo : Abrigo de lana
-- Largo/talla : Corto
-- Funcionalidad : Resistente al viento
-- Forro : Forro de poliéster para mayor comodidad
-- Bolsillos : Bolsillos delanteros
-- Acolchado : Acolchado de plumón de fibra sintética para una mayor sensación de suavidad y calidez
-- Manga : Manga larga
 - Cuello : Cuello levantado
+- Funcionalidad : Resistente al viento
+- Artículo : Abrigo de lana
+- Puños : Puños con ribetes elásticos
+- Acolchado : Acolchado de plumón de fibra sintética para una mayor sensación de suavidad y calidez
+- Cierre : Cierre de cremallera
+- Manga : Manga larga
+- Bolsillos : Bolsillos delanteros
+- Forro : Forro de poliéster para mayor comodidad
+- Largo/talla : Corto
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CLDSB71V{{</world>}}

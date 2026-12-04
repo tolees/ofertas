@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Sin azúcar añadido ni gluten
-- Fuente natural de calcio y vitaminas
 - Ideal para toda la familia
+- Fuente natural de calcio y vitaminas
 - Brik UHT 1L con tapón atado (para evitar que acabe en la naturaleza)
+- Sin azúcar añadido ni gluten
 - El Castillo, desde 1932
 - Leche entera de Bienestar Animal
 

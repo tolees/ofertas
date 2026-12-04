@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Manga corta
 - Una mirada original
+- Cuello de pico
+- Manga corta
 - Proporciona comodidad
 - Elástico cómodo
-- Cuello de pico
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D8WMZGYH{{</world>}}

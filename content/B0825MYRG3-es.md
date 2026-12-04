@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Corte normal
 - Clásico
 - Cuello redondo y serigrafía en parte delantera
 - Cómodo
-- Corte normal
 - Camiseta Para hombre
 
 [🛒 Aquí!!!]({{< param buyurl >}})

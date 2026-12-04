@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Columbia Mujer Chaqueta Powder Pass | Chaqueta ligera y aislante para actividades deportivas; Color: Negro; Talla: M'
-date: 2026-12-01 20:37:15
+date: 2026-12-03 14:33:20
 image: 'https://m.media-amazon.com/images/I/41tNg9adwlL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DLRB4T9H/?tag=tolees-21'
 descuento: '56.41'
-average: '51.656666666666673'
+average: '51.127142857142864'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

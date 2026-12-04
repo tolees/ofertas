@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Marca: American Tourister
 - Color: A490 Rosa Azúcar
 - Tipo de producto: SUITCASE
 - Trolley American Tourister DASHPOP rosa unisex - MG5-90002
-- Marca: American Tourister
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D54N3SBP{{</world>}}

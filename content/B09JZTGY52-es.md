@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- insignias
 - Gorro de punto
+- insignias
 - 50% acrílico y 50% poliéster - reciclado
 - engañado
 

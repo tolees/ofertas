@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Camiseta de manga larga con cuello redondo y con cortes a contraste en las mangas
-- 100% Poliéster interlock; 145 grms
-- Tipo de fábrica: 100% Poliéster Interlock
 - Logo J serigrafiado
+- Tipo de fábrica: 100% Poliéster Interlock
+- 100% Poliéster interlock; 145 grms
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08CBW89C2{{</world>}}

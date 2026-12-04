@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Telas con spandex
-- Diseño estructurado de 6 paneles
 - Tipo de fábrica: 95% Algodón, 5% Elastán
+- Diseño estructurado de 6 paneles
 - Bordado en 3D en el centro del frente
 
 [🛒 Comprar!!!]({{< param buyurl >}})

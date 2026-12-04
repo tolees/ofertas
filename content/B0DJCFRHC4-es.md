@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Zapatilla deportiva
-- Ofrece comodidad
 - PUMA Catch Teenager Sneaker para Niño, 35.5, All Time Red x Black
+- Ofrece comodidad
+- Zapatilla deportiva
 - Cierre con cordones
 
 [🛒 Comprar!!!]({{< param buyurl >}})

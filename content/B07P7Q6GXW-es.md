@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Tiene la camiseta de cuello redondo con cortes a contraste en la parte delantera
-- Presenta el logotipo impreso
 - Con pantalón de doble cintura acentuado con elástico y cordón
+- Presenta el logotipo impreso
 - Conjunto de futbol
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Camisa de manga larga
-- Ofrece comodidad
 - Cierre con botones
+- Ofrece comodidad
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FJ8VBZ9C{{</world>}}

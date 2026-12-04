@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Correas de talón giratorias
 - Ligeras y flexibles
+- Correas de talón giratorias
 - Fáciles de limpiar
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Logotipo icónico F-BOX en el tamaño
-- Silueta clásica de tenis
 - La suela de goma proporciona tracción y durabilidad
+- Silueta clásica de tenis
+- Logotipo icónico F-BOX en el tamaño
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CLB5G9KX{{</world>}}

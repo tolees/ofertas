@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- materialFabricComposition: 98% Cotton, 2% Elastane
 - Care Label:
 - Skinny Fit
+- materialFabricComposition: 98% Cotton, 2% Elastane
 - Skinny fit jeans
 - Super high rise
 

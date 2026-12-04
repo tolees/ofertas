@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Una camisa clásica de corte ajustado hecha de un fino peso ligero
 - Lavado limpio y oscuro
+- Una camisa clásica de corte ajustado hecha de un fino peso ligero
 - 100 % algodón
 
 [🛒 Visítala!!!]({{< param buyurl >}})

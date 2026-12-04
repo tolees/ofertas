@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Esenciales para proteger los ojos de los daños UV a largo plazo y mantener los ojos sanos cuando sales
 - Hecho de material de calidad que es lo suficientemente resistente para un uso prolongado
+- Esenciales para proteger los ojos de los daños UV a largo plazo y mantener los ojos sanos cuando sales
 - Producto que combina tradición e innovación
 - Diseño elegante, producto útil y práctico
 

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Composición: 99% algodón, 1% elastano
-- 5 trabillas para cinturón
-- Pantalones vaqueros cortos de Kids Only Girl
 - 5 bolsillos
+- Pantalones vaqueros cortos de Kids Only Girl
+- 5 trabillas para cinturón
+- Composición: 99% algodón, 1% elastano
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09RQ4JNSK{{</world>}}

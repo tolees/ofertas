@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Básicos
 - Descubre todas las marcas de EMP!
+- Básicos
 - Sudadera con capucha con las siguientes características:
 - Ajuste : Regular
 - Sudadera con capucha || Ajuste normal || Color intenso || Material duradero

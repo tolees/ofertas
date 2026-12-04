@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Alto contenido de fibra
 - Envasado en atmósfera protectora.
-- Apto para dietas vegetarianas y veganas.
 - Puede contener ocasionalmente trozos de cáscara.
+- Apto para dietas vegetarianas y veganas.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FCMZG1MT{{</world>}}

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Delineador de cejas profesional diseñado para realzar y dar forma a tus cejas
-- Cómodo de usar y fácil de aplicar
 - Su fórmula antiadherente llena los espacios y alarga el arco de la ceja para una apariencia natural impresionante
+- Cómodo de usar y fácil de aplicar
+- Delineador de cejas profesional diseñado para realzar y dar forma a tus cejas
 - Incluye un aplicador de brocha para retoques fáciles
 - Encuentra tu tono ideal
 

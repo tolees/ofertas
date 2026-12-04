@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Bolsillo con cremallera en el pecho, bolsillos con ribete en la cintura
-- Cuello alzado
-- Bolsillo y trabilla en el interior
 - Cuello, puños y cintura acanalados
 - Cierre de cremallera
+- Cuello alzado
+- Bolsillo con cremallera en el pecho, bolsillos con ribete en la cintura
+- Bolsillo y trabilla en el interior
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CRZZ6Q2Y{{</world>}}

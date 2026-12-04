@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Bolsillos : Bolsillos traseros, Bolsillos laterales
 - Cintura : Talle medio
 - Artículo : Pantalones de ajuste relajado
 - Modo de vida : Tradicional
 - Cierre : Cierre de cordón
-- Bolsillos : Bolsillos traseros, Bolsillos laterales
 - Corte : Ajuste relajado con entrepierna baja, muslo holgado y parte baja holgada
 
 [🛒 Aquí!!!]({{< param buyurl >}})

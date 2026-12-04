@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Calvin Klein Cinturón Mujer Ck Logo Belt 3.5 cm Cinturón de piel Negro Black Leather/Light Gold Buckle 95 cm'
-date: 2026-12-02 17:53:37
+date: 2026-12-04 10:23:35
 image: 'https://m.media-amazon.com/images/I/41D2pkwwXsL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07NWX85Q2/?tag=tolees-21'
 descuento: '50.82'
-average: '30.035833333333333'
+average: '29.602142857142859'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Género: Pantalones
 - Extras: por defecto
+- Género: Pantalones
 - Forro: por defecto
-- Bajos de pierna: estrechos
 - Marca: Under Armour
+- Bajos de pierna: estrechos
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09QQGYP7W{{</world>}}

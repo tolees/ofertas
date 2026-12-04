@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Pepe jeans Logotipo bordado en el pecho
 - Material: 100% algodón
+- Pepe jeans Logotipo bordado en el pecho
 - Polo de manga corta con doble botón de piqué con tinte en la prenda y acabado heavy wash
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

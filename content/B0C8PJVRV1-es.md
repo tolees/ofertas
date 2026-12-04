@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Solo 2 kcal en cada snack para gatos!
 - Los premios para gatos CATISFACTIONS SHAKE UPS están disponibles en 2 deliciosos sabores: Aves a la Brasa con pato y catnip y Fiesta del Mar con salmón, atún y camarones.
-- Snack para gatos deliciosamente crujientes por fuera y suaves por dentro.
 - Los premios para gatos CATISFACTIONS SHAKE UPS con multivitaminas contienen vitaminas y minerales
+- Snack para gatos deliciosamente crujientes por fuera y suaves por dentro.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0C8PJVRV1{{</world>}}

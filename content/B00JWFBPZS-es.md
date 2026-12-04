@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'VTech - Portátil y Tablet 2 en 1 Genio Little App Ordenador infantil | Ordenador Educativo para niños +4 años 80 Actividades Que enseñan Letras inglés matemáticas Ciencias Versión ESP'
-date: 2026-12-01 09:45:28
+date: 2026-12-03 18:44:21
 image: 'https://m.media-amazon.com/images/I/513SXScxFEL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B00JWFBPZS/?tag=tolees-21'
 descuento: '42.51'
-average: '45.027499999999996'
+average: '43.522142857142853'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

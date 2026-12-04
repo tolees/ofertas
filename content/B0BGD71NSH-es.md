@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Material exterior: Cuero
-- Estética vintage
 - Ajuste regular
+- Estética vintage
 - Forro textil
 - Cierre: Cordones
 

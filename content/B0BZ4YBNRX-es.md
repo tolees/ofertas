@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - 100 % impermeable
 - Fabricado en Portugal y con recursos naturales
-- Uso en interiores o exteriores
 - Capacidad: 1,5 litros
+- Uso en interiores o exteriores
 - Maceta de cerámica especialmente diseñada para orquídeas.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

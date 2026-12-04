@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Superior de cuero
-- Diseño de ojal actualizado
 - Cuello acolchado y cosido
+- Superior de cuero
 - Logotipo de PUMA N° 1 en la lengüeta
+- Diseño de ojal actualizado
 - Cierre de cordones para un ajuste cómodo
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- DVD-R DATA LIFE 4.7GB 16X MATT SIVER SUR
 - Buena calidad con rendimiento
+- DVD-R DATA LIFE 4.7GB 16X MATT SIVER SUR
 - Fácil de usar
 
 [🛒 Comprar!!!]({{< param buyurl >}})

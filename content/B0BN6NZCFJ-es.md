@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Material interior: sintético
-- Forma del tacón: plano
 - Suela: goma
 - Cierre: cordones
+- Forma del tacón: plano
+- Material interior: sintético
 - Material exterior: sintético
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

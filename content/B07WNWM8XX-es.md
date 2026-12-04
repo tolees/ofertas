@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- No es necesario agitar o bombear antes de la aplicación
-- Ideal para do-it-yourself, tarjetas de felicitación, handlettering o para pintar
 - Alta opacidad y brillo del color tanto en papel o cartón de color como en negro
+- Ideal para do-it-yourself, tarjetas de felicitación, handlettering o para pintar
 - Visibilidad duradera sobre superficies lisas, como metal, película o papel, después de un secado rápido sobre superficies lisas
+- No es necesario agitar o bombear antes de la aplicación
 - Fantásticos efectos metálicos para ideas creativas
 
 [🛒 Aquí!!!]({{< param buyurl >}})

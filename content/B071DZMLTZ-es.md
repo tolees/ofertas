@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Modelo casual
-- Este producto es original Levis
 - Con el logotipo deportivo de Levis
+- Este producto es original Levis
 - Fabricada en tejido ligero
+- Modelo casual
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B071DZMLTZ{{</world>}}

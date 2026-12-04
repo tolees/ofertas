@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Material de la suela de goma
 - Material superior textil
+- Material de la suela de goma
 - Tecnología de espuma de combustible
 
 [🛒 Aquí!!!]({{< param buyurl >}})

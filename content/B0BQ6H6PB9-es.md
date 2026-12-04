@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- deportes casuales
 - Camiseta deportiva
+- deportes casuales
 - logotipo de Nike
 
 [🛒 Comprar!!!]({{< param buyurl >}})

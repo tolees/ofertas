@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Cierre de botones y cremallera
-- Bolsillos traseros
 - Bolsillos insertados, incluido un bolsillo para monedas
+- Bolsillos traseros
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F4X9KMWZ{{</world>}}

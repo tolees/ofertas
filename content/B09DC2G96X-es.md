@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Liso
 - Parka lisa de Kids Only
 - Capucha con ribete de piel sintética
+- Liso
 - Composición del material: 100% poliéster
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

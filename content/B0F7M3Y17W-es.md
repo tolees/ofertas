@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Fairy Platinum Pastillas Lavavajillas Limón 170 Cápsulas | Poderoso en Desafíos Difíciles Limpia los Filtros con Grasa Platos Brillantes'
-date: 2026-12-01 11:00:31
+date: 2026-12-03 13:29:37
 image: 'https://m.media-amazon.com/images/I/51p41svBB7L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F7M3Y17W/?tag=tolees-21'
 descuento: '37.38'
-average: '26.551219512194884'
+average: '26.571627906976516'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

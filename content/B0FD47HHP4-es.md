@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tela: tela de sarga de algodón
 - Tamaño: 56 cm de diámetro
-- Visera: Ala curvada
+- Tela: tela de sarga de algodón
 - __Marca: __ Parche de cuero con logotipo.
+- Visera: Ala curvada
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FD47HHP4{{</world>}}

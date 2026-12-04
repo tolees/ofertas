@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Botella Deportiva
-- Sin BPA
 - Caja Regalo
+- Sin BPA
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FCNSRK4B{{</world>}}

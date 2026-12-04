@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Jeans cónicos con cintura alta
 - 99 % algodón, 1 % elastano
+- Jeans cónicos con cintura alta
 - Mezclilla elástica cómoda con un índigo claro usado en lavado vintage
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

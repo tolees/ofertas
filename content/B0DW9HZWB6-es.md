@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Botas unisex
 - Plantilla extraíble
+- Botas unisex
 - Cierre de cordones
 - Fabricación Goodyear
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'G-Star Women s Bermuda Shorts wmn Size: 33 Color Beige'
-date: 2026-12-01 21:18:37
+date: 2026-12-04 08:31:58
 image: 'https://m.media-amazon.com/images/I/31Xo8766bpL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

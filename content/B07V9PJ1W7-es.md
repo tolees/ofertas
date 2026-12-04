@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Detalles perforados que aportan textura a su aspecto informal
 - Modelo confeccionado con piel de plena flor, elaborada en nuestras propias curtidurías o en nobuk
-- Suela ligera que aporta amortiguación y flexibilidad gracias a la innovadora tecnología ECCO FLUIDFORM Direct Comfort
-- Cordones de tela para un ajuste fácil y seguro
 - Plantilla extraíble con forro de tela para un confort adicional y un ajuste personalizado
+- Detalles perforados que aportan textura a su aspecto informal
+- Cordones de tela para un ajuste fácil y seguro
+- Suela ligera que aporta amortiguación y flexibilidad gracias a la innovadora tecnología ECCO FLUIDFORM Direct Comfort
 - Forro de tela que garantiza la ductilidad y la transpirabilidad
 
 [🛒 Visítala!!!]({{< param buyurl >}})

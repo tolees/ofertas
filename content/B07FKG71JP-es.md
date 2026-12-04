@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 3 pair pack
-- Targeted cushioning
 - Soft fabric
+- Targeted cushioning
+- 3 pair pack
 - High quality
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

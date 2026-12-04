@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Confort ocular certificado por TÜV Rheinland Antiparpadeo
-- Soporte inclinable y montable en VESA
 - Alta tasa de refresco de 100 Hz y óptimo tiempo de respuesta de 1 ms (MPRT)
-- Reducción de la Luz Azul PRO
+- Soporte inclinable y montable en VESA
 - HDMI y DisplayPort
+- Reducción de la Luz Azul PRO
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C8JTZLTV{{</world>}}

@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Empeine de ante
 - Horma clásica
 - Forro textil
+- Empeine de ante
 - Cierre de cordones
 
 [🛒 Visítala!!!]({{< param buyurl >}})

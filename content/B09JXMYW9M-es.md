@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Favorecedores y cómodos
 - Cintura de forma más alta
+- Favorecedores y cómodos
 - Nuestros jeans de pierna recta son ajustados y cortados cerca de la pierna
 
 [🛒 Comprar!!!]({{< param buyurl >}})

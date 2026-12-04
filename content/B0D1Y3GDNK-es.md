@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cuello alzado
-- Bolsillos con ribete en la cintura
 - Puños y cintura acanalados
+- Bolsillos con ribete en la cintura
+- Cuello alzado
 - Bordado de G-STAR en el pecho
 - Cierre de cremallera
 

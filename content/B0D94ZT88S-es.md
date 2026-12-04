@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Herrajes dorados brillantes
 - Bolsillo interior con cremallera y 2 bolsillos deslizantes
+- Herrajes dorados brillantes
 - 7.75 x 3 x 5 pulgadas
 
 [🛒 Aquí!!!]({{< param buyurl >}})

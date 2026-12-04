@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Hecha de jersey suave
 - Cuenta con el logotipo de Levis
+- Hecha de jersey suave
 - Elástico añadido para mayor movilidad
 
 [🛒 Comprar!!!]({{< param buyurl >}})

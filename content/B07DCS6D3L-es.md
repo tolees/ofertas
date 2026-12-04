@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Pata Negra Roble Vino Tinto D.O Ribera del Duero - Caja de 6 Botellas x 750 ml'
-date: 2026-12-02 18:31:17
+date: 2026-12-03 21:54:15
 image: 'https://m.media-amazon.com/images/I/511HkQnXbWL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07DCS6D3L/?tag=tolees-21'
 descuento: '47.41'
-average: '24.093461538461536'
+average: '23.7225'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre de cremallera
 - Correa cruzada ajustable
+- Cierre de cremallera
 - Dos asas superiores
 
 [🛒 Aquí!!!]({{< param buyurl >}})

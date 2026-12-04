@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Vichy Dercos Energy+ Champú estimulante anti-caída con Aminexil 400 ml | Ayuda a combatir la caída por rotura refuerza la fibra y aporta volumen duradero. Para todo tipo de cabellos.'
-date: 2026-12-02 09:08:35
+date: 2026-12-03 18:17:36
 image: 'https://m.media-amazon.com/images/I/4134fUgdKaL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B004SBLR4U/?tag=tolees-21'
 descuento: '38.96'
-average: '16.68285714285744'
+average: '16.678800000000294'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

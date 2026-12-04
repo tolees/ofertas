@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Producto cómodo
 - Duradero y resistente
+- Producto cómodo
 - Una acogedora y técnica chaqueta de forro polar aislante Polartec
 
 [🛒 Visítala!!!]({{< param buyurl >}})

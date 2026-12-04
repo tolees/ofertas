@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bolsillos laterales
-- Corte clásico
 - 100% poliamida (reciclada)
+- Corte clásico
+- Bolsillos laterales
 - Cintura elástica con cordón
 
 [🛒 Comprar!!!]({{< param buyurl >}})

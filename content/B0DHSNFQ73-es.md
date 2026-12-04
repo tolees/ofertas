@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Horma clásica
 - Suela de goma que no deja marcas para pista cubierta
+- Horma clásica
 - Empeine de malla
 - Forro textil
 
