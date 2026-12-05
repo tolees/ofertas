@@ -30,12 +30,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Suela de goma
 - Suela de goma
-- Empeine textil
-- Horma clásica
-- Cierre de cordones
 - Mediasuela CLOUDFOAM
+- Cierre de cordones
 - Suela de goma
 - Forro textil
+- Horma clásica
+- Empeine textil
 - Forro textil
 
 [🛒 Visítala!!!]({{< param buyurl >}})

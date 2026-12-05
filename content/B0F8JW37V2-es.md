@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Detalles : Insignia
-- Manga : Manga corta
-- Cuello : Polo
 - Modo de vida : Tradicional
-- Artículo : Polo
+- Cuello : Polo
+- Manga : Manga corta
 - Corte : Corte regular
+- Artículo : Polo
+- Detalles : Insignia
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F8JW37V2{{</world>}}

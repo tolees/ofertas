@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Camisa de manga larga
 - Estilo elegante
+- Camisa de manga larga
 - Cierre con botones
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

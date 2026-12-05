@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cuello: Redondo
-- Maga: Corta
 - Desigual
 - Estampado Arty
-- Fit: Regular
 - Detalles en strass
+- Maga: Corta
+- Cuello: Redondo
+- Fit: Regular
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DW9JH3TR{{</world>}}

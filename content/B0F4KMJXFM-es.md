@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Puños abatibles
 - Tommy Hilfiger Marca:
 - Tejido acanalado completo
-- Puños abatibles
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F4KMJXFM{{</world>}}

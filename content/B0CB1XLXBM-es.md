@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Etiqueta de G-Star Originals tejida en el borde inferior
-- Diseño de rayas tejido
-- Cuello redondo acanalado
 - Bajo recto con borde acanalado
 - Manga larga y puños acanalados
+- Cuello redondo acanalado
+- Etiqueta de G-Star Originals tejida en el borde inferior
+- Diseño de rayas tejido
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CB1XLXBM{{</world>}}

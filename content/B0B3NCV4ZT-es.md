@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Corte ajustado con talle alto
-- 85% poliéster (reciclado) / 15% elastán
 - Diseño con menos costuras
 - Tecnología transpirable AEROREADY
+- 85% poliéster (reciclado) / 15% elastán
+- Corte ajustado con talle alto
 - Tejido elegante
 - Bolsillo para las llaves en el interior de la cintura
 - Diseño con menos costuras

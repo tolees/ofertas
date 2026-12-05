@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Empeine de piel sintética
-- Corte clásico
 - Plantilla textil
 - Suela de goma
+- Corte clásico
+- Empeine de piel sintética
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F1X4ZNMZ{{</world>}}

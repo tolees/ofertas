@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Zapatillas maxi con líneas de diseño debossed.
 - Zapatos gordos.
+- Zapatillas maxi con líneas de diseño debossed.
 - Suela exterior de doble densidad.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

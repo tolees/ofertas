@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Parte superior de gamuza y malla sin estructura
 - entresuela de EVA
 - Logotipo N grande
+- Parte superior de gamuza y malla sin estructura
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B09YC13SGK{{</world>}}

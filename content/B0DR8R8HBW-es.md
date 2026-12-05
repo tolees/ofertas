@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Entresuela Skech-Air con amortiguación de aire visible. Suela de tracción flexible
 - Skechers Plantilla cómoda de espuma viscoelástica refrigerada por aire
+- Entresuela Skech-Air con amortiguación de aire visible. Suela de tracción flexible
 - Parte superior sintética Durabuck con cordones en la parte delantera
 
 [🛒 Aquí!!!]({{< param buyurl >}})

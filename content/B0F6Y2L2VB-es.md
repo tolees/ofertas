@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'TIVOLI Hacha Full Tang Acero Carbono Diseño León | Diseño león con funda protectora acompaña camping senderismo y actividades exteriores.'
-date: 2026-12-03 15:48:11
+date: 2026-12-05 10:30:45
 image: 'https://m.media-amazon.com/images/I/41HqSfHaYPL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F6Y2L2VB/?tag=tolees-21'
 descuento: '64.85'
-average: '14.637500000000001'
+average: '14.17'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

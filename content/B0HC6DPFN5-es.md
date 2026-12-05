@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Braun Series 9 Pro+ Afeitadora Eléctrica Hombre 9660CCE Negro | Máquina de Afeitar Barba con Tecnología 5+1 Resistente al Agua Recargable con Estuche de Viaje Y Centro de Limpieza'
-date: 2026-12-01 18:43:44
+date: 2026-12-05 13:50:56
 image: 'https://m.media-amazon.com/images/I/41S4D9RkX1L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0HC6DPFN5/?tag=tolees-21'
 descuento: '40.84'
-average: '396.65499999999912'
+average: '387.12999999999926'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Ribetes elásticos
 - Corte clásico
-- Bolsillos frontales con botón a presión
 - Exterior: tejido técnico 100% poliéster reciclado
-- Cierre de cremallera y cuello alzado
+- Bolsillos frontales con botón a presión
 - Relleno: 80% plumón de pato / 20% plumas
+- Ribetes elásticos
+- Cierre de cremallera y cuello alzado
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0C43L7VMK{{</world>}}

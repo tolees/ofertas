@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bolsillo de trabajo en el lado izquierdo del pecho
-- Manga corta
-- Aberturas laterales en la costura del dobladillo
-- Cierre frontal de 3 botones
 - Cuello en punto de canalé que no se enrolla
-- Loose Fit
+- Bolsillo de trabajo en el lado izquierdo del pecho
 - Piqué
+- Manga corta
+- Loose Fit
+- Cierre frontal de 3 botones
+- Aberturas laterales en la costura del dobladillo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B006TC6DY0{{</world>}}

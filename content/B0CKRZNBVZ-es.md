@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Forro textil
-- Cordones elásticos y cierre autoadherente
-- Horma clásica
-- Empeine de piel
 - Puntera de ante
+- Horma clásica
+- Forro textil
+- Empeine de piel
+- Cordones elásticos y cierre autoadherente
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CKRZNBVZ{{</world>}}

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Con un tejido ligero
 - Ofrecen una comodidad óptima
+- Con un tejido ligero
 - Detalles distintivos de la marca
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Modelo: BV6883
 - Ajuste regular
 - Tela seca
-- Modelo: BV6883
 - Ropa deportiva
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

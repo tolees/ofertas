@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'VACTechPro Aspiradora inalámbrica F02 Lite'
-date: 2026-12-03 07:59:19
+date: 2026-12-05 15:02:59
 image: 'https://m.media-amazon.com/images/I/41H46+aHnBL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0G2LTJ9ZR/?tag=tolees-21'
 descuento: '64.83'
-average: '80.16'
+average: '78.126'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Slim fit jeans
 - Care Label:
+- Low rise
 - Slim Fit
 - materialFabricComposition: 50% Cotton, 28% Polyester, 20% Recycled Cotton, 2% Elastane
-- Low rise
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07JPWXYDC{{</world>}}

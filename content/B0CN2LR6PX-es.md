@@ -29,11 +29,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - La siguiente información se aplica a cada unidad del paquete
+- Ctra. Girona-Banyoles, Km. 14, 17844 Cornellà del Terri, Girona, Espana
 - Conservar en lugar fresco y seco
+- Con intenso sabor a cereza
 - Geles dulces
 - Deliciosas piezas largas en forma de stick
-- Ctra. Girona-Banyoles, Km. 14, 17844 Cornellà del Terri, Girona, Espana
-- Con intenso sabor a cereza
 - Ctra. Girona-Banyoles, Km. 14, 17844 Cornellà del Terri, Girona, Espana
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

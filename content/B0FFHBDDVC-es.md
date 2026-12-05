@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Gallinas, reuníos
+- Modo cooperativo caótico
 - Sigilo con un toque divertivo
 - Escapadas de infarto
-- Modo cooperativo caótico
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FFHBDDVC{{</world>}}

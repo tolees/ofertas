@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte holgado
-- Encantador vestido de invierno
-- Tejido suave
 - Manga larga
+- Encantador vestido de invierno
+- Corte holgado
+- Tejido suave
 - Cuello cálido
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

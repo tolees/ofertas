@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Estética vintage
+- Forro textil
 - Ajuste regular
 - REEBOK CLUB C GROUNDS UK CBLACK/CHALK/RBKLE2 43 UNISEX
-- Forro textil
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BGD4WYQS{{</world>}}

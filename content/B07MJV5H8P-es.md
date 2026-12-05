@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Visera curva
+- Logo DC bordado en la parte delantera
 - Tipo de fábrica: 98% Algodón, 2% Elastano
 - DC Shoes es un nombre de marca reconocido
-- Logo DC bordado en la parte delantera
+- Visera curva
 - X-fit flexfit
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Sudadera con capucha para hombre
-- Con logotipo impreso en el pecho en la parte delantera
-- Manga larga
 - Composición del material: 70 % algodón, 30 % poliéster
+- Con logotipo impreso en el pecho en la parte delantera
+- Sudadera con capucha para hombre
+- Manga larga
 - Bolsillos: bolsillo frontal de canguro
 
 [🛒 Aquí!!!]({{< param buyurl >}})

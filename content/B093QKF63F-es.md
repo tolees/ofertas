@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Estética retro
-- Diseño híbrido de camino/sendero
 - Sistema de amortiguación de última generación
+- Diseño híbrido de camino/sendero
+- Estética retro
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B093QKF63F{{</world>}}

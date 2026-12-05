@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Forma del tacón: plano
 - Suela: etileno acetato de vinilo
+- Forma del tacón: plano
 - Material interior: sintético
 
 [🛒 Visítala!!!]({{< param buyurl >}})

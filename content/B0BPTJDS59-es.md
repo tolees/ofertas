@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tejido fino y ligero
-- Calcetines tobilleros que apenas asoman por encima de las zapatillas
-- Tres pares por paquete
 - Costuras anatómicas en la puntera
-- 47% algodón / 43% poliéster reciclado / 8% nailon reciclado / 2% elastán
+- Tejido fino y ligero
+- Tres pares por paquete
 - Refuerzo en el arco plantar
+- Calcetines tobilleros que apenas asoman por encima de las zapatillas
+- 47% algodón / 43% poliéster reciclado / 8% nailon reciclado / 2% elastán
 - Puños de canalé
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Sistema semi-estacionario para espacios de trabajo medianos a grandes
 - Adaptado para lacas, esmaltes y pinturas de paredes interiores
-- Capacidad del recipiente de pintura de 800 ml
 - Potencia de 600 W
+- Capacidad del recipiente de pintura de 800 ml
+- Sistema semi-estacionario para espacios de trabajo medianos a grandes
 - Cabezal pulverizador desmontable para limpiar todos los elementos
 
 [🛒 Visítala!!!]({{< param buyurl >}})

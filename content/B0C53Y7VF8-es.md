@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Parte de ante
-- Horma clásica
 - Mediasuela con amortiguación
 - Forro textil
+- Horma clásica
+- Parte de ante
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C53Y7VF8{{</world>}}

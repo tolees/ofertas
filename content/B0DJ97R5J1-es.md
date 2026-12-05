@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Talón y ojal moldeados
 - Puntera redondeada
+- Talón y ojal moldeados
 - Goma de longitud completa
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

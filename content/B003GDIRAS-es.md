@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Para el uso manual y a máquina (non impact)
-- Con moleteado en la parte posterior para mayor adherencia en la utilización manual
 - Llave de vaso Zyklop de 1/4"
 - Con anillo de retención
+- Con moleteado en la parte posterior para mayor adherencia en la utilización manual
+- Para el uso manual y a máquina (non impact)
 - Con sistema de búsqueda de herramienta "Take it easy": marca los tamaños con ayuda de colores
 
 [🛒 Aquí!!!]({{< param buyurl >}})

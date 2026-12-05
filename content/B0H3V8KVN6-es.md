@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Redchef Sartén de 24 cm，Cerámica Antiadherente，Beige | compatible con inducción，mango fijo acero inoxidable，Apto para Horno y Lavavajillas'
-date: 2026-12-04 07:54:29
+date: 2026-12-05 10:08:31
 image: 'https://m.media-amazon.com/images/I/215FJe4aerL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Detalles dorados
-- Cremallera
 - Mochila
+- Cremallera
+- Detalles dorados
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B06XNSN3H4{{</world>}}

@@ -31,8 +31,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 - Cierre: cremallera
 - Material exterior: sintético
 - Suela: goma
-- Forma del tacón: plano
 - Material interior: sintético
+- Forma del tacón: plano
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BN6JD527{{</world>}}

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Caramelos de goma
 - Sabor a fresa
 - Deliciosas piezas redondeadas recubiertas de azúcar
 - Conservar en lugar fresco y seco
-- Caramelos de goma
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BZT48QMC{{</world>}}

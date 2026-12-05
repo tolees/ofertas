@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre adaptable
 - John Deere Gore and Strap - Tenis con pared lateral temática
-- Collab x John Deere
 - Temático
+- Cierre adaptable
+- Collab x John Deere
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CQYLNT4X{{</world>}}

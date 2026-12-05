@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Punto jersey de algodón ligero
+- Cómodo
 - Cuello con escote redondo abierto y FOIL Dorado y estampado en la parte delantera
 - Corte normal
-- Cómodo
 - Clásico
+- Punto jersey de algodón ligero
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0825PYHT4{{</world>}}

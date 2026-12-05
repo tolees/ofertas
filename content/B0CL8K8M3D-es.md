@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'VENUM Classic 2.0 Gorra Marrón Oscuro'
-date: 2026-11-19 20:40:35
+date: 2026-12-05 08:30:27
 image: 'https://m.media-amazon.com/images/I/31Z9itfj3TL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

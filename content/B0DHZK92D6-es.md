@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Empeine de tejido ripstop con refuerzos sintéticos
+- CLIMAWARM+
+- Corte clásico
 - Cierre de cordón elástico con tiras de velcro
 - Membrana impermeable
-- Corte clásico
-- CLIMAWARM+
-- Empeine de tejido ripstop con refuerzos sintéticos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DHZK92D6{{</world>}}

@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Horma clásica
-- Mediasuela con amortiguación para una pisada más cómoda
-- Parte superior de piel sintética
 - Forro textil
+- Parte superior de piel sintética
+- Mediasuela con amortiguación para una pisada más cómoda
 - Suela de goma
 
 [🛒 Visítala!!!]({{< param buyurl >}})

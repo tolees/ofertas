@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Polo de manga corta
 - Estilo informal
+- Polo de manga corta
 - Tapeta con botones
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

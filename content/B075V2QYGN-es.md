@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Más de 1000 metros de escritura
-- Punta de fibra que no se deforma
-- Marcador industrial con cuerpo de aluminio
 - Aptos para casi todas las superficies punta cónica media de 1mm de trazo
+- Punta de fibra que no se deforma
+- Más de 1000 metros de escritura
+- Marcador industrial con cuerpo de aluminio
 - Color verde
 
 [🛒 Visítala!!!]({{< param buyurl >}})

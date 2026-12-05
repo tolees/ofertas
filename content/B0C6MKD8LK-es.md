@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Exterior de paja tejida
 - Metaleria con calma en oro
+- Exterior de paja tejida
 - Cierre ligero con cremallera
 
 [🛒 Aquí!!!]({{< param buyurl >}})

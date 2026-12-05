@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Corte clásico
 - Bolsillo canguro
-- 70% algodón / 30% poliéster (reciclado)
 - Apoya a Better Cotton Initiative
+- 70% algodón / 30% poliéster (reciclado)
 - Apoya a Better Cotton Initiative
 - Puños y dobladillo de canalé
 

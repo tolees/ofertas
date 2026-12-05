@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - IMEVA: La entresuela de PUMA para una sensación cómoda y ligera
-- Empeine de malla
 - Caña baja
+- Empeine de malla
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B081QNF3CJ{{</world>}}

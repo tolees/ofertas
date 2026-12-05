@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ajuste: regular
 - Instrucciones de cuidado: lavable a máquina
 - Tipo de estiramiento: baja elasticidad
 - Composición: 95 por ciento de poliéster y 5 por ciento de elastano
+- Ajuste: regular
 - Chaqueta sin mezclilla
 
 [🛒 Comprar!!!]({{< param buyurl >}})

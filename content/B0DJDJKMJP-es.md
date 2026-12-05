@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Correa trasera ajustable de
 - Gorra estructurada
 - Pin de metal con el logotipo de PUMA Cat
-- Correa trasera ajustable de
-- Corte regular
 - 6 paneles con ojales bordados
+- Corte regular
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DJDJKMJP{{</world>}}

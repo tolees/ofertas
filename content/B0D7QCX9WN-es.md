@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Cierre con cordones
-- Calzado deportivo
 - Para uso diario
+- Calzado deportivo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D7QCX9WN{{</world>}}

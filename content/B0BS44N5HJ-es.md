@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cómoda de llevar
 - Tiene detalles distintivos de la marca
 - Camiseta de manga larga para hombre
-- Cómoda de llevar
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BS44N5HJ{{</world>}}

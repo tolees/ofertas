@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Estructura de seis paneles
+- Talla única
 - Cierre ajustable en la nuca
+- Estructura de seis paneles
 - Tejido técnico 100% poliéster reciclado
 - Visera curvada
-- Talla única
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BTJ1Q4VD{{</world>}}

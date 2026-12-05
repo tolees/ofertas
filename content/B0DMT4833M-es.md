@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Tobillo acolchado
+- Rayas en grosgrain en el talón
+- Suela gruesa de goma
 - Tejido transpirable
 - Etiqueta del logo en la lengüeta
 - Zapatillas de Reebok diseñadas para el deporte
-- Suela gruesa de goma
-- Tobillo acolchado
-- Rayas en grosgrain en el talón
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DMT4833M{{</world>}}

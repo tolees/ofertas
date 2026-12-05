@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Suela Adiwear
 - Empeine textil
 - Forro textil
-- Suela Adiwear
 - Mediasuela Cloudfoam Walk
 - Horma clásica
 

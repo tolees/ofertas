@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Capucha ajustable mediante cordones
-- Sudadera con cierre de cremallera frontal
-- Detalles distintivos de la marca
 - Con bolsillos laterales
+- Detalles distintivos de la marca
+- Sudadera con cierre de cremallera frontal
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BTTF2R4H{{</world>}}

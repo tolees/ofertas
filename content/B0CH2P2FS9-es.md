@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ayuda a la regeneración de la piel y reestablece la función barrera
-- Hidratación y nutrición en profundidad para unos labios suaves y cuidados
 - Calma la irritación local gracias al bisabolol
-- La siguiente información se aplica a cada unidad del paquete
+- Hidratación y nutrición en profundidad para unos labios suaves y cuidados
 - Protege y repara los labios, la nariz y la zona perioral
+- Ayuda a la regeneración de la piel y reestablece la función barrera
+- La siguiente información se aplica a cada unidad del paquete
 - Reparador labial con textura fluida con ácido hialurónico
 
 [🛒 Comprar!!!]({{< param buyurl >}})

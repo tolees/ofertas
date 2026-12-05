@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Material exterior: poliéster
 - No es resistente al agua
 - Forma del tacón: plano
+- Material exterior: poliéster
 - Cierre: cordones
 
 [🛒 Visítala!!!]({{< param buyurl >}})

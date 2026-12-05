@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Vaqueros de corte holgado
 - Composición: 100% algodón
+- Vaqueros de corte holgado
 - Corte recto
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Garantía internacional de 2 años
 - Talla 56/17/140
 - NO
+- Garantía internacional de 2 años
 - Silver
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- asegura un ajuste óptimo
 - Cómodo de llevar
 - Este estilo ha sido producido de manera sostenible
+- asegura un ajuste óptimo
 - Este es un producto auténtico y original Geox
 
 [🛒 Comprar!!!]({{< param buyurl >}})

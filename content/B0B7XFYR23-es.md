@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ayuda a equilibrar la producción de sebo y reducir la apariencia de poros
-- Deja la piel más suave, más clara y con una sensación refrescante
-- Contiene extracto de hoja de té verde para calmar y nutrir la piel
 - Limpieza suave y eficaz para piel sensible y con problemas
+- Deja la piel más suave, más clara y con una sensación refrescante
 - Formulada con Centella Asiática y Ácido Salicílico para combatir imperfecciones
+- Ayuda a equilibrar la producción de sebo y reducir la apariencia de poros
+- Contiene extracto de hoja de té verde para calmar y nutrir la piel
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0B7XFYR23{{</world>}}

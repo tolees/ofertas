@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Libre de grasa animal o industrial
-- Con propiedades calmantes y nutritivas
 - En su composición incluye aceite de olea europea
 - Uso diario
+- Con propiedades calmantes y nutritivas
 - Jabón elaborado de forma natural
+- Libre de grasa animal o industrial
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B00V6ASCB2{{</world>}}

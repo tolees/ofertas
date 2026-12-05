@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Empeine de piel sintética
 - Forro textil
-- Empeine perforado
 - Suela de goma
+- Empeine perforado
+- Empeine de piel sintética
 - Cierre de cordones
 - Horma clásica
 

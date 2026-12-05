@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- normale Passform
 - Material: 100% Baumwolle
+- normale Passform
 - großer front Print
 - Pflegehinweis: Maschinenwäsche linksrum 30°
 

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- 2 Boquillas de Goma – Redonda y Plana
 - Solo Soplador – Sin Batería ni Cargador
 - Velocidad de Aire 209km/h & 7,65m³/min Flujo potente para hojas, césped y suciedad en jardín y terraza.
 - Velocidad Variable con Bloqueo Control preciso y uso continuo sin mantener el gatillo
+- 2 Boquillas de Goma – Redonda y Plana
 - Sistema de Doble Tubo con Extensión
 
 [🛒 Comprar!!!]({{< param buyurl >}})

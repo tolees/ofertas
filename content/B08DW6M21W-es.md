@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Skechers Plantilla acolchada de espuma viscoelástica
-- Parte de malla y sintética
 - Entresuela acolchada de aire Skech-Air
+- Parte de malla y sintética
 - Diseño deportivo con cordones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

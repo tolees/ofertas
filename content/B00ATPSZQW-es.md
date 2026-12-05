@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Con un delicado perfume de manzana madura y vainilla
 - Una exquisitez para los paladares más exigentes
-- Notas de fruta roja
+- Con un delicado perfume de manzana madura y vainilla
 - El más alto de la gama Père Magloire (extra old)
+- Notas de fruta roja
 - Un excelente calvados elaborado con doble destilación y envejecido durante un mínimo de 10 años
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

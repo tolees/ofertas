@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- El aplicador acolchado que te ofrece una aplicación perfecta
-- Gloss que rellena los labios y da brillo al instante
-- Ácido hialurónico y un complejo antioxidante
 - Nuevos y deliciosos tonos que te harán la boca agua, con un color y un brillo para morderse los labios.
+- El aplicador acolchado que te ofrece una aplicación perfecta
+- Ácido hialurónico y un complejo antioxidante
+- Gloss que rellena los labios y da brillo al instante
 - Labios hidratados y sin sensación pegajosa
 
 [🛒 Visítala!!!]({{< param buyurl >}})

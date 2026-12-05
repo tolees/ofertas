@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cordones
 - Horma clásica
+- Cordones
+- Suela de goma
 - Empeine de piel y textil
 - Plantilla textil
-- Suela de goma
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F2FRGBBP{{</world>}}

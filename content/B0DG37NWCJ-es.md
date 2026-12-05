@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Control multimedia magistral: Controle el volumen y mucho más con un dial giratorio multifunción y un botón multimedia programable, personalizable mediante iCUE
 - Distribución tenkeyless para ahorrar espacio: El tamaño compacto sin teclado numérico se adapta a espacios de juego reducidos y deja más espacio para los movimientos de barrido del ratón
 - Interruptores MLX Red v2 prelubricados: Los interruptores mecánicos lineales CORSAIR MLX Red v2 prelubricados permiten pulsaciones suaves, sensibles y estables, con retroiluminación RGB ultrabrillante por tecla mejorada
-- Control multimedia magistral: Controle el volumen y mucho más con un dial giratorio multifunción y un botón multimedia programable, personalizable mediante iCUE
 - Teclados resistentes: Los teclados de pintura ABS, duros y resistentes, no se agrietan bajo presión
 - Acústica de mecanografiado ultrasatisfactoria: Dos capas de amortiguación acústica fabricadas con espuma de primera calidad, además de sus estabilizadores prelubricados, atenúan los pitidos y chasquidos no deseados para un mecanografiado suave
 

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Descubre todas las marcas de EMP! El regalo de Navidad perfecto
-- Medidas: tamaño estándar
 - Básicos, Ropa casual, Ropa de Calle
+- Medidas: tamaño estándar
 - Tejanos con las siguientes características:
+- Descubre todas las marcas de EMP! El regalo de Navidad perfecto
 - Vaqueros || Merch para fans y divertido || Patrón: Liso
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

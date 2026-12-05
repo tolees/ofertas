@@ -28,15 +28,15 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- RAIN.RDY
-- Mediasuela de EVA
 - Drop: 9 mm (talón: 26 mm / antepié: 17 mm)
-- Cierre de cordones
 - Suela Traxion
+- Peso: 330 g (talla 38 2/3)
+- RAIN.RDY
+- Cierre de cordones
+- Horma clásica
+- Mediasuela de EVA
 - Empeine textil con puntera reforzada
 - Lengüeta reforzada
-- Peso: 330 g (talla 38 2/3)
-- Horma clásica
 - Contiene al menos un 20% de material reciclado y renovable
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Adecuado para: mujeres
 - Sistema a prueba de roce, no se correrá o manchará tu ropa
-- Fórmula de larga duración garantizada durante ocho horas
 - No comedogénico, por lo que no va a tapar los poros de tu piel
+- Adecuado para: mujeres
+- Fórmula de larga duración garantizada durante ocho horas
 - Sin perfume y adecuada para piel sensible
 
 [🛒 Aquí!!!]({{< param buyurl >}})

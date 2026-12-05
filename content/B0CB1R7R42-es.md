@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tacón de 1 1/4 pulgadas
 - Suela de tracción flexible
 - Skechers Plantilla acolchada de espuma viscoelástica refrigerada por aire
 - Parte superior de punto diseñada con cordones decorativos
+- Tacón de 1 1/4 pulgadas
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CB1R7R42{{</world>}}

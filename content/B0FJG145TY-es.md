@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Diseño corto
 - Malla en el interior
-- Bolsillos laterales
 - Cierre con cordón para un ajuste a medida
+- Bolsillos laterales
+- Diseño corto
 - Diseño de color fijo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

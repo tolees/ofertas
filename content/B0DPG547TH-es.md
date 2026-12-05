@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Quiksilver woven label at sleeve.
+- Impresión de pantalla en chest
 - Tejido de algodón reciclado
 - Cuello de la pluma
-- Impresión de pantalla en chest
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DPG547TH{{</world>}}

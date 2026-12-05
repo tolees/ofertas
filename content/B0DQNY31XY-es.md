@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Material de joyería: latón
 - Color de la joyería de oro
-- Cierre joya - Cierre langosta
 - Ocasión- Casual
+- Material de joyería: latón
+- Cierre joya - Cierre langosta
 - Tipo de joyería - Pulsera
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

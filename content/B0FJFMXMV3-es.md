@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Tiro medio
-- Una mirada original
-- Un ajuste cómodo
 - Cierre de botones
+- Un ajuste cómodo
+- Una mirada original
 - Tiras anchas
 
 [🛒 Aquí!!!]({{< param buyurl >}})

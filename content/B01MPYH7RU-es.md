@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Archivo de hummel.
-- Construcción de cobre para mayor resistencia.
-- Aspecto monocromático para un estilo versátil.
 - Detalles de ante para el look
+- Aspecto monocromático para un estilo versátil.
+- Construcción de cobre para mayor resistencia.
 - Zapatillas ligeras en colores vivos con detalles de ante.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Instrucciones de cuidado: lavable a máquina
+- Composición: 79 por ciento de algodón 15 por ciento lyocell 4 por ciento elastomultiéster 2 por ciento elastano
 - Ajuste: corte ajustado
 - Jeans Pantalones Largos
-- Composición: 79 por ciento de algodón 15 por ciento lyocell 4 por ciento elastomultiéster 2 por ciento elastano
 - Cierre: cremallera y botón
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

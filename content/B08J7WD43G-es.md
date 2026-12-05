@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Pantalones cortos deportivos
+- Cómodos de llevar
 - Material de calidad
 - Producto de la marca Joma
-- Cómodos de llevar
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08J7WD43G{{</world>}}

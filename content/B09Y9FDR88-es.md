@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Bolsillos traseros de parche
+- Bragueta de cremallera
 - Remaches de refuerzo en los bolsillos delanteros, bolsillo para monedas oculto
 - Talle alto
 - Pernera ajustada, que se estrecha ligeramente hacia el tobillo
-- Bragueta de cremallera
-- Bolsillos traseros de parche
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B09Y9FDR88{{</world>}}

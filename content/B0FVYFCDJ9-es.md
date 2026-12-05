@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Devir - Ziggurat Juego de Mesa Cooperativo Legacy Fantasía Versión española'
-date: 2026-12-01 12:21:58
+date: 2026-12-04 17:06:24
 image: 'https://m.media-amazon.com/images/I/51NlaMl2cxL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FVYFCDJ9/?tag=tolees-21'
 descuento: '35.27'
-average: '27.222499999999997'
+average: '26.567999999999998'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

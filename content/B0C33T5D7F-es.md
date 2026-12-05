@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Puma Logotipo de gato en la parte trasera del talón en la suela
 - Suela de goma para mayor agarre
+- Puma Logotipo de gato en la parte trasera del talón en la suela
 - Puma Logotipo n.º 2 en el lateral
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'REVLON ColorStay Overtime Pintalabios Larga Duración Color Always Sienna 2 ml'
-date: 2026-12-03 21:00:07
+date: 2026-12-04 22:43:51
 image: 'https://m.media-amazon.com/images/I/41smw7NfTfL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B001P2IIZG-es REVLON ColorStay Overtime Pintalabios Larga Duración Color...'
 sku: 'B001P2IIZG-es'
 tags: [ '🇪🇸', ]
-actualPrice: 4.7 EUR
+actualPrice: 4.8 EUR
 currency: EUR
-price: 4.7
+price: 4.8
 comparePrice: 9.99 EUR
 prodname: 'REVLON ColorStay Overtime Pintalabios Larga Duración Color Always Sienna 2 ml'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B001P2IIZG/?tag=tolees-21'
-descuento: '52.95'
-average: '4.7'
+descuento: '51.95'
+average: '4.7333333333333334'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cierre: Cordones
 - Material exterior: Poliéster
 - Material de la suela: Caucho
-- Cierre: Cordones
 - Malla duradera sin superposiciones de costura y soporte de TPU en el medio pie para protección
 - Adaptar trax: para una tracción avanzada en condiciones húmedas o resbaladizas
 

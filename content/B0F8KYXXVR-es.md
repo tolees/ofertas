@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Estampado : Estampa en la parte delantera del producto, Estampado con pigmentos para un acabado delicado en los tejidos más ligeros
-- Corte : Corte regular
-- Mangas : Sisa en disminución
 - Artículo : Camiseta
+- Corte : Corte regular
+- Estampado : Estampa en la parte delantera del producto, Estampado con pigmentos para un acabado delicado en los tejidos más ligeros
 - Modo de vida : Tradicional
+- Mangas : Sisa en disminución
 - Manga : Manga corta
 - Cuello : Cuello redondo
 

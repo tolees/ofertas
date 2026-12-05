@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Champú + acondicionador
 - CAMOMILA Y VITAMINA E
 - Con ALOE VERA,
 - pH 5.5
-- Champú + acondicionador
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0B34MLMNX{{</world>}}

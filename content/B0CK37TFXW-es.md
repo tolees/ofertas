@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Skechers Espuma viscoelástica refrigerada por aire
 - Skechers Detalle del logotipo
+- Skechers Espuma viscoelástica refrigerada por aire
 - Parte superior de malla y sintética con cordones elásticos
 
 [🛒 Visítala!!!]({{< param buyurl >}})

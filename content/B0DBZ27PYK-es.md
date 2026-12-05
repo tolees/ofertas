@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Compartimento especial para monedas
 - En la parte trasera cuenta con tres ranuras para tarjetas,
+- Compartimento especial para monedas
 - Cierre con cremallera
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Detalles de la marca PUMA
+- Puntera redondeada
 - Tipo de talón: plano
 - Suela de goma que envuelve el talón
-- Puntera redondeada
-- Detalles de la marca PUMA
 - Ancho estándar
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

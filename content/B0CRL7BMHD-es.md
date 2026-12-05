@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Ofrece una comodidad óptima
 - Con logotipo de la marca bordado en el pecho
+- Ofrece una comodidad óptima
 - Bajo y puños acanalados
 
 [🛒 Visítala!!!]({{< param buyurl >}})

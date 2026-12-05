@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Calzoncillo interior de malla
-- Corte clásico
-- Cintura elástica con cordón
 - 100% poliéster (reciclado)
+- Corte clásico
+- Calzoncillo interior de malla
+- Cintura elástica con cordón
 - Bolsillos en las costuras laterales
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

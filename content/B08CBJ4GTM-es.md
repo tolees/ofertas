@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Corte pitillo
-- 2 bolsillos y 1 bolsillo delantero para billetes, 2 bolsillos de parche en la parte posterior
-- Cintura baja
 - Traslados en la cintura
+- Corte pitillo
 - Cierre con cremallera y botones
+- Cintura baja
+- 2 bolsillos y 1 bolsillo delantero para billetes, 2 bolsillos de parche en la parte posterior
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08CBJ4GTM{{</world>}}

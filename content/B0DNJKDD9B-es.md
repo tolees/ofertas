@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre con cremallera
 - Bolsillos para artículos esenciales
+- Cierre con cremallera
 - Capucha ajustable
 
 [🛒 Comprar!!!]({{< param buyurl >}})

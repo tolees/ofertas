@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Longitud estándar
 - Puños redondeados
 - Corte estándar
+- Longitud estándar
 - Cuello abotonado
 
 [🛒 Visítala!!!]({{< param buyurl >}})

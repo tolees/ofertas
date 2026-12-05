@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela Sprintplate 360 firme/multisuperficie
 - Horma clásica
 - Empeine de Fiberskin con estampado Sprintgrid
+- Suela Sprintplate 360 firme/multisuperficie
 - Forro textil
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

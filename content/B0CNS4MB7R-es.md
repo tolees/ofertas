@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Cyberpunk 2077 Ultimate Edition'
-date: 2026-12-03 10:17:55
+date: 2026-12-05 11:06:05
 image: 'https://m.media-amazon.com/images/I/51qvZ8a0riL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CNS4MB7R/?tag=tolees-21'
 descuento: '45.17'
-average: '38.327083333333384'
+average: '38.153600000000047'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Pepe Jeans Logotipo destacado
 - Cuello redondo
 - Corte regular
+- Pepe Jeans Logotipo destacado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0C2J889CY{{</world>}}

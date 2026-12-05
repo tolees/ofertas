@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Hecho de jersey aireado de calidad
-- Manga corta
-- Cuello redondo suave
 - Estampado gráfico Hurley en el pecho
+- Cuello redondo suave
+- Manga corta
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0GHZNQDBM{{</world>}}

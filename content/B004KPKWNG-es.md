@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Vestido confeccionado con materiales resistentes, lavables en la lavadora.
 - Bonito vestido satinado con volantes y detalles reales
 - Traje lavable en lavadora y accesorios que se limpian en la superficie
+- Vestido confeccionado con materiales resistentes, lavables en la lavadora.
 - Conjunto de 3 piezas, incluye corona y cetro plateados
 
 [🛒 Comprar!!!]({{< param buyurl >}})

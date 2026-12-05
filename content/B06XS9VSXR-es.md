@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Diseñadas Suecia, las piezas de Daniel Wellington presentan un estilo escandinavo minimalista y son el regalo o accesorio personal óptimo para cada ocasión
-- Tamaño de Esfera: 32 mm
 - Longitud de la correa ajustable: (Min - Max) 150-205mm
+- Tamaño de Esfera: 32 mm
+- Diseñadas Suecia, las piezas de Daniel Wellington presentan un estilo escandinavo minimalista y son el regalo o accesorio personal óptimo para cada ocasión
 - Correa intercambiable
 
 [🛒 Comprar!!!]({{< param buyurl >}})

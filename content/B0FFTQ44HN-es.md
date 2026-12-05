@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Gran logotipo clásico en la parte delantera en calidad de jersey básico
-- 100% algodón
 - Camiseta esencial de cuello redondo con mangas cortas
+- 100% algodón
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FFTQ44HN{{</world>}}

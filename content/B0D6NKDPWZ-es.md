@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tipo de estiramiento: no elástico
 - Instrucciones de cuidado: lavable a máquina
-- Ajuste: relajado
-- Camiseta informal
 - Composición: 100% algodón
+- Ajuste: relajado
+- Tipo de estiramiento: no elástico
+- Camiseta informal
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D6NKDPWZ{{</world>}}

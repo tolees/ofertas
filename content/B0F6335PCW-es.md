@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Detalles de la marca PUMA
-- Con cordones
-- Suela de goma
 - Material sintético
+- Suela de goma
+- Con cordones
 - Ajuste normal
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

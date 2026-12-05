@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cordones
+- Empeine textil y de piel
+- Forro textil
 - Suela de goma
 - Horma clásica
-- Forro textil
-- Empeine textil y de piel
+- Cordones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DHZXJJ91{{</world>}}

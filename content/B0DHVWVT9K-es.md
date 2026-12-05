@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Forro textil
-- Refuerzo de goma en el talón
-- Empeine sintético y textil
 - Suela de goma Adiwear
+- Empeine sintético y textil
+- Refuerzo de goma en el talón
 - Horma clásica
+- Forro textil
 - Amortiguación LIGHTMOTION
 
 [🛒 Comprar!!!]({{< param buyurl >}})

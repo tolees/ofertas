@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Consumo de energía 5 kWh/1000 h en 470 lm
 - Inmediatamente plena luz, sin tiempo de calentamiento
-- Larga duración – hasta 15000 horas y hasta 100000 ciclos
+- Consumo de energía 5 kWh/1000 h en 470 lm
 - Luz blanca cálida para bien convienen y relajarse en sala de estar, dormitorio, y habitación
 - Fácil intercambio de estándar bombillas, auténtico repuestos para una bombilla de 40 W (aplicaciones exteriores solo en luminarias adecuadas)
+- Larga duración – hasta 15000 horas y hasta 100000 ciclos
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07DY8RZR2{{</world>}}

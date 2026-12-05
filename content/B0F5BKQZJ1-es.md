@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Amortiguación de gel para mayor comodidad articular
 - Suela para interiores con tracción superior
 - Soporte lateral para mayor estabilidad
+- Amortiguación de gel para mayor comodidad articular
 - Parte superior duradera y transpirable.
 - Ideal para deportes de equipo en interiores
 

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Camiseta manga corta de la colección mujer
-- Colección primavera-verano
 - 100 % algodón
+- Camiseta manga corta de la colección mujer
 - Color: Blanco
 - Hecho en: Portugal
+- Colección primavera-verano
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FGPHY3M9{{</world>}}

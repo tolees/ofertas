@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Material de la suela: Goma
 - Revestimiento: Sintético
 - Tipo de tacón: Plano
-- Cierre: Cordones
 - Material exterior: Cuero
+- Material de la suela: Goma
+- Cierre: Cordones
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B01MA3LYV8{{</world>}}

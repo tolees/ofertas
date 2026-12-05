@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - 100% poliéster (reciclado)
-- Cuello redondo
-- CLIMACOOL
 - Corte clásico
+- CLIMACOOL
+- Cuello redondo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CZS3F2HH{{</world>}}

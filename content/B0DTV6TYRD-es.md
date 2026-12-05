@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Manga: Larga
-- Con capucha
-- Fit: Regular
+- Cierre: de Cremallera
 - Largo: Corta
 - Desigual
-- Cierre: de Cremallera
+- Manga: Larga
+- Fit: Regular
+- Con capucha
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DTV6TYRD{{</world>}}

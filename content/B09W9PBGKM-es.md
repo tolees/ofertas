@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Se trata de una equipación deportiva
-- Marca: Kappa
 - Apropiada para formar un equipo amateur de futbol
 - Consta de mangas cortas
+- Marca: Kappa
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09W9PBGKM{{</world>}}

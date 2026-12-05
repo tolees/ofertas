@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Manga corta
+- Longitud regular
+- Corte regular
 - Tejido de punto individual
 - Cuello redondo
-- Corte regular
-- Longitud regular
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DJDQ8Z8V{{</world>}}

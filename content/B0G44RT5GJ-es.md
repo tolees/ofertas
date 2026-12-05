@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cierre de velcro
 - A través de detalles de diseño únicos, este zapato no sacrifica la comodidad o el estilo.
+- Cierre de velcro
 - PIEL
 - Una raya lateral cosida decorativa resalta nuestro identificador único de marca.
 - Puntera y cuello acolchados.

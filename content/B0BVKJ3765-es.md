@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Talla: 63
-- Material: Metal
-- Forma: NAVEGADOR
 - Color: Negro y dorado
+- Forma: NAVEGADOR
+- Material: Metal
+- Talla: 63
 - Color de lente: Negro, marrón y verde antirreflectante
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

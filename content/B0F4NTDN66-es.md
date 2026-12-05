@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ofrece comodidad
 - Manga larga
+- Ofrece comodidad
 - Estilo informal
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

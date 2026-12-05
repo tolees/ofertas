@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- D.O Ribera del Duero. Variedades de uva: Tinto / 100%Tinta del país (Tempranillo)
 - Maridaje: Todo tipo de carnes rojas y quesos de media curación.
 - Rojo picota intenso con tonos violáceos.
-- En nariz se presenta intenso y complejo con mezcla de aroma de fruta madura con toques tostados y especiados adquiridos en su paso por barrica
 - Estructurado, sabor afrutado con fondo de moras.
-- D.O Ribera del Duero. Variedades de uva: Tinto / 100%Tinta del país (Tempranillo)
+- En nariz se presenta intenso y complejo con mezcla de aroma de fruta madura con toques tostados y especiados adquiridos en su paso por barrica
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B09BB3KZQG{{</world>}}

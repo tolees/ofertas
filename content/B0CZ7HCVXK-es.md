@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre de cremallera y cuello alzado
-- Corte clásico
 - AEROREADY
 - 100% poliéster (reciclado)
 - Bolsillos con cremallera
+- Corte clásico
+- Cierre de cremallera y cuello alzado
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CZ7HCVXK{{</world>}}

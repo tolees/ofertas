@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Puños de malla planos
-- Manga corta
-- Número de botones: 3
-- Ajuste normal
 - Cuello de malla plano
+- Ajuste normal
+- Puños de malla planos
+- Número de botones: 3
+- Manga corta
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0B16QXP8K{{</world>}}

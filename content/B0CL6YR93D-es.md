@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Con tejido cepillado
 - Corte holgado
 - Puños, cuello y dobladillo acanalados
+- Con tejido cepillado
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CL6YR93D{{</world>}}

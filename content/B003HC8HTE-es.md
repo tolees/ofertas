@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- 1 bolsa
 - 5 pelotas blancas 1 y 5 naranjas 1
+- 1 bolsa
 - 4 palas JOOLA Spirit
 
 [🛒 Aquí!!!]({{< param buyurl >}})

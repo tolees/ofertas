@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'GXTrust Rhox Barra de Sonido con Iluminación RGB 12W 6W RMS Gris | Altavoces PC Gaming Estéreo Alimentación USB 3 5 mm Jack Altavoz Pequeño 2.0 para Ordenador Portátil TV'
-date: 2026-12-03 19:45:01
+date: 2026-12-05 09:14:49
 image: 'https://m.media-amazon.com/images/I/31o4Q0RH3pL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CVGZBYBQ/?tag=tolees-21'
 descuento: '40.01'
-average: '28.286296296296264'
+average: '27.98999999999997'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

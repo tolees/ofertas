@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Ajuste regular
 - Cuello alto con cierre a presión
-- Cómoda capucha para proteger de la lluvia y el viento
 - Corte regular
+- Cómoda capucha para proteger de la lluvia y el viento
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00VLN9ICG{{</world>}}

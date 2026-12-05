@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Mejora la calidad de tu hogar
 - Material de calidad
+- Mejora la calidad de tu hogar
 - Producto para tu hogar
 
 [🛒 Comprar!!!]({{< param buyurl >}})

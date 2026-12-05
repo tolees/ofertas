@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Duradera y resistente
 - Producto en color Multicolor
 - Marca: SIKU
+- Duradera y resistente
 - BMW M4 Racing 2016
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

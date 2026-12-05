@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Logotipo "C" en el tobillo y logotipo pequeño en la suela
-- Lavable a máquina
 - Longitud del calcetín al tobillo
 - Liso
+- Lavable a máquina
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BN6LKJ36{{</world>}}

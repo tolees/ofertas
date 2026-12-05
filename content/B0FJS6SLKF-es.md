@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cuello Granddad
-- Manga larga
-- Contiene detalles gráficos
 - Cierre de botones
+- Manga larga
 - Un ajuste cómodo
+- Contiene detalles gráficos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FJS6SLKF{{</world>}}

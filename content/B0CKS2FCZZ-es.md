@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Empeine de malla
 - Corte clásico
 - Plantilla OrthoLite
-- Cierre de cordones
 - Forro textil
+- Empeine de malla
+- Cierre de cordones
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CKS2FCZZ{{</world>}}

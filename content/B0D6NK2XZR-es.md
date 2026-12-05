@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre: hebilla
 - Sandalias deportivas modernas para hombre
+- Cierre: hebilla
 - Suela: goma
 
 [🛒 Visítala!!!]({{< param buyurl >}})

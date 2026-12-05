@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Sin mangas
 - Composición: 100% poliéster
+- Sin mangas
 - Chaleco
 - Cerrado alto
 

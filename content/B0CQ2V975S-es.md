@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Consigue unos labios brillantes con la fórmula ligera y no pegajosa y vegana de la gama 2000 Calorie de Max Factor
 - Disfruta de su aplicación fácil y cómoda
-- Brillo óptimo con una sola pasada
 - Su fórmula está enrriquecida con un complejo nutritivo de ácido hilaurónico, aguacate nutritivo y aceites de jojoba
+- Brillo óptimo con una sola pasada
 - Acabado de larga duración
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

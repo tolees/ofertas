@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Horma clásica
 - Cierre de cordones
+- Horma clásica
 - Empeine Hybridfeel con inserciones Strikescale
 - Suela para césped artificial
 

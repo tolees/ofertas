@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Superior de cuero
-- Entresuela de espuma
 - Banda de rodadura de goma
+- Entresuela de espuma
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08QB4LPLL{{</world>}}

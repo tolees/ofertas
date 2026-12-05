@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Este pijama de una pieza es la prenda que no puede faltar para no pasar nada de frío en casa
 - Más detalles y tabla de tallas en las imágenes
+- Este pijama de una pieza es la prenda que no puede faltar para no pasar nada de frío en casa
 - Varios modelos para elegir
 - Composición: pijama mono de hombre en polar suave 100% poliéster
 - Todas las tallas de M a 3XL

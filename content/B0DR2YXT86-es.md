@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- La parte frontal está fabricada con materiales sostenibles, mientras que las patillas son de metal para ofrecer la máxima comodidad y ligereza
 - El detalle metálico de la patilla incluye el logotipo de Calvin Klein grabado a láser e integra la bisagra.
-- La montura RXable permite la aplicación de lentes graduadas.
 - El ajuste global XL y las patillas ajustables proporcionan una comodidad óptima.
+- La montura RXable permite la aplicación de lentes graduadas.
+- La parte frontal está fabricada con materiales sostenibles, mientras que las patillas son de metal para ofrecer la máxima comodidad y ligereza
 - La montura rectangular presenta un diseño de puente en forma de llave en la nariz.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

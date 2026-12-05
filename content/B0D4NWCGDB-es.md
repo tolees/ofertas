@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Goldcrown - Tenis de moda con estampado de entresuela
-- Plantilla de espuma viscoelástica refrigerada por aire
 - Colaboración James Goldcrown
+- Plantilla de espuma viscoelástica refrigerada por aire
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D4NWCGDB{{</world>}}

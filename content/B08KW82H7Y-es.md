@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- 6 individually addressable hub-mounted RGB LEDs
-- Less turbulence thanks to aerodynamic stator struts
-- Rifle bearings – more efficient than standard sleeve
 - Compatible with ASUS AURA, Gigabyte Fusion, MSI Mystic Light, ASRock Polychrome and Razer Chroma
 - Trip Wire technology introduces a micro-turbulent layer for enhanced blade efficiency
+- Less turbulence thanks to aerodynamic stator struts
+- Rifle bearings – more efficient than standard sleeve
 - Supports chaining for both power and RGB wires to simplify cable management
+- 6 individually addressable hub-mounted RGB LEDs
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08KW82H7Y{{</world>}}

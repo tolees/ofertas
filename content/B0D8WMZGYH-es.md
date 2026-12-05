@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Una mirada original
 - Cuello de pico
 - Manga corta
+- Una mirada original
 - Proporciona comodidad
 - Elástico cómodo
 

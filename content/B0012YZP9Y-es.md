@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Bull-Dog Vegetal y salsa de frutas salsa tonkatsu 500 ml
 - Tipo de producto: SAUCE
-- Tamaño: 500 ml Paquete de 1
 - Marca: BULLDOG SECURITY
+- Tamaño: 500 ml Paquete de 1
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0012YZP9Y{{</world>}}

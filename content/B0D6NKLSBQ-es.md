@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Excelente efecto amortiguador
 - Calzado ligero
+- Excelente efecto amortiguador
 - Hebilla en la correa para ajustar el ajuste
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

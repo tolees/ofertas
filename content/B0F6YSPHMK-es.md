@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Adaptación al color, efecto tinte, natural, translúcido
-- Textura semitransparente con partículas holográficas
 - La siguiente información se aplica a cada unidad del paquete
+- Adaptación al color, efecto tinte, natural, translúcido
 - Se adapta a cualquier tono de piel y potencia el color natural de los labios
 - Increíble barra de labios que cambia de color para un increíble acabado personalizado
 - Nos oponemos a los experimentos con animales; cosnova aparece internacionalmente con essence y CATRICE tanto en PETA Alemania como en PETA
+- Textura semitransparente con partículas holográficas
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F6YSPHMK{{</world>}}

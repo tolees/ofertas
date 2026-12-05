@@ -28,16 +28,16 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Talle alto
 - Bolsillo oculto en el muslo
+- Mínima cantidad de costuras
+- Cintura elástica
+- AEROREADY
 - Mínima cantidad de costuras
 - Diseño estilizado
 - 85% poliéster (reciclado), 15% elastano
-- Corte ajustado
-- Cintura elástica
 - Tejido hidrófilo
-- AEROREADY
-- Mínima cantidad de costuras
-- Talle alto
+- Corte ajustado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CL2VD6NQ{{</world>}}

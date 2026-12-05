@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Features Hidden Security Pockets with a concealed zipper and coin compartment
+- Made with our world-famous and bestselling Smart 36 Flex
+- Smart 36 Flex stretches vertically and horizontally for maximum flexibility and movement
 - Slim Fit
 - Zip fly
-- Features Hidden Security Pockets with a concealed zipper and coin compartment
 - Smart 36 Flex California Khaki Slim
-- Smart 36 Flex stretches vertically and horizontally for maximum flexibility and movement
-- Made with our world-famous and bestselling Smart 36 Flex
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CM4M6G37{{</world>}}

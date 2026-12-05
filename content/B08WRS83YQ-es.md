@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ajuste de cuña
 - Espuma viscoelástica refrigerada por aire
-- Skech-Air
+- Ajuste de cuña
 - Goldcrown
+- Skech-Air
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08WRS83YQ{{</world>}}

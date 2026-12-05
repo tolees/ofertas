@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cómodos
 - Ligeras
 - Skechers Detalle del logotipo
+- Cómodos
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0C76ZXFD7{{</world>}}

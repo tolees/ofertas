@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cintura elástica con logotipo
 - Calzoncillos en punto elástico
+- Cintura elástica con logotipo
 - Ofrece comodidad
 
 [🛒 Aquí!!!]({{< param buyurl >}})

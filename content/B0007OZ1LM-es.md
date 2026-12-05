@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- ceras redondas con maxi punta y gran tamaño
 - fácil de empuñar para los niños más pequeños
 - 24 meses y más
+- ceras redondas con maxi punta y gran tamaño
 - colores brillantes y vivos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

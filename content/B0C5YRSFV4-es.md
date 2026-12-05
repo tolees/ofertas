@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- CASUAL KHAKI
 - Este producto es original Levis
+- CASUAL KHAKI
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0C5YRSFV4{{</world>}}

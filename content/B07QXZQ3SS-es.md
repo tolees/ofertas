@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Botines
 - Aspecto de cordones
-- Tacón pequeño
 - Cierre de cremallera
+- Tacón pequeño
+- Botines
 - Cuero
 
 [🛒 Aquí!!!]({{< param buyurl >}})

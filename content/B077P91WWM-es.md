@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Potencia: 600 W
 - Con indicadores LED
+- Potencia: 600 W
 - Material de la cuchilla: acero inoxidable
 - Batidora de inmersión
 

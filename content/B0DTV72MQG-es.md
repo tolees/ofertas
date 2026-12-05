@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Con capucha
-- Manga: Larga
 - Fit: Regular
+- Manga: Larga
+- Con capucha
+- Largo: Corta
 - Desigual
 - Cierre: de Cremallera
-- Largo: Corta
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DTV72MQG{{</world>}}

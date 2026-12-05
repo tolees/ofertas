@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Elegante gorra de los Los Angeles Dodgers de New Era
 - Características especiales: Bordado del logotipo del equipo en la parte delantera
 - Modelo 9Twenty: visera curvada, corona desestructurada, cierre strapback
-- Elegante gorra de los Los Angeles Dodgers de New Era
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CKHNP23K{{</world>}}

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Producto de recreación para uso exterior
 - Requiere colocación
+- Producto de recreación para uso exterior
 - Estilo deportivo
 
 [🛒 Aquí!!!]({{< param buyurl >}})

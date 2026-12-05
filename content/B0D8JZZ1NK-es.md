@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Horma clásica
-- Empeine perforado
 - Cierre de cordones
-- Empeine de piel sintética
 - Forro textil
+- Empeine perforado
+- Empeine de piel sintética
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D8JZZ1NK{{</world>}}

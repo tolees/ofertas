@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - La caja contiene 22 packs de 3 unidades de Nestlé Jungly
 - Un producto delicioso, un formato adecuado al consumo de merienda, tanto para casa como para compartir
-- Barritas de Chocolate con Leche, con un topping de galleta Jungly
 - 3 deliciosas barritas con 3 obleas crujientes, 2 capas de relleno cremoso y un delicioso topping Jungly
+- Barritas de Chocolate con Leche, con un topping de galleta Jungly
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BY3BYY86{{</world>}}

@@ -29,11 +29,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Los niños pequeños se pueden atragantar con las semillas
-- No apto para alérgicos a los frutos de cáscara, los cacahuetes, el sésamo y la soja, ni para celíacos, debido al método de producción
-- Conservar en un lugar fresco y seco. Una vez abierto, volver a cerrar herméticamente
-- Envasado en atmósfera protectora para mantener su frescura
-- Apto para dietas vegetarianas y veganas
 - Puede contener ocasionalmente trozos de cáscara
+- Apto para dietas vegetarianas y veganas
+- Conservar en un lugar fresco y seco. Una vez abierto, volver a cerrar herméticamente
+- No apto para alérgicos a los frutos de cáscara, los cacahuetes, el sésamo y la soja, ni para celíacos, debido al método de producción
+- Envasado en atmósfera protectora para mantener su frescura
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CCV2Q1V3{{</world>}}

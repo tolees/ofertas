@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'ARENA The One Gafas de Natación Unisex Adulto Gafas de Piscina con Grandes Lentes Protección UV Puente Nasal Autoregulable Juntas con Tecnología Orbit-Proof Lentes con Tratamiento Antivaho'
-date: 2026-11-30 13:00:34
+date: 2026-12-05 07:48:42
 image: 'https://m.media-amazon.com/images/I/31DGsHixvsL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07DNZG8ZY/?tag=tolees-21'
 descuento: '63.68'
-average: '12.179864864864891'
+average: '12.06960526315792'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

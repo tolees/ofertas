@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Exprimidor de baja velocidad. 45 rpm
 - Hélice de acero
 - Fácil de utilizar y de limpiar
-- Exprimidor de baja velocidad. 45 rpm
 - Zumos frescos o congelados conservando todos los nutrientes
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

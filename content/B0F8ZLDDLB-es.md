@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Básicos atemporales
 - Consigue el look NEXT
+- Básicos atemporales
 - Looks a la última
 - La marca inglesa para toda la familia
 

@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Mangas cortas con ribete de rayas en contraste
 - Bolsillo de parche en el pecho
+- Mangas cortas con ribete de rayas en contraste
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DMPMT1QT{{</world>}}

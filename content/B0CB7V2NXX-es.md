@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Entresuela y suela de goma
-- Parte superior en piel de pleno grano
-- Forro textil
 - Cierre con cordones
+- Parte superior en piel de pleno grano
+- Entresuela y suela de goma
+- Forro textil
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CB7V2NXX{{</world>}}

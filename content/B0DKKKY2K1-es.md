@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Corte : Corte relaxed
-- Mangas : Sisa en disminución
-- Manga : Manga larga
 - Artículo : Sudadera con capucha
 - Cuello : Capucha
+- Manga : Manga larga
+- Mangas : Sisa en disminución
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DKKKY2K1{{</world>}}

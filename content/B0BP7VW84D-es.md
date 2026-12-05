@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Costuras anatómicas en la puntera
-- Amortiguación en la planta, el talón y la puntera
 - Refuerzo en el arco plantar
 - Largo clásico
+- Amortiguación en la planta, el talón y la puntera
 - Seis pares por paquete
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Slip interior de malla y cordón de ajuste en la cintura
-- Bolsillo trasero
 - Longitud 38 cm - corto
+- Bolsillo trasero
 - Short de natación para hombre
+- Slip interior de malla y cordón de ajuste en la cintura
 - Bolsillos de acceso lateral
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tipo de talón: plano
-- La estructura de soporte ligero estabiliza el pie dentro de la bota para permitir cambios de dirección rápidos
 - Ancho: estándar
 - Tipo de puntera: redondeada
+- La estructura de soporte ligero estabiliza el pie dentro de la bota para permitir cambios de dirección rápidos
+- Tipo de talón: plano
 - Cierre: de cordones
 
 [🛒 Comprar!!!]({{< param buyurl >}})

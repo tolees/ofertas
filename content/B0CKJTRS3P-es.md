@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Superposiciones de ante en la caña
 - Cuenta con líneas y texturas talladas orgánicamente en la herramienta
 - Inspirado en la cultura del monopatín
+- Superposiciones de ante en la caña
 - Los zapatos Park Lifestyle OG ofrecen un aspecto fresco y juvenil
 
 [🛒 Aquí!!!]({{< param buyurl >}})

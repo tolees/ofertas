@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Mezcla de viscosa elástica
 - Pantalón corto clásico
+- Mezcla de viscosa elástica
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B01MZ9IYZC{{</world>}}

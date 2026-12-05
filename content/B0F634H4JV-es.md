@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Zapatilla deportiva
-- Adecuado para uso diario
 - Ofrece comodidad
+- Adecuado para uso diario
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F634H4JV{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Polaroid PLD 4059/S LA 086 Gafas de sol Mujer Marrón Dark Havana/Bw Black Brown 53'
-date: 2026-11-15 11:42:59
+date: 2026-12-04 20:02:59
 image: 'https://m.media-amazon.com/images/I/31OgEkbXeDL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B075X3RXH2-es Polaroid PLD 4059/S LA 086 Gafas de sol Mujer Marrón Dark...'
 sku: 'B075X3RXH2-es'
 tags: [ '🇪🇸', ]
-actualPrice: 28.68 EUR
+actualPrice: 33.08 EUR
 currency: EUR
-price: 28.68
+price: 33.08
 comparePrice: 55.0 EUR
 prodname: 'Polaroid PLD 4059/S LA 086 Gafas de sol Mujer Marrón Dark Havana/Bw Black Brown 53'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B075X3RXH2/?tag=tolees-21'
-descuento: '47.85'
-average: '32.899230769230826'
+descuento: '39.85'
+average: '32.912142857142904'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

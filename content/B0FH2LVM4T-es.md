@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Pierna recta
 - Composición: 77% algodón 21 por ciento poliéster 2 por ciento elastano
+- Pierna recta
 - Corte ajustado
 
 [🛒 Comprar!!!]({{< param buyurl >}})

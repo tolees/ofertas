@@ -28,14 +28,14 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Exterior: 100% poliéster (reciclado)
-- Acabado que repele el agua
-- Corte clásico
-- Dobladillo con cordón ajustable
-- Cierre de cremallera y cuello alzado
 - Ribetes elásticos en los puños
-- Bolsillos laterales
+- Cierre de cremallera y cuello alzado
+- Dobladillo con cordón ajustable
+- Acabado que repele el agua
+- Exterior: 100% poliéster (reciclado)
+- Corte clásico
 - Relleno: acolchado sintético
+- Bolsillos laterales
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CYXJPC6M{{</world>}}

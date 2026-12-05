@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Detalles esculpidos
 - Puma Espuma ligera para mayor comodidad
-- PUMA Detalles de la marca
 - Nivel de amortiguación: medio
+- Detalles esculpidos
+- PUMA Detalles de la marca
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DJ8XKV6X{{</world>}}

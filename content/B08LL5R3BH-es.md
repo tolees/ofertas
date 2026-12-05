@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - En estuche de cartón de 12 unidades.
-- Tinta lavable de la mayoría de los tejidos.
 - Ideal para colorear y pintar.
+- Tinta lavable de la mayoría de los tejidos.
 - Colores intensos y brillantes.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

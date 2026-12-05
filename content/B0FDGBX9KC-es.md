@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Acabado texturizado
 - Detalles distintivos de Tommy Hilfiger
+- Acabado texturizado
 - Hebilla metálica rectangular
 
 [🛒 Comprar!!!]({{< param buyurl >}})

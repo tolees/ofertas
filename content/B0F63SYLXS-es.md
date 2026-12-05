@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Suela Dynamic Motion System para tracción y agilidad
 - Acolchado microperforado en el talón para un bloqueo seguro y comodidad
+- Suela Dynamic Motion System para tracción y agilidad
 - Parte superior FUZIONFIT360 que combina doble malla y punto elástico
 
 [🛒 Aquí!!!]({{< param buyurl >}})

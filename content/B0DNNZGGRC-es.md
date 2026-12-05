@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Elástico añadido para proporcionar una mayor comodidad
+- Lavado a máquina
 - Tacto suave y agradable
 - Entallado gradual hasta el tobillo
-- Lavado a máquina
-- Elástico añadido para proporcionar una mayor comodidad
 - Pantalones chinos de corte estándar
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

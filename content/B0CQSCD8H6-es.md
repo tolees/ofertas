@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Cierre con cordones
 - Acolchado ligero
-- Parte superior textil
 - Acolchado ligero
+- Parte superior textil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CQSCD8H6{{</world>}}

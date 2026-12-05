@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Puños, cuello acanalado
-- Mango texturizado
 - Dobladillo recto
-- Mangas raglán
 - Totalmente de moda
+- Puños, cuello acanalado
+- Mangas raglán
+- Mango texturizado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DKTK3K1W{{</world>}}

@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Etiqueta de G-STAR Originals tejida en la costura lateral inferior
-- Gráfico de G-STAR en el pecho
 - Una mirada original
+- Gráfico de G-STAR en el pecho
 - Proporciona comodidad
 - Cuello acanalado
 

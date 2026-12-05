@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- 13,7795 pulgadas
 - Piel: charol
 - Cierre: goma
 - Transpirable y transpirable
-- 13,7795 pulgadas
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BN6NS7MS{{</world>}}

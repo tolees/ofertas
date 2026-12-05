@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bolsillo con cremallera en el pecho
+- Corte entallado
 - Cierre de cremallera y capucha
 - Detalles reflectantes
+- Bolsillo con cremallera en el pecho
 - Ripstop 1% poliéster reciclado
-- Corte entallado
 - WIND.RDY
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

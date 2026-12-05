@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Manga corta
 - Aberturas laterales
 - Una mirada original
 - Cuello redondo
-- Manga corta
 - Proporciona comodidad
 
 [🛒 Visítala!!!]({{< param buyurl >}})

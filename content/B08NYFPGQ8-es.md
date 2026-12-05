@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Regular fit
 - Care instructions: Machine Wash
-- Breathable fabric
 - Elastic waistband with lanyard
+- Regular fit
+- Breathable fabric
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08NYFPGQ8{{</world>}}

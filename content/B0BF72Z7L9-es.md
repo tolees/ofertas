@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Includes 8 classic games
-- Light-Up Marquee
-- Matching Riser
 - Headphone jack
+- Matching Riser
+- Light-Up Marquee
 - WiFi LIVE online play
+- Includes 8 classic games
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BF72Z7L9{{</world>}}

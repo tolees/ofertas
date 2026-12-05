@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Reebok Marca
 - Suela exterior de goma para durabilidad
+- Reebok Marca
 - Parte superior en piel de estilo vintage
 - Peso ligero
 - Cierre de cordones

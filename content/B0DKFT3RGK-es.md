@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- 93 % algodón, 5 % poliéster, 2 % elastano
 - Fabricado en un característico denim elástico lavado en auténtico gris medio
 - Jeans ajustados clásicos con uno de nuestros bajos
+- 93 % algodón, 5 % poliéster, 2 % elastano
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DKFT3RGK{{</world>}}

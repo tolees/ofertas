@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Visera semi-curvada
 - Gorra con ajuste posterior a presión para hombre
 - Parche con estampado de alta densidad y cierre ajustable con corchete de plástico
 - Tejido en sarga de algodón
+- Visera semi-curvada
 - Características incluyen: diseño estructurado de 5 paneles con cierre ajustable a presión
 
 [🛒 Aquí!!!]({{< param buyurl >}})

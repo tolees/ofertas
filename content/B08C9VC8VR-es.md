@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Protección solar: Protección solar UPF 50
 - Corte: corte muy ceñido
-- Absorbe la humedad
 - Tejido:Tejido resistente al agua fabricado con hilo reciclado
 - Resistente al cloro
+- Absorbe la humedad
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08C9VC8VR{{</world>}}

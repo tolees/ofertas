@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cuello: capucha
 - Tejido de algodón, poliéster brushed fleece [280 g/m2]
+- Cuello: capucha
 - Bolsa de bolsillo
 - Estampado jersey con capucha
 

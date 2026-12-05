@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- G-Star RAW bordado en el pecho
 - Costura vertical en la espalda
-- Cuello acanalado
 - Mangas con dobladillo, fijo
+- Cuello acanalado
+- G-Star RAW bordado en el pecho
 - Costuras en los hombros hacia delante
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

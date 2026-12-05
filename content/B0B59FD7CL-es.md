@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- De la marca Nike
 - Diseñado para infantes
+- De la marca Nike
 - Apropiado para jugar al futbol
 
 [🛒 Visítala!!!]({{< param buyurl >}})

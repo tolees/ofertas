@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cintura elástica
-- CLIMACOOL
 - Camiseta: 80% poliéster (reciclado) / 20% elastano
 - Camiseta y mallas cortas de corte ajustado
+- CLIMACOOL
+- Cintura elástica
 - Mallas cortas: 100% poliéster (reciclado)
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

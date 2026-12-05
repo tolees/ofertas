@@ -28,14 +28,14 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Empeine textil
-- Mediasuela Cloudfoam
 - Peso: 319 g (talla 42 2/3)
 - Suela de TPU
-- Forro textil
-- Horma clásica
 - Cierre de cordones
 - Drop: 6 mm (talón: 35 mm / antepié: 29 mm)
+- Mediasuela Cloudfoam
+- Horma clásica
+- Empeine textil
+- Forro textil
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CKXRK58J{{</world>}}

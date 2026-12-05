@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Altura máxima: 50 cm / 20 pulgadas
-- Máx. Carga: 2kg
+- Peso: 12.23oz / 350g
 - Material: Aluminio
 - Manera fácil de configurar, sistema de bloqueo de liberación rápida y armarios para el uso rapido y fácil
-- Peso: 12.23oz / 350g
+- Altura máxima: 50 cm / 20 pulgadas
+- Máx. Carga: 2kg
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00IGQWQSY{{</world>}}

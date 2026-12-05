@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Manga : Manga larga
-- Detalles : Detalle de cremallera
 - Cuello : Cuello italiano
+- Detalles : Detalle de cremallera
 - Artículo : Chaqueta bomber
 - Cierre : Cierre de cremallera
 

@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Camiseta Tiempo libre y sportwear Hombre
+- Ropa deportiva Nike
 - Muy conveniente
 - Comodidad clásica
-- Ropa deportiva Nike
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07FKBQ2CH{{</world>}}

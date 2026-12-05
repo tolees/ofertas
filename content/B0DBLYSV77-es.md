@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tacón plano
-- Horma comfort
 - Sandalias para mujer
+- Horma comfort
 - Cierre de hebilla
+- Tacón plano
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DBLYSV77{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Kingdom Hearts Collection [I~III]'
-date: 2026-12-02 17:53:49
+date: 2026-12-04 16:01:49
 image: 'https://m.media-amazon.com/images/I/514KW-W5hfL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H4VJ3C58/?tag=tolees-21'
 descuento: '36.59'
-average: '67.701764705882411'
+average: '66.82888888888894'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

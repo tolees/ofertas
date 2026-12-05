@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- La montura RXable permite la aplicación de lentes graduadas.
-- Este modelo es de talla L
 - La feminidad de este modelo se ve resaltada por la forma de ojo de gato
 - Fabricadas en acetato de primera calidad, estas gafas de sol garantizan la máxima comodidad y ligereza.
+- Este modelo es de talla L
+- La montura RXable permite la aplicación de lentes graduadas.
 - Las patillas presentan el nuevo diseño recortado Karl en metal, inspirado en los nuevos accesorios y prendas icónicos de la temporada.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

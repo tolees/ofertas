@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Proyecto de sostenibilidad de Armani
 - Ajuste cómodo
+- Proyecto de sostenibilidad de Armani
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DQ92PQSS{{</world>}}

@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Tejido de punto suave y ligero que proporciona una comodidad y transpirabilidad superiores
-- Bolsillos laterales abiertos
 - Material que capilariza el sudor y se seca rápidamente
+- Bolsillos laterales abiertos
 - Bajo contorneado para un ajuste más favorecedor y una mayor libertad de movimiento
 - Cintura elástica visible de talle bajo con logotipo renovado
 

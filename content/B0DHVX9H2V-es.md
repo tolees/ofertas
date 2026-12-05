@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Cierre de cordones
-- Suela de goma
 - Parte superior de cuero y textil
 - Forro textil
+- Suela de goma
 - Corte regular
 
 [🛒 Visítala!!!]({{< param buyurl >}})

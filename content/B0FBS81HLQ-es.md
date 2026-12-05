@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Composición: 80% algodón, 20% poliéster
-- Confeccionado con tejido polar suave para una comodidad óptima.
-- Diseño moderno apto para uso diario.
 - Cintura elástica para un ajuste seguro.
 - Fácil de combinar con cualquier atuendo informal.
+- Confeccionado con tejido polar suave para una comodidad óptima.
+- Composición: 80% algodón, 20% poliéster
+- Diseño moderno apto para uso diario.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FBS81HLQ{{</world>}}

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Moisture wicking
+- __Fit:__ Snug fit
 - Chlorine resistant
 - __UV protection:__ UPF 50 sun protection
-- __Fit:__ Snug fit
+- Moisture wicking
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0B6PX491K{{</world>}}

@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Ideal para niños dinámicos y activos
-- Gel en el talón para protección articular
 - Parte superior de malla transpirable y ligera.
 - Amortiguación AMPLIFOAM para una comodidad que dura todo el día
+- Gel en el talón para protección articular
 - Suela resistente para deportes escolares
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tirantes estrechos y ajustables
 - Delicado patrón de flores en las copas de tul delicado
+- Tirantes estrechos y ajustables
 - Perchas ligeras pero estables que dan el máximo agarre
 
 [🛒 Comprar!!!]({{< param buyurl >}})

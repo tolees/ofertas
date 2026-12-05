@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Zapatillas de casa
 - Totalmente afelpadas
 - Plantilla suave
-- Zapatillas de casa
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CX5LP1DT{{</world>}}

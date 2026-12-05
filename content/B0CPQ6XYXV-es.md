@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Punta redonda
 - Cuentan con un estilo informal
+- Punta redonda
 - Transpirables y confortables
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

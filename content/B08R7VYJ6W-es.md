@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela: goma
 - Parte superior: cuero
+- Suela: goma
 - Cierre: cremallera
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

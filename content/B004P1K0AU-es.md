@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Decorar velas con estas láminas es fácil; podrás crear originales diseños para comuniones, bodas, bautizos, aniversarios, Pascua o Navidad; incluso puedes decorar plástico, vidrio y porcelana
-- Solo tienes diseñar el dibujo que quieras, recortar la lámina y, con el calor de tus manos, pégala sobre una vela con la superficie sin lacar; todos podrán tener sus propias velas
-- Y si quieres una protección extra cuando termines tu obra de arte, te recomendamos que le des a la vela ya terminada una capa de barniz; así tendrá un brillo profesional
-- El grosor de 0.5 - 0.6 mm de estas láminas hace que las puedas cortar sin esfuerzo usando unas tijeras, un cuchillo afilado o moldes cortapastas, Art. 8619800
 - Pack de 10 láminas de cera, cada una de 20 cm x 10 cm para decorar velas; las láminas son de diferentes colores: amarillo, rojo, rojo oscuro, azul oscuro, verde, marrón, negro, blanco, dorado y plateado
+- Y si quieres una protección extra cuando termines tu obra de arte, te recomendamos que le des a la vela ya terminada una capa de barniz; así tendrá un brillo profesional
+- Solo tienes diseñar el dibujo que quieras, recortar la lámina y, con el calor de tus manos, pégala sobre una vela con la superficie sin lacar; todos podrán tener sus propias velas
+- El grosor de 0.5 - 0.6 mm de estas láminas hace que las puedas cortar sin esfuerzo usando unas tijeras, un cuchillo afilado o moldes cortapastas, Art. 8619800
+- Decorar velas con estas láminas es fácil; podrás crear originales diseños para comuniones, bodas, bautizos, aniversarios, Pascua o Navidad; incluso puedes decorar plástico, vidrio y porcelana
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B004P1K0AU{{</world>}}

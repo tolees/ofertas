@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Punta suave y redondeada.
 - Suela acanalada.
+- Punta suave y redondeada.
 - Contrafuerte del talón reforzado.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

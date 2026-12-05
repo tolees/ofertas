@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Medidas de la copa: 20 x 7.5 cm
 - Capacidad de 360 ml
 - Apta para microondas y lavavajillas
+- Medidas de la copa: 20 x 7.5 cm
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B079D5KDJ9{{</world>}}

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- DISEÑO DE AUTOR - No es una cortina de baño común y corriente. Única. Original. DIVERTIDA.
-- BRINDA GRAN PERSPECTIVA - Gráficos llamativos estampados con tecnología diigital de avanzada.
 - APTO LAVADORA – Colores vibrantes, imágen nitida, durable, sin tinturas nocivas para la salud
+- BRINDA GRAN PERSPECTIVA - Gráficos llamativos estampados con tecnología diigital de avanzada.
 - RESISTENTE AL AGUA - Repele moho y jabón, no vinílico, No PEVA, Amigable con el Medio Ambiente
+- DISEÑO DE AUTOR - No es una cortina de baño común y corriente. Única. Original. DIVERTIDA.
 - MEDIDAS - 175 cm ancho x 180 cm alto. Tela turca de alta calidad. HECHO EN TURQUIA.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

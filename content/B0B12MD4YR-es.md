@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Juego Pelusas'
-date: 2026-12-03 20:04:09
+date: 2026-12-04 20:49:02
 image: 'https://m.media-amazon.com/images/I/51DNi3qwX2L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0B12MD4YR/?tag=tolees-21'
 descuento: '41.56'
-average: '13.211529411764838'
+average: '13.170574712643807'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

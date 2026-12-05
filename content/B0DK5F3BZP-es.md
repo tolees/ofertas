@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Cierre de botones a presión
 - Cuello de camisa
-- Bolsillos con solapa y cierre a presión en el pecho
-- Puños altos y botones a presión
 - Panel en los hombros
+- Puños altos y botones a presión
+- Bolsillos con solapa y cierre a presión en el pecho
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DK5F3BZP{{</world>}}

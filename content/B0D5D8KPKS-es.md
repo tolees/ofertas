@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Dos bolsillos delanteros
 - Cuenta con una sudadera con cremallera y pantalones deportivos clásicos
+- Dos bolsillos delanteros
 - El chándal está hecho de un tejido ultraligero
 
 [🛒 Aquí!!!]({{< param buyurl >}})

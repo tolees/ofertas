@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Zapatilla deportiva
 - Flexible y dinámica
+- Zapatilla deportiva
 - Destaca por su ajuste sencillo y rápido sin necesidad de usar las manos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

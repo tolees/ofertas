@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Contenido: LOréal Paris Base de Maquillaje-Corrector, Fórmula Semipermanente de Larga Duración, Acabado Mate Natural, Adecuado para Pieles Sensibles, Infaillible Skin Ink, Tono: Light Neutral (40)
-- Fácil de difuminar con el aplicador multiusos: aplica como corrector con la punta precisa y como base con la cara ancha
-- Aplicación: Agita para activar la fórmula, aplica con los dedos o una brocha, difumina por zonas
-- Fórmula ligera de larga duración que no pesa en tu piel para 48 horas* de maquillaje semipermanente, Sin fragancia y no comedogénico *Test de consumidor en 161 mujeres
 - LOréal Paris Infaillible Skin Ink: Base de maquillaje-corrector con un acabado mate ligero y cobertura modulable, Disponible en 14 tonos con subtonos fríos, cálidos y neutros
+- Fórmula ligera de larga duración que no pesa en tu piel para 48 horas* de maquillaje semipermanente, Sin fragancia y no comedogénico *Test de consumidor en 161 mujeres
+- Contenido: LOréal Paris Base de Maquillaje-Corrector, Fórmula Semipermanente de Larga Duración, Acabado Mate Natural, Adecuado para Pieles Sensibles, Infaillible Skin Ink, Tono: Light Neutral (40)
+- Aplicación: Agita para activar la fórmula, aplica con los dedos o una brocha, difumina por zonas
+- Fácil de difuminar con el aplicador multiusos: aplica como corrector con la punta precisa y como base con la cara ancha
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DGQRPSHP{{</world>}}

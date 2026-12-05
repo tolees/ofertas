@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Estampado : Estampa en la parte delantera del producto
-- Artículo : Sudadera con capucha
 - Manga : Manga larga
-- Bolsillos : Bolsillo canguro
-- Corte : Corte relaxed
 - Mangas : Sisa en disminución
+- Bolsillos : Bolsillo canguro
+- Artículo : Sudadera con capucha
 - Cuello : Capucha
+- Estampado : Estampa en la parte delantera del producto
+- Corte : Corte relaxed
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0C36R8SK9{{</world>}}

@@ -29,11 +29,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Enfoque manual
+- Recubrimiento de alta calidad anti-reflexión NCS de nanocristales
+- Incluye parasol extraíble
+- Campo de visión en diagonal de 180 grados en sensores de formato completo (formato 24 x 36mm)
 - Ultra gran angular para cámaras con sensor Full Frame, Ojo de pez
 - Montura para Micro Cuatro Tercios
-- Recubrimiento de alta calidad anti-reflexión NCS de nanocristales
-- Campo de visión en diagonal de 180 grados en sensores de formato completo (formato 24 x 36mm)
-- Incluye parasol extraíble
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00TS9BD5U{{</world>}}

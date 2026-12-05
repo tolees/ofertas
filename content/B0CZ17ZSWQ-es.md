@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Portadocumentos familiar de algodón en color amarillo, con la abeja Mr. Wonderful y cierre de botón de clic.
-- No lavar (las manchas pueden eliminarse frotando suavemente con un paño húmedo).
 - Cuenta con varios bolsillos en su interior para mantener organizados todos los documentos familiares.
+- No lavar (las manchas pueden eliminarse frotando suavemente con un paño húmedo).
+- Portadocumentos familiar de algodón en color amarillo, con la abeja Mr. Wonderful y cierre de botón de clic.
 - Su diseño es original y su tacto es suave, además de tener un divertido mensaje en español en la parte delantera.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

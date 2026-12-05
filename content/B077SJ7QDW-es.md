@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Ofrece una comodidad óptima
-- Camiseta deportiva para hombres
 - Tiene mangas largas y cuello redondo
+- Camiseta deportiva para hombres
 - El material absorbe el calor y se seca rápidamente
 
 [🛒 Visítala!!!]({{< param buyurl >}})

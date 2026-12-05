@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello alto y capucha
-- Alimentación ligera
-- Cremallera oculta y botones de presión ocultos
 - Parka corta, ajustada con cordón
 - Dos bolsillos con ribetes y dos bolsillos delanteros
+- Alimentación ligera
+- Cremallera oculta y botones de presión ocultos
+- Cuello alto y capucha
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B08L9HDXZ6{{</world>}}

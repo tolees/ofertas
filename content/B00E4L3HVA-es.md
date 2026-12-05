@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Marca: Nivea
-- Género: Unisex Adulto.
 - Tipo de producto: Gel de ducha
+- Género: Unisex Adulto.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00E4L3HVA{{</world>}}

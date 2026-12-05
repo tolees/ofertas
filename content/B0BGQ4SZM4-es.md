@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Logotipo ROXY en lámina en la parte delantera
 - RIB en las mangas y en la parte inferior
-- Sudadera con capucha
 - Bolsillos tipo canguro en la parte delantera
+- Sudadera con capucha
 - Cómodo jersey de algodón y poliéster
 
 [🛒 Comprar!!!]({{< param buyurl >}})

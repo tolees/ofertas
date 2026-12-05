@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Tipo de talón: plano
+- Tipo de puntera: redondeada
 - Cierre: de cordones
 - Recomendado para: pisada neutra
-- Tipo de puntera: redondeada
 - Ajuste: estándar
 
 [🛒 Comprar!!!]({{< param buyurl >}})

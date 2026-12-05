@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Lengüeta de fuelle para que no entre tierra
 - Protector de cordones elástico
 - Empeine de malla
+- Lengüeta de fuelle para que no entre tierra
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DB2NNSTW{{</world>}}

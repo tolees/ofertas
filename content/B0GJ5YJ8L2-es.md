@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- MATERIAL: 100% ALGODÓN
+- DISEÑO CLÁSICO LEVIS: Un clásico atemporal que puedes combinar con todo
 - La modelo mide 185 cm, Cintura 31", Lleva una talla M
 - Acabado con un gráfico llamativo
-- DISEÑO CLÁSICO LEVIS: Un clásico atemporal que puedes combinar con todo
-- MATERIAL: 100% ALGODÓN
 - ETIQUETA ROJA LEVIS: Existen diferentes variaciones de nuestra conocida etiqueta roja. Algunas dicen LEVIS, otras dicen Levis, algunas no muestran la marca en absoluto. Para ediciones especiales, a veces incluso cambiamos el color.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

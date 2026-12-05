@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ajuste: corte regular
-- Chaqueta Sherpa
-- Instrucciones de cuidado: lavable a máquina
-- Composición: 100% algodón
 - Chaqueta forrada
+- Chaqueta Sherpa
+- Composición: 100% algodón
+- Instrucciones de cuidado: lavable a máquina
+- Ajuste: corte regular
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CRFBJ49R{{</world>}}

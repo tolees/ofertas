@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Marca: BOSS
 - Jersey_Trousers
+- Marca: BOSS
 - Vaqueros para hombre
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

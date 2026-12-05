@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Mattel Games UNO Lilo y Stitch juego de cartas 7+ 2-10 jugadores | Gráficos inspirados en la película y regla especial "Ohana" para niños teens y noches en familia JCC10'
-date: 2026-12-02 20:05:39
+date: 2026-12-04 21:09:01
 image: 'https://m.media-amazon.com/images/I/51J6W+gqwxL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CPTBBR13/?tag=tolees-21'
 descuento: '58.38'
-average: '5.2717647058823465'
+average: '5.26371428571428'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

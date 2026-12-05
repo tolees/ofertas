@@ -28,13 +28,13 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Producto apto para el público general (no uso exclusivo profesional)
 - Formato en cebos: cebo comestible que se coloca en el suelo para eliminar las hormigas
-- Acción continua: 2-3 semanas, las 24 horas del día
-- Utilice los biocidas de forma segura. Lea siempre la etiqueta y la información sobre el biocida antes de usarlo
-- Compatible para utilizarse en interiores
-- Acaba con el hormiguero: el cebo es recogido por las hormigas obreras y transportado al hormiguero donde mata a la colonia entera, incluyendo las larvas y la hormiga reina
+- Producto apto para el público general (no uso exclusivo profesional)
 - Área de protección hasta 58 m3
+- Utilice los biocidas de forma segura. Lea siempre la etiqueta y la información sobre el biocida antes de usarlo
+- Acaba con el hormiguero: el cebo es recogido por las hormigas obreras y transportado al hormiguero donde mata a la colonia entera, incluyendo las larvas y la hormiga reina
+- Compatible para utilizarse en interiores
+- Acción continua: 2-3 semanas, las 24 horas del día
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B082VTLJLC{{</world>}}

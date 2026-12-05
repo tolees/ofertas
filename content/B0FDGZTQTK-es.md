@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Barbie Deluxe Style n.º 12 Muñeca con Top Corto Vaquero Rosa | con vaqueros acampanados con estampado de rosas pelo castaño ondulado y accesorios como bolso y joyas JJN72'
-date: 2026-11-29 05:55:51
+date: 2026-12-05 06:46:20
 image: 'https://m.media-amazon.com/images/I/31l1sSecnfL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FDGZTQTK/?tag=tolees-21'
 descuento: '39.31'
-average: '15.9'
+average: '15.02'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

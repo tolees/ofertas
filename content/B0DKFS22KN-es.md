@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Fabricado en mezclilla elástica en un lavado vintage desgastado con un tinte
-- Nuestro ajuste más versátil con una pierna aerodinámica y cónica se ajusta perfectamente a la cintura
 - Un clásico cónico para todos los días
+- Nuestro ajuste más versátil con una pierna aerodinámica y cónica se ajusta perfectamente a la cintura
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DKFS22KN{{</world>}}

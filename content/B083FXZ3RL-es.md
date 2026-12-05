@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- 100% poliéster
 - Cremallera frontal central expuesta con acabado resistente al agua
+- 100% poliéster
 - Puños elásticos
 
 [🛒 Aquí!!!]({{< param buyurl >}})

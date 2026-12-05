@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Hombres
 - Sudadera de forro polar para hombre
 - 1373880-012-SM
-- Hombres
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BD91TLZG{{</world>}}

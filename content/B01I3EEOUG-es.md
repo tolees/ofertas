@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- La icónica superficie de rodadura de DC
+- Orificios de ventilación para mayor transpirabilidad
 - Cuello y lengüeta acolchados de espuma para mayor comodidad y apoyo
 - Parte superior de cuero nobuck y piel
-- La icónica superficie de rodadura de DC
 - Suela de copa
-- Orificios de ventilación para mayor transpirabilidad
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B01I3EEOUG{{</world>}}

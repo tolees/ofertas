@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Pantalones cortos de natación de hilo para playa bien ajustados
-- Costuras decorativas delanteras
 - Cintura media
+- Costuras decorativas delanteras
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0B696KFY6{{</world>}}

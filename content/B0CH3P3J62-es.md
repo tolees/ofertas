@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- VIDRIO MINERAL
-- Movimiento QUARTZ CHRONOGRAPH, Calibre VD53 TIME MODULE
-- Caja de ACERO, Diámetro 42MM, forma RUND
 - No aplica
+- Movimiento QUARTZ CHRONOGRAPH, Calibre VD53 TIME MODULE
+- VIDRIO MINERAL
+- Caja de ACERO, Diámetro 42MM, forma RUND
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CH3P3J62{{</world>}}

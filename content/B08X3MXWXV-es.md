@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Artículo : Camiseta
-- Estampado : Estampado de goma para un tacto suave
-- Cuello : Cuello redondo
 - Corte : Corte standard
 - Manga : Manga corta
+- Cuello : Cuello redondo
+- Estampado : Estampado de goma para un tacto suave
+- Artículo : Camiseta
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08X3MXWXV{{</world>}}

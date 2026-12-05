@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Expresión característica del personaje
-- Marie con collar y lazo emblemáticos
 - Diseño clásico del personaje
+- Marie con collar y lazo emblemáticos
+- Expresión característica del personaje
 - Detalles bordados
 - Producto inspirado en Los Aristogatos
 

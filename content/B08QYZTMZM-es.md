@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Tecnología Dri-Fit
 - Capucha con cordón
 - Ofrece comodidad y libertad de movimiento
-- Tecnología Dri-Fit
 - Ajuste regular
 
 [🛒 Aquí!!!]({{< param buyurl >}})

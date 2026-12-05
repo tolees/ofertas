@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuerpo plateado
 - Portaminas
+- Cuerpo plateado
 - Rotring 600 0,7 mm
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- NORMAS DE USO: Lavar a máquina con programa delicado y temperatura máxima de 40º. Secado a máquina, ciclo normal. No usar lejía. Planchar a temperatura media. No limpiar en seco.
-- TEJIDO: Compuestas por un tejido 100% rizo de algodón y un gramaje de 500gr/m2. Provocando una máxima sensación de confort.
 - CARACTERÍSTICAS: El juego de toallas se compone por una toalla de bidet, una de manos y una de ducha. El tejido con la que están fabricadas hace que absorban la humedad de la piel y aporten confort.
+- TEJIDO: Compuestas por un tejido 100% rizo de algodón y un gramaje de 500gr/m2. Provocando una máxima sensación de confort.
+- NORMAS DE USO: Lavar a máquina con programa delicado y temperatura máxima de 40º. Secado a máquina, ciclo normal. No usar lejía. Planchar a temperatura media. No limpiar en seco.
 - PRODUCTO: Juego de 3 toallas lisas con cenefa Jacquard. El juego de toallas se puede encontrar en 10 colores diferentes, todos de máxima tendencia en moda y decoración.
 - MEDIDAS: 1 Toalla de 30x50cm - 1 Toalla de50x100cm - 1 Toalla de 70x140cm.
 

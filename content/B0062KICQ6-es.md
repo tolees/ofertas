@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- New weapons, vehicles and activities
 - Denser traffic
-- new foliage system
-- additional wildlife
 - enhanced damage and weather effects and much more
+- additional wildlife
+- New weapons, vehicles and activities
+- new foliage system
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0062KICQ6{{</world>}}

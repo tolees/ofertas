@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Zoro
 - One Piece
 - Luffy
 - Shonen
-- Zoro
 - Manga
 
 [🛒 Visítala!!!]({{< param buyurl >}})

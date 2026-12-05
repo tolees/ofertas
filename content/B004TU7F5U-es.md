@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- disponible en nueve colores
-- con el corte en el frente para un foto
-- con 40 páginas negras
 - páginas de cartón libre de ácido
+- con el corte en el frente para un foto
+- disponible en nueve colores
 - con cubierta de estructura de alta calidad
+- con 40 páginas negras
 - álbum de caracol de fotos de gran valor
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

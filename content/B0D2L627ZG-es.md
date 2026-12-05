@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Corte: normal
-- Largo: normal
-- Material principal: felpa
 - Manga larga
+- Material principal: felpa
+- Largo: normal
+- Corte: normal
 - Con capucha
 
 [🛒 Visítala!!!]({{< param buyurl >}})

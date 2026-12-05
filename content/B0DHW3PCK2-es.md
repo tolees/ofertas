@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Para uso diario
-- Pantalón corto
 - Contiene detalles distintivos de la marca "Levis"
+- Pantalón corto
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DHW3PCK2{{</world>}}

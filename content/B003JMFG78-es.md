@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Material de la suela: Goma
+- Revestimiento: Malla
 - Material exterior: Cuero
 - Cierre: Velcro
-- Revestimiento: Malla
+- Material de la suela: Goma
 - Altura del tacón: 2 centímetros
 
 [🛒 Aquí!!!]({{< param buyurl >}})

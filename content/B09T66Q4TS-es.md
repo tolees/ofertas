@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tecnología transpirable AEROREADY
 - Bolsillos en las costuras laterales
-- Corte clásico
 - Interlock 100% poliéster reciclado
+- Tecnología transpirable AEROREADY
+- Corte clásico
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09T66Q4TS{{</world>}}

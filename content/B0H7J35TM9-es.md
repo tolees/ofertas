@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Dune: Awakening Edición Day 1'
-date: 2026-12-02 13:43:35
+date: 2026-12-04 15:02:41
 image: 'https://m.media-amazon.com/images/I/41XYEFnhecL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H7J35TM9/?tag=tolees-21'
 descuento: '41.33'
-average: '37.109230769230763'
+average: '36.637142857142848'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

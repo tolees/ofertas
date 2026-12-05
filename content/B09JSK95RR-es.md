@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Artículo : Sudadera con capucha
 - Cuello : Capucha
 - Manga : Manga larga
 - Bolsillos : Bolsillo canguro
 - Corte : Corte relaxed
+- Artículo : Sudadera con capucha
 - Mangas : Hombros caídos
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Hecho de la mejor sarga
 - 5 bolsillos
 - Pantalón casual
+- Hecho de la mejor sarga
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BKH34MRS{{</world>}}

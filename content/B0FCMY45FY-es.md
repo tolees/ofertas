@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Material: poliéster
 - __Visor:__ Semi-curved bill
+- Material: poliéster
 - Marca: impresión de pantalla de alta densidad en el centro frontal
 - Cierre de cremallera de plástico
 

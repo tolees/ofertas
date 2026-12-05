@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Horma clásica
 - Suela de goma cosida
+- Empeine de ante
+- Horma clásica
 - Contiene al menos un 20% de material reciclado
 - Cierre de cordones
-- Empeine de ante
 - Forro textil
 
 [🛒 Visítala!!!]({{< param buyurl >}})

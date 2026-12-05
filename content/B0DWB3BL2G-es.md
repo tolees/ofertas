@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Desigual
-- Cuello: Redondo
-- Largo: Midi
-- Estampado geomñetrico
 - Fit: Regular
+- Estampado geomñetrico
+- Cuello: Redondo
+- Desigual
+- Largo: Midi
 - Sin mangas
 
 [🛒 Visítala!!!]({{< param buyurl >}})

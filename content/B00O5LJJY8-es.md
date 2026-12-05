@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre: Cremallera
 - Skinny
+- Cierre: Cremallera
 - Recomendamos adquirir la talla más grande
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Diseño de ojal actualizado
 - Parte superior de gamuza
-- Logotipo de PUMA N° 1 en la lengüeta
 - Cuello acolchado y cosido
+- Diseño de ojal actualizado
+- Logotipo de PUMA N° 1 en la lengüeta
 - Cierre de cordones para un ajuste cómodo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

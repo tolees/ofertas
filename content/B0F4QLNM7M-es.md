@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Cuello redondo
-- Tommy Hilfiger Logotipo en el pecho
 - Jersey de algodón puro
+- Tommy Hilfiger Logotipo en el pecho
 - Cinta distintiva en el interior del cuello
 
 [🛒 Visítala!!!]({{< param buyurl >}})

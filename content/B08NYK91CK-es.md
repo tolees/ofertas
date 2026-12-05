@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Tipo de deporte: Gimnasia
-- Tipo de fábrica: 78% polyester, 22% elastane
-- Breathable fabric
 - Regular fit
 - Elastic waistband with lanyard
+- Breathable fabric
+- Tipo de fábrica: 78% polyester, 22% elastane
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B08NYK91CK{{</world>}}

@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Suela exterior de goma muy resistente al desgaste
-- Parte superior en piel
 - Entresuela resistente de goma
 - Con perforaciones
+- Parte superior en piel
 - Sensación suave
 
 [🛒 Comprar!!!]({{< param buyurl >}})

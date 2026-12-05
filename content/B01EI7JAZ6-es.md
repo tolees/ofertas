@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- multicolor
-- Incluye imágenes de los monumentos más importantes
 - Con 150 preguntas
+- Incluye imágenes de los monumentos más importantes
+- multicolor
 - Este fantástico juego 2 en 1 es un puzzle de dos caras con el mapa físico y político de Europa
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

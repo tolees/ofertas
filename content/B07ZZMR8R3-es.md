@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Puntera : Punta redonda
 - Artículo : Zapatillas
+- Puntera : Punta redonda
 - Suela : Suela de goma
 - Cierre : Con cordones
 

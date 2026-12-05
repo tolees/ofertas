@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Adecuado para correr o para cualquier otra actividad deportiva
-- Ofrece comodidad y libertad de movimiento
 - Tejido transpirable
+- Ofrece comodidad y libertad de movimiento
+- Adecuado para correr o para cualquier otra actividad deportiva
 - Tejido elástico ligero
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

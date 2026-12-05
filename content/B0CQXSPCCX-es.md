@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- - Color de la caja: Oro
 - - Cristal: Cristal Mineral
 - - Forma de la Carcasa: Redondo
+- - Color de la caja: Oro
 - Carcasa
 - - Material de la Carcasa: Acero inoxidable
 

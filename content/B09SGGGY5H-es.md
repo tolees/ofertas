@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Empieza un viaje en busca del árbol de Mana místico visto en un sueño, antes de descubrir que el mapamundi está vacio
 - Toda la magia del Legend of Mana, ahora remasterizado en HD
+- Empieza un viaje en busca del árbol de Mana místico visto en un sueño, antes de descubrir que el mapamundi está vacio
 - El juego viene dentro de la caja en forma de código (Code in a Box) y no en cartucho físico
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

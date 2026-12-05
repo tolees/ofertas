@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Detalles reflectantes
 - Bolsillo con cremallera en la parte trasera de la cintura
-- 100% poliéster (reciclado)
-- Compra 1 talla más pequeña
 - Bolsillos frontales para calentar las manos
 - AEROREADY
+- 100% poliéster (reciclado)
 - Tejido transpirable
-- Detalles reflectantes
+- Compra 1 talla más pequeña
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CKTPLS56{{</world>}}

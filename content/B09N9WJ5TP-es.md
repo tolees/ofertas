@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Estampado de cocodrilos:<br/> el ADN del cocodrilo.
 - Pijama de hombre Lacoste en tejido de punto con estampado de cocodrilo
+- Estampado de cocodrilos:<br/> el ADN del cocodrilo.
 - Relaxed fit, corte cómodo, manga recta:<br/> dulces sueños. Garantizado.
 - Tejido de punto de algodón stretch:<br/> transpirable y elástico.
 - Logo a contraste en la cinturilla:<br/> espíritu Lacoste noche y día.

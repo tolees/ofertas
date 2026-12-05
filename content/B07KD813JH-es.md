@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Producto con ajuste regular
-- Tela suave
 - Bolsillo tipo canguro
+- Tela suave
 - Detalles distintivos de la marca
 
 [🛒 Aquí!!!]({{< param buyurl >}})

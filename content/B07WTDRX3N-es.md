@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Correas ajustables
-- Gafas de natación unisex adulto
 - Material resistente y duradero
+- Gafas de natación unisex adulto
 - Proporciona protección y visibilidad óptima
 
 [🛒 Aquí!!!]({{< param buyurl >}})

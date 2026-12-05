@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Brillo de labios voluminizador con extracto de chile para unos labios visiblemente más llenos
-- Uso versátil: solo para un look natural o sobre perfilador para más intensidad
-- Acabado brillante y con destellos, con aroma afrutado a fresa
 - Aplicador práctico para una aplicación sencilla y un impulso de brillo inmediato
+- Acabado brillante y con destellos, con aroma afrutado a fresa
+- Uso versátil: solo para un look natural o sobre perfilador para más intensidad
+- Brillo de labios voluminizador con extracto de chile para unos labios visiblemente más llenos
 - Textura ligera y no pegajosa para una sensación cómoda
 
 [🛒 Visítala!!!]({{< param buyurl >}})

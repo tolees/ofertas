@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Instrucciones de cuidado: no lavar
 - Talla: 95 cm
+- Instrucciones de cuidado: no lavar
+- Composición del material: 100% cuero
+- Material interior: cuero
 - Producto adecuado para : unisex adulto
 - Color: negro
 - Material exterior: cuero
-- Composición del material: 100% cuero
-- Material interior: cuero
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00BBS7A8K{{</world>}}

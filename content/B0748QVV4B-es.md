@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Pilas de litio de larga duración
-- mandos a distancia
 - Especial: Cámara
+- mandos a distancia
 - Se adapta a esos pequeños aparatos que hacen la vida diaria mas cómoda
 
 [🛒 Comprar!!!]({{< param buyurl >}})

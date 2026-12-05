@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Logo de Tommy Jeans bordado en el pecho
-- Puños con botón
-- Corte slim
-- Detalles distintivos de Tommy Jeans
 - Popelín de algodón elástico
 - Cuello inglés
+- Puños con botón
+- Detalles distintivos de Tommy Jeans
+- Corte slim
+- Logo de Tommy Jeans bordado en el pecho
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0776XBVRT{{</world>}}

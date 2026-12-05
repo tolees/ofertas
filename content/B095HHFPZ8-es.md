@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Con 2 bolsillos
 - Tiene el logo en el lado izquierdo
+- Con 2 bolsillos
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B095HHFPZ8{{</world>}}

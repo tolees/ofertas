@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Juegos
 - Se envia en un tubo, almacenamiento reutilizable transparente.
 - Figuras realista y reales.
+- Juegos
 - Bonita y detallada calidad.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

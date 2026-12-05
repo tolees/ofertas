@@ -1,7 +1,7 @@
 ---
 layout: post
 title: '30X60 Telescopio Terrestre Monoculares de Largo Alcance Telescopio Monocular con Soporte para Teléfono Inteligente Trípode Alcance Catalejos de Gran Alcance Monoculo Catalejo Black'
-date: 2026-12-02 10:03:47
+date: 2026-12-04 15:39:24
 image: 'https://m.media-amazon.com/images/I/51qI5GnICFL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

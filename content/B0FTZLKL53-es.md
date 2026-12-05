@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Superficie de cocción Ø 57 cm: espacio para asar para hasta 8 personas, ideal para familiares y amigos
 - Contenido del envío: 1 parrilla de carbón Weber Original Kettle Premium, 57 cm con ruedas, en negro
-- Termómetro integrado en la tapa: permite un control preciso de la temperatura sin abrir la tapa
 - Parrilla plegable compatible con GBS: facilita añadir carbón y utilizar accesorios como piedra para pizza o horno holandés
+- Superficie de cocción Ø 57 cm: espacio para asar para hasta 8 personas, ideal para familiares y amigos
+- Termómetro integrado en la tapa: permite un control preciso de la temperatura sin abrir la tapa
 - Recipiente y tapa con esmalte de porcelana: almacenan el calor de forma óptima y protegen contra el óxido y los arañazos
 
 [🛒 Aquí!!!]({{< param buyurl >}})

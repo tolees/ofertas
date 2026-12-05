@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'POP Funko Disney: Lilo & Stitch - Snorkeling Stitch | Merchandising Oficial - Figura de Vinilo Coleccionable para Decoración - Regalo Friki de Cumpleaños'
-date: 2026-12-02 20:55:59
+date: 2026-12-05 10:46:33
 image: 'https://m.media-amazon.com/images/I/41aK+L2iHAL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

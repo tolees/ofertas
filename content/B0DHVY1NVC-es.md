@@ -31,8 +31,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - Corte regular
 - Parte superior de cuero y textil
 - Cierre de cordones
-- Forro textil
 - Suela de goma
+- Forro textil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DHVY1NVC{{</world>}}

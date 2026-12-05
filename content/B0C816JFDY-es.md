@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Castrol MAGNATEC Hybrid ayuda a proteger frente a la casuística específica que suponen un reto en la lubricación de vehículos híbridos.
-- Especificaciones: API SP ILSAC GF-6
-- Su tecnología DUALOCK se adhiere como un imán y se fija, formando un potente campo de fuerza de protección frente al desgaste.
 - Castrol MAGNATEC Hybrid supera la especificación HYSPEC, el nuevo estándar de Castrol para evaluar el rendimiento de la lubricación en híbridos*.
+- Especificaciones: API SP ILSAC GF-6
 - *A través de áreas críticas de contaminación, intermitencia de funcionamiento del motor y eficiencia del sistema.
+- Su tecnología DUALOCK se adhiere como un imán y se fija, formando un potente campo de fuerza de protección frente al desgaste.
+- Castrol MAGNATEC Hybrid ayuda a proteger frente a la casuística específica que suponen un reto en la lubricación de vehículos híbridos.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0C816JFDY{{</world>}}

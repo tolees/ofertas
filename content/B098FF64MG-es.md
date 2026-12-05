@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Material interior: textil
-- Material exterior: lona
 - Ancho del zapato: medio
 - Forma del talón: plano
+- Material exterior: lona
 - Cierre: goma
 
 [🛒 Comprar!!!]({{< param buyurl >}})

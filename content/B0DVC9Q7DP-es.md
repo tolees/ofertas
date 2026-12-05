@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cintura con goma ajustable
-- Con capucha
 - Manga: Larga
+- Con capucha
+- Cintura con goma ajustable
 - Desigual
 - Acabado metalizado
 - Color: Liso

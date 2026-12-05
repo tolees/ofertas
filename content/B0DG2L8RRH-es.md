@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Resolución nativa 4K; retroalimentación háptica
 - Mapas de sombras de alta resolución
 - Incluye todos los DLCs anteriores
-- 60 fps
 - Mejora de efectos posteriores
+- 60 fps
+- Resolución nativa 4K; retroalimentación háptica
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DG2L8RRH{{</world>}}

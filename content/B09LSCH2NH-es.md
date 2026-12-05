@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Escote: cuello redondo
 - Material: 100 % algodón
-- Ajuste: normal
 - Longitud: normal
+- Ajuste: normal
 - Patrón: liso
 
 [🛒 Visítala!!!]({{< param buyurl >}})

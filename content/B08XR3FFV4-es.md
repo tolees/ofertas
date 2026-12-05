@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Proteccion solar: 50.0 sun protection factor
+- Producto formulado sin perfume, sin parabenos; no comedogénico
 - Difumina imperfecciones y evita la acumulación del producto gracias a sus pigmentos siliconados
 - Foto-maquillaje en emulsión con color indicado para la zona de rostro, cuello y escote de alta fotoprotección facial
+- Proteccion solar: 50.0 sun protection factor
 - Dermatológicamente testado
-- Producto formulado sin perfume, sin parabenos; no comedogénico
 - Modo de empleo: Aplicar generosamente en cara, cuello y escote antes de salir de casa o de cualquier exposición solar; renovar regularmente durante la exposición
 
 [🛒 Comprar!!!]({{< param buyurl >}})

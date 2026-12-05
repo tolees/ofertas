@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Ancho ajustable, cordón elástico en el interior
+- Puño con acabado interior elástico
 - Capucha ampliada con parte delantera alzada y cordones ajustables
 - Bolsillos con cremallera detrás de los bolsillos de la cintura con botones a presión
-- Puño con acabado interior elástico
 - Cierre de cremallera con cortavientos debajo
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Corte ajustado
-- Tejido Infinitex Fitness
 - Cuello redondo
+- Tejido Infinitex Fitness
 - Material Externo: 78% Poliamida(100% Reciclado) / 22% Elastano / Forro: 88% Poliéster(100% Reciclado) / 12% Elastano
 
 [🛒 Aquí!!!]({{< param buyurl >}})

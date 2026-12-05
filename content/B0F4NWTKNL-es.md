@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Diseño desenfadado
 - Este vestido corto tiene un diseño atemporal y es muy cómodo
 - Cuello redondo
+- Diseño desenfadado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F4NWTKNL{{</world>}}

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Merrell Suela de goma adhesiva con tracción duradera que se agarra cuando y donde lo necesites
-- Plantilla de espuma EVA 50% reciclada que se coloca en la parte superior de una entresuela FloatPro Foam para una comodidad ligera que dura
 - Forro de malla transpirable 100% reciclado
+- Plantilla de espuma EVA 50% reciclada que se coloca en la parte superior de una entresuela FloatPro Foam para una comodidad ligera que dura
+- Merrell Suela de goma adhesiva con tracción duradera que se agarra cuando y donde lo necesites
 - Parte superior jacquard con cordones y correas 100% reciclados
 - Botines internos para un ajuste seguro
 

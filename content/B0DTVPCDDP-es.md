@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Efecto superposición
-- Desigual
-- Con Capucha
-- Manga: Larga
 - Fit: Regular
 - Confeccionado con materiales sostenibles
+- Manga: Larga
+- Desigual
+- Efecto superposición
+- Con Capucha
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DTVPCDDP{{</world>}}

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Provides comfort
 - G-Star label at the back
-- An original look
 - 5 pockets
+- An original look
+- Provides comfort
 - Zip fly
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

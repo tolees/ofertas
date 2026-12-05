@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Adecuado para reglas y plantillas.
 - Disponible en 65 colores, incluidos 6 colores fluorescentes
 - Alta protección contra el secado sin tapón.
-- Adecuado para reglas y plantillas.
 - Punta revestida de metal para una larga vida útil
 - Ancho de línea 0,4 mm
 

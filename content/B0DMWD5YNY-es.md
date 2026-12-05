@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Monster High Boo-tique Hotel Casa de Muñecas | Casa plegable con sorpresas espeluznantes en cada habitación y más de 13 piezas mobiliario y accesorios JBF16'
-date: 2026-12-03 07:09:58
+date: 2026-12-05 11:29:01
 image: 'https://m.media-amazon.com/images/I/41eVJNj7McL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DMWD5YNY/?tag=tolees-21'
 descuento: '38.46'
-average: '59.868333333333332'
+average: '62.74285714285714'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

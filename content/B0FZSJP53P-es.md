@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Diseño único del material exterior
 - Diseño cómodo
+- Diseño único del material exterior
 - Correa elástica para poner y quitar fácilmente
 - Suela sintética
 - Altura del tacón: 0,25 pulgadas

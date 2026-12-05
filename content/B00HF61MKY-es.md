@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- El embalaje puede variar
 - El magnesio contribuye a un metabolismo energético normal
-- 100 mg de magnesio activo
 - El magnesio también contribuye a la síntesis normal de proteínas
 - Forma de magnesio de primera calidad altamente biodisponible
+- 100 mg de magnesio activo
+- El embalaje puede variar
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00HF61MKY{{</world>}}

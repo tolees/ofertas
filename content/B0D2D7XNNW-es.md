@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'VanderHOME Funda Sofa Funda de sofá de Chenilla Reversible Cubre Sofa Chaise Longue Funda de sofá Lavable para Todas Las Estaciones 180 * 260cm-Negro 1'
-date: 2026-10-13 22:13:48
+date: 2026-12-05 15:16:48
 image: 'https://m.media-amazon.com/images/I/51BKQXxDbOL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

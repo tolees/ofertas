@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuello alto
 - Ajuste regular
-- Capucha acogedora para cubrirte de la lluvia y el viento
 - Dos lados reversibles con diferentes estampados
+- Capucha acogedora para cubrirte de la lluvia y el viento
+- Cuello alto
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00VLN9DKS{{</world>}}

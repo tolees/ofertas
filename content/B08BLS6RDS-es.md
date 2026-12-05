@@ -28,14 +28,14 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Zapatillas de bajo nivel
-- Lona
 - Punta cerrada
-- Correa T
+- Lona
+- Plataforma de
+- Zapatillas de bajo nivel
+- Caucho
 - Cordón
 - Textil
-- Caucho
-- Plataforma de
+- Correa T
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B08BLS6RDS{{</world>}}

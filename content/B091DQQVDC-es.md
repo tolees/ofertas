@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Prada PR 17WS Negro/Gris Oscuro Talla Única
 - no polarizado
+- Prada PR 17WS Negro/Gris Oscuro Talla Única
 - Negro
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

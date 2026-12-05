@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Tela: forro polar de doble tinte de 280 g/m2 hecho de algodón y poliéster reciclado
 - Billabong Logotipo bordado en el pecho
 - Etiqueta tejida
-- Tela: forro polar de doble tinte de 280 g/m2 hecho de algodón y poliéster reciclado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FCRKD14W{{</world>}}

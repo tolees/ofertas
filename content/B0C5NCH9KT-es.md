@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Presentan un estilo casual
 - Con trabillas para el cinturón
+- Presentan un estilo casual
 - Detalles distintivos de la marca
 
 [🛒 Comprar!!!]({{< param buyurl >}})

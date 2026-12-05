@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuello alto con capucha
 - Dos bolsillos laterales abiertos
+- Cuello alto con capucha
 - Zip entero
 
 [🛒 Comprar!!!]({{< param buyurl >}})

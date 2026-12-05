@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tira acolchada de piel sintética
 - Tipo chancla
+- Tira acolchada de piel sintética
 - IMEVA: material de PUMA para una sensación cómoda y ligera
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

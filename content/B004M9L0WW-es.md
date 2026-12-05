@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Rimmel London Stay Matte Powder Polvos de Maquillaje Tono 001 - 14 gr'
-date: 2026-11-27 12:37:03
+date: 2026-12-05 15:25:36
 image: 'https://m.media-amazon.com/images/I/41E7HcmItvL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B004M9L0WW/?tag=tolees-21'
 descuento: '43.18'
-average: '2.68'
+average: '2.65'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

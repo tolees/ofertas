@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Spontex Estropajos de Fibra con Esponja 3 estropajos Paquete de 4'
-date: 2026-12-01 11:37:27
+date: 2026-12-05 10:52:25
 image: 'https://m.media-amazon.com/images/I/51pJcof5VgL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CPFBG1MW/?tag=tolees-21'
 descuento: '54.03'
-average: '5.9011111111111116'
+average: '5.916'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

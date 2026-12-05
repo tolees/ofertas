@@ -29,11 +29,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - CÓMO UTILIZARLO ? Ingerir 1 gota sobre un soporte neutro 3 veces al día; dosis diaria máxima recomendada de aceite: 3 gotas - 120 mg; el aceite esencial de árbol de té también se puede utilizar de forma tópica o en forma difusa
-- ÁRBOL DEL TÉ (MELALEUCA ALTERNIFOLIA): Reconocido en todo el mundo, el Aceite Esencial de Árbol del Té es la estrella de la aromaterapia; sus propiedades limpiadoras lo hacen imprescindible en tu botiquín de salud
-- ACEITE ESENCIAL HECT (QUIMOTIPADO): El sello HECT es garantía de calidad seleccionando plantas botánicamente certificadas garantizando un aceite esencial 100% puro y natural para tu bienestar
+- UN ACEITE ESENCIAL VERSÁTIL: El Aceite Esencial de Árbol de Té BIO ayuda a mantener las defensas naturales y también puede utilizarse localmente para una buena higiene bucal, o para cuidar la piel grasa y/o con tendencia acnéica
 - PRANARÔM, LA CIENCIA DE LOS ACEITES ESENCIALES: Pranarôm, experto en la ciencia de los Aceites Esenciales, ofrece desde hace más de 30 años soluciones específicas, óptimas y naturales para mantener a toda la familia con buena salud a diario
 - La siguiente información se aplica a cada unidad del paquete
-- UN ACEITE ESENCIAL VERSÁTIL: El Aceite Esencial de Árbol de Té BIO ayuda a mantener las defensas naturales y también puede utilizarse localmente para una buena higiene bucal, o para cuidar la piel grasa y/o con tendencia acnéica
+- ÁRBOL DEL TÉ (MELALEUCA ALTERNIFOLIA): Reconocido en todo el mundo, el Aceite Esencial de Árbol del Té es la estrella de la aromaterapia; sus propiedades limpiadoras lo hacen imprescindible en tu botiquín de salud
+- ACEITE ESENCIAL HECT (QUIMOTIPADO): El sello HECT es garantía de calidad seleccionando plantas botánicamente certificadas garantizando un aceite esencial 100% puro y natural para tu bienestar
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DH8PB473{{</world>}}

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- punto
-- Cuello redondo
 - Largo estándar
-- Manga corta
 - Ajuste estándar
+- Manga corta
+- Cuello redondo
+- punto
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DTFT4CRY{{</world>}}

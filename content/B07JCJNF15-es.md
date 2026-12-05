@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Ojos (Maquillaje) Lancome
-- Lancome life proof setting powder deep (3614272126015)
 - Sombra de ojos Maquillaje Unisex Adulto
+- Lancome life proof setting powder deep (3614272126015)
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B07JCJNF15{{</world>}}

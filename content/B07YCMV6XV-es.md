@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Diseño clásico Levis de 5 bolsillos
-- Corte skinny desde la cadera hasta el tobillo
+- Cintura ajustable
 - Tiro medio
 - Confeccionado en denim rígido tradicional con un toque de stretch
-- Cintura ajustable
+- Corte skinny desde la cadera hasta el tobillo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07YCMV6XV{{</world>}}

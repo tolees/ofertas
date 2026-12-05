@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cierre de botón
-- Tejido de algodón puro
-- Perfecto para el trabajo y el tiempo libre
-- Polo clásico de Gant
 - Fácil de combinar
+- Tejido de algodón puro
+- Polo clásico de Gant
+- Perfecto para el trabajo y el tiempo libre
+- Cierre de botón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DB266KFX{{</world>}}

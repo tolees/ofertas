@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Cuero de calidad
 - Aspecto clásico
 - Tecnología del cojín
-- Cuero de calidad
 - Parte superior de cuero
 - Duradero
 

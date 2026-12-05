@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Botón de respuesta y micrófono
-- Longitud (cm): 1.5
-- Impedancia: 32ohm
 - Respuesta de frecuencia (Hz – KHz): 20 Hz-20kHz
+- Impedancia: 32ohm
+- Longitud (cm): 1.5
+- Botón de respuesta y micrófono
 - Imán: neodimio
 
 [🛒 Aquí!!!]({{< param buyurl >}})

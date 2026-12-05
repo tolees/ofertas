@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Código de vestimenta: informal
+- Patrón: el diseño de la marca es visible
 - Cómodo y práctico
 - Temporada: clima frío
-- Patrón: el diseño de la marca es visible
-- Código de vestimenta: informal
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09KN8D2CP{{</world>}}

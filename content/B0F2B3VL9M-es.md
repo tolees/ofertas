@@ -30,11 +30,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Diseño en T
 - Suela de goma
-- Cordones
-- Diseño de perfil fino
-- Plantilla textil
-- Empeine de material sintético
 - Horma clásica
+- Diseño de perfil fino
+- Empeine de material sintético
+- Plantilla textil
+- Cordones
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F2B3VL9M{{</world>}}

@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Plantilla extraíble: verdadera
-- Plantilla: lana sintética
 - Forro: malla
-- Material de la suela: cuero/sintético/poliuretano
-- Tipo de tacón: plano
+- Plantilla: lana sintética
 - Parte superior: piel
+- Tipo de tacón: plano
+- Material de la suela: cuero/sintético/poliuretano
+- Plantilla extraíble: verdadera
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CPMCQ4KN{{</world>}}

@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Manga corta
-- PEPE JEANS SANN TEE DK ORANGE Men L
 - Estampado
+- PEPE JEANS SANN TEE DK ORANGE Men L
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CSNCS49C{{</world>}}

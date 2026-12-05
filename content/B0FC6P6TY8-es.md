@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Fitted in the shoulders
+- Button-down collar
 - Spade patch pocket
 - Stretch Oxford Shirt
-- Slim Fit
-- Button-down collar
 - Long sleeves
-- Fitted in the shoulders
+- Slim Fit
 - Tapered through the body
 
 [🛒 Aquí!!!]({{< param buyurl >}})

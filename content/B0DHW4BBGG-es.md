@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Prenda de vestir
-- Contiene detalles distintivos de la marca "Levis"
 - Conjunto coordinado
+- Contiene detalles distintivos de la marca "Levis"
+- Prenda de vestir
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DHW4BBGG{{</world>}}

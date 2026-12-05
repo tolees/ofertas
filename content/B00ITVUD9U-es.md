@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Gran resistencia – Esta cola fuerte para plásticos es resistente a la temperatura, al agua, al aceite, a los disolventes usuales, a los ácidos y a los álcalis diluidos.
-- Envío y detalles – Pattex Nural 92 Pegamento reparador de plásticos, pegamento extrafuerte para pegar y reparar la mayoría de los plásticos, adhesivo rápido y translúcido, 2 x 11 ml, tubo
-- Resultados permanentes – Este pegamento rápido sirve para pegar, reparar y rellenar de forma permanente. Puede usarse para bandejas de neveras, mandos a distancia y más.
 - Adhesivo rápido – Este pegamento transparente ofrece unos resultados rápidos, ya que se fija en solo 5 minutos. Al cabo de una hora resiste 100 kg/cm2.
 - Múltiples materiales – Además de adherirse a la mayoría de plásticos* (PVC, ABS, metacrilato, etc.), esta cola impermeable se adhiere a metal, madera, cerámica y vidrio.
+- Envío y detalles – Pattex Nural 92 Pegamento reparador de plásticos, pegamento extrafuerte para pegar y reparar la mayoría de los plásticos, adhesivo rápido y translúcido, 2 x 11 ml, tubo
+- Resultados permanentes – Este pegamento rápido sirve para pegar, reparar y rellenar de forma permanente. Puede usarse para bandejas de neveras, mandos a distancia y más.
+- Gran resistencia – Esta cola fuerte para plásticos es resistente a la temperatura, al agua, al aceite, a los disolventes usuales, a los ácidos y a los álcalis diluidos.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00ITVUD9U{{</world>}}

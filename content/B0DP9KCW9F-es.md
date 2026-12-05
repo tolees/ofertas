@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Plantilla desmontable
 - Transpirables y ligeras
+- Plantilla desmontable
 - Ajuste cómodo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

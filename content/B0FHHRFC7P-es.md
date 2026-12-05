@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Bandolera ajustable
 - Compartimento principal magnético y con cremallera con
+- Bandolera ajustable
 - Compartimentos para teléfonos móviles
 - Logotipo redondo de Kipling
 - Bolsillo con cremallera

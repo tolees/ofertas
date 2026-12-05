@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre de cordones
 - Diseño minimalista y sencillo con comodidad para todo el día
+- Cierre de cordones
 - Puntera redondeada
 
 [🛒 Comprar!!!]({{< param buyurl >}})

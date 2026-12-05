@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Texto decorativo
-- Rayas cortadas y cosidas
+- Tapeta oculta
 - Tejido piqué 100% algodón
 - Polo de rugby de manga larga y corte cuadrado
-- Tapeta oculta
+- Texto decorativo
+- Rayas cortadas y cosidas
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FCSPHW8J{{</world>}}

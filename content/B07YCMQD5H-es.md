@@ -31,8 +31,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - Un corte slim moderno con espacio para moverse
 - Un básico limpio y estilizado para el armario, ideal como alternativa a los jeans skinny
 - Denim clásico con stretch para comodidad durante todo el día
-- Cintura interior flexible con logos repetidos tejidos
 - Diseño tradicional de 5 bolsillos
+- Cintura interior flexible con logos repetidos tejidos
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B07YCMQD5H{{</world>}}

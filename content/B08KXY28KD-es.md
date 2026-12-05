@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - materialFabricComposition: 85% Cotton, 15% Polyester
-- Zip Hoodie
-- Care Label:
 - Regular Fit
+- Care Label:
+- Zip Hoodie
 - Long Sleeves
 
 [🛒 Aquí!!!]({{< param buyurl >}})

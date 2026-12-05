@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Suela de goma que no deja marcas
-- Forro textil
-- Parte de piel sintética
 - Horma clásica
+- Forro textil
+- Suela de goma que no deja marcas
+- Parte de piel sintética
 - Cierre de cordones
 
 [🛒 Visítala!!!]({{< param buyurl >}})

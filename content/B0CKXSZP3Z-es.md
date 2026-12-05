@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Forro textil
-- Mediasuela Cloudfoam
 - Cordones elásticos y correa autoadherente
-- Corte clásico
+- Forro textil
 - Forro textil
 - Empeine textil
+- Corte clásico
+- Mediasuela Cloudfoam
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CKXSZP3Z{{</world>}}

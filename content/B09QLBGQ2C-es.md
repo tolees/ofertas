@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Colección Pepe Jeans London: Parte de la colección SS27, combinando estilo esencial con comodidad diaria.
 - Cuello redondo clásico: Escote atemporal para un estilo versátil.
 - Diseño Slim Fit: Silueta ajustada para un aspecto favorecedor y moderno.
 - Tejido de algodón elastizado: Confeccionado con 95% algodón y 5% elastano para comodidad, flexibilidad y mantenimiento de la forma.
 - Estilo de manga corta: Ideal para uso diario y clima cálido.
-- Colección Pepe Jeans London: Parte de la colección SS27, combinando estilo esencial con comodidad diaria.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09QLBGQ2C{{</world>}}

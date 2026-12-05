@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Hidratar/humectar; cuidado; natural; brillante; luminoso; rociado
-- Deja un sutil acabado brillante
-- Gotas iluminadoras en un tono universal
-- Nos oponemos a los experimentos con animales; cosnova aparece internacionalmente con essence y CATRICE tanto en PETA Alemania como en PETA
 - Enriquecido con ácido hialurónico y niacinamidas
+- Gotas iluminadoras en un tono universal
+- Deja un sutil acabado brillante
+- Nos oponemos a los experimentos con animales; cosnova aparece internacionalmente con essence y CATRICE tanto en PETA Alemania como en PETA
+- Hidratar/humectar; cuidado; natural; brillante; luminoso; rociado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DQDGBLP6{{</world>}}

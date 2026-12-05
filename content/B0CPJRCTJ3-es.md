@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Ajuste relajado
-- Lavable a máquina
 - Espuma viscoelástica refrigerada por aire
+- Lavable a máquina
 - Vegano
 - Nuestro planeta importa: reciclado
 

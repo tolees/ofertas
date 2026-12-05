@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Taza divertida de cerámica con forma de unicornio.
-- Capacidad: 270 ml
-- Alta calidad
 - Apta para microondas y lavavajillas
+- Capacidad: 270 ml
+- Taza divertida de cerámica con forma de unicornio.
+- Alta calidad
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BHVXJSFK{{</world>}}

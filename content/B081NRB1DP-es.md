@@ -31,8 +31,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - Disponible en 36 colores.
 - Diámetro de la mina: 2,8 mm.
 - Efectos de color increíbles
-- Lápices de colores de alta calidad con agua
 - Colores intensos.
+- Lápices de colores de alta calidad con agua
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B081NRB1DP{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Pepe Jeans Camiseta Emmet para niño Verde Verde Oscuro 12'
-date: 2026-12-01 08:30:44
+date: 2026-12-04 12:23:05
 image: 'https://m.media-amazon.com/images/I/41cfbB63tDL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

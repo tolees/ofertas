@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- No esponja
 - Ligero y transpirable
+- No esponja
 - Soporte de arco acanalado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

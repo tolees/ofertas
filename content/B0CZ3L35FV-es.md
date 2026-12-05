@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Redescubre tus juegos favoritos a través del único negro puro y la profundidad de los colores gracias al HDR 10.
 - La pantalla QHD en 16:9 de 27" con una tasa de refresco de 180Hz y una velocidad de respuesta de 1 ms.
 - Disfruta de una experiencia visual más rica con colores vibrantes gracias al sRGB 98%.
+- Redescubre tus juegos favoritos a través del único negro puro y la profundidad de los colores gracias al HDR 10.
 - Diseño curvo envolvente que permite vivir una experiencia de juego más inmersiva.
 - Tecnología AMD FreeSync para disfrutar de toda la acción sin parpadeos.
 

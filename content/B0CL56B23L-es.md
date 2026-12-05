@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- PEPE JEANS MINA MOUSSE Ladies S
 - Manga corta
 - Botón
-- PEPE JEANS MINA MOUSSE Ladies S
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CL56B23L{{</world>}}

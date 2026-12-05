@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Un lienzo en blanco para la expresión propia
-- Este producto es original Levis
-- El corte recto original
 - Un icono del estilo estadounidense
+- Este producto es original Levis
+- Un lienzo en blanco para la expresión propia
+- El corte recto original
 - Los vaqueros azules originales desde 1873
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

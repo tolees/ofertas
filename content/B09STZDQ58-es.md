@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Materiales de muy alta calidad
 - Auténtica grasa de caballo con fórmula impermeabilizante.
 - Color: Incolor
+- Materiales de muy alta calidad
 - Marca: Búfalo
 
 [🛒 Aquí!!!]({{< param buyurl >}})

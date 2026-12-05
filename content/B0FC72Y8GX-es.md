@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Una prenda versátil para combinar con otras.
-- LEVIS TAB: Existen diferentes variaciones de la conocida lengüeta roja. Todos los productos son originales de Levis, no importa si pone LEVIS, Levis, no está escrito o es de otro color.
 - Una prenda básica y práctica inspirada en la ropa de trabajo.
+- LEVIS TAB: Existen diferentes variaciones de la conocida lengüeta roja. Todos los productos son originales de Levis, no importa si pone LEVIS, Levis, no está escrito o es de otro color.
+- Una prenda versátil para combinar con otras.
 - Confeccionado en suave pana. Corte holgado y desenfadado.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

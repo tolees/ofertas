@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Barbie Mysteries: Beach Detectives Muñeca Malibu y accesorios | Muñeca de moda rubia puesto de algodón de azúcar con 20 accesorios +3 años JFV67'
-date: 2026-12-03 15:52:18
+date: 2026-12-05 15:12:51
 image: 'https://m.media-amazon.com/images/I/41jt6JW7bYL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Oral-B iO Radiant White Cabezales de Recambio Originales Negros Pack de 8 | Recambios para Cepillos de Dientes Eléctricos Oral B iO Blanqueamiento Dental Eliminación de Manchas Y Placa Bacteriana'
-date: 2026-12-02 14:11:08
+date: 2026-12-04 18:03:25
 image: 'https://m.media-amazon.com/images/I/51116-uu2kL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DP1V3X65/?tag=tolees-21'
 descuento: '44.29'
-average: '44.19882352941174'
+average: '43.650526315789449'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

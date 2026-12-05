@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Paquete: bolsa de plástico y colgador
 - Footbed: Textured Rubber
-- Superior: goma con pin Roxy de metal
 - Suela exterior: goma
+- Superior: goma con pin Roxy de metal
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0837HSH1D{{</world>}}

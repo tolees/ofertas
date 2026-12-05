@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Suela de tracción de goma flexible
-- Ajuste de cuña con tacón oculto de 1 pulgada
 - Tacón de 1 1/2 pulgadas
+- Ajuste de cuña con tacón oculto de 1 pulgada
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D6PDQS9M{{</world>}}

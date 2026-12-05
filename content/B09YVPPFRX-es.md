@@ -28,16 +28,16 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Fabricación sostenible realizada en España.
-- Esta combinación nos ofrece un colchón que nos brinda sus máximas prestaciones en todas las épocas del año.
 - Tejido exterior Stretch de alta calidad, transpirable y termo regulable a temperatura corporal, suave al tacto, que proporciona confort y facilita el descanso.
-- El colchón se entrega enrollado al vacío. Para conseguir la altura y recuperación óptima, esperar un mínimo de 24h una vez abierto.
 - Núcleo de HR de alta densidad, que permite una dureza media.
-- Alta transpirabilidad
-- Laterales en tejido 3D acolchado de color Red Ruby.
 - Tejido Stretch acolchado cosido en continuo con fibra hipoalergénica con una cara de invierno y otra de verano.
-- Colchón modelo EcoNature, High Resilience, alta adaptabilidad, firmeza superior, gran confort.
 - Tratamiento antiácaros y antibacterias. Certificación CERTI-PUR y OEKO-TEX.
+- Esta combinación nos ofrece un colchón que nos brinda sus máximas prestaciones en todas las épocas del año.
+- Alta transpirabilidad
+- El colchón se entrega enrollado al vacío. Para conseguir la altura y recuperación óptima, esperar un mínimo de 24h una vez abierto.
+- Fabricación sostenible realizada en España.
+- Colchón modelo EcoNature, High Resilience, alta adaptabilidad, firmeza superior, gran confort.
+- Laterales en tejido 3D acolchado de color Red Ruby.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09YVPPFRX{{</world>}}

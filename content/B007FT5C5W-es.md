@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Características de manga completo cuidado
+- Tarro de conservación y almacenamiento
 - Tapa de cierre hermético
 - Se puede lavar en lavavajillas
-- Tarro de conservación y almacenamiento
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B007FT5C5W{{</world>}}

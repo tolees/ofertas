@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Forro textil
-- Suela de goma que no deja marcas
 - Horma clásica
 - Parte de piel sintética
+- Suela de goma que no deja marcas
 - Cierre de cordones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

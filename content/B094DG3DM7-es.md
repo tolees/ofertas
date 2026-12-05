@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - __ Cuello:__ cuello redondo
-- __Tejido:__ Tejido de algodón [200 g / m2]
 - __ Corte:__ diseño ajustado
+- __Tejido:__ Tejido de algodón [200 g / m2]
 - Estampado en el centro del bolsillo
 
 [🛒 Visítala!!!]({{< param buyurl >}})

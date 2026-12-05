@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte entallado
-- Diseño FreeLift
-- 93% poliéster (reciclado) / 7% elastano
 - AEROREADY
+- Corte entallado
+- 93% poliéster (reciclado) / 7% elastano
+- Diseño FreeLift
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BQ6CLZBF{{</world>}}

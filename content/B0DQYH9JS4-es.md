@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Instrucciones de cuidado: lavable a máquina
 - Tipo de estiramiento: no elástico
 - Ajuste: Slim
 - Camiseta
+- Instrucciones de cuidado: lavable a máquina
 - Composición: 100% algodón
 
 [🛒 Comprar!!!]({{< param buyurl >}})

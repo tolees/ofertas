@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Caramelos de goma
 - Conservar en lugar fresco y seco
-- Sin recubrimiento
 - Deliciosas piezas con forma de frutas tropicales e intenso sabor a frutas
+- Sin recubrimiento
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00XAQRTDW{{</world>}}

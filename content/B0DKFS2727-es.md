@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Pernera media
+- Forro delantero elaborado con un 100 % de poliéster
 - Forro frontal para mayor comodidad y discreción en colores vivos
 - Tejido Endurance+: cuerpo elaborado con un 53 % de poliéster y un 47 % de PBT.
-- Forro delantero elaborado con un 100 % de poliéster
-- Pernera media
 - El diseño Muscleback ofrece flexibilidad y libertad de movimiento para que puedas nadar con comodidad
 
 [🛒 Visítala!!!]({{< param buyurl >}})

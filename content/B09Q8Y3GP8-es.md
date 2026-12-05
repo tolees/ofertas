@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Estampado gráfico en la parte delantera
 - Construcción con cintas para acortar las mangas
 - Cuello redondo ribeteado
+- Estampado gráfico en la parte delantera
 - Bajo recto
 - Manga larga ligeramente ampliada
 

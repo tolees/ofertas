@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Material: algodón [160 g/m2]
 - Quiksilver recycled woven label pack
-- Collar de la cinta
 - Quiksilver branding embroidery on chest
+- Collar de la cinta
+- Material: algodón [160 g/m2]
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DP9GRQ62{{</world>}}

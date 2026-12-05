@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Con tacos más pequeños y más cortos
 - Diseño de la banda de rodadura de la versión trail del Rekon
+- Con tacos más pequeños y más cortos
 - Neumático semi-slick
 
 [🛒 Comprar!!!]({{< param buyurl >}})

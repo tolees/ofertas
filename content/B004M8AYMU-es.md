@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Material: 100% poliéster
-- Colores diversos
 - Tamaños diversos
+- Colores diversos
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B004M8AYMU{{</world>}}

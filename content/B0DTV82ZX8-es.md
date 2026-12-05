@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Confeccionado con materiales sostenibles
 - Manga: Larga
 - Combinación de colores
 - Cuello: Redondo
 - Fit: Regular
+- Confeccionado con materiales sostenibles
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DTV82ZX8{{</world>}}

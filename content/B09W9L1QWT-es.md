@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Medición del tiempo
 - Reloj de uso diario
 - Ejecución precisa
+- Medición del tiempo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09W9L1QWT{{</world>}}

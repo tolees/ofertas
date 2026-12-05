@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Empeine de piel sintética y ante
-- Suela de goma
 - Horma clásica
-- Cierre de cordones
+- Suela de goma
 - Clásica puntera con forma de T
+- Cierre de cordones
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DK4ZXCHR{{</world>}}

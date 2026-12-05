@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Raid Líquido Eléctrico protección frente al mosquito común y tigre hasta 90 noches de sin olor 1 aparato + 2 recambios 28ML'
-date: 2026-12-03 15:38:41
+date: 2026-12-04 17:27:48
 image: 'https://m.media-amazon.com/images/I/41-h2SR8DXL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07QPVV1WF/?tag=tolees-21'
 descuento: '42.73'
-average: '5.7229452054794781'
+average: '5.7158783783784042'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

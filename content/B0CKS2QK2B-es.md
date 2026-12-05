@@ -28,16 +28,16 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Corte clásico
-- Peso: 275 g (talla 38 1/2)
-- Mediasuela con amortiguación Bounce 2.0 y Cloudfoam
-- Suela Adiwear
-- Drop de la mediasuela: 10 mm (talón: 34 mm, antepié: 24 mm)
 - Drop: 10 mm (talón: 34 mm / antepié: 24 mm)
-- Empeine de malla
-- Forro textil
-- Plantilla OrthoLite
 - Cierre de cordones
+- Suela Adiwear
+- Mediasuela con amortiguación Bounce 2.0 y Cloudfoam
+- Plantilla OrthoLite
+- Drop de la mediasuela: 10 mm (talón: 34 mm, antepié: 24 mm)
+- Forro textil
+- Peso: 275 g (talla 38 1/2)
+- Empeine de malla
+- Corte clásico
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CKS2QK2B{{</world>}}

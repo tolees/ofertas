@@ -29,12 +29,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - 100% poliéster (reciclado)
-- Puños elásticos
-- Tiro medio
-- Cintura elástica con cordón
-- Forro de malla
-- N/D
 - Corte clásico
+- Forro de malla
+- Tiro medio
+- Puños elásticos
+- Cintura elástica con cordón
+- N/D
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZPCXHXB{{</world>}}

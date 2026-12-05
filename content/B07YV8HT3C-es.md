@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Manga larga
 - Diseño con capucha
 - Una mirada original
 - Proporciona comodidad
 - Un ajuste cómodo
+- Manga larga
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07YV8HT3C{{</world>}}

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- A prueba de roces, besos y cenas
-- Brillo e hidratación para una sensación de confort en los labios
 - Hasta 16 horas de color inalterable
+- Brillo e hidratación para una sensación de confort en los labios
 - Labios a prueba de todo en 2 pasos: paso 1, tinta líquida, paso 2, bálsamo hidratante
+- A prueba de roces, besos y cenas
 - Color e hidratación de optimo impacto
 
 [🛒 Visítala!!!]({{< param buyurl >}})

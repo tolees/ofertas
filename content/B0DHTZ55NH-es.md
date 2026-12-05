@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Empeine Hybridfeel con elementos Strikescale
-- Horma clásica
-- Suela Controlplate multisuperficie
 - Forro textil
+- Horma clásica
+- Empeine Hybridfeel con elementos Strikescale
+- Suela Controlplate multisuperficie
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DHTZ55NH{{</world>}}

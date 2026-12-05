@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Suela: Caucho
-- Cierre: cremallera
 - Parte superior: cuero
+- Cierre: cremallera
 - Forma del talón: plano
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,14 +28,14 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Horma clásica
+- Peso: 278 g (talla 38 2/3)
+- Cierre de cordones
 - Mediasuela Cloudfoam
+- Drop: 6 mm (talón: 34 mm / antepié: 28 mm)
 - Forro textil
 - Empeine textil
-- Drop: 6 mm (talón: 34 mm / antepié: 28 mm)
+- Horma clásica
 - Suela de TPU
-- Cierre de cordones
-- Peso: 278 g (talla 38 2/3)
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CKXV9CC7{{</world>}}

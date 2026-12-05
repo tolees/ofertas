@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ajuste regular
 - Parte superior de nailon con superposiciones en ante sintético
 - Entresuela de EVA
+- Ajuste regular
 - Forro textil
 
 [🛒 Aquí!!!]({{< param buyurl >}})

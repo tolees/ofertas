@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tiro alto que se ajusta a la cintura
 - Este producto es original Levis
+- Tiro alto que se ajusta a la cintura
 - Acabado con pierna acampanada
 - Para esos días en los que un jean ceñido no funciona
 

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Colección primavera-verano
+- Hecho en: India
 - Camiseta manga corta de la colección mujer
 - Color: Blanco
-- Hecho en: India
+- Colección primavera-verano
 - 95 % algodón, 5 % elastano
 
 [🛒 Aquí!!!]({{< param buyurl >}})

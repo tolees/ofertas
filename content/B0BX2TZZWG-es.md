@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cuidado de la piel Exfoliante de Azúcar, VANILLA TREE HUT de TREE HUT
 - Los productos de la marca TREE HUT están fabricados con ingredientes de la mejor calidad.
+- Cuidado de la piel Exfoliante de Azúcar, VANILLA TREE HUT de TREE HUT
 - Productos de Cuidado de la piel para Unisex Adulto
 
 [🛒 Visítala!!!]({{< param buyurl >}})

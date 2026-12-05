@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tiene detalles distintivos de la marca
 - Traje de baño
+- Tiene detalles distintivos de la marca
 - Prenda para varones adultos
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

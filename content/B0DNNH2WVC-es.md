@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Chaqueta de manga larga
 - Adecuada para múltiples ocasiones
+- Chaqueta de manga larga
 - Estilo informal
 
 [🛒 Visítala!!!]({{< param buyurl >}})

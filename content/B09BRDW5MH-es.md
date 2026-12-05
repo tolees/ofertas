@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cordones Fast Lace
 - Peso: 180 g
 - Entresuela de EVA y banda de rodadura de TPR
-- Puntera cerrada para la protección de los dedo
 - Suede
+- Cordones Fast Lace
+- Puntera cerrada para la protección de los dedo
 - Completa impermeabilidad
 - Neutral
 

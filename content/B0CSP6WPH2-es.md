@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Combinaciones de materiales y colores
 - Logotipo clásico en el cuarto
+- Combinaciones de materiales y colores
 - Zapatos deportivos/zapatillas de moda
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Pintalabios rico y nutritivo
 - Dermatológicamente testado
 - La textura cremosa viste los labios con una suavidad extrema, garantizando una sensación de confort única y un maquillaje de los labios de larga duración
-- Pintalabios rico y nutritivo
 - Muy fácil de aplicar
 - Liberación inmediata del color, cobertura de media a alta
 

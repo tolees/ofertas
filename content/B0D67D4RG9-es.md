@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bolsillos laterales
 - Con un logotipo en contraste en la pierna
 - Longitud más larga, generalmente llega a la mitad del muslo o la rodilla
+- Bolsillos laterales
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D67D4RG9{{</world>}}

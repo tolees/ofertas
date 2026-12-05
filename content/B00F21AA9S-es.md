@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuentan con logotipo
 - Durabilidad y comodidad
 - Diseño moderno y colorido
+- Cuentan con logotipo
 - Adecuadas para entrenamiento
 
 [🛒 Comprar!!!]({{< param buyurl >}})

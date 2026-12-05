@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- hombre
+- Tipo de tacón: Plano
 - Baja
 - Cierre: Cordones
-- Hummel
-- Tipo de tacón: Plano
 - Tipo de talla: talla estándar
-- hombre
+- Hummel
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B01M7VJG71{{</world>}}

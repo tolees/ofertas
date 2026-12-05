@@ -29,11 +29,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Corte clásico con cintura de talle medio
-- Puños de canalé
 - Apoya a Better Cotton Initiative
-- Bolsillos en las costuras laterales
 - 70% algodón / 30% poliéster (reciclado)
+- Bolsillos en las costuras laterales
 - Apoya a Better Cotton Initiative
+- Puños de canalé
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09HKQSFSH{{</world>}}

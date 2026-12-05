@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ofrece comodidad y libertad de movimiento
-- Cuenta con un diseño ligero
 - Tiene detalles distintivos de la marca
 - Capucha forrada con cordón de ajuste y tope de cordón
+- Cuenta con un diseño ligero
+- Ofrece comodidad y libertad de movimiento
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00B1SXYH6{{</world>}}

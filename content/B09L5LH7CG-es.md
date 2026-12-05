@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- PUMA Logotipo de gato en el talón
-- Entresuela y suela de goma
 - Líneas verticales más anchas en el talón
 - PUMA Tira en los lados medial y lateral
+- Entresuela y suela de goma
+- PUMA Logotipo de gato en el talón
 - Parte superior de cuero con empeine perforado
 
 [🛒 Visítala!!!]({{< param buyurl >}})

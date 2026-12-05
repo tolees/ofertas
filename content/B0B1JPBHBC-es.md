@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tejido aireado
-- Cómodo de llevar
 - Camiseta sin mangas acanalada
+- Cómodo de llevar
+- Tejido aireado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0B1JPBHBC{{</world>}}

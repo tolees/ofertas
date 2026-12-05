@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tipo de producto: Crema antiarrugas
 - Marca: Clinique
+- Tipo de producto: Crema antiarrugas
 - Productos de belleza y el cuidado personal
 
 [🛒 Comprar!!!]({{< param buyurl >}})

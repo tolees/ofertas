@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- DIVERSIÓN SIN LÍMITES: ¡Disfruta de 34 deportes diferentes en un solo juego para tu nintendo switch! Desde fútbol y baloncesto hasta tiro con arco y bolos, hay algo para todos.
-- COMPITE A NIVEL MUNDIAL: ¡Defiende a tu país y compite por nuevos récords mundiales! Viaja por todo el mundo, desde Estados Unidos hasta Japón. ¿Listo para demostrar tus habilidades y enfrentarte a todos los desafíos? Entonces, ¡empieza y conviértete en el campeón!
-- PERSONALIZACIÓN ÚNICA: A medida que avanzas, desbloquea nuevos trajes y personaliza a tus personajes. ¡Haz que tu experiencia de juego sea única y especial!
-- VERSIÓN MEJORADA: Basado en el éxito de 30 Sport Games in 1, esta versión mejorada para nintendo switch ofrece un diseño renovado, nuevos juegos y más opciones de personalización.
 - JUEGA CON AMIGOS Y FAMILIA: Ya sea en modo partido rápido o torneo, puedes entrenar solo o desafiar a tus amigos y familiares. ¡La diversión está garantizada!
+- COMPITE A NIVEL MUNDIAL: ¡Defiende a tu país y compite por nuevos récords mundiales! Viaja por todo el mundo, desde Estados Unidos hasta Japón. ¿Listo para demostrar tus habilidades y enfrentarte a todos los desafíos? Entonces, ¡empieza y conviértete en el campeón!
+- VERSIÓN MEJORADA: Basado en el éxito de 30 Sport Games in 1, esta versión mejorada para nintendo switch ofrece un diseño renovado, nuevos juegos y más opciones de personalización.
+- DIVERSIÓN SIN LÍMITES: ¡Disfruta de 34 deportes diferentes en un solo juego para tu nintendo switch! Desde fútbol y baloncesto hasta tiro con arco y bolos, hay algo para todos.
+- PERSONALIZACIÓN ÚNICA: A medida que avanzas, desbloquea nuevos trajes y personaliza a tus personajes. ¡Haz que tu experiencia de juego sea única y especial!
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZTJ6LN9{{</world>}}

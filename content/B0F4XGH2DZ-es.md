@@ -28,14 +28,14 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Confección en piqué
-- Cintura elástica
-- Estampado bordado de adidas
 - Corte clásico
-- Cintura de talle medio
-- 100% algodón
 - Mallas interiores de 7,62 cm para mayor cobertura
+- Cintura de talle medio
 - Ribetes de colores
+- Confección en piqué
+- Estampado bordado de adidas
+- Cintura elástica
+- 100% algodón
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F4XGH2DZ{{</world>}}

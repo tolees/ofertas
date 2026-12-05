@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- parte superior de malla colorida y transpirable
 - Cierre de velcro y cordones elásticos
 - Diseño vibrante inspirado en el triatlón
-- parte superior de malla colorida y transpirable
 - Amortiguación ligera AMPLIFOAM
 - Ideal para niños deportistas y activos.
 

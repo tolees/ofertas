@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- estilo surfista y cotidiano
 - Pecho delantero de Art Roxy
 - 100% algodón
 - Confortable
 - Camiseta de manga corta y cuello redondo
+- estilo surfista y cotidiano
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BGQ59F5F{{</world>}}

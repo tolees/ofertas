@@ -28,14 +28,14 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Capacidad: para 8 tazas
 - Presentación: caja individual/regalo
-- Para usar con café molido
-- Recipiente en cristal borosilicato
-- Recipiente en cristal borosilicato
 - Capacidad: para 8 tazas
+- Para usar con café molido
+- Capacidad: para 8 tazas
+- Recipiente en cristal borosilicato
 - Fabricación en Europa
 - Para usar con café molido
+- Recipiente en cristal borosilicato
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0018JQDGW{{</world>}}

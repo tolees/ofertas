@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tinta lavable
-- Calidad Alemana
-- Zona de sujeción triangular ergonómica
-- La siguiente información se aplica a cada unidad del paquete
-- Tapón ventilado
 - Punta de 0,7mm
+- Zona de sujeción triangular ergonómica
+- Tapón ventilado
+- Calidad Alemana
+- Tinta lavable
+- La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CVXSX4G9{{</world>}}

@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cuello redondo
-- Manga corta
 - Tejido de punto individual
+- Manga corta
 - Longitud regular
 - Corte regular
 

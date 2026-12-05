@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tecnología UA Storm que repele el agua sin renunciar a la transpirabilidad
-- Confección con material elástico en 4 direcciones que permite una mayor movilidad en cualquier dirección
-- Tejido elástico, ligero y duradero que se adapta a tus movimientos
 - Puños y bajo elásticos con revestimiento
+- Tecnología UA Storm que repele el agua sin renunciar a la transpirabilidad
+- Tejido elástico, ligero y duradero que se adapta a tus movimientos
+- Confección con material elástico en 4 direcciones que permite una mayor movilidad en cualquier dirección
 - Bolsillos laterales abiertos
 
 [🛒 Visítala!!!]({{< param buyurl >}})

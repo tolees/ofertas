@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Vaseline Sérum Labial Gluta-Hya Cherry Crush 10ml. Con ácido hialurónico tripéptido tecnología Glutaglow y SPF15. Color volumen y protección. Hidratación al instante y acabado gloss no pegajoso.'
-date: 2026-11-27 19:37:27
+date: 2026-12-05 15:20:00
 image: 'https://m.media-amazon.com/images/I/41TNKA-3oDL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GVSRKZQC/?tag=tolees-21'
 descuento: '53.28'
-average: '6.2'
+average: '5.7'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

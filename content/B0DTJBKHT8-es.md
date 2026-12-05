@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Logotipo bordado en el lado izquierdo del pecho
 - Suéter de cuello redondo de alta calidad
+- Logotipo bordado en el lado izquierdo del pecho
 - 100 % algodón
 
 [🛒 Aquí!!!]({{< param buyurl >}})

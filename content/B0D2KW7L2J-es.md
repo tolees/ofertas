@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Perforaciones en la puntera
 - Con una plantilla cómoda
 - Logo de la marca en el talón
+- Perforaciones en la puntera
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D2KW7L2J{{</world>}}

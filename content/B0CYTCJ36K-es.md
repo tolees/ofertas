@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cierre de cordones con detalles textiles
 - Empeine de malla con mezcla de materiales
 - Amortiguación LIGHTMOTION
+- Cierre de cordones con detalles textiles
 - Horma clásica
 - Forro textil
 

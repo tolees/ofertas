@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Skechers D lites Fresh Start Sneaker Mujer White Leather Mesh Silver Trim L 37 EU'
-date: 2026-11-09 08:22:07
+date: 2026-12-05 07:08:51
 image: 'https://m.media-amazon.com/images/I/31sE1E-qw1L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B014GNJTMQ/?tag=tolees-21'
 descuento: '40.00'
-average: '46.184705882353057'
+average: '46.056842105263264'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

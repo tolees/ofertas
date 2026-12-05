@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Corte regular
 - Ajuste ideal gracias a la cintura elástica con cordón
 - Pantalones cortos deportivos Lonsdale
 - Hecho de algodón puro y poliéster
+- Corte regular
 - Impresionante impresión en la pierna izquierda del pantalón
 
 [🛒 Visítala!!!]({{< param buyurl >}})

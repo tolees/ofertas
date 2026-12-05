@@ -1,8 +1,8 @@
 ---
 layout: post
 title: 'New Era ERA MLB League ESS 940 NEYYAN Gorra Unisex-Adult Negro Talla Única'
-date: 2026-09-14 17:23:05
-image: 'https://m.media-amazon.com/images/I/31EMOM0xQVL._SL500_._SL400_.jpg'
+date: 2026-12-04 15:51:15
+image: 'https://m.media-amazon.com/images/I/31X2ZtON8kL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B01K9Y4UFC/?tag=tolees-21'
 descuento: '42.35'
-average: '15.80375'
+average: '15.841000000000001'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

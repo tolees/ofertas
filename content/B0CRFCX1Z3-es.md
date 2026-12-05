@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Camiseta informal
-- Manga Corta
-- Composición: 70 por ciento lyocell 30 por ciento de lino
-- Instrucciones de cuidado: lavable a máquina
 - Ajuste: corte regular
+- Instrucciones de cuidado: lavable a máquina
+- Camiseta informal
+- Composición: 70 por ciento lyocell 30 por ciento de lino
+- Manga Corta
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CRFCX1Z3{{</world>}}

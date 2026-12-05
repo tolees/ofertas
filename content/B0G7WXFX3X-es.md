@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Gofunly Camara Fotos Infantil Instantanea con Papel de Foto & Tarjeta | 1080P Cámara Instantánea Infantil con Papel de Impresora Regalos de Cumpleaños y Navidad para Niño y Niña 3 a 12 Años'
-date: 2026-12-02 09:50:48
+date: 2026-12-04 13:16:47
 image: 'https://m.media-amazon.com/images/I/41bMrdLqrsL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

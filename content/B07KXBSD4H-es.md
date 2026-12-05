@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Con vitaminas B1, B3, B6 y B12
+- Indicada en adultos y niños mayores de 14 años
 - Aporta energía extra y favorece el rendimiento físico e intelectual
 - Con ingredientes de origen natural
-- Indicada en adultos y niños mayores de 14 años
 - Sin gluten y sin lactosa
 
 [🛒 Comprar!!!]({{< param buyurl >}})

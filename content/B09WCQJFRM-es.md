@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - 1376708-001-YMD/YLG
-- Boys
 - Boys UA Blitzing
+- Boys
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09WCQJFRM{{</world>}}

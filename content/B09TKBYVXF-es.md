@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- LA TECNOLOGÍA MÁS MODERNA: Gracias al engranaje planetario de dos etapas, a los dos motores de tracción y a la navegación en órbita, la limpieza completa está garantizada, sea cual sea la forma de la piscina.
-- ESTABLE EN CUALQUIER SUPERFICIE: Con la tecnología de a bordo, ningún obstáculo es demasiado difícil para ella. Incluso en lugares escarpados se desplaza con facilidad y se adapta a la superficie a limpiar.
-- ALTO RENDIMIENTO: El robot para piscinas Cosmy limpia de forma fiable el suelo, las paredes y la línea de flotación de piscinas de hasta 10 metros de longitud en 2 horas. Gran ahorro de combustible gracias al modo de conducción lógica
 - COMPACTO Y LIGERO: Su espalda se lo agradecerá - el COSMY 150 sólo pesa la mitad que los robots de piscina convencionales. Es muy fácil de transportar y sacar de la piscina.
+- LA TECNOLOGÍA MÁS MODERNA: Gracias al engranaje planetario de dos etapas, a los dos motores de tracción y a la navegación en órbita, la limpieza completa está garantizada, sea cual sea la forma de la piscina.
+- ALTO RENDIMIENTO: El robot para piscinas Cosmy limpia de forma fiable el suelo, las paredes y la línea de flotación de piscinas de hasta 10 metros de longitud en 2 horas. Gran ahorro de combustible gracias al modo de conducción lógica
+- ESTABLE EN CUALQUIER SUPERFICIE: Con la tecnología de a bordo, ningún obstáculo es demasiado difícil para ella. Incluso en lugares escarpados se desplaza con facilidad y se adapta a la superficie a limpiar.
 - EFICIENCIA COMBINADA CON ELEGANCIA: A pesar de su tamaño compacto, su moderno diseño permite una limpieza más rápida y eficiente con un bajo consumo de energía mediante un sencillo funcionamiento con sólo pulsar un botón.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

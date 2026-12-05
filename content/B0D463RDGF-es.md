@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Bolso de mano de moda
-- Interior espacioso
 - Logotipo AX esmaltado
+- Interior espacioso
+- Bolso de mano de moda
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D463RDGF{{</world>}}

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Gran libertad de movimiento.
 - Producto de la marca Leone 1947.
-- Apto para entrenamientos.
+- Gran libertad de movimiento.
 - Logo en el pecho.
+- Apto para entrenamientos.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07GWXPX8F{{</world>}}

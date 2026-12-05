@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Modo de vida : Playa
-- Cintura : Cintura media
 - Artículo : Joggers cortos
+- Cintura : Cintura media
+- Modo de vida : Playa
 - Corte : Corte relaxed
 
 [🛒 Aquí!!!]({{< param buyurl >}})

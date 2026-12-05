@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bolsillos practicos
 - Cadera: Corte extra slim
-- Cintura regulable
 - Suave tejido vaquero de punto
+- Bolsillos practicos
+- Cintura regulable
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09M7V1WBK{{</world>}}

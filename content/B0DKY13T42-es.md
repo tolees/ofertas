@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Detalles estampados
-- 10 % poliéster
 - Composición: 90 % algodón
+- 10 % poliéster
+- Detalles estampados
 - Cuello redondo
 
 [🛒 Visítala!!!]({{< param buyurl >}})

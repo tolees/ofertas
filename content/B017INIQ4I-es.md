@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Control DirectSelect Premium con 17 niveles de cocción
+- 5 zonas vitrocerámicas
+- Dimensiones aparato (alto, ancho, fondo): 4,4 x 81,6 x 52,7 cm
 - Función Clean: bloqueo temporal del control
 - Programación de tiempo de cocción para cada zona y avisador acústico
-- Dimensiones aparato (alto, ancho, fondo): 4,4 x 81,6 x 52,7 cm
-- 5 zonas vitrocerámicas
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B017INIQ4I{{</world>}}

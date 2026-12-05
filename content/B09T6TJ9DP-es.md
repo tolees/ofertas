@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tecnología transpirable AEROREADY
+- Bolsillos frontales de ojal
 - Puños y dobladillo elásticos
 - 100% poliéster (reciclado)
-- Bolsillos frontales de ojal
+- Tecnología transpirable AEROREADY
 - Corte entallado
 - Puños y dobladillo elásticos
 

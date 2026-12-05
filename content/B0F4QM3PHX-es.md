@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre con botones
-- Estilo elegante
 - Camisa de manga larga
+- Estilo elegante
+- Cierre con botones
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F4QM3PHX{{</world>}}

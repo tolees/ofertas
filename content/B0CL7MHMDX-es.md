@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Cierre : Bragueta con cremallera
-- Cintura : Talle medio
 - Corte : Corte loose
 - Bolsillos : Bolsillos traseros, Bolsillos delanteros, Bolsillos laterales
 - Artículo : Pantalones de ajuste relajado
+- Cintura : Talle medio
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CL7MHMDX{{</world>}}

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Silueta de perfil bajo diseñada para un mejor contacto con el suelo
 - Plantilla OrthoLite ligera para amortiguación y comodidad bajo los pies
+- Silueta de perfil bajo diseñada para un mejor contacto con el suelo
 - Suela ligera Peba con una configuración de tachuelas cónicas
 
 [🛒 Aquí!!!]({{< param buyurl >}})

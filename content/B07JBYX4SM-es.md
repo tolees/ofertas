@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tejido elástico
 - Clasico botón tipo “donut”
+- Tejido elástico
 - Cintura flexible
 
 [🛒 Comprar!!!]({{< param buyurl >}})

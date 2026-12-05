@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cuello : Cuello levantado
 - Forro : Forro de nailon para mayor suavidad
 - Cierre : Cierre de cremallera
-- Cuello : Cuello levantado
 - Artículo : Chaqueta corta acolchada
 - Manga : Manga larga
 

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- CONTENIDO DE LA CAJA: solo el cargador de pared de 20W de Amazon Basics. El cable de carga se vende por separado DIMENSIONES: 3,0cm x 3,0cm x 3,3cm (largo x ancho x alto)
-- SEGURIDAD FIABLE: certificación USB-IF. Protege los dispositivos conectados para una carga segura; fabricado con materiales ignífugos y resistentes al calor
 - CARGA DE ALTA VELOCIDAD: cargador de pared USB-C GaN de 1 puerto (nano 20W) en blanco con PD 3.1 para una carga rápida
-- APTO PARA VIAJES: tamaño pequeño y ultracompacto; admite un voltaje de entrada universal de 100 a 240 voltios
 - COMPATIBILIDAD: teléfonos, tabletas, incluidos iPhone, Samsung, iPad/iPad Pro y más
+- APTO PARA VIAJES: tamaño pequeño y ultracompacto; admite un voltaje de entrada universal de 100 a 240 voltios
+- SEGURIDAD FIABLE: certificación USB-IF. Protege los dispositivos conectados para una carga segura; fabricado con materiales ignífugos y resistentes al calor
+- CONTENIDO DE LA CAJA: solo el cargador de pared de 20W de Amazon Basics. El cable de carga se vende por separado DIMENSIONES: 3,0cm x 3,0cm x 3,3cm (largo x ancho x alto)
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DBPR29MW{{</world>}}

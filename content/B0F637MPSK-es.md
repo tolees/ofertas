@@ -31,8 +31,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 - Horma estándar
 - Cierre de cordones
 - Textura gruesa en la entresuela
-- Revestimiento de ante
 - Suela de goma
+- Revestimiento de ante
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F637MPSK{{</world>}}

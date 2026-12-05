@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Construcción: __ 6-panel cap
-- Visor/Brim:__ Curved Brim
 - Marca: __ Domed sonic weld logo en el centro frontal
+- Visor/Brim:__ Curved Brim
 - Fabric:__ Amphibian fabric
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cuentan con un diseño ligero
 - Ofrecen una comodidad óptima
+- Cuentan con un diseño ligero
 - Detalles distintivos de la marca
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Maquillaje
 - Coloretes Compactos
 - Rostro
-- Maquillaje
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CXNC5XD6{{</world>}}

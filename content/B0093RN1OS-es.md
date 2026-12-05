@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Potente tolerancia a los golpes
 - Potencia de 3 vatios
 - Capacidad de hasta 256 GB
-- Potente tolerancia a los golpes
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0093RN1OS{{</world>}}

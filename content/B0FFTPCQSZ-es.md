@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Colección SS27MC: Parte de la colección.
-- Jersey simple: Construcción de tela auténtica con un aspecto y tacto premium.
 - Múltiples tallas y largos de pierna: Disponible en tallas 4-16 y largos de pierna para un ajuste a medida.
+- Colección SS27MC: Parte de la colección.
 - Mezcla de tela premium: Hecha de 100% algodón para comodidad, flexibilidad y durabilidad.
+- Jersey simple: Construcción de tela auténtica con un aspecto y tacto premium.
 - Estilo distintivo: Camiseta de cuello redondo. Manga corta. Marca impresa centrada en el frente.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

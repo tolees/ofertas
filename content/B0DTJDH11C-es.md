@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Puños estrechos y dobladillo inferior; etiqueta de marca en la manga
-- Cuello redondo con textura especial
 - 100 % algodón
+- Cuello redondo con textura especial
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DTJDH11C{{</world>}}

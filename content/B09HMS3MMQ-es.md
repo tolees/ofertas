@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Área trasera acolchada
-- Correas de hombro ajustables
 - Correas de hombro acolchadas
 - Cinturón de cadera ajustable y extraíble
+- Correas de hombro ajustables
+- Área trasera acolchada
 - Correa de pecho ajustable
 
 [🛒 Aquí!!!]({{< param buyurl >}})

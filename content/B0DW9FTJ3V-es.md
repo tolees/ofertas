@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Vegano
-- Lavable a máquina
 - Espuma viscoelástica refrigerada por aire
+- Lavable a máquina
+- Vegano
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DW9FTJ3V{{</world>}}

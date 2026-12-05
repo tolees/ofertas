@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- HOMBRE
-- Sneakers Skechers Arch Fit Orvan-kincade Hombre Teja
-- SNEAKERS
 - TEJA
 - V-25
+- Sneakers Skechers Arch Fit Orvan-kincade Hombre Teja
+- SNEAKERS
+- HOMBRE
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DD1HSCMR{{</world>}}

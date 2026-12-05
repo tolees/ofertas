@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Elástico cómodo
 - Bragueta de cremallera
 - Cuello alzado
 - Manga larga
-- Elástico cómodo
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F4X6M23S{{</world>}}

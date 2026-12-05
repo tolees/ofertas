@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cordones
-- Suela: goma
 - Material exterior: lona
+- Suela: goma
+- Cordones
 - Material interior: sintético
 
 [🛒 Visítala!!!]({{< param buyurl >}})

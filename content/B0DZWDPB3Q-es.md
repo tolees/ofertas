@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Zapatillas de andar por casa para mujer, con mensaje
+- Indicaciones: lavar a mano en agua fría
 - Con suela antideslizante
 - Disponibles en dos tallas: 36-38 y 39-41
 - No planchar. No usar lejía. No meter en la secadora. No lavar en seco.
-- Zapatillas de andar por casa para mujer, con mensaje
-- Indicaciones: lavar a mano en agua fría
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DZWDPB3Q{{</world>}}

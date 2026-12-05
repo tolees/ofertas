@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tejido de algodón elástico: hecho de 95 % algodón y 5 % elastano para comodidad, flexibilidad y retención de la forma.
-- Diseño de manga corta: ideal para uso casual o superposición en todas las estaciones.
-- Camiseta Slim Fit: diseñada con una silueta ajustada para un aspecto moderno y aerodinámico.
 - Colección Pepe Jeans London: parte de la colección, combina cortes modernos con esenciales cotidianos.
+- Camiseta Slim Fit: diseñada con una silueta ajustada para un aspecto moderno y aerodinámico.
 - Cuello redondo clásico: escote atemporal para un estilo versátil diario.
+- Diseño de manga corta: ideal para uso casual o superposición en todas las estaciones.
+- Tejido de algodón elástico: hecho de 95 % algodón y 5 % elastano para comodidad, flexibilidad y retención de la forma.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B09RMPFRS3{{</world>}}

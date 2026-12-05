@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Cómoda
 - Pantalones cortos de mezclilla sostenibles
 - Elástico
-- Cómoda
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08T9LR7DK{{</world>}}

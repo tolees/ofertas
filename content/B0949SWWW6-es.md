@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Serigrafía en parte delantera
 - Tejido: Tejido de mezcla de algodón y poliéster [280 g / m2]
-- Bolsillos: bolsillo amplio
 - tejido interior: cuerpo con tejido interior de punto jersey
+- Bolsillos: bolsillo amplio
+- Serigrafía en parte delantera
 - Corte: corte normal, clásico, cómodo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

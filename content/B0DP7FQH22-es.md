@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- La parte superior textil es transpirable y duradera
-- Altura de eje: correa para el tobillo
 - La suela de goma elástica añade tracción con un aspecto retro
+- Altura de eje: correa para el tobillo
+- La parte superior textil es transpirable y duradera
 - IB4525-001
 
 [🛒 Visítala!!!]({{< param buyurl >}})

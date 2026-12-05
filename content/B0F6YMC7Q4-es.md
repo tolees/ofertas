@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Manga larga
-- Cuello: cuello alto
-- Material principal: felpa francesa
 - Cierre: cremallera
+- Cuello: cuello alto
 - Corte: estándar
+- Material principal: felpa francesa
+- Manga larga
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F6YMC7Q4{{</world>}}

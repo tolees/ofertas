@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Empeine de piel sintética y ante
-- Horma clásica
-- Cierre de cordones
 - Clásica puntera con forma de T
+- Horma clásica
+- Empeine de piel sintética y ante
+- Cierre de cordones
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F2FX3HPC{{</world>}}

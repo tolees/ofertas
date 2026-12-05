@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Equipo: default
-- Marca: Hummel
-- Género: Maillot
 - Forro: por defecto
+- Género: Maillot
 - Extras: por defecto
+- Marca: Hummel
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0948TPRNL{{</world>}}

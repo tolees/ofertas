@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Estampado : Estampa en la parte delantera del producto
 - Cuello : Cuello redondo
-- Manga : Manga corta
+- Artículo : Camiseta
 - Mangas : Sisa en disminución
 - Corte : Corte regular
 - Modo de vida : Tradicional
-- Estampado : Estampa en la parte delantera del producto
-- Artículo : Camiseta
+- Manga : Manga corta
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09NYJSQRB{{</world>}}

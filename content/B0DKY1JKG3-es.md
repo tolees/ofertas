@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Composición: 100 % algodón
-- Botones
 - Ojetes bordados
+- Botones
+- Composición: 100 % algodón
 - Detalles bordados
 
 [🛒 Aquí!!!]({{< param buyurl >}})

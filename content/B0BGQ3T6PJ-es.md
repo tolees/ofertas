@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Elásticos y duraderos
-- Longitud regular
 - Pantalones cortos chinos Billabong cómodos
+- Longitud regular
 - Ajuste: corte central
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

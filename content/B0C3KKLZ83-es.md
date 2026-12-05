@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Suela de goma
-- Parte superior de piel sintética
-- Horma clásica
 - Forro textil
 - Puntera reforzada
+- Parte superior de piel sintética
+- Suela de goma
 - Cierre de cordones
+- Horma clásica
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C3KKLZ83{{</world>}}

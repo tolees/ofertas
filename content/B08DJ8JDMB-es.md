@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Instalación: se debe conectar desde el interior de la piscina, en el conducto de entrada de agua y tras desenroscar la boquilla (compatible con piscinas con conexiones de Ø38 mm y de Ø32 mm)
 - Robot hidráulico INTEX modelo ZX300 que funciona por presión y limpia suelo y paredes de piscinas medianas y grandes
 - Extras y accesorios incluidos: incluye manguera de 6.5 metros antienredos, depósito con cestillo extraíble (1,8 litros) y filtro de malla fina (0,15 mm). Cuenta con giro automático y tracción en las ruedas
 - Depuradoras compatibles: para que funcione correctamente debe estar conectado a una de las siguientes depuradoras 28634, 26646, 26648 y 26652
+- Instalación: se debe conectar desde el interior de la piscina, en el conducto de entrada de agua y tras desenroscar la boquilla (compatible con piscinas con conexiones de Ø38 mm y de Ø32 mm)
 - Uso: el robot se desplaza con la presión del agua a hasta 7 metros por minuto por el suelo y las paredes desincrustando y levantado la suciedad
 
 [🛒 Aquí!!!]({{< param buyurl >}})

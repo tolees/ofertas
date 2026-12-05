@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Male Jjebasic Sweat Crew Neck Noos Black Fit:Reg L'
-date: 2026-11-29 17:32:51
+date: 2026-12-05 13:29:47
 image: 'https://m.media-amazon.com/images/I/31CfAiA61VL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08KXV8K8M/?tag=tolees-21'
 descuento: '41.68'
-average: '17.28475409836091'
+average: '17.291269841270086'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

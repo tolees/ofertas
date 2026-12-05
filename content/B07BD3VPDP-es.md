@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Made with natural herbal ingredients.
 - Best for oily to normal skin: neem oil provides hydration for skin and soothes it with all of its earthy properties.
+- Made with natural herbal ingredients.
 - Dermatologically tested.
 - Cools and soothes the skin.
 - Regulates excess oil production.

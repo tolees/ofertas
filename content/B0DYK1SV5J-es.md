@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- ¡Un auténtico destacado para tu casa!
 - Animación, Fan merch, Series TV
-- ¡Funko Pop! con las siguientes características:
 - Tu artículo favorito de EMP!
+- ¡Un auténtico destacado para tu casa!
 - Merch para fans y divertido
+- ¡Funko Pop! con las siguientes características:
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DYK1SV5J{{</world>}}

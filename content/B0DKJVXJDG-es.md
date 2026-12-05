@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Tiene detalles distintivos de la marca
-- De manga corta
-- Durabilidad con material sostenible
 - Camiseta para hombre de la marca Jack&Jones
+- Durabilidad con material sostenible
 - Ajuste cómodo
+- De manga corta
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DKJVXJDG{{</world>}}

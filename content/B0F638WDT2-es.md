@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Entresuela de EVA para una mayor comodidad
-- Exterior textil de malla
 - Identidad gráfica de PUMA en la lengüeta
 - Perfil bajo
+- Exterior textil de malla
 - Suela de goma que no deja marcas para ofrecer un buen agarre
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre de cordones
 - Horma clásica
 - Empeine de tejido ripstop con refuerzos
+- Cierre de cordones
 - Plantilla OrthoLite
 
 [🛒 Comprar!!!]({{< param buyurl >}})

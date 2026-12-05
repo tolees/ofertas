@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'adidas Hombre Adizero Sl2 Slate/Purple Tint/Solar Purple 13 UK 48 2/3 EU'
-date: 2026-12-03 19:52:15
+date: 2026-12-04 23:13:27
 image: 'https://m.media-amazon.com/images/I/31UJZsE8zAL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

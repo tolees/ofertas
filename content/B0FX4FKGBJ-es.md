@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Larga duración: cada recambio dura hasta 70 días (basado en la configuración más baja)
-- Libre de ftalatos, propulsores y colorantes.
 - Fragancia Lavanda. Infusionado con 2 veces más aceites esenciales naturales*(*vs Airwick Active Fresh Fragancias base)
 - Recambio para 24/7 Spray Automático Active Fresh: nuestra nueva y mejor teconologia que combate sin esfuerzo los malos olores, con fragancias sin aerosol.
+- Larga duración: cada recambio dura hasta 70 días (basado en la configuración más baja)
+- Libre de ftalatos, propulsores y colorantes.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FX4FKGBJ{{</world>}}

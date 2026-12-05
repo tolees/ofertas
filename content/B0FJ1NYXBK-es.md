@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tacto suave
 - Tirantes ajustables
+- Tacto suave
 - Sujetador con aros
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Puños de canalé
-- Talle medio
-- Contiene al menos un 70% de material reciclado y renovable
-- Cintura elástica con cordón
 - 55% algodón / 36% poliéster (reciclado) / 9% viscosa
-- Corte clásico
+- Puños de canalé
 - Bolsillos frontales
+- Cintura elástica con cordón
+- Contiene al menos un 70% de material reciclado y renovable
+- Corte clásico
+- Talle medio
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F4X77P3D{{</world>}}

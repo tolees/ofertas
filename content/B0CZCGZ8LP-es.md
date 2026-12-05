@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'adidas Unisex - Adulto Baseball Lightweights Cap Metal Black M-L'
-date: 2026-04-21 08:47:47
-image: 'https://m.media-amazon.com/images/I/31JzIkVgOyL._SL500_._SL400_.jpg'
+title: 'adidas Unisex Gorra Lightweight Baseball'
+date: 2026-12-05 10:12:56
+image: 'https://m.media-amazon.com/images/I/3132qBHpSUL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B0CZCGZ8LP-es adidas Unisex - Adulto Baseball Lightweights Cap Metal...'
+slug: 'B0CZCGZ8LP-es adidas Unisex Gorra Lightweight Baseball'
 sku: 'B0CZCGZ8LP-es'
 tags: [ '🇪🇸', ]
-actualPrice: 10.5 EUR
+actualPrice: 10.99 EUR
 currency: EUR
-price: 10.5
+price: 10.99
 comparePrice: 18.0 EUR
-prodname: 'adidas Unisex - Adulto Baseball Lightweights Cap Metal Black M-L'
+prodname: 'adidas Unisex Gorra Lightweight Baseball'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CZCGZ8LP/?tag=tolees-21'
-descuento: '41.67'
-average: '10.785'
+descuento: '38.94'
+average: '10.826'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
@@ -28,9 +28,6 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- 100% poliéster (reciclado)
-- Visera curvada de tamaño medio
-- Talla única
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CZCGZ8LP{{</world>}}

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Chino
 - Alto porcentaje de algodón
+- Chino
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CRKWZ34R{{</world>}}

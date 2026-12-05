@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Hidden side zip fastening
-- Hood
-- materialFabricComposition: Outer: 50% Polyester, 50% Recycled Polyester; Lining: 100% Polyester; Padding: 100% Polyester
 - Puffer coat
+- materialFabricComposition: Outer: 50% Polyester, 50% Recycled Polyester; Lining: 100% Polyester; Padding: 100% Polyester
+- Hood
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D7CYNBQK{{</world>}}

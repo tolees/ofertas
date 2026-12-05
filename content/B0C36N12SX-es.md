@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Hecho de algodón suave
-- Camiseta con cuello dividido para hombre
 - Durabilidad con material sostenible
+- Camiseta con cuello dividido para hombre
+- Hecho de algodón suave
 - De manga corta
 - Tela elástica para mayor comodidad
 

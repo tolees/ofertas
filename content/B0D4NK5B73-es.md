@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Goldcrown - Tenis de moda con estampado de entresuela
-- Plantilla de espuma viscoelástica refrigerada por aire
 - Colaboración James Goldcrown
+- Plantilla de espuma viscoelástica refrigerada por aire
+- Goldcrown - Tenis de moda con estampado de entresuela
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D4NK5B73{{</world>}}

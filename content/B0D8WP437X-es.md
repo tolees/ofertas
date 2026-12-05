@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Estampado gráfico de G-Star RAW en la parte trasera
-- Gráfico de G-STAR RAW en el pecho
 - Cuello acanalado
+- Estampado gráfico de G-Star RAW en la parte trasera
 - Extremos de las mangas con vuelta fija
+- Gráfico de G-STAR RAW en el pecho
 - Proporciona comodidad
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Proporciona comodidad y ligereza a cada paso
+- Transpirable
 - Marca: Geox
 - Botines con cordones transpirables y fuertes amortiguadores para hombre
-- Transpirable
 - Ideal para trajes urbanos
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

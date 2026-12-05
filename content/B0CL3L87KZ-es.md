@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Chaqueta con puños de canalé y dobladillo elástico
-- Cierre de cremallera y cuello alzado
 - Chaqueta de corte entallado y pantalón de corte clásico
 - 53% algodón / 47% poliéster (reciclado)
 - Talle alto
+- Chaqueta con puños de canalé y dobladillo elástico
+- Cierre de cremallera y cuello alzado
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CL3L87KZ{{</world>}}

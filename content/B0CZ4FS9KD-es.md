@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cintura elástica con cordón
 - Tejido Infinitex
+- Cintura elástica con cordón
 - 78% poliamida (reciclada) / 22% elastano
 - Corte ajustado
 

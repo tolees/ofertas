@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Sensación suave
 - REEBOK REEBOK GLIDE RIPPLE VECNAV/FTWWHT/VECNAV 44 MENS
-- Parte superior de ante
 - Sensación suave
+- Parte superior de ante
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0B1N3NCS3{{</world>}}

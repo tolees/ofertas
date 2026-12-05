@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Correas suaves y flexibles
 - Sandalia de plataforma
 - Plantillas de espuma
+- Correas suaves y flexibles
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D61FCVBC{{</world>}}

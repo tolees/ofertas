@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cintura elástica
 - Corte ajustado
+- Cintura elástica
 - Talle medio
 - Material Principal: 93% Algodón / 7% Elastano
 

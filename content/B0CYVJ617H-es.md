@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Horma clásica
+- Cierre de cordones
 - Plantilla OrthoLite
 - Amortiguación LIGHTMOTION
-- Cierre de cordones
-- Horma clásica
 - Empeine de malla con refuerzos sintéticos
 
 [🛒 Visítala!!!]({{< param buyurl >}})

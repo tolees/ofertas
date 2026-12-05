@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- El ganador debe dar con la mejor comida para su asno
 - De la marca Devir
+- El ganador debe dar con la mejor comida para su asno
 - Se trata de un juego competitivo
 
 [🛒 Aquí!!!]({{< param buyurl >}})

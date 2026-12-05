@@ -28,14 +28,14 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Revestimiento: Tela
-- Cierre: Cordones
 - Material exterior: Lona
-- Tipo de tacón: Plano
 - Material de la suela: Caucho
-- Anchura del zapato: Normal
+- Cierre: Cordones
+- Revestimiento: Tela
+- Tipo de tacón: Plano
 - Tipo de talla: Talla estándar
 - Composición: Textil
+- Anchura del zapato: Normal
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00B4GB23S{{</world>}}

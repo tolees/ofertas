@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Diseno funcional
-- Materiales resistentes
 - De la marca Vans
+- Materiales resistentes
+- Diseno funcional
 - Alta calidad
 
 [🛒 Aquí!!!]({{< param buyurl >}})

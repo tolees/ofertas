@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'DRAGON QUEST XI S: Ecos de un pasado perdido – Edición definitiva'
-date: 2026-12-03 10:19:40
+date: 2026-12-04 21:24:40
 image: 'https://m.media-amazon.com/images/I/41sR4eOi06L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H3B1MRGT/?tag=tolees-21'
 descuento: '40.70'
-average: '34.598666666666667'
+average: '33.9925'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

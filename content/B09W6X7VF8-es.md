@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Fila
-- fabricante: FILA
 - marca: FILA
+- fabricante: FILA
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B09W6X7VF8{{</world>}}

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre de cordones
 - Adecuada para superficie interior
+- Cierre de cordones
 - Puntera redondeada
 
 [🛒 Aquí!!!]({{< param buyurl >}})

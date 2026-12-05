@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Freshly Cosmetics | Glow Edition Body Oil | Aceite Corporal Iluminador Natural | 100 ml | Body Oil Glow con Destellos Dorados e Hidratación'
-date: 2026-12-03 19:42:06
+date: 2026-12-05 10:48:35
 image: 'https://m.media-amazon.com/images/I/317mgZ2Zx6L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

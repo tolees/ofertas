@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cuello redondo
 - Composición del material: 50 % viscosa, 27 % nailon, 23 % poliéster
 - Mezcla de viscosa
 - Suéter de punto ligero
+- Cuello redondo
 - Puños elásticos
 
 [🛒 Visítala!!!]({{< param buyurl >}})

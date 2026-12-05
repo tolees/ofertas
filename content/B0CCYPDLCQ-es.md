@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'ghd Gold - Plancha de Pelo Profesional Avanzada | Cabello más liso brillante y sin encrespamiento Tecnología Dual-Zone - Para todo tipo de cabello - Enchufe Europeo'
-date: 2026-11-30 22:50:35
+date: 2026-12-04 17:48:15
 image: 'https://m.media-amazon.com/images/I/41VqznghkqL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CCYPDLCQ/?tag=tolees-21'
 descuento: '45.38'
-average: '153.54138686131475'
+average: '153.28899280575627'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

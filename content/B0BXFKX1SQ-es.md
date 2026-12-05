@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Lentes de policarbonato
-- Hebilla de palanca para un ajuste preciso
 - Correa doble de silicona de fácil ajuste
+- Lentes de policarbonato
 - Estructura de silicona
+- Hebilla de palanca para un ajuste preciso
 - Tratamiento antivaho y protección UV
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Lining: Fully lined and padded
 - Hood: Fully lined and padded hood
 - Bolsos: __ bolsillos laterales
-- Lining: Fully lined and padded
 - Material: nailon reciclado
 
 [🛒 Comprar!!!]({{< param buyurl >}})

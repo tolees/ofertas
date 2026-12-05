@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Puños y cinturilla indeformables en punto canalé 2x1 con elastano
+- Cubrecosturas reforzado con cinta Jersey en el interior del cuello y Regular fit
 - Cremallera de nylon
 - Felpa perchada suave, cómoda y cálida
-- Cubrecosturas reforzado con cinta Jersey en el interior del cuello y Regular fit
 - Bolsillos tipo canguro con vivos en las aberturas y costuras de refuerzo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

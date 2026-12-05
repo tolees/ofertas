@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Rib en puños y bajo
-- Chaqueta con cremallera
-- Chándal de dos piezas formado por chaqueta con cuello alto y pantalón largo con bolsillos y cintura elástica ajustable. Logotipo estampado.
-- Pantalón con cordones
 - Tipo de fábrica: 100 % Poliéster
+- Pantalón con cordones
+- Chaqueta con cremallera
+- Rib en puños y bajo
+- Chándal de dos piezas formado por chaqueta con cuello alto y pantalón largo con bolsillos y cintura elástica ajustable. Logotipo estampado.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08Y5M7R3Q{{</world>}}

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tejido transpirable
-- Cierre de cremallera y cuello alzado
-- Corte clásico
-- Bolsillos frontales con cremallera
 - Tejido técnico 100% poliéster reciclado
+- Tejido transpirable
+- Bolsillos frontales con cremallera
+- Corte clásico
+- Cierre de cremallera y cuello alzado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08VR9VSHX{{</world>}}

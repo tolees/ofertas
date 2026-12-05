@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Puños con botón
-- Tiene el logo de Tommy Hilfiger bordado en el pecho
 - Modelo casual
+- Tiene el logo de Tommy Hilfiger bordado en el pecho
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0776X8FJX{{</world>}}

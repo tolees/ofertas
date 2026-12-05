@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tiro alto
 - Tiro alto y ceñido en la pantorrilla
+- Tiro alto
 - 5 bolsillos
 - Tejido vaquero elástico
 

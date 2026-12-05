@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Pantalón largo
 - Tiene detalles distintivos de la marca "Puma"
 - Para uso diario
-- Pantalón largo
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D2R4XS28{{</world>}}

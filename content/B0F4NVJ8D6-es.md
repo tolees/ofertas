@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello redondo
 - Manga larga
+- Cuello redondo
 - Estilo informal
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Plantilla moldeada para confort
 - Parte encima de piel suave
+- Plantilla moldeada para confort
 - Logo de archivo y logotipo enmarcado
 
 [🛒 Aquí!!!]({{< param buyurl >}})

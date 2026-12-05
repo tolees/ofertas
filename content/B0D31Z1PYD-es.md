@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Horma clásica
-- Suela de goma cosida
 - Forro textil
 - Cierre de cordones
-- Contiene al menos un 20% de material reciclado
 - Empeine de ante
+- Contiene al menos un 20% de material reciclado
+- Horma clásica
+- Suela de goma cosida
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D31Z1PYD{{</world>}}

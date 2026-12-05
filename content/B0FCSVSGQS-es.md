@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - camiseta de manga larga
 - Material: 100% algodón
-- Ajuste clásico
 - Cierre con tirador
 - Lavar a máquina
+- Ajuste clásico
 - Camiseta
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

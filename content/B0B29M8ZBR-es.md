@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Textura de piqué clásico
-- Teñido en tonos azul déjà vu
 - Fit ajustado para un look informal y desenfadado
-- Un polo refinado con estilo, versátil y todo menos aburrido
 - Este producto es original Levis
+- Un polo refinado con estilo, versátil y todo menos aburrido
+- Teñido en tonos azul déjà vu
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0B29M8ZBR{{</world>}}

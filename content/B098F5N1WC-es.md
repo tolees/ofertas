@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Resistente y ligero
-- calzado deportivo nike
 - Entresuela de espuma para una amortiguación duradera
+- calzado deportivo nike
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B098F5N1WC{{</world>}}

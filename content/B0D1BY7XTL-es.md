@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Manga : Manga corta
-- Corte : Corte relaxed
-- Cuello : Cuello cubano
 - Artículo : Camisa
 - Cierre : Cierre de botones
+- Manga : Manga corta
+- Cuello : Cuello cubano
+- Corte : Corte relaxed
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D1BY7XTL{{</world>}}

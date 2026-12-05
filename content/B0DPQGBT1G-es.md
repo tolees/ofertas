@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Barbie Twinning Looks Muñeca con perrito y ropa vichy rosa a juego | y accesorios para ambos como gafas de sol collares y lazos rubia JFP36'
-date: 2026-12-01 09:41:19
+date: 2026-12-05 11:32:08
 image: 'https://m.media-amazon.com/images/I/41ozXK6PRQL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DPQGBT1G/?tag=tolees-21'
 descuento: '48.70'
-average: '16.105555555555551'
+average: '16.043214285714281'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

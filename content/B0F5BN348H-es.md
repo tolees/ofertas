@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- La aplicación de celosía en la entresuela ayuda a mejorar la estabilidad durante las transiciones rápidas
 - Suela de goma y parte superior sintética
 - Construcción superior de sujeción
-- La aplicación de celosía en la entresuela ayuda a mejorar la estabilidad durante las transiciones rápidas
 - Buen equilibrio entre estabilidad y flexibilidad para moverte con confianza en la cancha
 - 1071A116-101
 

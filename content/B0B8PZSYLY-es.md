@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Corredor en piel mixta.
-- Escritura del logotipo en la parte frontal y lateral.
-- Cierre con cordones.
 - Punta redonda.
+- Cierre con cordones.
+- Escritura del logotipo en la parte frontal y lateral.
 - Altura 6,5 cm.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Devir - Combat Commander Pacífico Juego de Mesa Juego de Mesa de Estrategia Juego con Amigos Juego de Mesa 12 Años'
-date: 2026-12-01 07:53:01
+date: 2026-12-04 13:43:00
 image: 'https://m.media-amazon.com/images/I/41w7DIfoKaL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CKW87GWQ/?tag=tolees-21'
 descuento: '35.06'
-average: '48.854444444444447'
+average: '49.417272727272732'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cuello redondo acanalado
 - Impresión de goma de la marca PUMA
+- Cuello redondo acanalado
 - Corte regular
 
 [🛒 Aquí!!!]({{< param buyurl >}})

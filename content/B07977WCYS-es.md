@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Medidas: 4,85 x 4,74 x 4,63 centímetros
-- Referencia: S6451216
 - ¡Si lo que quieres es calidad al mejor precio no sigas buscando!
-- Color: Multicolor
 - Gorra Infantil de la marca Puma
+- Referencia: S6451216
+- Color: Multicolor
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07977WCYS{{</world>}}

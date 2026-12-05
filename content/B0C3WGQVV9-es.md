@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Forro textil
 - Parte sintética suave
+- Forro textil
 - Mediasuela Cloudfoam
 - Horma clásica
 

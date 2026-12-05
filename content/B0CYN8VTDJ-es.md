@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Horma clásica
 - Suela de goma
-- Panel alrededor del tobillo y forro de malla
 - Empeine de piel sintética
+- Panel alrededor del tobillo y forro de malla
+- Horma clásica
 - Puntera de ante
 
 [🛒 Aquí!!!]({{< param buyurl >}})

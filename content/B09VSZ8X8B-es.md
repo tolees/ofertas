@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Forro sintético
 - Cierre de cordones
 - Suela de goma cosida
 - Horma clásica
-- Forro sintético
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B09VSZ8X8B{{</world>}}

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Forro textil
+- Cierre de cordones
+- Suela de goma
 - Horma clásica
 - Empeine de piel
-- Cierre de cordones
-- Forro textil
-- Suela de goma
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F1X12WC3{{</world>}}

@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Manga larga
-- Cierre: de cremallera
 - Material principal: punto plano
-- Corte: estándar
 - Cuello: cuello redondo
+- Cierre: de cremallera
+- Corte: estándar
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DJDGRFKY{{</world>}}

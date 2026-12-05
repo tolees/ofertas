@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Capacidad: xxx cl
 - Taza de cerámica con mensaje divertido, ideal para regalar o autorregalarse.
+- Capacidad: xxx cl
 - Indicaciones: apta para microondas. Se recomienda lavarla a mano para que su diseño se mantenga intacto durante más tiempo.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

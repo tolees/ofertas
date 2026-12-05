@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Modelo: 12136668 JJEPAULOS POLO SS NOOS
-- Marca: JACK&JONES
 - Polo de manga corta de color azul. Cierre con botones. Corte slim fit. Detalle bordado.
+- Marca: JACK&JONES
+- Modelo: 12136668 JJEPAULOS POLO SS NOOS
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08L48S8PJ{{</world>}}

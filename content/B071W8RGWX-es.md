@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'ECOSANA CACAO PURO DESGRASADO CERTIFICADO BIO by DRASANVI - Bajo contenido en materia grasa - 100% natural - Sin azúcares añadidos - VEGANO - SIN GLUTEN - 275g'
-date: 2026-12-02 10:08:02
+date: 2026-12-04 21:20:23
 image: 'https://m.media-amazon.com/images/I/51Khd7RjwmL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

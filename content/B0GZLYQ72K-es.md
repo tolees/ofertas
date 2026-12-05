@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- La siguiente información se aplica a cada unidad del paquete
 - Cosecha cuando se observe la aparición de las primeras flores en junio a septiembre
-- Siembra en primavera
 - Cultivo de asiento aclarando a 30 cm de distancia
 - Planta aromática, usada principalmente como condimento culinario
+- Siembra en primavera
+- La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0GZLYQ72K{{</world>}}

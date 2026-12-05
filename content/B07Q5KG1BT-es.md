@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- También se puede utilizar como bola antiestrés
 - Posibilidades infinitas de juego
+- También se puede utilizar como bola antiestrés
 - Adhesivo sin dejar restos pegajosos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

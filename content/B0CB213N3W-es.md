@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Detalle del logotipo
 - Ligeras
+- Detalle del logotipo
 - No es resistente al agua
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cierre: cordones
 - Pronación: neutra
 - Promedio de kilómetros: 800 km
-- Cierre: cordones
 - Ajuste: estándar
 - Diseñado para: running
 

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- El pincel para rubor real techniques se prefiere 2 a 1 sobre la marca líder de una tienda por departamentos para un acabado impecable
 - Ideal para rubor en crema o en polvo
 - Acabados perfectos
+- El pincel para rubor real techniques se prefiere 2 a 1 sobre la marca líder de una tienda por departamentos para un acabado impecable
 - Corte cónico para mezclar como un profesional
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Caja de notas práctica
 - Perfecta para tomar notas, hacer listas de tareas o escribir ideas creativas
 - Dimensiones del producto: 8,5 x 8,5 x 7 cm
-- Caja de notas práctica
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07G3P9BBR{{</world>}}

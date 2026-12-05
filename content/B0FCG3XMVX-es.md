@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Apoyo anatómicamente correcto del arco del pie
 - Puente de doble capa
+- Apoyo anatómicamente correcto del arco del pie
 - Entresuela de doble densidad para mayor comodidad y apoyo
 - Correas forradas de poliéster suave
 - Cinta de lona de algodón con lavado y bordes deshilachados

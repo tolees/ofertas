@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cierre: Con cremallera
-- Material principal: Tricot
 - Corte: estándar
+- Material principal: Tricot
+- Cierre: Con cremallera
 - Manga larga
 - Cuello: cuello alto
 

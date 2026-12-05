@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Parte superior de malla ADN de Anzarun
 - Entresuela de EVA para mayor comodidad
-- Suela de goma para mayor agarre.
 - Logotipo de PUMA Cat en la puntera y la lengüeta.
+- Parte superior de malla ADN de Anzarun
+- Suela de goma para mayor agarre.
 - Bota baja
 
 [🛒 Comprar!!!]({{< param buyurl >}})

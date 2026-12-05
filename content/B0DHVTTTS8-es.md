@@ -29,13 +29,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Plantilla OrthoLite y membrana de GORE-TEX
-- Corte clásico
-- Cierre de cordones
-- Mediasuela de EVA LIGHTMOTION
 - Peso: 440 g (talla 42 2/3)
+- Corte clásico
 - Empeine de tejido ripstop con refuerzos
-- Suela con compuesto de caucho Continental
+- Mediasuela de EVA LIGHTMOTION
 - Desnivel de la mediasuela: 10 mm (talón: 32 mm, antepié: 22 mm)
+- Cierre de cordones
+- Suela con compuesto de caucho Continental
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DHVTTTS8{{</world>}}

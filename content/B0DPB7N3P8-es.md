@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Detalles distintivos de la marca
 - Tejido suave y ligero
+- Detalles distintivos de la marca
 - Con un bolsillo en el pecho
 
 [🛒 Aquí!!!]({{< param buyurl >}})

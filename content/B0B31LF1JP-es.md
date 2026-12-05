@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Horma clásica
 - Parte de piel sintética
-- Forro textil
 - Suela de goma que no deja marcas
+- Forro textil
+- Horma clásica
 - Cierre autoadherente
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

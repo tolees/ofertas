@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Bolsillos ribeteados
+- Chinos para hombre
 - Elástico para mayor comodidad
 - Con un ajuste estrecho y un corte delgado en el muslo sin que quede demasiado apretado
-- Chinos para hombre
+- Bolsillos ribeteados
 - Un sofisticado pantalón ajustado con forma cónica de pierna
 
 [🛒 Aquí!!!]({{< param buyurl >}})

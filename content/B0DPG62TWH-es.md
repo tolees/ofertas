@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tops
 - Top de punto
+- Tops
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DPG62TWH{{</world>}}

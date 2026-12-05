@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'UZIRO Carretilla Plegable con Ruedas de Acero y Aluminio con Mango Telescópico Capacidad de 75 Kg Plataforma Abatible y 2 Ruedas Carretilla de Mano Plegable Carro Transporte Plegable'
-date: 2026-11-27 14:54:18
+date: 2026-12-05 10:54:39
 image: 'https://m.media-amazon.com/images/I/41ldNdBiywL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

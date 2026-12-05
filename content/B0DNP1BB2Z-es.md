@@ -28,16 +28,16 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Lavado a máquina
-- Dobladillo informal y suelto
 - Cremallera
-- Ajuste ancho y desenfadado en caderas y muslos
+- Dobladillo informal y suelto
+- Con cintura media y pierna recta
 - Altura media: 26 cm
 - Un ajuste al estilo de nuestra generación de padres
-- Ajuste holgado en cadera y muslo
-- Con cintura media y pierna recta
 - Pierna recta
+- Ajuste holgado en cadera y muslo
 - 85% algodón, 15% lino
+- Ajuste ancho y desenfadado en caderas y muslos
+- Lavado a máquina
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DNP1BB2Z{{</world>}}

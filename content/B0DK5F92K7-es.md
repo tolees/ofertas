@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Cuello de camisa
-- Lengüetas en las mangas, que permiten enrollar las mangas para acortarlas.
-- Cierre de botones, botón a presión debajo
 - Panel en los hombros, trabilla añadida
 - Bolsillos en el pecho con solapa y botones a presión
+- Cierre de botones, botón a presión debajo
+- Lengüetas en las mangas, que permiten enrollar las mangas para acortarlas.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DK5F92K7{{</world>}}

@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Ajuste regular a estrecho
-- Parte superior de malla ligera
 - Construcción de corte bajo sin cordones
+- Parte superior de malla ligera
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D1YK1FYV{{</world>}}

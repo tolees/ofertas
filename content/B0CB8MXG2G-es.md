@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Parte superior en piel
-- Suela exterior de goma muy resistente al desgaste
-- Entresuela resistente de goma
-- Sensación suave
 - Parte superior de cuero
+- Parte superior en piel
+- Entresuela resistente de goma
+- Suela exterior de goma muy resistente al desgaste
+- Sensación suave
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CB8MXG2G{{</world>}}

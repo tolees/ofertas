@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre de cremallera
 - Un bolsillo con abertura en la parte delantera.
+- Cierre de cremallera
 - Correa de hombro ajustable y extraíble en piel tonal
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Oral-B iO 6 Cepillo de Dientes Eléctrico con 3 Cabezales Gris | Cepillo Dental con Mango Recargable 5 Modos de Cepillado con Blanqueamiento Dental Y Sensor de Presión 1 Estuche de Viaje'
-date: 2026-12-02 14:06:31
+date: 2026-12-05 12:08:20
 image: 'https://m.media-amazon.com/images/I/513wDNAysxL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0D5D6GQLB/?tag=tolees-21'
 descuento: '39.51'
-average: '133.11500000000015'
+average: '132.70666666666682'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

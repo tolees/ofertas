@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - deportes casuales
-- Camiseta deportiva
 - logotipo de Nike
+- Camiseta deportiva
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BQ6DNQPF{{</world>}}

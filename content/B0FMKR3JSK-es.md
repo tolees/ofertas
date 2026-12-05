@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Looks a la última
 - Básicos atemporales
-- Consigue el look NEXT
 - NEXT - la marca inglesa para el hogar y la familia
+- Consigue el look NEXT
 - La marca inglesa para toda la familia
 
 [🛒 Aquí!!!]({{< param buyurl >}})

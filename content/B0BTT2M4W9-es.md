@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Detalles distintivos de la marca
 - Camiseta de manga corta
+- Detalles distintivos de la marca
 - Fabricada en material cómodo y ligero
 - Ofrece libertad de movimiento
 

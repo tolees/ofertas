@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Manga corta
-- Cuello redondo
 - Logotipo serigrafiado
+- Cuello redondo
 - Material de jersey de algodón de 150 g
+- Manga corta
 - Ajuste atlético diseñado para desnatar tu pecho, cintura y cadera, perfecto para un movimiento activo con un ajuste que no es demasiado apretado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

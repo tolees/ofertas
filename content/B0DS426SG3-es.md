@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ojetera de diseño actualizado
-- Cuello acolchado y pespunteado
 - Exterior de ante
+- Cuello acolchado y pespunteado
 - Logotipo PUMA n.º 1 en la lengüeta
+- Ojetera de diseño actualizado
 - Cierre de cordones para un ajuste perfecto
 
 [🛒 Aquí!!!]({{< param buyurl >}})

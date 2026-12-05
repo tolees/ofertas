@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ofrece libertad de movimiento
 - Camisetas de running para hombre
+- Ofrece libertad de movimiento
 - Fabricada en material cómodo
 
 [🛒 Aquí!!!]({{< param buyurl >}})

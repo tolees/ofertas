@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ultra Go
-- Lavable a máquina
 - Almohada para el talón
-- Flex
+- Ultra Go
 - Espuma viscoelástica refrigerada por aire
+- Lavable a máquina
+- Flex
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FDC6B3ZP{{</world>}}

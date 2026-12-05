@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Tirador de tela en el talón
 - Horma clásica
 - Cierre de cordones
-- Tirador de tela en el talón
 - Empeine de nobuk sintético
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

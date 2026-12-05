@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Moda Karo plástico
 - Plata pantalla parte inferior
+- Moda Karo plástico
 - Estable frontal
 
 [🛒 Comprar!!!]({{< param buyurl >}})

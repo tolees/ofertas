@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Puntas muy resistentes
-- Colores surtidos
+- Tinta superlavable
 - Rotulador escolar doble punta
 - Punta gruesa para colorear zonas grandes y punta fina para perfilar
-- Tinta superlavable
+- Colores surtidos
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B008DCGELQ{{</world>}}

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material exterior: poliéster
 - Cierre: goma
+- Material exterior: poliéster
 - Material interior: sintético
 
 [🛒 Comprar!!!]({{< param buyurl >}})

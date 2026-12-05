@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ausschnitt: default
-- Mannschaft: default
-- Extras: default
-- Futter: default
 - Gattung: Handschuh
+- Extras: default
+- Mannschaft: default
+- Futter: default
+- Ausschnitt: default
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CVXTM4T3{{</world>}}

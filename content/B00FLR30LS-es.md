@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Tipo de talla: talla estándar
 - hombre
-- Hummel
 - Cierre: Cordones
 - Caña baja
-- Tipo de talla: talla estándar
+- Hummel
 - Tipo de tacón: Plano
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

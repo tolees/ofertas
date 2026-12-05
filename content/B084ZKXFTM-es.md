@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Jersey de cuello alto
-- Cómodo y práctico
 - Elegantes y originales
+- Cómodo y práctico
 - Moda mujer moda mezclando ropa
 
 [🛒 Comprar!!!]({{< param buyurl >}})

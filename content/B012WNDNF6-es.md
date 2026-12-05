@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Fondo difusor uniforme de importante eficiencia (Save energy system)
-- Aluminio fundido
 - Apta para todo tipo de cocinas, incluido inducción
+- Aluminio fundido
+- Fondo difusor uniforme de importante eficiencia (Save energy system)
 - Asas de silicona termorresistente desmontables incluidas
 - Recubrimiento antiadherente de calidad tricapa libre de PFOA
 

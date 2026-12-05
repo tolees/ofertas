@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Con un tejido ligero
 - Chaqueta de corte regular
+- Con un tejido ligero
 - Blazer para mujer de la marca danesa PIECES
 - Detalles plisados en las mangas
 - Manga de 3/4

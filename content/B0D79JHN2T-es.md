@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Parte superior transpirable y resistente
 - Suela exterior ASICSGRIP reforzada
-- Placa de protección contra rocas y raíces
 - Ideal para rutas ultratrail y técnicas
+- Placa de protección contra rocas y raíces
 - Amortiguación FF BLAST actualizada
 
 [🛒 Visítala!!!]({{< param buyurl >}})

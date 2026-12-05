@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'CORSAIR RM750e 2025 Fuente de alimentación ATX - Negro | Incluye un cable de 12V-2x6 Totalmente Modular Compatible con ATX 3.1 y PCIe 5.1 Cybenetics Gold Condensadores a 105°C'
-date: 2026-12-01 21:44:48
+date: 2026-12-04 22:58:05
 image: 'https://m.media-amazon.com/images/I/414Q410RZVL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DMTMK2Q5/?tag=tolees-21'
 descuento: '49.27'
-average: '80.146250000000009'
+average: '78.563333333333333'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Forro: sintético
-- Ancho del zapato: medio
-- Tipo de tacón: plano
 - Cierre: cordón
+- Ancho del zapato: medio
+- Forro: sintético
 - Parte superior: sintético
+- Tipo de tacón: plano
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08NFCN2PF{{</world>}}

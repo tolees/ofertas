@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Aplica dibujando el trazo sobre la línea de las pestañas desde el interior del ojo al exterior y aumentando el grosor
 - El lápiz de ojos semi-permanente y de larga duración que resiste el agua, los roces y el sudor durante todo el día
-- Verifique el símbolo PAO (Período después de la apertura) que indica el tiempo de caducidad del producto, después de abrir el paquete
 - Para conseguir mejores resultados y una intensidad tattoo deja secar 30 segundos, no transfiere ni se corre
+- Verifique el símbolo PAO (Período después de la apertura) que indica el tiempo de caducidad del producto, después de abrir el paquete
+- Aplica dibujando el trazo sobre la línea de las pestañas desde el interior del ojo al exterior y aumentando el grosor
 - Su innovadora fórmula está elaborada a base de pigmentos de color intensos y una textura cremosa que logran una mayor precisión
 - La siguiente información se aplica a cada unidad del paquete
 - Disfruta de una mirada intensa, llena de pigmentos de color y muy fácil de desmaquillar con agua tibia o micelar

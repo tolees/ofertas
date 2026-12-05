@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuello acanalado con pequeño triángulo, dobladillo y puños acanalados.
-- Logotipo TNF a base de agua en el pecho y el hombro.
 - Ajuste regular
+- Logotipo TNF a base de agua en el pecho y el hombro.
+- Cuello acanalado con pequeño triángulo, dobladillo y puños acanalados.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DFYTND4D{{</world>}}

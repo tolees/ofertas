@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Dyson Spot+Scrub™ AI Robot Aspirador y Fregona Luz Verde Detecta Manchas | 18.000 Pa y 200 Min de Autonomía Auto‑Vaciado y Depósito 3 L Color Negro y Azul Localiza Suciedad Oculta'
-date: 2026-11-28 22:27:29
+date: 2026-12-04 19:11:44
 image: 'https://m.media-amazon.com/images/I/41j42QWmJLL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FVF575J4/?tag=tolees-21'
 descuento: '41.70'
-average: '850.67916666666667'
+average: '839.01153846153841'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

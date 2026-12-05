@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- 100 % algodón
 - Marca centrada en el pecho
+- 100 % algodón
 - Camiseta de manga corta
 
 [🛒 Aquí!!!]({{< param buyurl >}})

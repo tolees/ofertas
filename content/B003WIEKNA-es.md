@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Se puede servir solo o como base para cócteles
-- Tiene un aroma cremoso con toques de mantequilla, y un sabor dulce afrutado
-- Adecuado como regalo
-- Color oro profundo e intenso
 - Sabor a frutas dulces y especias delicadas
+- Color oro profundo e intenso
+- Adecuado como regalo
+- Tiene un aroma cremoso con toques de mantequilla, y un sabor dulce afrutado
+- Se puede servir solo o como base para cócteles
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B003WIEKNA{{</world>}}

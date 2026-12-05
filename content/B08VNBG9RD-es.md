@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Libre de colorantes, potenciadores de sabor y aromas artificiales
 - Azafrán en hebras color rojo intenso 3g Sargol en Calidad-Premium (Categoría -ISO 3632-2)
+- Libre de colorantes, potenciadores de sabor y aromas artificiales
 - Fresco, en empaque resellable que protege y conserva el aroma
 
 [🛒 Comprar!!!]({{< param buyurl >}})

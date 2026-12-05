@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Under Armour Hombre UA Knit Track Suit Shirt'
-date: 2026-12-02 01:27:59
+date: 2026-12-05 11:35:58
 image: 'https://m.media-amazon.com/images/I/31QU0-HuQbL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0876PFLFQ-es Under Armour Hombre UA Knit Track Suit Shirt'
 sku: 'B0876PFLFQ-es'
 tags: [ '🇪🇸', ]
-actualPrice: 37.5 EUR
+actualPrice: 45.95 EUR
 currency: EUR
-price: 37.5
+price: 45.95
 comparePrice: 75.0 EUR
 prodname: 'Under Armour Hombre UA Knit Track Suit Shirt'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0876PFLFQ/?tag=tolees-21'
-descuento: '50.00'
-average: '38.735909090909154'
+descuento: '38.73'
+average: '39.233857142857211'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

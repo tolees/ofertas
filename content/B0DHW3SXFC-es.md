@@ -28,14 +28,14 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Peso: 145 g
-- Horma clásica
-- Suela TRAXION
-- Drop de la mediasuela: 6 mm (talón: 21 mm, antepié: 15 mm)
-- Impermeable
 - Empeine ripstop y textil con refuerzos sintéticos
 - Cierre con correa autoadherente
+- Horma clásica
+- Impermeable
 - Plantilla Adifit para medir el pie
+- Suela TRAXION
+- Peso: 145 g
+- Drop de la mediasuela: 6 mm (talón: 21 mm, antepié: 15 mm)
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DHW3SXFC{{</world>}}

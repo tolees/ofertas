@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- PureGEL para un impacto suave
 - Diseño vibrante y colorido
+- PureGEL para un impacto suave
 - Ideal para niños deportistas
 - Amortiguación FF BLAST+ Eco para una comodidad reactiva
 - Parte superior de malla transpirable diseñada

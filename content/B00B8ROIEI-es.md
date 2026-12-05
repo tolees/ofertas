@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Tradicional diseño de disco para marcar y cable en espiral
+- Compatible con los sistemas de telefonía actuales, menús digitales, etc.
 - Diseño icónico de los años 60 y 70 en Gran Bretaña
 - Timbre tradicional auténtico
-- Compatible con los sistemas de telefonía actuales, menús digitales, etc.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00B8ROIEI{{</world>}}

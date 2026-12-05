@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Aplicar 2 veces al día sobre piel limpia y seca. Usar en cuerpo, rostro y labios, evitando contorno de ojos.
 - Cicaplast Baume B5+ alivia, nutre y calma las pieles fragilizadas, reduciendo cicatrices e irritaciones. Enriquecido con complejo prebiótico, Manteca de Karité y madecassoside para una piel confortable y radiante.
+- Aplicar 2 veces al día sobre piel limpia y seca. Usar en cuerpo, rostro y labios, evitando contorno de ojos.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DHSCS6YM{{</world>}}

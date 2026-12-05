@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuello polo
 - Algodón suave
+- Cuello polo
 - Corte regular para uso diario
 
 [🛒 Comprar!!!]({{< param buyurl >}})

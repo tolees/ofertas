@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tipo de producto - laca
 - Producto que combina tradición e innovación
+- Tipo de producto - laca
 - Marca - wella
 - Género - mujer
 

@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- De la marca Totto
 - Para ir a clase con todo lo necesario
+- De la marca Totto
 - Con una gran cremallera central
 
 [🛒 Visítala!!!]({{< param buyurl >}})

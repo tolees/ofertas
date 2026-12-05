@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Materiales transpirables
 - Ligeros y acolchados
+- Materiales transpirables
 - FUTURE 8 PLAY FG/AG
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tecnología de ahorro de energía para ethernet que reduce el consumo.
-- 5 puertos RJ45 con negociación automática de velocidad 10/100 Mbps, admite MDI/MDIX automático.
-- Carcasa de plástico, diseñado para ser usado como equipo de sobremesa.
-- El diseño sin ventilador garantiza un funcionamiento silencioso.
 - Requisitos del sistema : Microsoft Windows 8/7/Vista/XP , MAC OS, NetWare, UNIX o Linux.
-- Plug and play, sin ninguna configuración adicional.
+- Carcasa de plástico, diseñado para ser usado como equipo de sobremesa.
 - El control de flujo IEEE 802.3x proporciona una transferencia de datos confiable.
+- El diseño sin ventilador garantiza un funcionamiento silencioso.
+- 5 puertos RJ45 con negociación automática de velocidad 10/100 Mbps, admite MDI/MDIX automático.
+- Plug and play, sin ninguna configuración adicional.
+- Tecnología de ahorro de energía para ethernet que reduce el consumo.
 - Soporta 10k de Jumbo Frame, mejorando significantemente el rendimiento de las transfencias de grandes archivos.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

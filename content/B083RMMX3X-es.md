@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Manga corta
 - Al comprar productos de algodón de PUMA, apoyas un cultivo de algodón más sostenible. Más información en PUMA.COM/FOREVERBETTER
 - Logotipo PUMA Cat en la parte derecha del pecho
 - Cuello redondo
+- Manga corta
 - Algodón 100 %
 
 [🛒 Aquí!!!]({{< param buyurl >}})

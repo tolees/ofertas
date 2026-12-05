@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Ancho normal
 - Cierre de cordones
+- Ancho normal
 - Puntera redondeada
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Plantilla de espuma viscoelástica refrigerada por aire
 - Lavable a máquina
+- Plantilla de espuma viscoelástica refrigerada por aire
 - Tenis bajos con correa y superposiciones onduladas
 - Ligeras
 - Cierre adaptable

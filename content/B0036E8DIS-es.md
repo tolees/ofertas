@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Medidas: 54 x 18 x 10 centímetros
 - ¡Si lo que quieres es calidad al mejor precio no sigas buscando!
+- Referencia: S7136911
+- Medidas: 54 x 18 x 10 centímetros
 - Aspersor de Riego de la marca Kärcher
 - Color: Multicolor
-- Referencia: S7136911
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0036E8DIS{{</world>}}

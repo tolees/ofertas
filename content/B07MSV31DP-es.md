@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- perfectas para degustar té, infusiones, Café Americano, Marrón
 - SE puede utilizar en Horno microondas
-- SE pueden lavar en el Lavavajillas.
 - en 6 motivos diferentes
+- perfectas para degustar té, infusiones, Café Americano, Marrón
 - material: Porcelana New de hueso.
+- SE pueden lavar en el Lavavajillas.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07MSV31DP{{</world>}}

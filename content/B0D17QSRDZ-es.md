@@ -29,11 +29,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Exterior: 100% poliéster (reciclado); Interior: 100% poliéster (reciclado)
+- Cierre de cremallera, cuello alto y capucha
+- Dobladillo con cordón elástico ajustable
+- Bolsillos para las manos con cremallera
 - Corte clásico
 - CLIMAPROOF
-- Bolsillos para las manos con cremallera
-- Dobladillo con cordón elástico ajustable
-- Cierre de cremallera, cuello alto y capucha
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D17QSRDZ{{</world>}}

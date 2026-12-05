@@ -29,11 +29,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Hecho de material duradero y ligero
+- JACK & JONES apoya la iniciativa Better Cotton usando algodón orgánico o reciclado
 - Pantalones chinos de la marca JACK & JONES
+- Forma de pierna cónica
 - Corte delgado en el muslo sin que quede demasiado apretado
 - Tejido cómodo
-- Forma de pierna cónica
-- JACK & JONES apoya la iniciativa Better Cotton usando algodón orgánico o reciclado
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B07JP65XXB{{</world>}}

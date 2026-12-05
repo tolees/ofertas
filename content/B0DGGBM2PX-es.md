@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Pantene Pro-V Suave y Liso Champú + Acondicionador Pelo Encrespado 1L+800ml | Con Dispensador Limpieza Antifrizz'
-date: 2026-12-01 23:23:16
+date: 2026-12-05 12:03:21
 image: 'https://m.media-amazon.com/images/I/41FkWm2E+mL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

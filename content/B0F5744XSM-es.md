@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cintura elástica con cordón
-- CLIMACOOL
 - 100% poliéster (reciclado)
+- CLIMACOOL
 - Cintura elástica con cordón
 - Cierre de cremallera y cuello alzado
 - Pantalón con puños elásticos
+- Cintura elástica con cordón
 - Corte clásico con talle medio
 
 [🛒 Comprar!!!]({{< param buyurl >}})

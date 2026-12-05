@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Proporciona comodidad
-- Lengüeta con botones sin ojales al lado para ajustar el ancho
 - Abertura delantera
+- Lengüeta con botones sin ojales al lado para ajustar el ancho
+- Proporciona comodidad
 - Bolsillos en el canesú, cierre de botones a presión
 - Bolsillos insertados, bolsillos traseros con trabilla para herramientas
 

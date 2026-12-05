@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- MÁSCARA LABIAL: suaviza y acondiciona intensamente los labios mientras duermes
 - TRATAMIENTO LABIAL NOCTURNO: aplíquelo sobre los labios limpios siempre que sea necesario o antes de acostarse para obtener resultados óptimos, úselo después de aplicar el exfoliante labial Burts Bees para despertarse con los labios más suaves de la historia
+- MÁSCARA LABIAL: suaviza y acondiciona intensamente los labios mientras duermes
+- INGREDIENTES NUTRITIVOS Y EFICACES: 100% de origen natural, con ceramidas y aceites nutritivos de jojoba y ricino para nutrir e hidratar profundamente los labios
 - REPARACIÓN DE LABIOS: Esta máscara para dormir ayuda a restaurar la humedad de la piel y ayuda a reducir la aparición de líneas finas, dejando los labios suaves y tersos
 - BURTS BEES CUIDADO LABIAL: El óptimo bálsamo labial para labios secos
-- INGREDIENTES NUTRITIVOS Y EFICACES: 100% de origen natural, con ceramidas y aceites nutritivos de jojoba y ricino para nutrir e hidratar profundamente los labios
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07C3BLZRN{{</world>}}

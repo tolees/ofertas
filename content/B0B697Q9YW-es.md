@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'Billabong Camiseta de manga cortaor para niño'
-date: 2026-05-17 21:36:16
-image: 'https://m.media-amazon.com/images/I/31cxbXfUwuL._SL500_._SL400_.jpg'
+title: 'BILLABONG Rotor - Camiseta de Manga Corta - Hombre - Amarillo'
+date: 2026-12-04 22:40:16
+image: 'https://m.media-amazon.com/images/I/31riWKWNM5L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B0B697Q9YW-es Billabong Camiseta de manga cortaor para niño'
+slug: 'B0B697Q9YW-es BILLABONG Rotor - Camiseta de Manga Corta - Hombre - Amarillo'
 sku: 'B0B697Q9YW-es'
 tags: [ '🇪🇸', ]
-actualPrice: 11.96 EUR
+actualPrice: 15.1 EUR
 currency: EUR
-price: 11.96
+price: 15.1
 comparePrice: 25.99 EUR
-prodname: 'Billabong Camiseta de manga cortaor para niño'
+prodname: 'BILLABONG Rotor - Camiseta de Manga Corta - Hombre - Amarillo'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0B697Q9YW/?tag=tolees-21'
-descuento: '53.98'
-average: '11.96'
+descuento: '41.90'
+average: '13.530000000000001'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
@@ -28,9 +28,6 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tiene detalles distintivos de la marca
-- Camiseta de uso diario
-- Prenda para varones adultos
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0B697Q9YW{{</world>}}

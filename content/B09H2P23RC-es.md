@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Camisa || Ajuste normal || Color intenso || Material duradero
-- Camisa manga Corta con las siguientes características:
 - Ajuste : Regular
-- Básicos
+- Camisa manga Corta con las siguientes características:
 - Descubre todas las marcas de EMP!
+- Básicos
+- Camisa || Ajuste normal || Color intenso || Material duradero
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B09H2P23RC{{</world>}}

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Descubre todas las marcas de EMP!
 - Básicos
-- Camisa || Ajuste normal || Color intenso || Material duradero
 - Ajuste : Regular
+- Descubre todas las marcas de EMP!
+- Camisa || Ajuste normal || Color intenso || Material duradero
 - Camisa manga Corta con las siguientes características:
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Parte de malla de diseño atlético
-- Entresuela altamente flexible y suela de tracción de goma
 - Diseño deportivo cómodo y sin cordones
+- Entresuela altamente flexible y suela de tracción de goma
+- Parte de malla de diseño atlético
 - Ajuste relajado para un ajuste cómodo y espacioso en los dedos y el antepié
 
 [🛒 Visítala!!!]({{< param buyurl >}})

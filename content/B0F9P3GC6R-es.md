@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Sudadera
-- Tecnología Dri-FIT
 - Alta calidad
+- Tecnología Dri-FIT
 - Cómodo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Las dimensiones son 24,8 x 12 x 39 cm
 - El color del producto es rojo
-- Es adecuado como objeto de decoración
 - Tipo de producto: Reloj de péndulo
 - Marca del producto: Guzzini
-- Las dimensiones son 24,8 x 12 x 39 cm
+- Es adecuado como objeto de decoración
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B076FF4WXQ{{</world>}}

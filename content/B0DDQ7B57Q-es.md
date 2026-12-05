@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- - Aloe Vera.
-- La siguiente información se aplica a cada unidad del paquete
 - - Protege la piel.
 - - Vitamina E.
+- La siguiente información se aplica a cada unidad del paquete
+- - Aloe Vera.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DDQ7B57Q{{</world>}}

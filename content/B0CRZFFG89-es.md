@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Zip fly
+- Back flap button pockets
+- Provides comfort
 - Cargo-inspired front pockets
 - Adjustable hem
-- Zip fly
-- Provides comfort
-- Back flap button pockets
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CRZFFG89{{</world>}}

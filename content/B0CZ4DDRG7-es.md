@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Tejido Infinitex
-- 78% poliamida (reciclada) / 22% elastano
 - Espalda con tirantes en V
+- 78% poliamida (reciclada) / 22% elastano
 - Corte ajustado
 
 [🛒 Visítala!!!]({{< param buyurl >}})

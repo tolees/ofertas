@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Lauki, contigo desde 1958
-- Brik UHT 1L con tapón atado (para evitar que acabe en la naturaleza)
-- Ideal para toda la familia
 - Fuente natural de calcio y vitaminas
+- Brik UHT 1L con tapón atado (para evitar que acabe en la naturaleza)
 - Sin azúcar añadido ni gluten
+- Ideal para toda la familia
 - Leche semidesnatada de Bienestar Animal
 
 [🛒 Comprar!!!]({{< param buyurl >}})

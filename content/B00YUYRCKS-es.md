@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Medidas: 10.2 x 8.9 x 15.2 cm
-- Nombre de la colección: Willow Tree
 - La estatuilla es pintada a mano
-- Figurilla decorativa creada por el artista Suzan Lordi
 - Producto adecuado para regalar, decorar o coleccionar
+- Figurilla decorativa creada por el artista Suzan Lordi
+- Nombre de la colección: Willow Tree
+- Medidas: 10.2 x 8.9 x 15.2 cm
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00YUYRCKS{{</world>}}

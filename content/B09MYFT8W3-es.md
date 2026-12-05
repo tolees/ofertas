@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Zapatillas de correr para mujer UA Charged Pursuit 3
-- Mujeres
 - 3024889-002-7.5
+- Mujeres
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B09MYFT8W3{{</world>}}

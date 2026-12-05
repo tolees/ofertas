@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bolsillos con cremallera en la cintura
 - Proporciona comodidad
 - Lengüetas en los hombros con botones a presión
 - Cuello de solapa con cierre a presión
 - Manga larga con cierre de cremallera
+- Bolsillos con cremallera en la cintura
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CB1W73N9{{</world>}}

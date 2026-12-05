@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ancho del paquete del artículo: 200 mm
+- Peso del paquete del artículo: 0.185 kg
 - Longitud del paquete del artículo: 255 mm
 - Altura del paquete del artículo: 95 mm
-- Peso del paquete del artículo: 0.185 kg
+- Ancho del paquete del artículo: 200 mm
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08QNDS3XB{{</world>}}

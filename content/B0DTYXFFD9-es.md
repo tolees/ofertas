@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- bailarina con tachas y de piel
 - suela flexible
+- bailarina con tachas y de piel
 - Altura tacón: 1,5 cm
 - Material : piel
 

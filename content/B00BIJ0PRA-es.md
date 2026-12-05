@@ -29,11 +29,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Revestimiento: Tela
-- Material de la suela: Goma
-- Cierre: Cordones
-- Tipo de tacón: Plano
-- Composición: Canvas
 - Material exterior: Lona
+- Tipo de tacón: Plano
+- Material de la suela: Goma
+- Composición: Canvas
+- Cierre: Cordones
 - Anchura del zapato: Normal
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

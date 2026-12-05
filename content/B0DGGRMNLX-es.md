@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Havana Palladium/Blue
-- Garantía internacional de 2 años
-- Talla 55/19/150
 - Sin Polarizar
+- Garantía internacional de 2 años
+- Havana Palladium/Blue
+- Talla 55/19/150
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DGGRMNLX{{</world>}}

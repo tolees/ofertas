@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Combina polímeros protectores y agentes acondicionadores para un cabello suave y flexible
-- Crea una capa protectora en la superficie del cabello para prepararlo para el peinado diario con calor
 - Fórmula ligera e invisible apta para todo tipo de cabello
+- Crea una capa protectora en la superficie del cabello para prepararlo para el peinado diario con calor
+- Combina polímeros protectores y agentes acondicionadores para un cabello suave y flexible
 - Marca: ghd
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

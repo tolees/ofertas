@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello con botones
 - Logo de Tommy Jeans bordado en el pecho
+- Cuello con botones
 - Detalles distintivos de Tommy Jeans
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- ETIQUETA ROJA LEVIS: Existen diferentes variaciones de nuestra conocida etiqueta roja. Algunas dicen LEVIS, otras dicen Levis, algunas no muestran la marca en absoluto. Para ediciones especiales, a veces incluso cambiamos el color.
 - MATERIAL: 100% BOVINE
-- Fabricado con cuero genuino
+- ETIQUETA ROJA LEVIS: Existen diferentes variaciones de nuestra conocida etiqueta roja. Algunas dicen LEVIS, otras dicen Levis, algunas no muestran la marca en absoluto. Para ediciones especiales, a veces incluso cambiamos el color.
 - Un elegante card case
+- Fabricado con cuero genuino
 - DISEÑO CLÁSICO LEVIS: Elegante y simple, nuestro Portatarjetas de Cuero guarda todos tus artículos esenciales con un diseño clásico de cuero.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

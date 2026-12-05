@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Bolsillos : Bolsillo en la pechera
+- Cierre : Cierre de botones
+- Artículo : Camisa informal
 - Corte : Corte regular
 - Cuello : Cuello abotonado
-- Cierre : Cierre de botones
 - Manga : Manga larga
-- Artículo : Camisa informal
-- Bolsillos : Bolsillo en la pechera
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08KXYVMM4{{</world>}}

@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Champú con aloe vera, agua de coco, aceite de coco, extracto de papaya y extracto de plumeria
+- Champú hidratante para cabello rizado
 - Deja los rizos sin encrespamiento y llenos de elasticidad
 - Mascarilla capilar sin sulfatos y sin siliconas, tintes sintéticos ni aceites minerales
-- Champú hidratante para cabello rizado
-- Champú apto para veganos
-- Champú con aloe vera, agua de coco, aceite de coco, extracto de papaya y extracto de plumeria
 - Ayuda a suavizar y definir los rizos
+- Champú apto para veganos
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07CVCTM3D{{</world>}}

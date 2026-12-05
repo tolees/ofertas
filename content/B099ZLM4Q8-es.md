@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Fabricado en felpa muy suave
-- Adecuado desde los primeros meses de edad
-- 20 cm de alto
 - Peluche Luigi Super Mario
 - Licencia oficial
+- 20 cm de alto
+- Fabricado en felpa muy suave
+- Adecuado desde los primeros meses de edad
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B099ZLM4Q8{{</world>}}

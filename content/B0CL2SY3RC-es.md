@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - AEROREADY
 - Punto 76% poliéster reciclado / 12% algodón / 12% viscosa
-- Corte clásico
 - Cuello redondo
 - Diseño New Lift
+- Corte clásico
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CL2SY3RC{{</world>}}

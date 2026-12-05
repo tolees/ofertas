@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- La siguiente información se aplica a cada unidad del paquete
 - Alimento complementario para perros
 - Recompensa óptima durante el entrenamiento
-- La siguiente información se aplica a cada unidad del paquete
 - Sin azúcares añadidos
 
 [🛒 Aquí!!!]({{< param buyurl >}})

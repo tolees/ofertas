@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Comparte con otros
 - Crea a tu manera
+- Comparte con otros
 - Cualquiera puede jugar
 
 [🛒 Visítala!!!]({{< param buyurl >}})

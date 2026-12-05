@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Sentirás que tú piel está más suave y radiante
 - Exfolia la piel, sin secarla
 - Loción 100% sin perfume
 - Sometido a pruebas de alergia
-- Sentirás que tú piel está más suave y radiante
 - No contiene alcohol
 
 [🛒 Aquí!!!]({{< param buyurl >}})

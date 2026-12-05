@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Suela FG/MG adecuada para campos de césped natural y artificial.
 - Parte superior sintética para mayor ligereza y durabilidad.
+- Suela FG/MG adecuada para campos de césped natural y artificial.
 - Diseño aerodinámico para una velocidad superior en el campo.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

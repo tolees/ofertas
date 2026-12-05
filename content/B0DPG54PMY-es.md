@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cremallera completa con ajuste regular
 - Bolsillo y bolsillos laterales con cremallera
+- Cremallera completa con ajuste regular
 - Diseño flexible y detalles reflectantes
 
 [🛒 Comprar!!!]({{< param buyurl >}})

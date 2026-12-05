@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Cuello: Redondo
+- Desigual
+- Estampado floral
 - Manga: Larga
 - Fit: Regular
-- Estampado floral
-- Desigual
-- Cuello: Redondo
 - Largo: Midi
 
 [🛒 Comprar!!!]({{< param buyurl >}})

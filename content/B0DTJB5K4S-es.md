@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Logotipo en la parte delantera con corazón con alas
 - Sudadera de cuello redondeado con acanalado en puños, dobladillo y cuello
+- Logotipo en la parte delantera con corazón con alas
 - 85 % algodón, 15 % poliéster
 
 [🛒 Comprar!!!]({{< param buyurl >}})

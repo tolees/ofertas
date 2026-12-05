@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Marca lineal ubicada en el centro con el texto "New Balance"
-- Gran marca N
 - Suela acolchada inspirada en las zapatillas de trail running 355.
+- Gran marca N
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DWY131LR{{</world>}}

@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Corte grande
 - Camiseta monocolor para hombre en corte XXL
 - Mangas largas y superpuestas
-- Corte grande
-- Siguiente casco
 - Hecho de algodón
+- Siguiente casco
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09RX2NKGD{{</world>}}

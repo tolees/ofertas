@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Bloques de color en contraste en los hombros y el dobladillo
-- Cremallera completa
-- Logotipo PUMA Cat en la parte izquierda del pecho
 - Sin forro
 - Bajos elásticos
+- Cremallera completa
+- Logotipo PUMA Cat en la parte izquierda del pecho
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07XCX14FZ{{</world>}}

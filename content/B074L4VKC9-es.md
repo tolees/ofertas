@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Lavable a
-- Entresuela ligera y flexible que absorbe los golpes
-- Parte superior de punto de malla suave y plana con cordones elásticos en la parte delantera
 - Zapatillas deportivas con diseño de deslizamiento
+- Entresuela ligera y flexible que absorbe los golpes
+- Lavable a
+- Parte superior de punto de malla suave y plana con cordones elásticos en la parte delantera
 - Skechers Plantilla acolchada de espuma viscoelástica
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- CLÁSICOS CÓMODOS: Este pantalón corto destaca por su tejido suave y agradable y su alto nivel de confort. Es ideal para dormir o relajarse en casa.
 - CÓMODO Y ELEGANTE: El pantalón corto lounge de Tommy Hilfiger convence por su material suave y su gran comodidad. Los detalles distintivos de la marca en el lateral aportan al pantalón un toque especial.
-- CALIDAD DEMOSTRADA: Desde 1985, esta marca de diseñador lleva demostrando por todo el mundo la calidad y la ligereza mediante una gran variedad de diseños en los míticos colores azul oscuro, blanco y rojo.
 - MATERIAL Y CUIDADO: Pantalón corto confeccionado con 50 % algodón de la iniciativa Better Cotton y 50 % poliéster reciclado. Se puede lavar a máquina y secar en secadora.
+- CALIDAD DEMOSTRADA: Desde 1985, esta marca de diseñador lleva demostrando por todo el mundo la calidad y la ligereza mediante una gran variedad de diseños en los míticos colores azul oscuro, blanco y rojo.
+- CLÁSICOS CÓMODOS: Este pantalón corto destaca por su tejido suave y agradable y su alto nivel de confort. Es ideal para dormir o relajarse en casa.
 - AJUSTE PERFECTO: Los shorts holgados de diseño minimalista ofrecen la máxima comodidad. Gracias a la cintura elástica, el pantalón se ajusta perfectamente y permite una total libertad de movimientos en la cama.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

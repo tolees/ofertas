@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bloc de dibujo para niños A4
-- Ideal a partir de los 5 años
-- Dibujar permite a los más pequeños dejar volar su imaginación
 - Gramaje del papel: 90g
+- Dibujar permite a los más pequeños dejar volar su imaginación
+- Ideal a partir de los 5 años
+- Bloc de dibujo para niños A4
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00CA34YOS{{</world>}}

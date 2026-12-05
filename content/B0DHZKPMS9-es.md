@@ -29,12 +29,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Forro textil
-- Suela de goma
-- Horma clásica
-- Empeine textil
 - Forro textil
+- Empeine textil
 - Mediasuela Cloudfoam
 - Contiene al menos un 20% de material reciclado
+- Suela de goma
+- Horma clásica
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DHZKPMS9{{</world>}}

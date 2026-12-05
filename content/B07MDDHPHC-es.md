@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Incluye una pieza para formar a broly en versión super saiyan; colecciónalas todas
-- 17 puntos de articulación
 - 17 cm de alto
-- Figura con alto nivel de detalle
 - Manos intercambiables
+- Figura con alto nivel de detalle
+- 17 puntos de articulación
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07MDDHPHC{{</world>}}

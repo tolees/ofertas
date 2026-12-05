@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Amortiguación LIGHTMOTION
-- Empeine de malla acolchada
 - Suela de goma
+- Amortiguación LIGHTMOTION
 - Horma clásica
+- Empeine de malla acolchada
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CYN2673P{{</world>}}

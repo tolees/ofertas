@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela de goma duradera para una tracción óptima
 - Amortiguación de gel para una comodidad superior
+- Suela de goma duradera para una tracción óptima
 - Diseño transpirable para mantener los pies frescos
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Instrucciones de cuidado: apto para lavadora
 - Tipo de estiramiento: Medium Stretch
-- Ajuste: Slim Straight
 - Composición: 98 por ciento de algodón y 2 por ciento de elastano
 - Jeans Pantalones Largos
+- Ajuste: Slim Straight
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D6NMBBC9{{</world>}}

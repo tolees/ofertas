@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Lot De 2 Culottes Maxi En Coton
 - Parfaite tenue toute au long de la journée grâce à sa forme confortable
+- Lot De 2 Culottes Maxi En Coton
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00O8GRAPA{{</world>}}

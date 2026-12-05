@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Empeine sintético y textil
 - Horma clásica
-- Forro textil
 - Cordones
+- Empeine sintético y textil
+- Forro textil
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FB3Z81P4{{</world>}}

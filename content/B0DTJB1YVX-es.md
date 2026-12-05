@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Auténtico denim elástico negro lavado
-- El estilo de 5 bolsillos se adapta al corte flaco
 - 98% algodón, 2% elastano
+- El estilo de 5 bolsillos se adapta al corte flaco
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DTJB1YVX{{</world>}}

@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Bolsillo interior de fuelle.
 - Cierre de cremallera.
+- Bolsillo interior de fuelle.
 - 28 x 14 x 9
 
 [🛒 Visítala!!!]({{< param buyurl >}})

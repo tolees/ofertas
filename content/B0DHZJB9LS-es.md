@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Empeine textil
+- Forro textil
+- Horma clásica
 - Cierre de cordones
 - Mediasuela Cloudfoam
-- Forro textil
-- Empeine textil
-- Horma clásica
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DHZJB9LS{{</world>}}

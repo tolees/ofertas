@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Entresuela con AMPLIFOAM para mayor estabilidad
 - Ideal para senderismo y excursiones ligeras
 - Suela con tacos para tracción en caminos de tierra.
+- Entresuela con AMPLIFOAM para mayor estabilidad
 - Parte superior duradera con refuerzos
 - Amortiguación de gel en el talón para mayor comodidad
 

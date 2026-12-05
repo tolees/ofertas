@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuerpo: 100% poliéster
 - Pantalones: cintura elástica con cordón.
 - Chaqueta: cremallera completa
+- Cuerpo: 100% poliéster
 - Lavar a máquina
 
 [🛒 Comprar!!!]({{< param buyurl >}})

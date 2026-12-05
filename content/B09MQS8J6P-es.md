@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Protector Hepatico del Perro con Hepatogreen Solucion Oral 50ml Drasanvi | Solucion Oral con Jeringa Dosificadora para Facilitar la Toma Diaria en Perros de Cualquier Tamano y Raza Dr Green'
-date: 2026-12-02 19:42:15
+date: 2026-12-04 18:03:16
 image: 'https://m.media-amazon.com/images/I/412IvbLEgbL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09MQS8J6P/?tag=tolees-21'
 descuento: '47.08'
-average: '9.91'
+average: '9.74'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

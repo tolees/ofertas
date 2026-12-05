@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Cecotec Plancha de Pelo con Aire - Doble Placa Calefactora - 2 Accesorios - AirLisse 2in1 ForceDry Duo Black. 1000W 112000rpm 3 Modos Flujo de Aire 13 m/s Motor Brushless Función Plasma'
-date: 2026-12-03 16:29:39
+date: 2026-12-05 01:50:38
 image: 'https://m.media-amazon.com/images/I/411nPkjfzXL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GGC6621B/?tag=tolees-21'
 descuento: '41.26'
-average: '79.9'
+average: '77.9'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

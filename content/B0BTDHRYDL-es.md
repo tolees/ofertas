@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Chándal fabricado en tejido suave
-- Ofrece comodidad y libertad de movimiento
 - Ajuste ligero
 - Detalles distintivos de la marca
+- Chándal fabricado en tejido suave
+- Ofrece comodidad y libertad de movimiento
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BTDHRYDL{{</world>}}

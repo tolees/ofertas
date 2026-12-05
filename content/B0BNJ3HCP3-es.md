@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- SS RELAXED Fit WESTERN
-- Una camisa clásica con aspecto occidental
 - Corte holgado
+- SS RELAXED Fit WESTERN
 - Este producto es original Levis
+- Una camisa clásica con aspecto occidental
 - Con bolsillos de estilo occidental
 
 [🛒 Aquí!!!]({{< param buyurl >}})

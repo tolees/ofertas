@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- __Tejido: __ Tejido mezcla de poliéster y algodón
 - __Visera: __ visera curva
-- __Construcción: __ Construcción de 6 paneles
 - __Cierre: __cierre a presión
+- __Construcción: __ Construcción de 6 paneles
+- __Tejido: __ Tejido mezcla de poliéster y algodón
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DB2V8WXP{{</world>}}

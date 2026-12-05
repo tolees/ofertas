@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Cierre de cremallera con botón
 - Cinta distintiva en la cadera
 - Pequeño bolsillo delantero
 - Sarga de algodón elástico
-- Cierre de cremallera con botón
 - Dos bolsillos ribeteados en diagonal en la cintura
 
 [🛒 Aquí!!!]({{< param buyurl >}})

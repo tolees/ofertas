@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Dimensiones de la piedra de cocción: 37 x 23 cm perfecta para poder transportarla a donde quieras
-- Raclette para 8 personas y plancha de piedra natural ideal para la preparación de carne, pescado y verduras sin añadir grasas
-- Acero inoxidable
-- Mangos de madera natural, recubrimiento antiadherente, pies antideslizantes y placa extraíble fácil de limpiar
-- Accesorios: 8 sartenes antiadherentes y manual de uso
 - Potencia: 1400 w y seguridad anti-sobrecalentamiento para cocinar de manera rápida y segura
+- Mangos de madera natural, recubrimiento antiadherente, pies antideslizantes y placa extraíble fácil de limpiar
+- Dimensiones de la piedra de cocción: 37 x 23 cm perfecta para poder transportarla a donde quieras
+- Acero inoxidable
 - Temperatura ajustable, termostato con luz indicadora y temperatura ajustable
+- Accesorios: 8 sartenes antiadherentes y manual de uso
+- Raclette para 8 personas y plancha de piedra natural ideal para la preparación de carne, pescado y verduras sin añadir grasas
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B07HJD9RC5{{</world>}}

@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Zapatillas casual
 - Suela con tracción de goma antideslizante
+- Zapatillas casual
 - Adecuada para actividades deportivas
 
 [🛒 Visítala!!!]({{< param buyurl >}})

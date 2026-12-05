@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Material de calidad
 - Ofrece comodidad y libertad de movimiento
-- Tejido ligero
 - Detalles distintivos de la marca
+- Tejido ligero
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09XJ4YBYR{{</world>}}

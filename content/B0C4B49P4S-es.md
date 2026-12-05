@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- corte ajustado
 - Tecnología Dri-Fit
 - Camisa manga corta
-- corte ajustado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0C4B49P4S{{</world>}}

@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Mediasuela de aspecto vulcanizado
 - Forro textil
 - Parte de nobuk sintético
+- Mediasuela de aspecto vulcanizado
 - Horma clásica
 
 [🛒 Visítala!!!]({{< param buyurl >}})

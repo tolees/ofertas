@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Resistente al agua
 - Fabricado en España
-- Panama Jack Botas Chelsea para mujer, color negro y negro
+- Resistente al agua
 - Altura del tacón: 3,00 cm
+- Panama Jack Botas Chelsea para mujer, color negro y negro
 - Principal Material: napa impermeable, material de revestimiento: natural Fur/Real Fur Sole. Material: caucho natural interior de la sola. Insert: sí
 
 [🛒 Aquí!!!]({{< param buyurl >}})

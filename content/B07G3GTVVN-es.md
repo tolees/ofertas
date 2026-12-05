@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Slim fit jeans
 - materialFabricComposition: 99% Cotton, 1% Elastane
-- Care Label:
-- Mid rise
 - Slim Fit
+- Care Label:
+- Slim fit jeans
+- Mid rise
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07G3GTVVN{{</world>}}

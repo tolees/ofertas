@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Rico en proteína y bajo en grasa
 - Cantidad: 100 gramos
 - Utilizar como un regalo o recompensa en cualquier momento o bien como parte de una dieta equilibrada
-- 100% Natural y Fresco
-- Rico en proteína y bajo en grasa
-- La siguiente información se aplica a cada unidad del paquete
 - Alimento complementario para perros con un delicioso sabor
+- 100% Natural y Fresco
+- La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CN2RW9X1{{</world>}}

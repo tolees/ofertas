@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Desigual
-- Largo: Midi
 - Manga: Larga
-- Fit: Straight
 - Estampado Arty
+- Largo: Midi
+- Fit: Straight
 - Cuello: Redondo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

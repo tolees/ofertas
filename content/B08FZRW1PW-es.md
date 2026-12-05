@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cintura media
-- Material composición: 98% algodón, 2% elastano
-- Pantalón cargo
 - Bolsillos con solapas en cada pierna
+- Cintura media
+- Pantalón cargo
+- Material composición: 98% algodón, 2% elastano
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B08FZRW1PW{{</world>}}

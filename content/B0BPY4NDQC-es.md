@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tipo de producto: RELOJ
 - Marca: BERING
 - BERING Reloj Classic 12034-808 Mujer Acero Verde
+- Tipo de producto: RELOJ
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BPY4NDQC{{</world>}}

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tipo de producto: teléfono celular
-- Memoria: 64 GB
-- Contenido del envío: 1 unidad
 - Color: negro
+- Memoria: 64 GB
+- Tipo de producto: teléfono celular
+- Contenido del envío: 1 unidad
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09ZV9ZZKW{{</world>}}

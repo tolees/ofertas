@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Ideal para los fríos meses de invierno
 - Puños acanalados
+- Ideal para los fríos meses de invierno
 - Bolsillos en el pecho, bolsillos delanteros
 
 [🛒 Visítala!!!]({{< param buyurl >}})

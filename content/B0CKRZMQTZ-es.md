@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Horma clásica
-- Tacto suave
-- Suela de goma
 - Cierre de cordones
+- Tacto suave
 - Contiene al menos un 20% de materiales reciclados y renovables
+- Horma clásica
+- Suela de goma
 - Empeine de piel sintética
 - Plantilla Cloudfoam Comfort
 - Forro textil

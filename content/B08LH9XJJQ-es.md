@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Dimensiones: 475×78×83mm eso: 577 gr owered by woxter
 - Tipo de conectividad: Auxiliar
+- Dimensiones: 475×78×83mm eso: 577 gr owered by woxter
 - Alimentación por toma USB 5v, cable de audio con conexión de 3,5mm, rueda de volumen y desconexión de LEDs en la parte trasera
 - Conexión por cable de 3,5mm compatible con televisiones, pc, smartphones, mp3, mp4
 - Barra de sonido de diseño elegante con luces RGB desconectables que darán un toque de color a tu sala

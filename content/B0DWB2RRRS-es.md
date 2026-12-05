@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Tejido con textura
 - Fit: Regular
 - Desigual
-- Cuello: Redondo
-- Tejido con textura
-- Manga: Larga
 - Fit: Regular
+- Manga: Larga
+- Cuello: Redondo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DWB2RRRS{{</world>}}

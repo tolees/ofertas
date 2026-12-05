@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Top Mujer || Materiales de larga duración || Altura del tacón: /
-- Ropa de Calle
-- Descubre todas las marcas de EMP!
 - Top con las siguientes características:
 - Merch para fans y divertido
+- Descubre todas las marcas de EMP!
+- Ropa de Calle
+- Top Mujer || Materiales de larga duración || Altura del tacón: /
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0B4V3YSD9{{</world>}}

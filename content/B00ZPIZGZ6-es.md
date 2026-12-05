@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Libre de parabenos y apta para ojos sensibles y usuarias de lentes de contacto
-- El cepillo elevador máximiza las pestañas desde la primera pasada
-- Máscara de pestañas que da volumen y levanta las pestañas
-- Proporciona unas pestañas curvadas y gruesas sin grumos
 - Fórmula que curva las pestañas manteniendo la flexibilidad sin endurecerlas
+- El cepillo elevador máximiza las pestañas desde la primera pasada
+- Proporciona unas pestañas curvadas y gruesas sin grumos
+- Máscara de pestañas que da volumen y levanta las pestañas
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00ZPIZGZ6{{</world>}}

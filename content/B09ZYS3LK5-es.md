@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Color intenso
 - Tecnología Color Protect para un color inalterable
 - Comodidad
-- Color intenso
 - Textura cremosa y suave
 - Larga duración, hasta 8h
 

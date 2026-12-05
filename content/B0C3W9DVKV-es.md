@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bolsa de gimnasio para llevar lo esencial
 - Construcción de tela duradera
+- Bolsa de gimnasio para llevar lo esencial
 - PUMA Marca teamGOAL para mayor estilo
 - Cierre de cordón para un fácil acceso
 

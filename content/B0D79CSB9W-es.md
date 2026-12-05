@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Forro: 63% piel de cerdo - 37% tela (100% poliéster reciclado)
 - Material exterior: 75% poliéster reciclado - 25% sintético (80% TPU - 20% PU)
 - Color: gris pastel
+- Forro: 63% piel de cerdo - 37% tela (100% poliéster reciclado)
 - Suela: 100% caucho vulcanizado
 
 [🛒 Comprar!!!]({{< param buyurl >}})

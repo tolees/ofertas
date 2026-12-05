@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Ancho: estándar
+- Tipo de puntera: redondeada
 - La estructura de soporte ligero estabiliza el pie dentro de la bota para permitir cambios de dirección rápidos
 - Cierre: de cordones
-- Tipo de puntera: redondeada
 - Tipo de talón: plano
-- Ancho: estándar
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DJ8ZTQ64{{</world>}}

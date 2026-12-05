@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello redondo
 - Diseño sencillo
+- Cuello redondo
 - Ofrece comodidad
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cómodo
-- Clásico
-- Camiseta Para hombre
 - Cuello redondo y serigrafía estampada en el pecho
 - Corte normal
+- Cómodo
+- Camiseta Para hombre
+- Clásico
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0825N4KDX{{</world>}}

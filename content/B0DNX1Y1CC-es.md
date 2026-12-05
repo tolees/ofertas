@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte : Corte relaxed
-- Cuello : Capucha
 - Manga : Manga larga
+- Cuello : Capucha
 - Artículo : Sudadera con capucha
+- Corte : Corte relaxed
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DNX1Y1CC{{</world>}}

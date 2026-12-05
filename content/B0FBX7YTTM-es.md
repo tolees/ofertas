@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre: cordones
 - Parte superior: sintética
+- Cierre: cordones
 - Suela: goma
 
 [🛒 Visítala!!!]({{< param buyurl >}})

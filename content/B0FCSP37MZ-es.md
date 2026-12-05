@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Sudadera de corte recto
-- Cuello alto y cierre con cremallera
-- Sudadera de media cremallera
 - Manga larga
+- Sudadera de media cremallera
+- Cuello alto y cierre con cremallera
+- Sudadera de corte recto
 - Mangas caídas y volumen
 
 [🛒 Visítala!!!]({{< param buyurl >}})

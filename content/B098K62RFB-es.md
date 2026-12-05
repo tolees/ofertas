@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- PEPE JEANS FINSBURY DENIM Men 32
-- 17% poliéster
 - Flaco
+- 17% poliéster
+- PEPE JEANS FINSBURY DENIM Men 32
 - 80% algodón
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Fabricante: Beiersdorf AG Eucerin, Deutschland
 - para la piel seca a muy seca
+- Dermocosméticos de la Farmacia (PZN: 11678159)
 - Loción para aplicar sobre la piel
 - cuidado médico de la piel de alta calidad
-- Dermocosméticos de la Farmacia (PZN: 11678159)
+- Fabricante: Beiersdorf AG Eucerin, Deutschland
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B01MEBLP9U{{</world>}}

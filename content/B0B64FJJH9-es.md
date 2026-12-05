@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Camiseta de manga corta de algodón lavado con logotipo impreso en el pecho.
 - Fabricado con 100 % algodón sostenible
+- Camiseta de manga corta de algodón lavado con logotipo impreso en el pecho.
 - PORTOBELLO ORGÁNICO
 
 [🛒 Comprar!!!]({{< param buyurl >}})

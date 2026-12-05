@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - MOCHILA MANHATTAN II
-- PESO: 0,875 KG
-- SOLAPA DE BOLSAS
-- BOLSO
 - 100% POLIURETANO
+- BOLSO
+- SOLAPA DE BOLSAS
+- PESO: 0,875 KG
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F11RRZ1B{{</world>}}

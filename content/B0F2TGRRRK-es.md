@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'DRAGON QUEST I & II HD-2D Remake'
-date: 2026-12-03 10:20:31
+date: 2026-12-04 14:06:00
 image: 'https://m.media-amazon.com/images/I/51li7osESQL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F2TGRRRK/?tag=tolees-21'
 descuento: '58.34'
-average: '42.96700000000007'
+average: '42.349047619047688'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

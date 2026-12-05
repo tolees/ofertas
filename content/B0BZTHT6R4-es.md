@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Composición: 69 por ciento Bci Cotton 31 por ciento Lyocell
-- Ajuste: corte de pierna ancha
-- Cierre: cierre de cremallera y botón
 - Instrucciones de cuidado: apto para lavadora
+- Ajuste: corte de pierna ancha
+- Composición: 69 por ciento Bci Cotton 31 por ciento Lyocell
 - Vaqueros Pantalones Largos
+- Cierre: cierre de cremallera y botón
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BZTHT6R4{{</world>}}

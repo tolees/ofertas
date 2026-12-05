@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Marca: Skechers
 - Estilo de la punta: punta cerrada"
-- Tipo de patrón: sólido
-- Tipo de cierre: tirar
+- Marca: Skechers
 - Tipo de tacón: sin tacón
+- Tipo de cierre: tirar
+- Tipo de patrón: sólido
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BJ2769FH{{</world>}}

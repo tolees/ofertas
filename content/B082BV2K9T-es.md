@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Camiseta sin mangas para hombre
-- Cuello redondo y estampado gráfico en la parte frontal
 - Cómodo
-- Corte normal
 - Características incluyen: tejido en punto jersey de algodón
+- Cuello redondo y estampado gráfico en la parte frontal
+- Corte normal
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B082BV2K9T{{</world>}}

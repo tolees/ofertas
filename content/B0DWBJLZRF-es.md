@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Desigual
-- Cuello: en V
 - Manga: Larga
-- Fit: Regular
-- Cierre: de Botón
+- Cuello: en V
 - Estampado a rayas
+- Fit: Regular
+- Desigual
+- Cierre: de Botón
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DWBJLZRF{{</world>}}

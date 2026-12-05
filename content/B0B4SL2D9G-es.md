@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material: algodón
-- Logotipo básico
-- Basic T-Shirt
-- Color del fabricante: gris pastel
 - Número de artículo: 100501-666
+- Color del fabricante: gris pastel
+- Basic T-Shirt
+- Logotipo básico
+- Material: algodón
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0B4SL2D9G{{</world>}}

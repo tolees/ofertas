@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Transpirables y cómodas
 - Con un tacón bajo
+- Transpirables y cómodas
 - Presentan un estilo informal
 
 [🛒 Comprar!!!]({{< param buyurl >}})

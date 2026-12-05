@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Manga larga
 - Color liso
-- Jersey para mujer de la marca danesa PIECES
-- Ajuste informal
 - Cuello redondo
-- Hombros superpuestos
+- Ajuste informal
+- Jersey para mujer de la marca danesa PIECES
 - Costuras en el dobladillo, cuello y puños
+- Manga larga
+- Hombros superpuestos
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0968S9YWL{{</world>}}

@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - entresuela de EVA
-- Inserto NB Comfort
 - Parte superior en material sintético
+- Inserto NB Comfort
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DLVBP4ZS{{</world>}}

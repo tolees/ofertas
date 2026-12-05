@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Amortiguación ligera de EVA
+- Suela resistente para uso urbano
 - Diseño de estilo de vida deportivo
 - Comodidad para el uso diario
-- Suela resistente para uso urbano
-- Amortiguación ligera de EVA
 - Parte superior transpirable
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

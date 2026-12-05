@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Refined chino pants with no wrinkle technology
 - Wrinkle-free stretch cotton blend fabric
 - Zip fly
-- Straight fit
+- Refined chino pants with no wrinkle technology
 - Flexible Comfort Waistband
-- Welt pockets
 - Signature Khaki Straight
+- Straight fit
+- Welt pockets
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DN1R2N3C{{</world>}}

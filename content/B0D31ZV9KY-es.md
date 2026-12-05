@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Empeine de ante
-- Forro textil
-- Cierre de cordones
 - Suela de goma cosida
+- Empeine de ante
+- Cierre de cordones
+- Forro textil
 - Horma clásica
 - Contiene al menos un 20% de material reciclado
 

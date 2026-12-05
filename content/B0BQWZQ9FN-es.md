@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Pantalón corto MT RR 2.5L RaiJ ACEMAR
-- Ropa deportiva Azul de la marca adidas
 - Pantalón corto para practicar Yoga de Hombre
+- Ropa deportiva Azul de la marca adidas
 - Los productos deportivos de la marca adidas están diseñados para que disfrutes de tu deporte favorito sin preocuparte de nada más que rendir al máximo
+- Pantalón corto MT RR 2.5L RaiJ ACEMAR
 - Ropa deportiva fabricada con materiales de primera calidad que se adaptan a cualquier actividad deportiva
 
 [🛒 Comprar!!!]({{< param buyurl >}})

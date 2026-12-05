@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Vegano
 - Almohadilla para talón
+- Vegano
 - Slip-ins
 - Espuma de memoria
 - Lavable a

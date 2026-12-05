@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Logotipo en el talón en bajo relieve
 - Un modelo imprescindible para diario
-- Detalles distintivos de la marca
+- Logotipo en el talón en bajo relieve
 - Caña baja
+- Detalles distintivos de la marca
 - Silueta sencilla
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

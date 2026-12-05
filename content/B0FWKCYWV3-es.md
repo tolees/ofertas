@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Función de apagado automático de la luz después de 15 minutos
-- Luz LED de bajo consumo con función de cambio de color que proporciona una iluminación suave y tranquilizadora para los niños.
 - Diseño de Spiderman, ¡juega con tu héroe!
 - Cambio de color: azul, amarillo, rojo y verde
+- Luz LED de bajo consumo con función de cambio de color que proporciona una iluminación suave y tranquilizadora para los niños.
+- Función de apagado automático de la luz después de 15 minutos
 - Función de altavoz con cable auxiliar de doble cabeza (incluido)
 
 [🛒 Aquí!!!]({{< param buyurl >}})

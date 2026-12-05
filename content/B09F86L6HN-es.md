@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suéter fabricado por Tommy Hilfiger
 - Atuendo: atuendo casual
+- Suéter fabricado por Tommy Hilfiger
 - Adecuado para: clima frío
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

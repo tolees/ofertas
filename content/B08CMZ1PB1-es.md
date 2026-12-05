@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Material exterior: sintético
-- Material interior: sintético
 - Pull On
+- Material interior: sintético
 - Suela: goma
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

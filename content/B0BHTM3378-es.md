@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Bolsillos en las costuras laterales
-- Prenda ajustada de arriba abajo
-- Talle superalto
 - Costuras con forma en la parte posterior
 - Bolsillos traseros con ribete doble y un botón
+- Talle superalto
+- Prenda ajustada de arriba abajo
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BHTM3378{{</world>}}

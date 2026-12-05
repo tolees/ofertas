@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Bolsillos con cremallera ykk
-- Capucha ajustable
 - Aislamiento soplable sintético
+- Capucha ajustable
 - Cremallera ykk
 - Artículos entregados: 1x helly hansen womens w active puffy jacket - ins jacket baby troope m
 

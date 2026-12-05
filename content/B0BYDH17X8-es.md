@@ -28,16 +28,16 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Instrucciones de lavado: Humedecer con un paño, limpiar con un cepillo suave con jabón neutro y aclarar de nuevo con un paño. Dejar secar al sol.
-- Material de la suela: Goma
-- Tipo de cierre: Cordones
-- Tallaje correcto, elige tu talla habitual
-- Suela:
-- Composición: 60% Textil + 40% Piel sintética
-- Público: Unisex
 - Color: Negro Negro
-- Tecnologías: Estrobel, K-Flex, Phylon Tech, Pro Lace, Textile Upper, Thermo-Tech, Ultragrip
+- Material de la suela: Goma
+- Público: Unisex
 - Deporte: Running
+- Tallaje correcto, elige tu talla habitual
+- Instrucciones de lavado: Humedecer con un paño, limpiar con un cepillo suave con jabón neutro y aclarar de nuevo con un paño. Dejar secar al sol.
+- Composición: 60% Textil + 40% Piel sintética
+- Suela:
+- Tecnologías: Estrobel, K-Flex, Phylon Tech, Pro Lace, Textile Upper, Thermo-Tech, Ultragrip
+- Tipo de cierre: Cordones
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BYDH17X8{{</world>}}

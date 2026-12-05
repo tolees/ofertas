@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ofrecen una comodidad óptima
 - Estilo casual
+- Ofrecen una comodidad óptima
 - Con trabillas para cinturón
 - Este producto es original Levis
 

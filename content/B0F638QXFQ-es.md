@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Puntera en T y talón de gamuza
 - PUMA Tira en los laterales
 - PUMA No. 1 logotipo en la lengüeta
-- Puntera en T y talón de gamuza
 - Cierre de cordones
 - Soft-Foam +: plantilla cómoda diseñada para proporcionar una amortiguación suave gracias a su talón extra grueso
 

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Rizomas de hosta a la venta
-- Época de floración: Florece de verano a otoño
 - Equipo de bajo mantenimiento, apto para jardineros de todos los niveles
+- Rizomas de hosta a la venta
 - Difícil de sobrevivir en condiciones de humedad
+- Época de floración: Florece de verano a otoño
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0G4V4QPS6{{</world>}}

@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Transpirable
 - Rápido y fácil de poner
-- Cierre con cordones y cremallera
 - Plantilla extraíble
+- Cierre con cordones y cremallera
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D6NFT81K{{</world>}}

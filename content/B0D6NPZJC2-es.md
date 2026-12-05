@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Forma del tacón: plano
-- Ancho del zapato: mediano
 - Nivel de resistencia al agua: no impermeable
+- Ancho del zapato: mediano
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D6NPZJC2{{</world>}}

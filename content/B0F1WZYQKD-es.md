@@ -28,16 +28,16 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Peso: 256 g (talla 38 1/2)
-- Drop de la mediasuela: 6 mm (talón: 28 mm, antepié: 22 mm)
 - Mediasuela Bounce 2.0
-- Forro textil
-- Drop: 6 mm (talón: 28 mm / antepié: 22 mm)
-- Horma clásica
-- Suela de goma
-- Peso: 256 g (talla 38 2/3)
-- Cierre de cordones
 - Empeine de malla
+- Drop: 6 mm (talón: 28 mm / antepié: 22 mm)
+- Forro textil
+- Peso: 256 g (talla 38 1/2)
+- Peso: 256 g (talla 38 2/3)
+- Suela de goma
+- Drop de la mediasuela: 6 mm (talón: 28 mm, antepié: 22 mm)
+- Horma clásica
+- Cierre de cordones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F1WZYQKD{{</world>}}

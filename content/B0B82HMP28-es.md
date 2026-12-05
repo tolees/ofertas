@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Material de la suela EVA
-- Altura Tacón Bajo (de 1 A 3 cm)
-- Tipo de tacón Plano
 - Tipo de cierre Cordones
+- Tipo de tacón Plano
 - Material principal Textil
+- Altura Tacón Bajo (de 1 A 3 cm)
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0B82HMP28{{</world>}}

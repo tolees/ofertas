@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Caja Acero inoxidable, esfera Gris
 - Movimiento Cuarzo
-- Resistente al agua: 50m
 - Diámetro caja: 35mm
+- Resistente al agua: 50m
+- Caja Acero inoxidable, esfera Gris
 - Brazalete Negro Acero inoxidable
 
 [🛒 Comprar!!!]({{< param buyurl >}})

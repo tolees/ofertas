@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tejido transpirable
 - 70% poliéster (reciclado) / 30% algodón
-- Diseño New Lift
-- AEROREADY
-- Corte clásico
 - Tejido transpirable
+- AEROREADY
+- Tejido transpirable
+- Diseño New Lift
+- Corte clásico
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BP7KXGY8{{</world>}}

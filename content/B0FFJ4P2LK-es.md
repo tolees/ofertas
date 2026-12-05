@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- 80% caucho, 20% caucho reciclado
-- Color: negro
 - Forro: 61% piel de vacuno, 30% piel de cerdo, 9% textil 79% poliéster reciclado, 21% látex
+- Color: negro
+- 80% caucho, 20% caucho reciclado
 - Material : 89% piel de vacuno, 11% textil 79% poliéster reciclado, 21% látex
 
 [🛒 Visítala!!!]({{< param buyurl >}})

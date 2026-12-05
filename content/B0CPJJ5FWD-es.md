@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Logotipo de Nike en el frente
 - Corte normal
+- Logotipo de Nike en el frente
 - Tela Suave
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

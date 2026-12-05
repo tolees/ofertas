@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Kipling Creativity Xl Monedero Bolsas y Estuches Extra Grandes Blue Bleu 2 Azul'
-date: 2026-09-17 12:53:39
+date: 2026-12-05 09:19:48
 image: 'https://m.media-amazon.com/images/I/31DhlGDHdkL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08CXRNMMX/?tag=tolees-21'
 descuento: '50.00'
-average: '19.0375'
+average: '19.341666666666669'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

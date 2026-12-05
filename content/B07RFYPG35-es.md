@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Provides comfort
-- Inset pockets
 - Drawstring closure
+- Inset pockets
 - An original look
 - Back pocket
 

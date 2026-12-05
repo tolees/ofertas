@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Grapas: 24/6 26/6.
-- Capacidad de carga aproximada: 70 grapas.
 - Capacidad de grapado: 20 hojas (2,2 mm).
+- Capacidad de carga aproximada: 70 grapas.
 - Con cuerpo de plástico amarillo fluo y con botón a presión que facilita la recarga de grapas y visor de grapas.
 - No incluye grapas.
 

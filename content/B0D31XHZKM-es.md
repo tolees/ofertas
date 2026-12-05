@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Empeine de ante
+- Forro textil
 - Cierre de cordones
 - Horma clásica
-- Forro textil
-- Empeine de ante
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D31XHZKM{{</world>}}

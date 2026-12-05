@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Cecotec Cepillo Moldeador de Pelo con Aire AirGlisse 18in1 Champagne Ice | Versión 2026 Rizos duraderos Alisa Tecnología Infinity que sella peinados Infinidad de peinados Rotativo 18 accesorios'
-date: 2026-11-27 11:06:06
+date: 2026-12-05 15:31:44
 image: 'https://m.media-amazon.com/images/I/41mzkn5oWkL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0HCVJPWNF/?tag=tolees-21'
 descuento: '35.84'
-average: '189.0'
+average: '185.66666666666666'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

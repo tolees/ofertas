@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Polo de manga larga
-- Cuello de tela con soporte de cuello y estampado en el pecho
 - 100 % algodón
+- Cuello de tela con soporte de cuello y estampado en el pecho
+- Polo de manga larga
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DTJCVSZ5{{</world>}}

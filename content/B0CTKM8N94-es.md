@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Juego de 1000 piezas
 - Juego de mesa tipo puzzle
+- Juego de 1000 piezas
 - Momentos de diversión
 
 [🛒 Comprar!!!]({{< param buyurl >}})

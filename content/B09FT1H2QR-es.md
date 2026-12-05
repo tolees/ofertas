@@ -28,13 +28,13 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tapa dura y encuadernación con espiral wire-o
-- Páginas interiores con líneas punteadas.
 - Libretas bonitas para regalar.
+- Páginas interiores con líneas punteadas.
+- Tapa dura y encuadernación con espiral wire-o
 - Cuaderno de notas fabricado en España y diseñado por UO en nuestro bonito estudio de Valencia.
 - TAMAÑO A5 15x22cm
-- PAPEL extra opaco de 90gr con excelente calidad
 - Esta bonita libreta de puntos es perfecta para hacer bullet journal, diario y estudio.
+- PAPEL extra opaco de 90gr con excelente calidad
 - CUADERNO A5 con 100 hojas (200 páginas) y diseño exclusivo tanto en portada como en guarda (parte trasera de la portada).
 
 [🛒 Visítala!!!]({{< param buyurl >}})

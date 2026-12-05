@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Producto de alta calidad
 - Muy elegante
+- Producto de alta calidad
 - Muy cómodas
 - Muy prácticos
 

@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Estructura ligera y estable haya y PVC
 - Cerrado, ocupa muy poco espacio
 - Provisto de 18 radios independientes y extraíbles
-- Estructura ligera y estable haya y PVC
 - Tendedero radial con base de tres patas extraíbles que garantizan su estabilidad
 - Dimensiones abierto: H121 P112 A112 cm Dimensiones cerrado: H171 P17 A14 cm
 

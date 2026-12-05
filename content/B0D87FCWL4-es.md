@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Estilo clásico
 - Fabricado con materiales sostenibles
+- Estilo clásico
 - Construcción duradera
 
 [🛒 Comprar!!!]({{< param buyurl >}})

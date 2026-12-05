@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Star Wars Speeder de Nieve Force Burner 75414 | Juguetes para niños de 7+ años nave con 3 minifiguras espadas láser moto de juguete regalo de cumpleaños 349 piezas'
-date: 2026-11-27 16:44:41
+date: 2026-12-05 10:01:06
 image: 'https://m.media-amazon.com/images/I/51V8fUqbWXL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DWDJPVC8/?tag=tolees-21'
 descuento: '40.01'
-average: '34.139166666666704'
+average: '33.973200000000034'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

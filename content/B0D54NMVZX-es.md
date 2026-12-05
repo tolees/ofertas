@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Un fit versátil con un tiro alto favorecedor
 - Llega hasta el tobillo
+- Un fit versátil con un tiro alto favorecedor
 - LEVIS TAB: Existen diferentes variaciones de la conocida lengüeta roja. Todos los productos son originales de Levis, no importa si pone LEVIS, Levis, no está escrito o es de otro color.
 - Con pernera recta clásica
 

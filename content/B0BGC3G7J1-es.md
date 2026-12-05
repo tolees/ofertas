@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Con detalles distintivos de la marca
-- Parte superior en ante y nailon
-- Puntera reforzada
 - Cierre con cordones
-- Parche con logotipo en la lengüeta
+- Con detalles distintivos de la marca
 - Tobillo y lengüeta acolchados
+- Puntera reforzada
+- Parche con logotipo en la lengüeta
+- Parte superior en ante y nailon
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BGC3G7J1{{</world>}}

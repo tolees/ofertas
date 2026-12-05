@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Suela de goma
-- Cierre de cordones
 - Horma clásica
+- Cierre de cordones
+- Suela de goma
 - Forro sintético
 
 [🛒 Visítala!!!]({{< param buyurl >}})

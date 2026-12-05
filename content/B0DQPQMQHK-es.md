@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Plata, brazalete de acero inoxidable
-- Resistente al agua hasta 50 m: se puede llevar al nadar en aguas poco profundas
-- Caja de 44 mm, ancho de banda de 18 mm, cristal mineral, movimiento de cuarzo con cronógrafo analógico, importado
 - Tipo de garantía:Fabricante; 2 años de garantía
+- Plata, brazalete de acero inoxidable
+- Caja de 44 mm, ancho de banda de 18 mm, cristal mineral, movimiento de cuarzo con cronógrafo analógico, importado
+- Resistente al agua hasta 50 m: se puede llevar al nadar en aguas poco profundas
 - Caja redonda de acero inoxidable con esfera azul
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

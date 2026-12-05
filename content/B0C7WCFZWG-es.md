@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Deep V-Neck Tee
-- V-neck
 - Short sleeves
+- Deep V-Neck Tee
 - Regular fit
+- V-neck
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0C7WCFZWG{{</world>}}

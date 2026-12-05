@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Logo de Calvin Klein grabado en la hebilla
-- Hebilla de metal cepillado rectangular
 - Confeccionado en piel granulada
+- Hebilla de metal cepillado rectangular
+- Logo de Calvin Klein grabado en la hebilla
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F4DCFRYC{{</world>}}

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Marca: Skechers
-- Artículo: 177918
 - Color: Multicolor
-- Modelo: Zapatillas
+- Artículo: 177918
 - Material: piel sintética
+- Marca: Skechers
+- Modelo: Zapatillas
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DT4SSNKQ{{</world>}}

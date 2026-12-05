@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Laterales dobles suaves y sin costuras, invisibles debajo de la ropa
 - Tirantes ajustables con el logo de la marca bordado
 - Copas con ligero relleno y aros moldeadores
+- Laterales dobles suaves y sin costuras, invisibles debajo de la ropa
 - Sedosa microfibra para suavidad sobre la piel
 - Cierre de corchete ajustable
 

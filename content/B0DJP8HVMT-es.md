@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Puño con vuelta
 - Talla única
+- Puño con vuelta
 - 100 % acrílico
 
 [🛒 Aquí!!!]({{< param buyurl >}})

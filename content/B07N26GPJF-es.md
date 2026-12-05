@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Gomas elásticas a ambos lados para mantener el equipaje organizado y cierre de combinación lateral para aumentar la seguridad. También incluye un cierre de combinación lateral para aumentar la seguridad
 - Múltiples formas de llevarlo: tirando de ella tipo trolley, al hombro con la bandolera ajustable con mosquetones o montándose encima
-- El peso máximo recomendado que soporta la maleta es de 30kg. (Perfecta para un niño de entre 3 y 7 años)
 - Ruedas delanteras dobles de giro multidireccional
 - Maleta correpasillos de 39 cm x 50 cm x 20 cm. Tiene una capacidad de 34L y pesa 2, 3 kg. y está fabricada en ABS, un material rígido y ligero
+- El peso máximo recomendado que soporta la maleta es de 30kg. (Perfecta para un niño de entre 3 y 7 años)
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07N26GPJF{{</world>}}

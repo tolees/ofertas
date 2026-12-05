@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'THE NORTH FACE NF0A89HRJK3 B NEVER STOP SYNTHETIC JACKET Jacket Unisex TNF BLACK Tamaño XS'
-date: 2026-12-03 10:14:11
+date: 2026-12-04 17:10:15
 image: 'https://m.media-amazon.com/images/I/31NaR2pqxBL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DFYYCK9V/?tag=tolees-21'
 descuento: '40.06'
-average: '51.165000000000006'
+average: '50.093333333333341'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Corte regular
 - Manga corta
-- Longitud regular
 - Tejido de punto individual
+- Longitud regular
 - Cuello redondo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

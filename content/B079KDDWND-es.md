@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material de lona duradero
-- Ojales para una alta transpirabilidad
-- Escudo bordado para el orgullo del equipo
 - 9Forty - Ajustable
+- Material de lona duradero
+- Escudo bordado para el orgullo del equipo
 - Marca: New Era
+- Ojales para una alta transpirabilidad
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B079KDDWND{{</world>}}

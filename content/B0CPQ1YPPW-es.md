@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Plantilla extraíble
 - Cómodo y ligero
+- Plantilla extraíble
 - Rápido y fácil de poner
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

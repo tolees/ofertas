@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Alta calidad
 - Brand: DeWalt
+- Alta calidad
 - Diseño funcional
 - Espada 40cm y cadena cromada contragolpe perfil 3/8"; para motosierras dewalt dcm575
 

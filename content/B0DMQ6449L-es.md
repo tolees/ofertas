@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material de la entresuela: espuma EVA
-- Material de la plantilla: plantilla Insite LuxComfort
-- Material superior: nailon con revestimiento de gamuza
 - Cierre: cierre de cordón
+- Material superior: nailon con revestimiento de gamuza
+- Material de la plantilla: plantilla Insite LuxComfort
+- Material de la entresuela: espuma EVA
 - Material de la suela: goma
 
 [🛒 Comprar!!!]({{< param buyurl >}})

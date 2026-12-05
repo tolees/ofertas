@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'Skechers Uno-Spread The Love 155507-WMLT Womens Sneakers White 39 EU'
-date: 2026-04-06 21:01:03
-image: 'https://m.media-amazon.com/images/I/41IMJBadLML._SL500_._SL400_.jpg'
+title: 'Skechers Mujer Uno Spread The Love Trainers White Durabuck W Multi Color Heart Print/Mesh 39 EU'
+date: 2026-12-04 14:09:36
+image: 'https://m.media-amazon.com/images/I/41uJzGN2utL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B08WRHD2G2-es Skechers Uno-Spread The Love 155507-WMLT Womens Sneakers...'
+slug: 'B08WRHD2G2-es Skechers Mujer Uno Spread The Love Trainers White Durabuck...'
 sku: 'B08WRHD2G2-es'
 tags: [ '🇪🇸', ]
-actualPrice: 46.99 EUR
+actualPrice: 51.99 EUR
 currency: EUR
-price: 46.99
+price: 51.99
 comparePrice: 99.95 EUR
-prodname: 'Skechers Uno-Spread The Love 155507-WMLT Womens Sneakers White 39 EU'
+prodname: 'Skechers Mujer Uno Spread The Love Trainers White Durabuck W Multi Color Heart Print/Mesh 39 EU'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08WRHD2G2/?tag=tolees-21'
-descuento: '52.99'
-average: '68.5566666666666'
+descuento: '47.98'
+average: '66.189999999999941'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
@@ -28,7 +28,6 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Synthetic Leather
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08WRHD2G2{{</world>}}

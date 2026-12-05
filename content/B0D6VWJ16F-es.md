@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Trabilla tejida en el talón
 - Detalles distintivos de la marca
+- Trabilla tejida en el talón
 - Con un estilo casual
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

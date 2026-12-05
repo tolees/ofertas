@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'adidas Adilette Shower Slides Chanclas Unisex adulto Core Black Core Black Core Black Core S96 54 2/3 EU'
-date: 2026-11-07 20:46:43
+date: 2026-12-05 13:18:33
 image: 'https://m.media-amazon.com/images/I/21-HlI0hHVL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0DHWKXSN4-es adidas Adilette Shower Slides Chanclas Unisex adulto Core...'
 sku: 'B0DHWKXSN4-es'
 tags: [ '🇪🇸', ]
-actualPrice: 13.77 EUR
+actualPrice: 10.5 EUR
 currency: EUR
-price: 13.77
+price: 10.5
 comparePrice: 28.0 EUR
 prodname: 'adidas Adilette Shower Slides Chanclas Unisex adulto Core Black Core Black Core Black Core S96 54 2/3 EU'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DHWKXSN4/?tag=tolees-21'
-descuento: '50.82'
-average: '14.729999999999999'
+descuento: '62.50'
+average: '13.319999999999999'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

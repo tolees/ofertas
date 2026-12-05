@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Parte superior fabricada con malla de poliéster 70% reciclado y cuello, cintas y cordones fabricados con poliéster 100% reciclado.
 - Borde de cuero recubierto de PU duradero
 - Membrana impermeable DryVent
-- Parte superior fabricada con malla de poliéster 70% reciclado y cuello, cintas y cordones fabricados con poliéster 100% reciclado.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CCS3P9XG{{</world>}}

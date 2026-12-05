@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Tecnología Nike React
 - Tecnología de Flywire
 - Relleno adicional en la pestaña
-- Tecnología Nike React
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0B6G1V4PY{{</world>}}

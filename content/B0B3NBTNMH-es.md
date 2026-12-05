@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Longitud/tamaño: acortado
-- Cuello: cuello redondo
 - Top para damas de danés
+- Longitud/tamaño: acortado
 - Tipo de producto: Top
+- Cuello: cuello redondo
 - Detalles: ribete con volantes
 
 [🛒 Aquí!!!]({{< param buyurl >}})

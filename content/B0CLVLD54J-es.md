@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Estilo de cintura: mediana
 - Lavable a
-- Tira de botones
 - 94 % algodón, 4 % elastomultiéster, 2 % elastano
+- Tira de botones
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CLVLD54J{{</world>}}

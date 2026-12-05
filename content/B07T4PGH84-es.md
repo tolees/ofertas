@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela de tracción flexible
 - Suela flexible ligera que absorbe los golpes
 - Plantilla acolchada de espuma viscoelástica
+- Suela de tracción flexible
 - Forro de tela suave para zapatos
 
 [🛒 Comprar!!!]({{< param buyurl >}})

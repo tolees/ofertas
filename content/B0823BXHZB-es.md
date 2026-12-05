@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Care Label:
 - Cotton
 - materialFabricComposition: 95% Cotton, 5% Elastane
-- Trunks
+- Care Label:
 - Detail
+- Trunks
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0823BXHZB{{</world>}}

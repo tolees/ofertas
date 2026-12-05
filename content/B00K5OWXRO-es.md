@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Anchura del zapato: Normal
 - Cierre: Cordones
+- Tipo de tacón: Plano
+- Anchura del zapato: Normal
 - Material exterior: Tela
 - Material de la suela: Caucho
 - Revestimiento: Tela
-- Tipo de tacón: Plano
 - Composición: Parte superior 100% algodón, Suela de caucho
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

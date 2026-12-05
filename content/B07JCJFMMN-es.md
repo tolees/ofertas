@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Longitud clásica para ajustarla fácilmente por dentro de los pantalones
 - Cuello oculto plano
 - Sin etiquetas para evitar la irritación
-- Algodón suave y transpirable
 - Costuras resistentes
+- Longitud clásica para ajustarla fácilmente por dentro de los pantalones
+- Algodón suave y transpirable
 - La tecnología de absorción de la humedad te mantiene seco y fresco
 
 [🛒 Visítala!!!]({{< param buyurl >}})

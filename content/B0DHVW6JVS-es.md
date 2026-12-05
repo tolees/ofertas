@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cordones
 - Peso: 440 g (talla 42 2/3)
-- Suela de goma
-- Plantilla OrthoLite y membrana de GORE-TEX
 - Empeine de tejido ripstop con refuerzos
 - Horma clásica
 - Drop de la mediasuela: 10 mm (talón: 32 mm, antepié: 22 mm)
+- Suela de goma
+- Plantilla OrthoLite y membrana de GORE-TEX
+- Cordones
 - Mediasuela de EVA LIGHTMOTION
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

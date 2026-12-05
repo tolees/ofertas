@@ -28,14 +28,14 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Composición: Malla
-- Cierre: Cordones
-- Material exterior: Cuero sintético
-- Revestimiento: Tela
 - Tipo de tacón: Plano
-- Tipo de talla: Grande
 - Anchura del zapato: Medio
 - Material de la suela: Sintético
+- Revestimiento: Tela
+- Composición: Malla
+- Tipo de talla: Grande
+- Cierre: Cordones
+- Material exterior: Cuero sintético
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07N142FCP{{</world>}}

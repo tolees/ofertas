@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Protector de mentón
 - Items delivered: 1x Helly Hansen Womens W Crew Fleece Jacket - Fleece RED M
-- Cremallera Ykk
 - Tejido de punto técnico
 - Cuello alto para mayor confort
+- Cremallera Ykk
+- Protector de mentón
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08LYW189C{{</world>}}

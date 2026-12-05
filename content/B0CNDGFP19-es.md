@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuerpo exterior con bolsillo frontal
 - Mochila preescolar ligera con un compartimento
 - Trasera acolchada transpirable para mayor comodidad
+- Cuerpo exterior con bolsillo frontal
 - Dimensiones: 27 x 22 x 9 cm
 
 [🛒 Comprar!!!]({{< param buyurl >}})

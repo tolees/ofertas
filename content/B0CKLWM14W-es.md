@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Compra 1 talla más grande
 - Forro textil
-- Parte superior de piel
 - Mediasuela con amortiguación
 - Suela de goma vulcanizada
+- Parte superior de piel
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CKLWM14W{{</world>}}

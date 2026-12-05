@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Diseño clásico
 - Borde con vuelta
 - Tacto suave
-- Diseño clásico
 - Talla única
 - Punto 53% poliéster reciclado / 47% acrílico
 

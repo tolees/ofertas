@@ -28,15 +28,15 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Forro textil
-- Horma clásica
-- Mediasuela de EVA
-- Peso: 299,5 g (talla 42 2/3)
-- Plantilla OrthoLite
 - Empeine de malla
-- Suela de goma
 - Drop: 10 mm (talón: 32 mm / antepié: 22 mm)
+- Mediasuela de EVA
 - Contiene al menos un 20% de material reciclado
+- Forro textil
+- Plantilla OrthoLite
+- Suela de goma
+- Horma clásica
+- Peso: 299,5 g (talla 42 2/3)
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CYND6HP9{{</world>}}

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Aroma increíble y energizante
-- Tratamiento acondicionador intensivo
-- Mascarilla para el pelo Bear Fruits, tratamiento de hasta 30 minutos
 - Gorro de ducha de unicornio mágico extraordinariamente adorable
+- Mascarilla para el pelo Bear Fruits, tratamiento de hasta 30 minutos
+- Tratamiento acondicionador intensivo
+- Aroma increíble y energizante
 - El aloe vera y el aceite de argán hidratan el cabello en profundidad
 
 [🛒 Aquí!!!]({{< param buyurl >}})

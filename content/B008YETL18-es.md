@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'De Longhi Decalk - Descalcificador para Cafeteras 5 Dosis Descalcificación | Descalcificador Auténtico De Longhi Accesorio para Cafeteras Botella de 500ml DLSC500'
-date: 2026-11-30 18:26:20
+date: 2026-12-05 12:32:34
 image: 'https://m.media-amazon.com/images/I/41pP7XwFQGL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B008YETL18/?tag=tolees-21'
 descuento: '45.36'
-average: '9.2740441176470725'
+average: '9.2821014492753768'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

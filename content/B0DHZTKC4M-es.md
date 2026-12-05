@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Empeine de piel
 - Cierre de cordones
+- Empeine de piel
 - Horma clásica
 - Forro textil
 

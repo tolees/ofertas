@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Trazo seco
-- Lápiz de color tiza-pastel
-- Gama de 60 colores
 - Alta pigmentación que garantiza gran luminosidad y opacidad
+- Gama de 60 colores
 - Los asteriscos indican la resistencia a la luz
+- Lápiz de color tiza-pastel
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0011UP7BA{{</world>}}

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Estufa portátil
-- Hornillo para acampada
 - Vida al aire libre
+- Hornillo para acampada
+- Estufa portátil
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B000PJH5TK{{</world>}}

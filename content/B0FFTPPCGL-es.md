@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Camiseta sin mangas con cuello redondo
 - 100% algodón
 - Logotipo calado en la parte delantera
-- Camiseta sin mangas con cuello redondo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FFTPPCGL{{</world>}}

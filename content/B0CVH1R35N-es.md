@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuatro posiciones para llevar al bebé
 - 3.5–15 kg, 53–100 cm
 - 0-3 años
+- Cuatro posiciones para llevar al bebé
 - Resistente y cómoda
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

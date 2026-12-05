@@ -29,11 +29,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Empeine de ante y material sintético
-- Plantilla textil
-- Logotipos de adidas
-- Cordones
 - Suela de goma
+- Cordones
+- Plantilla textil
 - Horma clásica
+- Logotipos de adidas
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F33R97GL{{</world>}}

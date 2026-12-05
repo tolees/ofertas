@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Mezcla de cafés robustas de tueste natural (50%) y torrefacto (50%)
-- Sabor matizado por el azúcar caramelizado de café torrefacto
-- Estimulante de intenso aroma
-- Persistente en boca, con cuerpo y carácter
 - Envasado al vacío
+- Estimulante de intenso aroma
+- Sabor matizado por el azúcar caramelizado de café torrefacto
+- Mezcla de cafés robustas de tueste natural (50%) y torrefacto (50%)
+- Persistente en boca, con cuerpo y carácter
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B01M8QG3O1{{</world>}}

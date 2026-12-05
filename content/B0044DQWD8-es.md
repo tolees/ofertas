@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Color: negro
 - Suela: 100% EVA
+- Color: negro
 - Material exterior: 100% piel de vaca
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Forro textil y sintético
 - Amortiguación Lightstrike
 - Empeine textil y sintético
 - Horma clásica
-- Forro textil y sintético
 - Cierre de cordones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

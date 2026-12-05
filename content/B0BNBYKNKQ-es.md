@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Estilo delantera plana: disfruta de un diseño minimalista y cómodo con bolsillos delanteros rectos
-- Vaqueros estirables: ofreciendo libertad de movimiento y comodidad, perfecto para el uso diario
-- Diseño otoño/invierno: ideal para usar durante las temporadas frías con un estilo moderno y atemporal
 - Tiro medio: proporciona un ajuste cómodo y equilibrado en la cintura
+- Diseño otoño/invierno: ideal para usar durante las temporadas frías con un estilo moderno y atemporal
+- Vaqueros estirables: ofreciendo libertad de movimiento y comodidad, perfecto para el uso diario
+- Estilo delantera plana: disfruta de un diseño minimalista y cómodo con bolsillos delanteros rectos
 - Tela de mezclilla resistente: con una combinación de 99% algodón y 1% elastano, ofreciendo elasticidad y durabilidad
 - Cuidado fácil: lavar a máquina con agua fría o tibia, y secar al aire libre o en secadora con baja temperatura
 

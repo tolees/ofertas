@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cuidado díario de alta tolerancia para pieles normales, sensibles y secas
-- Se puede retirar con o sin agua
 - No obstruye los poros
 - Sin perfume
 - Elimina suavemente la suciedad, el maquillaje y otras impurezas
+- Se puede retirar con o sin agua
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0052EC0AW{{</world>}}

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tiro regular
 - Cintura expuesta
 - Embalaje: caja
+- Tiro regular
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D9KHMFQT{{</world>}}

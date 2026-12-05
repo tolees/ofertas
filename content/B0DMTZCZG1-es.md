@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Zapatilla trail
-- Material superior: Material textil
 - Material suela: Rubber
 - Carretera
+- Material superior: Material textil
+- Zapatilla trail
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DMTZCZG1{{</world>}}

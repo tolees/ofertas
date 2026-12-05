@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Corte : Corte super slim
 - Cierre : Cierre de botones
+- Manga : Manga larga
 - Cuello : Cuello de camisa
 - Artículo : Camisa
-- Manga : Manga larga
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B072PL9KXZ{{</world>}}

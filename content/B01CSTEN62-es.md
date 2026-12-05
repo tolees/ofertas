@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Esta fabricada en 100% poliéster
 - Con DRY MX, una tecnología capaz de controlar la humedad corporal
+- Esta fabricada en 100% poliéster
 - Combina un diseño de cuello redondo con manga corta
 - Mantiene la piel fresca y seca
 

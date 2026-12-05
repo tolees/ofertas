@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Productos de excelente calidad
 - Eso significa que si uno establece un objetivo, ayudaremos a aplastarlo
 - Under Armour La misión es simple: hacer una mejor
+- Productos de excelente calidad
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BGVH11NR{{</world>}}

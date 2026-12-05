@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cierre con cordones
-- Parte superior de ante
 - Suela de goma
+- Parte superior de ante
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D2KRJ1MZ{{</world>}}

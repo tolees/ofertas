@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Diseño bajo
 - Cierre con cordones
 - Suela de goma
+- Diseño bajo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D1YD5YD7{{</world>}}

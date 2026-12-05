@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Resistente al agua: 100m
 - Diámetro caja: 42.5mm
-- Brazalete Gris Silicona
 - Movimiento Cuarzo
+- Resistente al agua: 100m
+- Brazalete Gris Silicona
 - Caja Acero inoxidable, esfera Gris
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Capucha con cordón de ajuste
 - Con bolsillos delanteros
+- Capucha con cordón de ajuste
 - Ofrece calidez y comodidad
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Con cuello redondo, corte regular
 - Lavable a máquina a 40 °C, apto para secadora
+- De algodón producido de forma responsable
 - BOSS Logotipo bordado en el pecho
 - BOSS Camiseta para hombre Mix & Match
-- Con cuello redondo, corte regular
-- De algodón producido de forma responsable
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C3MZB3XV{{</world>}}

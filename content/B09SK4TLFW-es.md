@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Perneras con cremallera
-- Bolsillos laterales con cremallera
 - Terry de poliéster
+- Bolsillos laterales con cremallera
 - Cintura elástica de dos piezas con cordón de ajuste
 
 [🛒 Comprar!!!]({{< param buyurl >}})

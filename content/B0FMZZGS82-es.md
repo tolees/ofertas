@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Siempre fáciles de conjuntar y combinar
 - Prácticos multipacks
+- Siempre fáciles de conjuntar y combinar
 - Looks de tendencia
 - NEXT - la marca inglesa para el hogar y la familia
 - Básicos encantadores

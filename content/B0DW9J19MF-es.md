@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Fit: Loose
 - Cuello: Redondo
-- Manga: Larga
+- Fit: Loose
 - Desigual
+- Manga: Larga
 - Acabados deshilachados
 - Fit: Regular
 

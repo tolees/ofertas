@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'DKNY 24/7 Eau de Parfum para Mujer Perfume Floral Amaderado 30 ml'
-date: 2026-12-03 09:31:26
+date: 2026-12-04 12:27:16
 image: 'https://m.media-amazon.com/images/I/41MEgoT8ZWL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0D4R2DVLR/?tag=tolees-21'
 descuento: '36.79'
-average: '16.975428571428534'
+average: '17.079459459459422'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

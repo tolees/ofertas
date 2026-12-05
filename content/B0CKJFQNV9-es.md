@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tobillo
 - Puma Club II
 - Caucho
+- Tobillo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CKJFQNV9{{</world>}}

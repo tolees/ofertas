@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Tablas en 16 mm
 - dimensiones 56x110x74 cm
 - Sencillo y práctico
 - Se monta automáticamente: se requieren 2 personas. Montaje muy sencillo
-- Tablas en 16 mm
 - Antes éramos Movian, ahora somos Amazon Basics
 
 [🛒 Visítala!!!]({{< param buyurl >}})

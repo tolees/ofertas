@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cámara de butilo
 - Cosido a máquina
 - 100% poliuretano termoplástico
+- Cámara de butilo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D47MLHSC{{</world>}}

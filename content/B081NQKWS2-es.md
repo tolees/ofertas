@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Diámetro de la mina: 2,8 mm
+- Disponible en 36 colores
 - Colores intensos
 - Increíbles efectos de color
-- Disponible en 36 colores
+- Diámetro de la mina: 2,8 mm
 - Lápiz de color de alta calidad
 
 [🛒 Visítala!!!]({{< param buyurl >}})

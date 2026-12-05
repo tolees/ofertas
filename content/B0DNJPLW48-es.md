@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Fabricado con materiales duraderos y de calidad
 - Con logotipo gráfico de Champion en la pierna
+- Fabricado con materiales duraderos y de calidad
 - Cintura con cordón y bolsillos laterales
 
 [🛒 Aquí!!!]({{< param buyurl >}})

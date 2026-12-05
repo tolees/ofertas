@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Slip-Ins
 - Snoop Dogg
+- Slip-Ins
 - Collab
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

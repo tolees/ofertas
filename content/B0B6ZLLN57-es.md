@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Equipo: default
-- Marca: Under Armour
-- Extras: cordón
 - Género: Pantalones
 - Forro: por defecto
+- Marca: Under Armour
+- Extras: cordón
+- Equipo: default
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0B6ZLLN57{{</world>}}

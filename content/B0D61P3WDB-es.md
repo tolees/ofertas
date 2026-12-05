@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Rodamiento revolucionario
 - Base ligera de croslite
+- Rodamiento revolucionario
 - Elegante silueta de dos correas
 
 [🛒 Aquí!!!]({{< param buyurl >}})

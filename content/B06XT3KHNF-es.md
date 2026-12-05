@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cuello redondo
-- Camiseta algodón manga larga
 - Ajuste regular
+- Camiseta algodón manga larga
+- Cuello redondo
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B06XT3KHNF{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'by Amazon Jabón de manos con miel y leche 4 x 500 ml'
-date: 2026-12-02 09:31:45
+date: 2026-12-05 15:37:57
 image: 'https://m.media-amazon.com/images/I/41aLJKQjHqL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CS6FFLSS/?tag=tolees-21'
 descuento: '35.17'
-average: '5.107857142857144'
+average: '4.969375'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

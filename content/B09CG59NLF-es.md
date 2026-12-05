@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bolsillo estilo canguro.
-- Fabricada con 70 % de poliéster reciclado.
 - Forro polar de punto otomano.
 - Tela de forro polar suave Skech-Sweats.
+- Bolsillo estilo canguro.
+- Fabricada con 70 % de poliéster reciclado.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09CG59NLF{{</world>}}

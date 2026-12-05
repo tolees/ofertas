@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- FÓRMULA RESISTENTE: ayuda a mantener el maquillaje sin manchas durante el día
-- COLOR INTENSO: aporta pigmentación rica y profunda desde la primera pasada
 - DIFUMINADO FÁCIL: permite trabajar el color con los dedos o pincel
-- LARGA DURACIÓN: conserva la intensidad del color durante horas
+- COLOR INTENSO: aporta pigmentación rica y profunda desde la primera pasada
 - TEXTURA CREMOSA: se desliza suavemente sobre el párpado sin tirantez
+- FÓRMULA RESISTENTE: ayuda a mantener el maquillaje sin manchas durante el día
+- LARGA DURACIÓN: conserva la intensidad del color durante horas
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FVFJXF1Q{{</world>}}

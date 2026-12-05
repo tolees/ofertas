@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Indicaciones: la taza es apta para microondas. Se recomienda lavar a mano tanto la taza como la copa, para que su diseño se mantenga perfecto.
 - Capacidad de la taza: xxx cl.
-- En el pack encontramos un espacio para escribir una dedicatoria a mamá, aumentando así la experiencia regalo.
-- Set compuesto por una copa de vino de vidrio y una taza de cerámica, ambas con mensaje dirigido a madres.
 - Capacidad de la copa: xxx cl.
+- Set compuesto por una copa de vino de vidrio y una taza de cerámica, ambas con mensaje dirigido a madres.
+- En el pack encontramos un espacio para escribir una dedicatoria a mamá, aumentando así la experiencia regalo.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CY2T8KFP{{</world>}}

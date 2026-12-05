@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Compatible exclusivamente con controladoras ARGB integradas en placa base.
 - Módulos LED triples
+- Compatible exclusivamente con controladoras ARGB integradas en placa base.
 - Iluminación LED ARGB
 - Instalación magnética y adhesiva
 

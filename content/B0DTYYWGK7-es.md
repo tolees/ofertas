@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- plantilla acolchada
 - super ligero
+- plantilla acolchada
 - bailarian total black
 - Material : piel
 

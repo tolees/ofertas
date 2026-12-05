@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Manga larga
 - Adecuado para uso diario
+- Manga larga
 - Cierre frontal con cremallera
 
 [🛒 Visítala!!!]({{< param buyurl >}})

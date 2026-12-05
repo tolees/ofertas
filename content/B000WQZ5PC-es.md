@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Yankee Candle Vela aromática en tarro grande de Lemon Lavender | Velas de larga duración: hasta 150 h | Regalos perfectos para mujeres'
-date: 2026-12-04 08:05:40
+date: 2026-12-05 11:23:57
 image: 'https://m.media-amazon.com/images/I/41rB64TwnPL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

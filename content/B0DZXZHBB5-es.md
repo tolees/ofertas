@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ideal para el verano y el periodo de transición
-- Cremallera con protector de barbilla
-- especialmente delgada
 - chaqueta acolchada ultraligera para mujer
 - dos bolsillos laterales con cremallera, bolsillo interior
+- Ideal para el verano y el periodo de transición
 - Nota: Esta chaqueta es más pequeña
+- Cremallera con protector de barbilla
+- especialmente delgada
 - con cuello alto
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

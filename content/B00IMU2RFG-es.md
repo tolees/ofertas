@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Su cuidado personal e íntimo de las manos con los mejores productos del mercado
-- Cuida tu belleza con los productos que mejor se adapten a ti
 - Producto de marca de Estee Lauder
 - Perfume en espray Youth Dew, 67 ml
+- Su cuidado personal e íntimo de las manos con los mejores productos del mercado
+- Cuida tu belleza con los productos que mejor se adapten a ti
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B00IMU2RFG{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Levi s Camisa de Mujer Iconic Western Today S News S'
-date: 2026-11-10 20:01:21
+date: 2026-12-04 22:47:46
 image: 'https://m.media-amazon.com/images/I/41IYm+22MhL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0D54JX1M9/?tag=tolees-21'
 descuento: '50.00'
-average: '48.3'
+average: '46.849999999999994'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Moda deportiva con cordones
-- Altura del tacón: 1 3/4 pulgadas
 - Parte superior de malla con detalles termofusibles recortados con purpurina
+- Altura del tacón: 1 3/4 pulgadas
+- Moda deportiva con cordones
 - Suela de tracción flexible
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

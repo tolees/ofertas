@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Elegante camiseta de Lonsdale
-- Hecho de tela mixta de alta calidad
 - Cuello redondo clásico
 - Impresiones llamativas en el pecho
 - Corte regular
+- Hecho de tela mixta de alta calidad
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CSF6777P{{</world>}}

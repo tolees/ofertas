@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Estampado de G-Star RAW en la parte trasera
+- Sisa ribeteada
 - Bajo recto
 - Proporciona comodidad
-- Sisa ribeteada
 - Cuello acanalado
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

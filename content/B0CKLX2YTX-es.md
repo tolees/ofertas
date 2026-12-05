@@ -30,12 +30,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Suela de goma vulcanizada
 - Contiene al menos un 20% de material reciclado
-- Cierre de cordones
-- Empeine de ante
 - Horma clásica
 - Forro textil
 - Mediasuela con amortiguación
 - Suela de goma vulcanizada
+- Empeine de ante
+- Cierre de cordones
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CKLX2YTX{{</world>}}

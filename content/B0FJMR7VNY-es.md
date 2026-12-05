@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Cuisinart Tri Zone Air Fryer y Horno 13 6L sin PFAS | 3 zonas | 2 cestas 4 3L + horno 5L | 9 funciones: freír asar grillar hornear recalentar deshidratar pizza tostar manual'
-date: 2026-12-04 11:01:50
+date: 2026-12-05 11:32:20
 image: 'https://m.media-amazon.com/images/I/51Yh7Tdf5aL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

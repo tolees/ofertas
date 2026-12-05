@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Moda deportiva con cordones
 - Altura del tacón: 1 3/4 pulgadas
 - Suela de tracción flexible
-- Moda deportiva con cordones
 - Parte superior de malla cerrada con detalles de superposición termofusible
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

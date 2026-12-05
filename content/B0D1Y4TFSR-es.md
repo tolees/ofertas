@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Estampado de G-STAR en el pecho
-- Cuello e inserción acanalados
-- Aberturas laterales
 - Proporciona comodidad
 - Etiqueta de G-STAR tejida en la costura lateral inferior
+- Aberturas laterales
+- Estampado de G-STAR en el pecho
+- Cuello e inserción acanalados
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D1Y4TFSR{{</world>}}

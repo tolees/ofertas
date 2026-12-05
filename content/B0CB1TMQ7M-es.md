@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Resistente al agua
 - Peso ligero
+- Resistente al agua
 - Skechers Detalle del logotipo
 
 [🛒 Visítala!!!]({{< param buyurl >}})

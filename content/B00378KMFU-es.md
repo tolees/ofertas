@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Respuesta: 60-25 khz
 - Altavoces intemperie 2 vías
-- Tweeter 1” cúpula de aluminio
-- Potencía admisible 10-100 watts rms
+- Respuesta: 60-25 khz
 - Driver 5” polipropileno mineral
+- Potencía admisible 10-100 watts rms
+- Tweeter 1” cúpula de aluminio
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00378KMFU{{</world>}}

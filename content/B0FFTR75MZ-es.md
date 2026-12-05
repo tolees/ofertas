@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Marca en el interior de la solapa central
-- Polo de piqué liso, cuello y puños acanalados con detalle de contraste
 - Pequeña marca en la manga; ajuste regular
+- Polo de piqué liso, cuello y puños acanalados con detalle de contraste
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FFTR75MZ{{</world>}}

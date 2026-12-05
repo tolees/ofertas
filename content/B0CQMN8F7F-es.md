@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Cuello de polo con 4 botones
 - 100% poliéster (reciclado)
 - Corte clásico
-- Cuello de polo con 4 botones
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CQMN8F7F{{</world>}}

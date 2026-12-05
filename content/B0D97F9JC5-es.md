@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- materialFabricComposition: 100% Nylon
-- Regular Fit
-- Print
 - Jacket
+- Regular Fit
+- materialFabricComposition: 100% Nylon
+- Print
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D97F9JC5{{</world>}}

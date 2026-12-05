@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Bolsillo canguro
 - Puños y dobladillo de canalé
-- Diseño con capucha
+- Contiene al menos un 70% de material reciclado y renovable
 - 55% algodón / 36% poliéster (reciclado) / 9% viscosa
 - Corte clásico
-- Contiene al menos un 70% de material reciclado y renovable
-- Bolsillo canguro
+- Diseño con capucha
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DJFC7DNX{{</world>}}

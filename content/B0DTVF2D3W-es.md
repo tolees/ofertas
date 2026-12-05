@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Manga: Larga
 - Fit: Regular
-- Confeccionado con materiales sostenibles
 - Con Capucha
+- Manga: Larga
+- Confeccionado con materiales sostenibles
 - Efecto superposición
 
 [🛒 Aquí!!!]({{< param buyurl >}})

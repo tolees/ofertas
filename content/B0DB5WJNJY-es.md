@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 100% poliéster (reciclado)
-- Corte holgado
-- Puños elásticos
-- Cremallera hasta el pecho y capucha con cordón ajustable
-- Bolsillos laterales
-- Logotipo del equipo de Fórmula 1 Mercedes - AMG Petronas
 - Bolsillo frontal con solapa
+- Cremallera hasta el pecho y capucha con cordón ajustable
+- Puños elásticos
 - Dobladillo con cordón ajustable
+- Corte holgado
+- Logotipo del equipo de Fórmula 1 Mercedes - AMG Petronas
+- Bolsillos laterales
+- 100% poliéster (reciclado)
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DB5WJNJY{{</world>}}

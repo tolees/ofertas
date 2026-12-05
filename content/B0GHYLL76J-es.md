@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Power Steam: Tecnología que genera una óptima y eficaz presión de vapor continuo de 25 g/min. Con 2 modos de vapor continuo para adaptar la plancha a tu tejido.
-- Clean Steam: desinfecta, limpia y cuida de tus prendas. Pero también de tu sofá, cortinas, sábanas o colchón.
 - Power Technology: gran potencia de 1500 W para un planchado rápido, eficiente para eliminar arrugas, desinfectar y desodorizar.
 - Fast Steam: Calentamiento rápido, en 30 segundos tu plancha lista.
+- Clean Steam: desinfecta, limpia y cuida de tus prendas. Pero también de tu sofá, cortinas, sábanas o colchón.
 - Suela de aluminio con revestimiento cerámico: Ultradeslizante y resistente a los arañazos.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

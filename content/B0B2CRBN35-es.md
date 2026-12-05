@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Color: negro
 - Cuello redondo
 - Producto de calidad
-- Color: negro
 - Camiseta masculina
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

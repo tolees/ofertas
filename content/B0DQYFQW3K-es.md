@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Camiseta
 - Instrucciones de cuidado: lavable a máquina
 - Ajuste: Slim
-- Camiseta
 - Composición: 48 por ciento algodón 48 por ciento modal 4 por ciento elastano
 - Tipo de estiramiento: no elástico
 

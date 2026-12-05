@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Con rejillas de ventilación para una mejor circulación del aire
-- Se entrega desmontado en caja de cartón. Incluye instrucciones de montaje (idioma español no garantizado). Montaje sencillo mediante sistema de ranuras
-- Respetuoso con el medio ambiente, ya que se reduce el uso de recursos fósiles
 - Casa para gatos para el jardín y para el apartamento
+- Respetuoso con el medio ambiente, ya que se reduce el uso de recursos fósiles
+- Se entrega desmontado en caja de cartón. Incluye instrucciones de montaje (idioma español no garantizado). Montaje sencillo mediante sistema de ranuras
 - Resistente a los rayos UV y a la intemperie. Fácil de limpiar gracias a sus superficies lis
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,15 +28,15 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- 100 % poliéster (71 % reciclado)
 - Refuerzos en la sisa
+- Contiene al menos un 70 % de material reciclado y renovable
+- Factor de protección solar (FPS)
+- Cuello redondo
 - Corte clásico
+- Tecnología transpirable
 - Tejido Twistknit
 - Freshrite Polygiene que evita el mal olor
-- Tecnología transpirable
-- Contiene al menos un 70 % de material reciclado y renovable
-- 100 % poliéster (71 % reciclado)
-- Cuello redondo
-- Factor de protección solar (FPS)
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZ9KBVKQ{{</world>}}

@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Marca:Mota Herramientas
 - Martillo bolita pulido con fibra mb02
+- Marca:Mota Herramientas
 - Country of origin:Spain
 
 [🛒 Visítala!!!]({{< param buyurl >}})

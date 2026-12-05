@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Orbegozo KT 5002 Hervidor de Agua Eléctrico 1 Litro 750-900 W | Libre de BPA jarra extraíble filtro en la tapa protección contra sobrecalentamiento resistencia sumergida blanco'
-date: 2026-12-02 03:58:55
+date: 2026-12-04 14:17:07
 image: 'https://m.media-amazon.com/images/I/21OSC5bP2BL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07M8DBTG8/?tag=tolees-21'
 descuento: '55.59'
-average: '9.0017647058823744'
+average: '8.7321052631579139'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

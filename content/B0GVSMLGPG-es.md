@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Vaseline Sérum Labial Gluta-Hya Rosy Pink 10ml. Con ácido hialurónico tripéptido tecnología Glutaglow y SPF15. Color volumen y protección. Hidratación al instante y acabado gloss no pegajoso.'
-date: 2026-12-02 16:12:28
+date: 2026-12-04 13:24:21
 image: 'https://m.media-amazon.com/images/I/31ascAjFQpL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GVSMLGPG/?tag=tolees-21'
 descuento: '53.28'
-average: '4.9325'
+average: '4.786'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bolso ligero, resistente y cómodo
 - Adecuado para el uso diario
+- Bolso ligero, resistente y cómodo
 - Estilo casual y actual
 
 [🛒 Comprar!!!]({{< param buyurl >}})

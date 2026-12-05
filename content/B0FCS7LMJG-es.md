@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Party! - Switch'
-date: 2026-12-04 07:10:40
+date: 2026-12-05 11:05:44
 image: 'https://m.media-amazon.com/images/I/51ZSn8p5kQL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FCS7LMJG/?tag=tolees-21'
 descuento: '35.54'
-average: '31.493333333333336'
+average: '31.137142857142859'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

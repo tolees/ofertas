@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Provides comfort
 - Padded and quilted design
+- Provides comfort
 - G-Star Originals label at the chest
 - Stand-up collar
 - Zip closure

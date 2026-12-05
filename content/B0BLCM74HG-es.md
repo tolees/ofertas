@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Ojales de doble capa
-- Perforaciones en la puntera
 - Puma Tira en los lados medial y lateral
+- Perforaciones en la puntera
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BLCM74HG{{</world>}}

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Parte de piel revestida
 - Mediasuela con amortiguación
 - Horma clásica
 - Forro textil
+- Parte de piel revestida
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0C53YF2KY{{</world>}}

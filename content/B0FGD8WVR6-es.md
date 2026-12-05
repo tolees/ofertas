@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Eficiencia energética: Gran área de luz con diseño compacto, ahorra energía con una fuerte distribución de luz.
 - Tecnología: Filamento LED de 11 W, 1521 lúmenes, blanco cálido de 2700 K, superficie esmerilada, gran área de luz con bajo calor.
-- Diseño: Lámpara LED potente con base de filamento A100, forma de bombilla grande, filamentos LED visibles, base E27, óptica potente
 - Instalación: Reemplazo directo para lámparas incandescentes grandes, base E27, superficie esmerilada, lista para usar
+- Diseño: Lámpara LED potente con base de filamento A100, forma de bombilla grande, filamentos LED visibles, base E27, óptica potente
 - Aplicación: Habitaciones grandes, pasillos o áreas de estar abiertas que requieren una salida de luz brillante y de largo alcance.
+- Eficiencia energética: Gran área de luz con diseño compacto, ahorra energía con una fuerte distribución de luz.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FGD8WVR6{{</world>}}

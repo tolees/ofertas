@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- lavado:tejido lavado al ácido con un aspecto original
-- cintura: falsa bragueta
-- Corte: corte normal, clásico, cómodo
 - Longitud : longitud 43 cm - corto
 - tejido: tejido de algodón puro
+- cintura: falsa bragueta
+- Corte: corte normal, clásico, cómodo
+- lavado:tejido lavado al ácido con un aspecto original
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07TYFZLQQ{{</world>}}

@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Manga corta
-- Cuello tipo polo
 - Estilo informal
+- Cuello tipo polo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F4NTP2D2{{</world>}}

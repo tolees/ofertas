@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Resistente al agua, a prueba de viento y transpirable.
 - Cremalleras YKK de mano, pecho y frente.
 - Construcción de tela Softshell
-- Resistente al agua, a prueba de viento y transpirable.
 - Dobladillo ajustable
 - Tejido softshell cómodo y ligero con membrana.
 

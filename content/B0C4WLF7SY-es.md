@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - De manga corta
 - Cuello redondo
-- Vestido de mujer de la marca danesa PIECES
 - Vestido corto midi
+- Vestido de mujer de la marca danesa PIECES
 - Ajuste cómodo
 
 [🛒 Visítala!!!]({{< param buyurl >}})

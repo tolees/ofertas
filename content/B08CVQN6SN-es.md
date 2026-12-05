@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Fabricado con algodón orgánico
 - Cuello redondo
-- Hecho de un tejido de punto ligero
 - De manga corta
+- Hecho de un tejido de punto ligero
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B08CVQN6SN{{</world>}}

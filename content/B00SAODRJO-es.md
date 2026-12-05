@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Videoportero comunicación bidireccional
 - Diseño delicado
+- Videoportero comunicación bidireccional
 - Color negro moderno
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

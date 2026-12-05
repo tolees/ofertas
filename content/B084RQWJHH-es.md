@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Ligera y resistente al mismo tiempo: cáscaras de polipropileno.
-- Spinner 55 expandible (Equipaje de mano: Viaje de dos días): 40 x 20/23 x 55 cm - 35.5/41 L - 2,60 kg
-- Función de ampliación para volumen adicional en todos los tamaños.
 - Ganador del premio Red Dot Design 2017.
+- Función de ampliación para volumen adicional en todos los tamaños.
+- Spinner 55 expandible (Equipaje de mano: Viaje de dos días): 40 x 20/23 x 55 cm - 35.5/41 L - 2,60 kg
 - Candado TSA de 3 dígitos integrado para mayor seguridad. Ruedas dobles para un fácil manejo.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

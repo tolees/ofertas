@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cómodo bolsillo tipo canguro
-- Sudadera con capucha de Lonsdale
 - Ajuste entallado
+- Sudadera con capucha de Lonsdale
+- Cómodo bolsillo tipo canguro
 - Hecho de tela mixta de alta calidad
 - Bonito estampado en dos tonos en el pecho
 

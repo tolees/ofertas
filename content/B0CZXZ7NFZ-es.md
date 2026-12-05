@@ -28,14 +28,14 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Corte clásico con talle medio
-- 70% algodón / 30% poliéster (reciclado)
 - Puños y dobladillo de canalé
 - Cintura elástica con cordón
-- Cierre de cremallera y capucha
-- Bolsillos tipo canguro
+- 70% algodón / 30% poliéster (reciclado)
 - Contiene al menos un 70% de material reciclado y renovable
 - Bolsillos laterales
+- Bolsillos tipo canguro
+- Cierre de cremallera y capucha
+- Corte clásico con talle medio
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CZXZ7NFZ{{</world>}}

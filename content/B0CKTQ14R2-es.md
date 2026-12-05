@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Bolsillos frontales para calentar las manos
 - AEROREADY
-- 100% poliéster (reciclado)
 - Tejido transpirable
+- 100% poliéster (reciclado)
 - Bolsillo con cremallera en la parte trasera de la cintura
+- Bolsillos frontales para calentar las manos
 - Compra 1 talla más pequeña
 - Detalles reflectantes
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Skechers Hombre Summits High Range Slip-Ins Navy Mesh 43 EU Ancho'
-date: 2026-12-03 03:21:44
+date: 2026-12-04 16:24:43
 image: 'https://m.media-amazon.com/images/I/41ATaStuqYL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BSQQYVB1/?tag=tolees-21'
 descuento: '53.51'
-average: '43.99'
+average: '42.865'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Una mirada original
 - Un ajuste cómodo
+- Una mirada original
 - Proporciona comodidad
 
 [🛒 Visítala!!!]({{< param buyurl >}})

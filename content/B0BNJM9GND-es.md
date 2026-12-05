@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Zapatos deportivos
 - Ligereza
+- Zapatos deportivos
 - Almohadón
 
 [🛒 Comprar!!!]({{< param buyurl >}})

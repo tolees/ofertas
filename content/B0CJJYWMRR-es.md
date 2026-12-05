@@ -28,15 +28,15 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Sistema operativo: Android 13.0
+- Proveedor inalámbrico: todos los operadores
+- Tamaño de la pantalla: 7.6 pulgadas
 - Capacidad de almacenamiento de memoria: 512.0 GB
 - Tecnología de red inalámbrica: CDMA
-- Proveedor inalámbrico: todos los operadores
-- Dimensiones del artículo: 0 cm
-- Restricciones de transporte: {modes:["NONE"],eval attrs:{{4AEA6u6jgYPen4a+nN6ahI6RaGF6bWF0U3ltYm9sVGFibGWFIQGIIV7eoabdskg/8Cj1wo9cKbNxXa9xOKXdskhdh.com AMQAA. xxNA ==}}}}
+- Sistema operativo: Android 13.0
 - Tecnología de conectividad: USB
+- Restricciones de transporte: {modes:["NONE"],eval attrs:{{4AEA6u6jgYPen4a+nN6ahI6RaGF6bWF0U3ltYm9sVGFibGWFIQGIIV7eoabdskg/8Cj1wo9cKbNxXa9xOKXdskhdh.com AMQAA. xxNA ==}}}}
 - Descripción de la cámara: frontal
-- Tamaño de la pantalla: 7.6 pulgadas
+- Dimensiones del artículo: 0 cm
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CJJYWMRR{{</world>}}

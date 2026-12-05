@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bolsillos con solapa en el pecho, uno de ellos de parche
-- Manga larga, puños, botón a presión
 - Cuello de camisa
-- Costura horizontal que cruza la cintura
+- Manga larga, puños, botón a presión
 - Bajo redondeado con aberturas laterales
+- Bolsillos con solapa en el pecho, uno de ellos de parche
+- Costura horizontal que cruza la cintura
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CB1XJ5GQ{{</world>}}

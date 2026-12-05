@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Plantilla Softfoam Plus
-- Entresuela de goma
 - Parte superior sintética
+- Entresuela de goma
+- Plantilla Softfoam Plus
 - Botas medias
 
 [🛒 Aquí!!!]({{< param buyurl >}})

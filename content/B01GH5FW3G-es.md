@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- La tecnología antiolores previene el crecimiento de microbios responsables de olor
 - Cuello del mismo tejido
+- La tecnología antiolores previene el crecimiento de microbios responsables de olor
 - Material que capilariza el sudor y se seca rápidamente
 - Solapa de 3 botones
 - Tejido texturizado suave, ligero y transpirable

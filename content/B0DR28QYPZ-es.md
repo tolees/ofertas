@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Control organizado del tiempo
 - Sirve como registro para realizar un seguimiento de los eventos
+- Control organizado del tiempo
 - Representación física de días, semanas, meses y/o años
 
 [🛒 Aquí!!!]({{< param buyurl >}})

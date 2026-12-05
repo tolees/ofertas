@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Detalles de la marca PUMA
 - Ancho regular
+- Suela de goma
 - Puma Formstrip en los laterales
 - Parte superior de piel y materiales mixtos
-- Suela de goma
-- Detalles de la marca PUMA
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DJ9MMQ18{{</world>}}

@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Bolsillo y trabilla en el interior
+- Bolsillos en la cintura cubiertos con cinta y cierre de botón a presión
 - Cuello alzado acanalado por dentro
 - Cierre de cremallera
-- Bolsillos en la cintura cubiertos con cinta y cierre de botón a presión
 - Bajo y puños elásticos
 
 [🛒 Aquí!!!]({{< param buyurl >}})

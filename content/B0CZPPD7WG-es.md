@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - 70% algodón / 30% poliéster (reciclado)
 - Contiene al menos un 70% de material reciclado y renovable
-- Pantalón: cintura elástica
 - Sudadera: cuello redondo
+- Pantalón: cintura elástica
 - Corte clásico
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bolsillos insertados con ribete en el borde
-- Bragueta de cremallera
 - Bolsillos tipo cargo con botón a presión oculto en el muslo, bolsillo con cremallera detrás
+- Bragueta de cremallera
+- Bolsillos insertados con ribete en el borde
 - Bolsillos traseros con solapa, cierre a presión oculto
 - Bajo ajustable con cinta integrada
 

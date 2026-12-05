@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Como lo harías en casa.
-- Sin lactosa, sin gluten y sin huevo.
 - Solo ingredientes naturales.
 - Envase reciclado.
+- Sin lactosa, sin gluten y sin huevo.
 - Cocido en olla a fuego lento durante 3 horas.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

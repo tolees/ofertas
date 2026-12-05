@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Bolsillos con solapa en el pecho
-- Cuello de camisa
-- Panel de hombro, detalle de bucle debajo
 - Puños, cierre de botón ajustable
 - Cierre de botón
+- Cuello de camisa
+- Panel de hombro, detalle de bucle debajo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DSWG1Q2N{{</world>}}

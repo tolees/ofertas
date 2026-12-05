@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Predator Colección 4 Peliculas Blu-ray : Depredador 1 Depredador 2 Predators Predator'
-date: 2026-12-01 07:09:29
+date: 2026-12-04 23:48:47
 image: 'https://m.media-amazon.com/images/I/41ui3BFMFpL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07KLRS894/?tag=tolees-21'
 descuento: '40.01'
-average: '21.966500000000085'
+average: '21.777142857142938'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

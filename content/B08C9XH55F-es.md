@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Camiseta infantil
 - Color: negro
-- Cuello redondo
 - Producto de calidad
+- Camiseta infantil
+- Cuello redondo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B08C9XH55F{{</world>}}

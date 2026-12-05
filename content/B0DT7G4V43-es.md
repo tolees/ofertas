@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Con moléculas activas que previenen la pérdida
 - Pestañas perfectamente definidas y con un toque de elegancia.
-- Consigue una definición, longitud y volumen impresionantes gracias a su cepillo multifuncional
 - Pestañas de aspecto más voluminoso en 4 semanas
+- Consigue una definición, longitud y volumen impresionantes gracias a su cepillo multifuncional
 - Cepillo multifuncional, que desenreda y separa las pestañas, dejando un acabado alargado y sin grumos
 
 [🛒 Aquí!!!]({{< param buyurl >}})

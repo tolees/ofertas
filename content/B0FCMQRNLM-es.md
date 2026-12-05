@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Blusa De Manga Larga
-- Blusa Estampada
 - Cierre a presión
-- 100% poliéster
 - Ajuste moderno
+- Blusa Estampada
 - Lavar a máquina
+- 100% poliéster
+- Blusa De Manga Larga
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FCMQRNLM{{</world>}}

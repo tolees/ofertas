@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Esta modelo funciona con un movimiento de Cuarzo preciso
+- Este modelo es parte de la colección Invicta S1 Rally
 - El Invicta 16010 tiene una caja de acero inoxidable de 48 millimetros con una esfera plata
 - 2 años de garantía Invicta
 - Resistencia a la presión de aqua de 10 bares
-- Este modelo es parte de la colección Invicta S1 Rally
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00IUGI91S{{</world>}}

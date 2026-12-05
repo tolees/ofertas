@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Hilos AMANN - calidad alemana
-- Capucha ajustable con cordón
 - Anillo en D para cable de matar
 - Bolsillos para las manos
+- Capucha ajustable con cordón
 - CREMALLERA YKK
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Estilo informal
-- Sudadera con capucha
 - Tiene detalles distintivos de la marca
+- Sudadera con capucha
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DPB8CRYR{{</world>}}

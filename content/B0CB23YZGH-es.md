@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Parte superior de malla suave con cordones en la parte delantera
 - Skechers Plantilla acolchada de espuma viscoelástica
+- Parte superior de malla suave con cordones en la parte delantera
 - Entresuela y suela acolchada flexible ideal para entrenamiento de fitness
 - Skechers Detalle del logotipo
 

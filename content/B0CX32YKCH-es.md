@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Devir - Salton Sea Juego de Mesa Juego de Mesa Estrategia con Amigos Edad +14 BGSALML'
-date: 2026-12-01 16:48:21
+date: 2026-12-04 19:16:30
 image: 'https://m.media-amazon.com/images/I/41AAgpVAB4L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CX32YKCH/?tag=tolees-21'
 descuento: '36.83'
-average: '20.698571428571427'
+average: '20.479999999999997'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

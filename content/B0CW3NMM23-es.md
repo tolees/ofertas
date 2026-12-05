@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Color de la tinta: azul
 - Cuenta con un personaje Mr. Wonderful en uno de sus extremos
+- Color de la tinta: azul
 - Bolígrafo con tinta borrable
 
 [🛒 Aquí!!!]({{< param buyurl >}})

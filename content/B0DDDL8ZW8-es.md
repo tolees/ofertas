@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Cámara trasera dual de 50 MP: fotografía avanzada con visión nocturna, borrador mágico y video 4K.
 - Google Procesador Tensor G3: rendimiento y eficiencia mejorados alimentados por IA
 - Pantalla OLED FHD+ de 6.2 pulgadas: frecuencia de actualización suave de 120 Hz para una experiencia de visualización inmersiva
-- Cámara trasera dual de 50 MP: fotografía avanzada con visión nocturna, borrador mágico y video 4K.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DDDL8ZW8{{</world>}}

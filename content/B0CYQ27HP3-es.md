@@ -28,15 +28,15 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Empeine textil y sintético con refuerzos sin costuras
-- Suela con compuesto de caucho Continental
-- Forro textil
-- Lengüeta reforzada y membrana GORE-TEX
-- Horma clásica
-- Contiene al menos un 20% de material reciclado y renovable
-- Mediasuela de EVA
-- Drop: 17 mm (talón: 27 mm / antepié: 10 mm)
 - Peso: 335,5 g (talla 38 2/3)
+- Forro textil
+- Horma clásica
+- Suela con compuesto de caucho Continental
+- Mediasuela de EVA
+- Contiene al menos un 20% de material reciclado y renovable
+- Lengüeta reforzada y membrana GORE-TEX
+- Empeine textil y sintético con refuerzos sin costuras
+- Drop: 17 mm (talón: 27 mm / antepié: 10 mm)
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CYQ27HP3{{</world>}}

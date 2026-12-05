@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- De secado rápido
 - La base adecuado para look
 - Tela elástica
 - Comodidad para el día a día
+- De secado rápido
 - Hecho con tela reciclada
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

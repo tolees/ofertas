@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bolsillos traseros con cierre de solapa
-- Cierre de botones y cremallera
 - Elástico cómodo
+- Cierre de botones y cremallera
+- Bolsillos traseros con cierre de solapa
 - Varios bolsillos, incluyendo bolsillos cargo con cremallera
 
 [🛒 Comprar!!!]({{< param buyurl >}})

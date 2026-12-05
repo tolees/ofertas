@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Corte de nylon y micro PU
-- Suela de caucho DURABILITY
-- Mediasuela de phylon de alta calidad, flexibilidad y amortiguación
 - Zapatillas de running de hombre
+- Suela de caucho DURABILITY
+- Corte de nylon y micro PU
+- Mediasuela de phylon de alta calidad, flexibilidad y amortiguación
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CN73L9Z4{{</world>}}

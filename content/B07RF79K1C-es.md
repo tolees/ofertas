@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Interior
-- Pintura ecológica.
-- Pintar y dormir la misma noche.
-- Acabado mate muy lavable
 - Gran rendimiento más de 10 metros cuadrados por litro y mano.
+- Interior
+- Pintar y dormir la misma noche.
+- Pintura ecológica.
+- Acabado mate muy lavable
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07RF79K1C{{</world>}}

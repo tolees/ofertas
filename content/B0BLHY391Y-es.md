@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Magna Roma - Juego de Mesa'
-date: 2026-12-03 14:49:30
+date: 2026-12-04 22:08:04
 image: 'https://m.media-amazon.com/images/I/51vz9PWmh3L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BLHY391Y/?tag=tolees-21'
 descuento: '40.99'
-average: '37.434000000000019'
+average: '33.481428571428587'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

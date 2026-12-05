@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Caña media
 - Empeine de piel sintética con TPU
+- Caña media
 - Plantilla SoftFoam que proporciona comodidad y amortiguación
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

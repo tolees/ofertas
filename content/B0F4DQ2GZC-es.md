@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tejido técnico resistente
-- 100% poliéster (100% reciclado)
 - Bolsillo frontal con cremallera
+- 100% poliéster (100% reciclado)
 - Correas ajustables y acolchadas
+- Tejido técnico resistente
 - Capacidad: 22,83 L
 - Dimensiones: 44 × 31 cm
 

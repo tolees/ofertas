@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Parte superior sintética
 - Plantilla moldeada
 - Mediasuela de EVA fabricada con un 17% de material vegetal derivado de la caña de azúcar
 - Horma clásica
+- Parte superior sintética
 - Clásico diseño de chancla hawaiana
 
 [🛒 Comprar!!!]({{< param buyurl >}})

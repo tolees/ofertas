@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Detalles bordados
 - Corte clásico
+- Detalles bordados
 - Cintura elástica con cordón
 - 100% poliéster (reciclado)
 - Bolsillos frontales

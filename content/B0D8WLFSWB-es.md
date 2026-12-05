@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Bolsillos cogidos en la costura
 - Cierre de botones
-- Gráfico de G-STAR RAW estampado en el pecho
-- Tira ajustable en la parte trasera de la cintura con botón a presión
 - Cuello acanalado
+- Tira ajustable en la parte trasera de la cintura con botón a presión
+- Gráfico de G-STAR RAW estampado en el pecho
+- Bolsillos cogidos en la costura
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D8WLFSWB{{</world>}}

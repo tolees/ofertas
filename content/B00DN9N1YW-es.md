@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Tiger Balm Rojo – Bálsamo Original para Masajes con Efecto Calor Alivio Muscular y Articular Fórmula Tradicional con Canela Clavo Mentol y Alcanfor – 19 g'
-date: 2026-12-03 21:03:59
+date: 2026-12-05 03:17:07
 image: 'https://m.media-amazon.com/images/I/41YdJhZAK4L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B00DN9N1YW/?tag=tolees-21'
 descuento: '44.42'
-average: '6.9593220338983155'
+average: '6.9124590163934521'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

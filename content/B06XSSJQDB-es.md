@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Expandible a 55 x 40 x 20 cm, 41 L
 - Ligera y resistente gracias al material de polipropileno
 - La cerradura TSA de 3 dígitos mantiene tus pertenencias seguras
-- Expandible a 55 x 40 x 20 cm, 41 L
 - Ruedas dobles para una rodadura confortable
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

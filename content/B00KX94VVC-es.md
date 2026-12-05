@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Tipo de cierre: cierre de langosta
-- Medidas: 19 cm
-- Material: Acero inoxidable
 - Acabado: pulido
 - Color: Tri-tone
+- Material: Acero inoxidable
+- Medidas: 19 cm
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00KX94VVC{{</world>}}

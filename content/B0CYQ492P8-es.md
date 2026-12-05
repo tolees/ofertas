@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Forro textil
-- Parte superior de piel revestida
 - Horma clásica
+- Parte superior de piel revestida
 - Cierre de cordones
 
 [🛒 Aquí!!!]({{< param buyurl >}})

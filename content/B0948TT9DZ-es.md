@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Asegura un alto confort
 - Inserción de cuello en la parte delantera y detalle de ribete
+- Asegura un alto confort
 - Material elástico de secado rápido que absorbe la humedad
 
 [🛒 Comprar!!!]({{< param buyurl >}})

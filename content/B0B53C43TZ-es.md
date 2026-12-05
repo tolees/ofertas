@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Material exterior: poliéster
 - Talla del zapato: Medium
 - Forma del tacón: sin tacón
-- Correa: tanga
 - Material interior: sintético
+- Correa: tanga
+- Material exterior: poliéster
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0B53C43TZ{{</world>}}

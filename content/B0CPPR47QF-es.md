@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- 60% PU 30% poliéster 10%goma
-- Zapatillas casual para hombre y mujer
-- Con la X de Munich visible
-- Limpieza y cuidados: A las zapatillas Munich no les gusta ni la lavadora ni la secadora porque las estropean
 - Cierre: Cordones
+- Zapatillas casual para hombre y mujer
+- 60% PU 30% poliéster 10%goma
+- Limpieza y cuidados: A las zapatillas Munich no les gusta ni la lavadora ni la secadora porque las estropean
+- Con la X de Munich visible
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CPPR47QF{{</world>}}

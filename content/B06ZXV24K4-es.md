@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Tipo de tejido: 50% Viscosa, 27% Poliamida, 23% Poliéster
 - tipo de patrón: Lis
-- Tacto ultra suave
 - material exterior: Sintético
+- Tacto ultra suave
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B06ZXV24K4{{</world>}}

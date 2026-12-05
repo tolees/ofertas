@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Hecho de algodón suave y cómodo
 - Camiseta de manga corta para hombre
+- Hecho de algodón suave y cómodo
 - A máx. Lavar a 40 °C
 
 [🛒 Comprar!!!]({{< param buyurl >}})

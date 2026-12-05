@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Puma Tira de forma en los lados lateral y medial
 - Entresuela y suela de goma
+- Puma Tira de forma en los lados lateral y medial
 - Parte superior de piel sintética
 
 [🛒 Aquí!!!]({{< param buyurl >}})

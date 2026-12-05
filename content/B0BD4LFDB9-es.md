@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Drop: 6 mm (talón: 34 mm / antepié: 28 mm)
-- Cierre de cordones
+- Suela de TPU
+- Peso: 278 g (talla 38 2/3)
 - Forro textil
-- Empeine textil
 - Fiel a la talla
 - Mediasuela Cloudfoam
-- Peso: 278 g (talla 38 2/3)
-- Suela de TPU
+- Cierre de cordones
+- Empeine textil
+- Drop: 6 mm (talón: 34 mm / antepié: 28 mm)
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BD4LFDB9{{</world>}}

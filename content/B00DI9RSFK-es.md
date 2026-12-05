@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Gorra de béisbol para niños
-- Esta fabricada en algodón
 - Con el logotipo de New Era bordado
 - Cuenta con cierre ajustable y seis orificios de aire
+- Esta fabricada en algodón
+- Gorra de béisbol para niños
 - Tiene una banda que absorbe la humedad
 
 [🛒 Comprar!!!]({{< param buyurl >}})

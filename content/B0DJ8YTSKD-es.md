@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Ancho: estándar
 - Cierre: de cordones
-- Tipo de talón: plano
 - La estructura de soporte ligero estabiliza el pie dentro de la bota para permitir cambios de dirección rápidos
+- Tipo de talón: plano
 - Tipo de puntera: redondeada
 
 [🛒 Aquí!!!]({{< param buyurl >}})

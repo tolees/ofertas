@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Manga corta
+- Largo: chaqueta estándar
 - Corte: estándar
 - Material principal: tejido spacer
 - Cierre: de cremallera
-- Largo: chaqueta estándar
-- Manga corta
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DKJKTCXL{{</world>}}

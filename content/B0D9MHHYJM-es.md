@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Bolsillo exterior trasero con cremallers
-- Cierre: de cremallera
 - Cintura elástica
+- Cierre: de cremallera
 - Patchwork
 - Efecto piel
 

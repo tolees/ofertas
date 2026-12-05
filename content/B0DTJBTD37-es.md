@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - 98 % algodón, 2 % elastano
-- Auténtica mezclilla elástica negra lavada
 - El estilo de 5 bolsillos se ajusta ajustado
+- Auténtica mezclilla elástica negra lavada
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DTJBTD37{{</world>}}

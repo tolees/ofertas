@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Corte ajustado
 - Vaqueros Ajustados
-- Composición: 98% algodón, 2% elastano
+- Corte ajustado
 - JACK & JONES apoya la iniciativa Better Cotton usando algodón orgánico o reciclado
 - Cintura baja
+- Composición: 98% algodón, 2% elastano
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09RN2RZWQ{{</world>}}

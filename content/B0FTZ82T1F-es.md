@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- MEZCLA DE ALGODÓN: algodón transpirable con elasticidad suave para mayor comodidad en el día a día
 - COLABORACIÓN CON SOFIA GRAINGE: Estilos inspirados para los más pequeños, creados en colaboración con Sofia Grainge
+- MEZCLA DE ALGODÓN: algodón transpirable con elasticidad suave para mayor comodidad en el día a día
 - Certificado STANDARD 100 de OEKO-TEX que exige que los productos textiles se prueben con más de 1000 productos químicos con el fin de limitar aquellos que puedan ser perjudiciales para la salud humana
 - CORTE ENTALLADO: para garantizar la seguridad de los niños, la ropa de dormir debe ser resistente al fuego o ajustada. Este artículo es ajustado, pero no es resistente al fuego.
 - PIJAMA DE PERSONAJES: divertido pijama con sus personajes favoritos para dormir cómodamente

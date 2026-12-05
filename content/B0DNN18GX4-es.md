@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Base ligera Croslite
 - Revolucionarias plantillas de espuma literide
 - Silueta de dos correas
-- Base ligera Croslite
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DNN18GX4{{</world>}}

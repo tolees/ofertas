@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Horma clásica
-- Amortiguación Lightstrike en el talón
-- Empeine textil
-- Contiene al menos un 20% de material reciclado
-- Paneles acolchados en la lengüeta y alrededor del tobillo
-- Suela Adiwear que no deja marcas
 - Mediasuela de EVA
+- Amortiguación Lightstrike en el talón
+- Contiene al menos un 20% de material reciclado
+- Suela Adiwear que no deja marcas
+- Paneles acolchados en la lengüeta y alrededor del tobillo
+- Empeine textil
+- Horma clásica
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DHVRSVW8{{</world>}}

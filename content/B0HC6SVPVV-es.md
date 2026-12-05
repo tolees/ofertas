@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Dron con Cámara 4K HD 84 Min de Vuelo 3 Baterías Alcance de 800 m Seguimiento Automático Motor Brushless y Hover Automático – Ideal para Principiantes y Adultos'
-date: 2026-12-03 09:09:21
+date: 2026-12-05 01:19:45
 image: 'https://m.media-amazon.com/images/I/51Vzo8DKslL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0HC6SVPVV/?tag=tolees-21'
 descuento: '57.26'
-average: '91.365'
+average: '90.19'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

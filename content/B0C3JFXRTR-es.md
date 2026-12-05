@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Puntera reforzada
 - Horma clásica
 - Forro textil
-- Puntera reforzada
 - Cierre de cordones
 
 [🛒 Aquí!!!]({{< param buyurl >}})

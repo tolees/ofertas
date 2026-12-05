@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Shoe width: normale
-- Outer material: sintético
 - Closure: encaje
-- Sole material: sintético
 - Lining: sintético
+- Outer material: sintético
+- Sole material: sintético
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07VBBL43D{{</world>}}

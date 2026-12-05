@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Estilo versátil
 - Suela antideslizante
-- Comodidad y ajuste
 - Materiales de alta calidad
+- Comodidad y ajuste
 - Ligero y fácil de cuidar
 
 [🛒 Comprar!!!]({{< param buyurl >}})

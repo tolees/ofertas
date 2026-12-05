@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Material de la suela: Sintético
+- Tipo de tacón: Plano
 - Composición: Empeine de malla/ante
 - Cierre: Cordones
-- Tipo de tacón: Plano
 - Revestimiento: Tela
 - Material exterior: Cuero
 

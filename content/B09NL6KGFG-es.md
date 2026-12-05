@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Plantilla de EVA
 - Diseño acolchado
-- Suela de goma
 - Horma clásica
+- Plantilla de EVA
 - Forro textil
+- Suela de goma
 - Parte superior de piel sintética
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

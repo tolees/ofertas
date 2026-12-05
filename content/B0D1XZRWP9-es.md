@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Zip fly
 - Provides comfort
 - 5 pockets
+- Zip fly
 - G-Star label at the back
 - An original look
 

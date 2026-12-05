@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Sneaker
-- Detail
 - Polyurethane
 - materialFabricComposition: Upper: 100% Polyester; Sole: 100% Rubber; Inner: 100% Polyester; Insole: 100% Polyester
+- Detail
+- Sneaker
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CLC3LYTH{{</world>}}

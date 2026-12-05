@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Duración 20 min
 - De 3 a 5 jugadores
 - Para mayores de 8 años
-- Duración 20 min
 - Idioma español
 
 [🛒 Comprar!!!]({{< param buyurl >}})

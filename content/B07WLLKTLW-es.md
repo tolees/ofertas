@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Logotipo de Nike
 - Tecnología Dri-Fit
+- Logotipo de Nike
 - pantalones cortos deportivos
 
 [🛒 Visítala!!!]({{< param buyurl >}})

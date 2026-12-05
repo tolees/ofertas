@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Forro textil
+- Refuerzo de goma en el talón
 - Cierre de cordones
+- Forro textil
 - Empeine sintético y textil
 - Horma clásica
-- Refuerzo de goma en el talón
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DHVW9SPQ{{</world>}}

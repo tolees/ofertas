@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Goma de longitud completa
-- Puntera redondeada
 - Talón y ojal moldeados
+- Puntera redondeada
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DJ99M1MP{{</world>}}

@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela de goma
-- Panel acolchado en el tobillo
-- Forro textil
-- Parte superior de piel sintética
-- Mediasuela con amortiguación para una pisada más cómoda
 - Horma clásica
+- Suela de goma
+- Forro textil
+- Mediasuela con amortiguación para una pisada más cómoda
+- Parte superior de piel sintética
+- Panel acolchado en el tobillo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09NL6PV91{{</world>}}

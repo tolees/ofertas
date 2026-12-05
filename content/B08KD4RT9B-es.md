@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- holgado
 - Cárdigan
 - Botones
+- holgado
 - Tejido grueso
 
 [🛒 Comprar!!!]({{< param buyurl >}})

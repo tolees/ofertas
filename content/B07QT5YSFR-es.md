@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Tiene detalles distintivos de la marca
-- Material duro vittoria
 - Tipo de construcción: sin cámara
+- Material duro vittoria
 - Cubiertas ciclismo unisex adulto
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

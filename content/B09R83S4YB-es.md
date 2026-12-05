@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Secado rápido
 - Marca: Essence
 - Color intenso y duradero
+- Secado rápido
 - El producto es fabricado con ingredientes de calidad
 
 [🛒 Comprar!!!]({{< param buyurl >}})

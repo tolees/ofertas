@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Lipton Mango maracuyá 330ml Refresco de Té Pack de 24 x 330 ml'
-date: 2026-11-30 20:38:48
+date: 2026-12-04 23:37:28
 image: 'https://m.media-amazon.com/images/I/51Lxt6VrE8L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DVC7F9N7/?tag=tolees-21'
 descuento: '49.49'
-average: '13.969729729729682'
+average: '14.35121951219508'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

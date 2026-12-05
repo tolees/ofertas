@@ -28,15 +28,15 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- 83% poliéster (reciclado) / 17% elastano
+- Compresión baja/media
+- Protección contra los rayos UV
+- Tejido elástico
+- Cuello redondo
+- Corte ajustado
+- AEROREADY
 - Diseño optimizado para una total libertad de movimiento
 - TECHFIT concentra la energía de tus músculos
-- Tejido elástico
-- Compresión baja/media
-- AEROREADY
-- 83% poliéster (reciclado) / 17% elastano
-- Protección contra los rayos UV
-- Corte ajustado
-- Cuello redondo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CYHJTHBT{{</world>}}

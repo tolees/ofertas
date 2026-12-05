@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- AEROREADY
-- Corte ajustado
 - Escote redondeado
 - 91% poliéster (reciclado) / 9% elastano
+- Corte ajustado
 - Tejido suave y fresco
+- AEROREADY
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D73XG9FY{{</world>}}

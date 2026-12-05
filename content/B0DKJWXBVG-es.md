@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Puños : Puños acanalados
-- Forro : Forro de poliéster para una sensación cómoda
-- Funcionalidad : Hidrófugo
-- Acolchado : Acolchado de poliéster para una mayor suavidad y comodidad
-- Artículo : Chaqueta corta acolchada
-- Cuello : Capucha con cordón de ajuste
-- Manga : Manga larga
 - Cierre : Cierre de cremallera
+- Forro : Forro de poliéster para una sensación cómoda
+- Cuello : Capucha con cordón de ajuste
+- Puños : Puños acanalados
+- Acolchado : Acolchado de poliéster para una mayor suavidad y comodidad
+- Manga : Manga larga
+- Funcionalidad : Hidrófugo
+- Artículo : Chaqueta corta acolchada
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DKJWXBVG{{</world>}}

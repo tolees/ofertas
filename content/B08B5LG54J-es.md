@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Care Label:
 - Coat
+- Care Label:
 - Reverse
 - Detail
 - materialFabricComposition: Outer: 100% Polyester; Lining: 100% Polyester

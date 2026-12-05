@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Bajo ligeramente redondeado
 - Cuello de camisa
 - Panel en el hombro, trabilla tejida
-- Bolsillos con solapa en el pecho
 - Botón a presión en la manga para fijar la vuelta si se desea acortar el largo
-- Bajo ligeramente redondeado
+- Bolsillos con solapa en el pecho
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CKBXJWMQ{{</world>}}

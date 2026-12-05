@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'adidas Hombre Squadra 26 Jersey Long Sleeve Shirt Team Navy Blue 2/White M'
-date: 2026-12-02 19:03:19
+date: 2026-12-04 16:58:07
 image: 'https://m.media-amazon.com/images/I/31ruXOFoSDL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

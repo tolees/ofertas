@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material exterior: cuero
 - Material de la suela: sintético
+- Material exterior: cuero
 - Revestimiento: sintético
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- contra el sudor y el olor corporal
-- producto de atención médica de alta calidad
-- Producto para la higiene personal de la farmacia (PZN: 17627223)
 - Solución para la aplicación bajo las axilas
+- Producto para la higiene personal de la farmacia (PZN: 17627223)
+- producto de atención médica de alta calidad
+- contra el sudor y el olor corporal
 - Fabricante: LOreal Deutschland GmbH Geschäftsbereich VICHY, Deutschland
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

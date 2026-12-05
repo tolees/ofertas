@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Tipo de joyería - Pendientes
-- Color de la joyería de plata
-- Cierre de bisutería: aro
-- Material de joyería: acero inoxidable
 - Plataforma - Ellis
+- Cierre de bisutería: aro
+- Color de la joyería de plata
+- Material de joyería: acero inoxidable
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DBJPTJMV{{</world>}}

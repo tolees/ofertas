@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Selector rotativo 3 posiciones: ventilación, calor medio y calor máximo
 - Termostato regulable de temperatura ambiente
 - 2 potencias de calor: 1.000 2.000 W
+- Selector rotativo 3 posiciones: ventilación, calor medio y calor máximo
 - Asa de transporte
 - Protección contra sobrecalentamiento
 

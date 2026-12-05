@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Padded and quilted
 - An original look
 - Stand up collar
-- Padded and quilted
 - Zip closure
 - Provides comfort
 

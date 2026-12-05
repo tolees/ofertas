@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre de cordones
 - Suela original de gofre
+- Cierre de cordones
 - Construcción vulcanizada
 - Vans Marca Sidestripe
 

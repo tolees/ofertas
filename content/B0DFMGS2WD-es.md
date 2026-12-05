@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Forma rectangular modificada unisex para un look contemporáneo
-- Las atrevidas patillas llevan el icónico logotipo cK Monogram grabado en dos colores.
-- Realizadas con Eastman Acetate Renew, un material sostenible fabricado a partir de materiales de base biológica y reciclados certificados, y patillas de resina de base vegetal, una alternativa más limpia a los plásticos estándar.
-- Lentes Eastman Tritan Renew, un material que utiliza un 50% de poliéster reciclado derivado de residuos plásticos en el proceso de fabricación
 - Ajuste global y tamaños grandes disponibles
+- Las atrevidas patillas llevan el icónico logotipo cK Monogram grabado en dos colores.
+- Lentes Eastman Tritan Renew, un material que utiliza un 50% de poliéster reciclado derivado de residuos plásticos en el proceso de fabricación
+- Realizadas con Eastman Acetate Renew, un material sostenible fabricado a partir de materiales de base biológica y reciclados certificados, y patillas de resina de base vegetal, una alternativa más limpia a los plásticos estándar.
 - La montura RXable se puede utilizar con lentes graduadas
 
 [🛒 Visítala!!!]({{< param buyurl >}})

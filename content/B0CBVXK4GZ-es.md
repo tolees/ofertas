@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- El contenido elástico garantiza una gran comodidad
 - Lavado enzimático para mayor suavidad
+- El contenido elástico garantiza una gran comodidad
 - Composición del material: 78% algodón, 20% algodón reciclado, 2% elastano
 - Pantalones chinos ajustados
 

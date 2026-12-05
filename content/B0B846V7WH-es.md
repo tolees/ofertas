@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Fit: Regular
 - Estampado digital con flores desenfocadas
 - Escote pico
-- Fit: Regular
 - Largo: Corto
 
 [🛒 Visítala!!!]({{< param buyurl >}})

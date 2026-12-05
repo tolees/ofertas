@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- NO INFLAMABLE
-- Impermeable
-- Transpirable
-- Alta resistencia
 - Suave y cómodo
+- Alta resistencia
+- Impermeable
+- NO INFLAMABLE
+- Transpirable
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CJJRQRNB{{</world>}}

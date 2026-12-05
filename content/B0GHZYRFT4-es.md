@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Hecho de jersey aireado de calidad
 - Logotipo gráfico de Hurley en el pecho
+- Hecho de jersey aireado de calidad
 - Manga corta
 - Cuello redondo suave
 

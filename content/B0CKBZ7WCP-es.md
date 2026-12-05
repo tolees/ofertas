@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre de botones
-- Panel en los hombros
 - Costura diagonal en la parte trasera de la manga
+- Panel en los hombros
 - Bolsillos con solapa en el pecho con cierre de botón
+- Cierre de botones
 - Cuello de camisa
 
 [🛒 Visítala!!!]({{< param buyurl >}})

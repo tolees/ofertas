@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Ofrece comodidad y libertad de movimiento
 - Cintura elástica ajustable con cordón
-- Pantalón pitillo con bolsillos y aberturas laterales en el bajo con cremalleras
 - Logos serigrafiados en laterales
+- Pantalón pitillo con bolsillos y aberturas laterales en el bajo con cremalleras
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B06XGJFVY4{{</world>}}

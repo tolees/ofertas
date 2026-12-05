@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Le Riot Lip Gloss: Para usarlo como brillo, usar el aplicador sobre los labios desnudos
 - Tres productos mezclables diseñados para usarse solos, juntos o unos sobre otros
-- RIP Lip Liner: Para usarlo como delineador, dibujar dentro o fuera del contorno de los labios
 - Glam Attack: Para usar como color, aplicar en las áreas del rostro que se quieran amplificar
+- RIP Lip Liner: Para usarlo como delineador, dibujar dentro o fuera del contorno de los labios
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B07RS1S25Y{{</world>}}

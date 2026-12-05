@@ -29,11 +29,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Nominado a mejor juego para expertos en Alemania 2012
-- En Tuareg, los jugadores adoptan el papel de jefes de clanes rivales que compiten por conseguir los mejores tratos en el comercio de sal, pimienta o dátiles, y los mejores enclaves para sus caravanas
-- Juego de Andreas Steiger
 - 2 jugadores
 - Duración aproximada de la partida 60 min
 - Duración 60 minutos
+- En Tuareg, los jugadores adoptan el papel de jefes de clanes rivales que compiten por conseguir los mejores tratos en el comercio de sal, pimienta o dátiles, y los mejores enclaves para sus caravanas
+- Juego de Andreas Steiger
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00BN800JE{{</world>}}

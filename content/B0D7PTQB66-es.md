@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Otros temas de multipack incluyen ZAMAC, Streets of Japan y Euro Style; Los fans de los coches querrán coleccionarlos todos. (Se venden por separado)
-- Dale caña a tu colección de Hot Wheels con este pack de seis o arranca motores con una nueva colección
 - El multipack HW Legends de Hot Wheels incluye seis vehículos a escala 1:64 que se han ganado el estatus de leyendas en la historia de Hot Wheels
+- Otros temas de multipack incluyen ZAMAC, Streets of Japan y Euro Style; Los fans de los coches querrán coleccionarlos todos. (Se venden por separado)
 - Este multipack es un regalo para niños y niñas a partir de 3 años y para los coleccionistas de Hot Wheels de todas las edades
+- Dale caña a tu colección de Hot Wheels con este pack de seis o arranca motores con una nueva colección
 - Cada coche o camión metálico tiene un diseño más sofisticado que los coches Hot Wheels Basic con una decoración mejorada para atraer a los coleccionistas
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

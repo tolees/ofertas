@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tejido de algodón/reciclado, algodón, poliéster francés terry [280 g/m2]
 - Herringbone back neck tape
-- Kangaroo Pocket
 - Prints centered on front chest
+- Tejido de algodón/reciclado, algodón, poliéster francés terry [280 g/m2]
+- Kangaroo Pocket
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DP9G4RLM{{</world>}}

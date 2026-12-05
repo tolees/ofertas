@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Manga : Manga corta
 - Modo de vida : Playa, Fiesta
-- Cierre : Cierre de botones
 - Corte : Corte relaxed
 - Cuello : Cuello cubano
+- Cierre : Cierre de botones
 - Artículo : Camisa
+- Manga : Manga corta
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DFQWC65X{{</world>}}

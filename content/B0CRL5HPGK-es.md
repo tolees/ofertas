@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Jersey de algodón para hombre con microtextura, media cremallera
 - Logo
+- Jersey de algodón para hombre con microtextura, media cremallera
 - Alto porcentaje de algodón
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

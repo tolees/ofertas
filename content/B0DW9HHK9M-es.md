@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Escote pronunciado
-- Fit: Slim
 - Sin mangas
-- Desigual
+- Escote pronunciado
 - Estampado Arty
 - Cuello: Barco pronunciado
+- Desigual
+- Fit: Slim
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DW9HHK9M{{</world>}}

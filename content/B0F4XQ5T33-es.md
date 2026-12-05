@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Largo estándar
-- Tejido con tecnología transpirable
-- Cierre de cremallera
 - Tejido técnico
-- Capucha ajustable
+- Largo estándar
 - Bolsillo con cremallera para el teléfono
 - Logotipo reflectante de Performance
+- Capucha ajustable
+- Tejido con tecnología transpirable
+- Cierre de cremallera
 - Corte clásico
 
 [🛒 Aquí!!!]({{< param buyurl >}})

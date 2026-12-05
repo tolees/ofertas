@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Se puede limpiar fácilmente con un paño húmedo
-- Estuche con 10 rotuladores de colores surtidos
 - Ideal para diario, álbumes de recortes, tarjetas y manualidades en general
-- Rotuladores de caligrafía metálicos de alta calidad
+- Estuche con 10 rotuladores de colores surtidos
 - Para escribir y decorar en papel claro y oscuro, así como en cartón
+- Rotuladores de caligrafía metálicos de alta calidad
+- Se puede limpiar fácilmente con un paño húmedo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08R67HGQG{{</world>}}

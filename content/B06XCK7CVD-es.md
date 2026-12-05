@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Producto de buena calidad
-- Tipo de producto - Moldeador
 - Género - Unisex
+- Tipo de producto - Moldeador
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B06XCK7CVD{{</world>}}

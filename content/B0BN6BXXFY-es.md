@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Talla del zapato: Medium
 - Grado de resistencia al agua: no impermeable
+- Talla del zapato: Medium
 - Forma del tacón: tacón de bloque
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

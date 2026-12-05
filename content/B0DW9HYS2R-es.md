@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Manga: Larga
 - Cuello: Barco
+- Manga: Larga
 - Combinación de tejidos
-- Fit: Regular
 - Desigual
+- Fit: Regular
 - Confeccionado con materiales sostenibles
 
 [🛒 Visítala!!!]({{< param buyurl >}})

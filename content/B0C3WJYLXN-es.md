@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Mediasuela Cloudfoam
-- Parte sintética suave
 - Forro textil
+- Parte sintética suave
 - Horma clásica
 
 [🛒 Aquí!!!]({{< param buyurl >}})

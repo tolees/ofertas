@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Taza de cerámica apta para microondas y lavavajillas.
-- Incluye packaging de cajita blanca con ventana.
 - Capacidad: 350 ml
+- Incluye packaging de cajita blanca con ventana.
+- Taza de cerámica apta para microondas y lavavajillas.
 - Taza de regalo original para cualquier ocasión (Cumpleaños, Amigo Invisible, Navidad) con diseño divertido de UO.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

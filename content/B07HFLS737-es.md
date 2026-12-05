@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- De madera con certificado PEFC
-- HB (con 2, 2 mm de diámetro
 - Estrecho vástago
+- De madera con certificado PEFC
 - Antideslizante mango
 - Triangular ergonómica de lápiz para diestros
+- HB (con 2, 2 mm de diámetro
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07HFLS737{{</world>}}

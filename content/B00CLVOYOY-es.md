@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Parte superior de lona. Material exterior de lona
+- Material: lona
+- 14.2519684894 inches
 - Cierre: goma
 - Piel: Gamuza
-- Material: lona
-- Parte superior de lona. Material exterior de lona
-- 14.2519684894 inches
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00CLVOYOY{{</world>}}

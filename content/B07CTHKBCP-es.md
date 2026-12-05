@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- materialFabricComposition: Upper: 100% Cow Leather; Sole: 100% Rubber; Inner: 100% Cow Leather; Insole: 100% Cow Leather
 - Leather
+- materialFabricComposition: Upper: 100% Cow Leather; Sole: 100% Rubber; Inner: 100% Cow Leather; Insole: 100% Cow Leather
 - Boots
 - Plain
 

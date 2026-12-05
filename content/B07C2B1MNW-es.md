@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Una camisa vaquera ligera
-- Cierres abotonados
-- Dos bolsillos delanteros para chaqueta
 - Ajuste regular cómodo
+- Dos bolsillos delanteros para chaqueta
 - Mangas con puños
+- Cierres abotonados
+- Una camisa vaquera ligera
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07C2B1MNW{{</world>}}

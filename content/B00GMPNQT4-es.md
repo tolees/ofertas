@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Accesorio de DeWalt
 - Diseñados para los profesionales y las altas demandas
+- Accesorio de DeWalt
 - Duraderos y robustos
 
 [🛒 Comprar!!!]({{< param buyurl >}})

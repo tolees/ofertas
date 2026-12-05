@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Composición: 55 por ciento algodón 30 por ciento lyocell 13 por ciento poliéster 2 por ciento elastano
-- Jeans Pantalones Largos
 - Instrucciones de cuidado: apto para lavadora
 - Ajuste: regular
+- Jeans Pantalones Largos
+- Composición: 55 por ciento algodón 30 por ciento lyocell 13 por ciento poliéster 2 por ciento elastano
 - Tipo de estiramiento: alta elasticidad
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

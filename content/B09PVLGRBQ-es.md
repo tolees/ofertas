@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Ajuste: ajuste cómodo
-- Ribete de volantes
 - Longitud de la manga: manga larga
+- Ribete de volantes
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09PVLGRBQ{{</world>}}

@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Suela de goma que no deja marcas
 - Forro textil
 - Cierre de cordones
-- Suela de goma que no deja marcas
 - Horma clásica
 - Parte de piel sintética
 

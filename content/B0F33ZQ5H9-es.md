@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cordones
 - Suela sintética
 - Horma clásica
+- Cordones
 - Empeine textil y sintético
 - Plantilla textil
 

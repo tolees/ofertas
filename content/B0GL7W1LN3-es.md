@@ -31,8 +31,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 - Compatible con smartphones, tablets y otros dispositivos
 - Puerto USB-C Power Delivery de hasta 30W para carga rápida
 - Tecnología GaN para alto rendimiento y mejor gestión térmica
-- Puerto USB-A de 27W con soporte de carga rápida
 - Diseño ligero y compacto, ideal para el uso diario y viajes
+- Puerto USB-A de 27W con soporte de carga rápida
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0GL7W1LN3{{</world>}}

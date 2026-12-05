@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- HOMBRE
 - V-25
+- SNEAKERS
 - MARINO
 - Sneakers Skechers Track-scloric Hombre Marino
-- HOMBRE
-- SNEAKERS
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07BQXMJFX{{</world>}}

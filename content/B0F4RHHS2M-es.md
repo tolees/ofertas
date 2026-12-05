@@ -31,9 +31,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 - 100% algodón
 - Pequeño logotipo debajo
 - Cuello redondo
-- Gran inscripción de inspiración universitaria en el pecho
-- Corte clásico
 - Tejido de punto
+- Corte clásico
+- Gran inscripción de inspiración universitaria en el pecho
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F4RHHS2M{{</world>}}

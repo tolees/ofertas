@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Suela exterior de goma con tacos
 - Parte superior de ante y sintético
 - Logotipo N sobredimensionado
+- Suela exterior de goma con tacos
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DM32KJ87{{</world>}}

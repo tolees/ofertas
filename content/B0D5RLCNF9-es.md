@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Forro de Textil. Exterior de Textil. Tipo de construcción: Pegado. Fabricado en Vietnam.
-- modelo PAUL CANVAS
-- color GRIS
-- marca HEY DUDE
 - Talla: 43
 - Informales Hombre
+- modelo PAUL CANVAS
+- Forro de Textil. Exterior de Textil. Tipo de construcción: Pegado. Fabricado en Vietnam.
+- color GRIS
+- marca HEY DUDE
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D5RLCNF9{{</world>}}

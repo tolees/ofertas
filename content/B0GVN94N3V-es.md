@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Chaqueta confeccionada en algodón con elastán para una mayor comodidad.
 - Cuello alto, múltiples bolsillos tipo cargo con tapeta y cierre mediante cremallera oculta por tapeta con botones tipo snap.
+- Chaqueta confeccionada en algodón con elastán para una mayor comodidad.
 - Manga larga terminada en puño con tira abotonada y cintura ajustable mediante cordón.
 - Corte Regular Fit.
 

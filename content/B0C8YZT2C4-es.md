@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- __Collection:__ Everyday collection
 - Water repellent
 - __Fit:__ Straight leg fit
+- __Collection:__ Everyday collection
 - Coating: PFC free hydrophobic treatment
 
 [🛒 Comprar!!!]({{< param buyurl >}})

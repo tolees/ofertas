@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- PANTALÓN DE OFICINA
 - PANTALÓN DE CUADROS
+- PANTALÓN DE OFICINA
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FJ27HT59{{</world>}}

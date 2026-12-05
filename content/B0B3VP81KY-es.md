@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Manga corta
 - Micro águila frontal
+- Manga corta
 - Corte entallado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

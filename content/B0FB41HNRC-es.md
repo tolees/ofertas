@@ -29,11 +29,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Horma clásica
+- Cierre de cordones
 - Empeine de malla
 - Refuerzo y estabilizador del talón de TPU
-- Forro textil
-- Cierre de cordones
 - Suela de goma
+- Forro textil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FB41HNRC{{</world>}}

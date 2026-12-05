@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Plantilla extraíble
 - Cómodos y transpirables de corte bajo
 - Cierre de cordones
-- Plantilla extraíble
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D6NP754W{{</world>}}

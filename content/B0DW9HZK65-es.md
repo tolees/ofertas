@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Manga: Larga
-- Largo: Midi
-- Fit: Straight
 - Cuello: Redondo
-- Estampado Arty
+- Manga: Larga
 - Desigual
+- Largo: Midi
+- Estampado Arty
+- Fit: Straight
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DW9HZK65{{</world>}}

@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Este producto es original Levis
 - Corte ajustado en los muslos
 - Diseño de cinco bolsillos
-- Este producto es original Levis
 - Con apertura de pierna pitillo
 
 [🛒 Visítala!!!]({{< param buyurl >}})

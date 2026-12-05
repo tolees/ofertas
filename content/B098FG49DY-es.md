@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Si no sabes cuál es tu talla, te recomendamos: Selecciona tu talla habitual
+- Estación: Verano
 - Composición Exterior:
 - Composición Interior: Textil
-- Estación: Verano
+- Si no sabes cuál es tu talla, te recomendamos: Selecciona tu talla habitual
 - Disfruta De Los Mejores Zapatos De La Marca: Pepe Jeans
 
 [🛒 Comprar!!!]({{< param buyurl >}})

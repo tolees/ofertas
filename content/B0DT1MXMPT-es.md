@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cartera minimalista
-- Diseño elegante
 - Dispone de 5 ranuras para tarjetas
+- Diseño elegante
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DT1MXMPT{{</world>}}

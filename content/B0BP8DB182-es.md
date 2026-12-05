@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Largo hasta el tobillo
-- FORMOTION
 - HEAT.RDY
 - 85% poliéster reciclado / 10% nailon reciclado / 5% elastán
 - Diseño ajustado
+- FORMOTION
+- Largo hasta el tobillo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BP8DB182{{</world>}}

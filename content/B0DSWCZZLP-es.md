@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- forro piel y licra
 - Cierre cremallera interna
+- forro piel y licra
 - suela tipo track 3 cm
 - Bota de piel serraje
 

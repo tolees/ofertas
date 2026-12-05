@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Capacidad de punto de acceso móvil
 - Tipo de producto: teléfono celular
 - Soporte de carga rápida
+- Capacidad de punto de acceso móvil
 - Cantidad del paquete: 1 unidad
 
 [🛒 Aquí!!!]({{< param buyurl >}})

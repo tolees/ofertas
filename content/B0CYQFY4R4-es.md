@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela softlight
 - Sandalias para mujer
+- Suela softlight
 - Tacón de bloque
 - Forro de microfibra
 

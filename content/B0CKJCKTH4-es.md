@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre de cordones
-- Forro de malla
 - Suela de goma resistente
-- Horma estándar
 - Empeine sintético y recubierto de piel
+- Forro de malla
+- Horma estándar
+- Cierre de cordones
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CKJCKTH4{{</world>}}

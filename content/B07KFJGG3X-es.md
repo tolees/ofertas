@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Un ajuste cómodo
-- Proporciona comodidad
-- Una mirada original
 - Cierre de botones
+- Una mirada original
+- Proporciona comodidad
+- Un ajuste cómodo
 - Cuello de polo
 
 [🛒 Aquí!!!]({{< param buyurl >}})

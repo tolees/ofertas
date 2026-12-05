@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Perforación en la puntera
 - Parte superior de piel sintética
 - Solapa de gamuza en el tal
+- Perforación en la puntera
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F632SC2J{{</world>}}

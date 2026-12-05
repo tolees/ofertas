@@ -28,16 +28,16 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello : Cuello levantado
 - Funcionalidad : Resistente al viento
 - Artículo : Abrigo de lana
+- Cuello : Cuello levantado
 - Puños : Puños con ribetes elásticos
 - Acolchado : Acolchado de plumón de fibra sintética para una mayor sensación de suavidad y calidez
-- Cierre : Cierre de cremallera
-- Manga : Manga larga
 - Bolsillos : Bolsillos delanteros
+- Cierre : Cierre de cremallera
 - Forro : Forro de poliéster para mayor comodidad
 - Largo/talla : Corto
+- Manga : Manga larga
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CLDSB71V{{</world>}}

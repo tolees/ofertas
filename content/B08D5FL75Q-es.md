@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Diseño con cinco bolsillos
-- Este producto es original Levis
 - Tienen un ajuste recto para un aspecto americano
+- Este producto es original Levis
+- Diseño con cinco bolsillos
 - Vaqueros de estilo clásico
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Estampado Arty
-- Largo: Midi
-- Fit: Regular
-- Tejido elástico
-- Desigual
 - Cintura elástica
+- Fit: Regular
+- Desigual
+- Largo: Midi
+- Estampado Arty
+- Tejido elástico
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DWBJFSX3{{</world>}}

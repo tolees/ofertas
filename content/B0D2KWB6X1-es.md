@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bold PU overlays, mesh underlays. Suela exterior detallada con caña
 - Base extraíble con soporte para suela.
+- Bold PU overlays, mesh underlays. Suela exterior detallada con caña
 - Diseño contemporáneo con una sensación nostálgica.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

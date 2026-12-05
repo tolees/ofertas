@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Parte de ante
 - Mediasuela con amortiguación
 - Forro textil
+- Parte de ante
 - Horma clásica
 
 [🛒 Comprar!!!]({{< param buyurl >}})

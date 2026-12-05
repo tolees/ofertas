@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- G-Star RAW bordado en el pecho
+- Proporciona comodidad
+- Etiqueta tejida G-Star Originals en la costura lateral inferior
 - Escote acanalado y inserto
 - Ranuras laterales
-- Etiqueta tejida G-Star Originals en la costura lateral inferior
-- Proporciona comodidad
-- G-Star RAW bordado en el pecho
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DSWFL98K{{</world>}}

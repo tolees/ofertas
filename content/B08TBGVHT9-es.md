@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Polo de manga corta de color blanco. Cierre con botones. Detalle bordado.
 - Modelo: 12143859 JJEPAULOS POLO SS NOOS PS
+- Polo de manga corta de color blanco. Cierre con botones. Detalle bordado.
 - Marca: JACK&JONES
 
 [🛒 Comprar!!!]({{< param buyurl >}})

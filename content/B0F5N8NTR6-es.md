@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Parte superior de malla de ingeniería renovada con soporte específico
-- Suela reforzada para mayor durabilidad.
 - Acolchado extra grueso para una comodidad superior
+- Parte superior de malla de ingeniería renovada con soporte específico
 - Ideal para entrenamientos largos y recuperación.
+- Suela reforzada para mayor durabilidad.
 - DNA LOFT v3 actualizado para una mayor ligereza
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

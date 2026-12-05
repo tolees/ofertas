@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Aroma chicle
 - Ambientador en lata tipo gel
+- Aroma chicle
 - Capacidad de 100 gramos
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tamaño: 1.9 litros
+- Capaz de soportar temperaturas extremas desde -40ºC hasta300ºC
 - Material: Vidrio borosilicato
 - Dimension del producto: 32X20 cm
-- Capaz de soportar temperaturas extremas desde -40ºC hasta300ºC
+- Tamaño: 1.9 litros
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B00B3SSQH2{{</world>}}

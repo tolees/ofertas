@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Acción para un jugador. Usa contramedidas (tácticas defensivas y armas) para protegerte y derrotar a los enemigos.
-- Múltiples sistemas de armas para elegir.
 - Imágenes clásicas de pixel art.
+- Múltiples sistemas de armas para elegir.
+- Acción para un jugador. Usa contramedidas (tácticas defensivas y armas) para protegerte y derrotar a los enemigos.
 - Combate intenso y de alta velocidad.
 - Compatible con las consolas Atari (2600+, 7800+ y 7800)
 

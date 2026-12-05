@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ajuste muy ajustado
 - Manga larga
-- Camisa
 - Composición: 98% algodón, 2% elastano
+- Camisa
+- Ajuste muy ajustado
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00WWPZW0Y{{</world>}}

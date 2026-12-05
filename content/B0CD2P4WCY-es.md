@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Detalle
 - Zapatillas deportivas
 - Red
+- Detalle
 - Composición: 100% malla
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Forro polar de mezcla de algodón
 - Cuello con capucha y cordón
+- Forro polar de mezcla de algodón
 - Puños y dobladillo de punto acanalado
 - Bolsillo tipo canguro
 

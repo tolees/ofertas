@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cuello acolchado y cosido
 - Superior de cuero
 - Logotipo de PUMA N° 1 en la lengüeta
+- Cuello acolchado y cosido
 - Diseño de ojal actualizado
 - Cierre de cordones para un ajuste cómodo
 

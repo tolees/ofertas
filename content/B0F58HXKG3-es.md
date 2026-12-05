@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'adidas Hombre Workout Essentials All-Set 3-Stripes Knit Pants Dark Blue/White M'
-date: 2026-11-18 19:04:07
+date: 2026-12-05 13:25:14
 image: 'https://m.media-amazon.com/images/I/31wdBqZWAML._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F58HXKG3/?tag=tolees-21'
 descuento: '44.47'
-average: '24.943333333333335'
+average: '24.955000000000002'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

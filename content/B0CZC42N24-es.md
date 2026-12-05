@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Sneakers Hombre
 - color NEGRO
-- Talla: 46
 - Forro de Textil. Exterior de Serraje. Tipo de construcción: Pegado. Fabricado en Vietnam.
+- Talla: 46
 - modelo HYLANE
 - marca VANS
+- Sneakers Hombre
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZC42N24{{</world>}}
