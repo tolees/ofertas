@@ -1,0 +1,33 @@
+---
+layout: post
+title: 'ROYAL SLEEP Canapé Abatible de Madera Dos Esquinas Redondas | 135x190 | Montaje y Retirada de Usado Incluido | Gran Capacidad | Tapa 3D Transpirable | 32 cm | Natural | Space Bed'
+date: 2026-11-29 22:03:44
+image: 'https://m.media-amazon.com/images/I/41VCkyyKjlL._SL500_._SL400_.jpg'
+comments: true
+category: ofertas
+author: 'tole.es'
+slug: 'B0GH8JX6GG-es ROYAL SLEEP Canapé Abatible de Madera Dos Esquinas...'
+sku: 'B0GH8JX6GG-es'
+tags: [ '🇪🇸', ]
+actualPrice: 299.99 EUR
+currency: EUR
+price: 299.99
+comparePrice: 960.0 EUR
+prodname: 'ROYAL SLEEP Canapé Abatible de Madera Dos Esquinas Redondas | 135x190 | Montaje y Retirada de Usado Incluido | Gran Capacidad | Tapa 3D Transpirable | 32 cm | Natural | Space Bed'
+country: 'es'
+flag: '🇪🇸'
+brand: ''
+buyurl: 'https://www.amazon.es/dp/B0GH8JX6GG/?tag=tolees-21'
+descuento: '68.75'
+average: '299.99'
+---
+
+Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
+
+[![{{< param prodname >}}]({{< param image >}})]({{< param buyurl >}})
+
+ℹ️:
+
+
+[🛒 Ver la oferta!!]({{< param buyurl >}})
+{{<world>}}B0GH8JX6GG{{</world>}}
