@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Composición: Empeine de malla/ante
-- Material exterior: Cuero
-- Tipo de tacón: Plano
-- Cierre: Cordones
-- Material de la suela: Sintético
 - Revestimiento: Tela
+- Cierre: Cordones
+- Composición: Empeine de malla/ante
+- Material de la suela: Sintético
+- Tipo de tacón: Plano
+- Material exterior: Cuero
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07BL3G7BZ{{</world>}}

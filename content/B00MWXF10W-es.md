@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - 9 teclas cuadradas con sonidos y 3 botones redondos con luces
-- Medidas: 7,5 x 2 x 14 cm
-- Pilas: 2xAAA (incluidas)
 - Función de grabación y reproducción
 - Teléfono móvil de juguete con luz, melodías y sonidosde winfun
+- Medidas: 7,5 x 2 x 14 cm
+- Pilas: 2xAAA (incluidas)
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00MWXF10W{{</world>}}

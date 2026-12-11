@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Larga duración para el uso diario
-- Aptas lavavajillas y de fácil limpieza No aptas Microondas Aptas Frigorífico Fabricadas en Francia
 - El vidrio es un material reciclable, ecológico y 100% higiénico y saludable al ser no poroso y por lo tanto no retener sabores ni olores
+- Aptas lavavajillas y de fácil limpieza No aptas Microondas Aptas Frigorífico Fabricadas en Francia
+- Larga duración para el uso diario
 - Elegante forma de tulipa moderna
 - Caja 6 Copas vino vidrio transparente 50cl Vina Juliette Arcoroc
 

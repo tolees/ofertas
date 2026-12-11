@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tejido ligero y suave
-- Camiseta de manga corta de 100% algodón
 - Amplia libertad de movimiento
+- Camiseta de manga corta de 100% algodón
+- Tejido ligero y suave
 - Detalles distintivos de la marca
 
 [🛒 Comprar!!!]({{< param buyurl >}})

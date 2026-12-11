@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - LONGITUD: 207MM ANCHO: 175 MM ALTURA: 190 MM
 - INTENSIDAD DE ARRANQUE (CCA): 450 A (EN)
-- CAPACIDAD: 50Ah
 - POSITIVO A LA DERECHA
 - VOLTAJE: 12V
+- CAPACIDAD: 50Ah
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00BFWMOII{{</world>}}

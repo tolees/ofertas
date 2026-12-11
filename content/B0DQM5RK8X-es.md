@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Bolsillos : Bolsillos delanteros
-- Cierre : Cierre de botones
-- Largo/talla : Largo por las rodillas
-- Modo de vida : Negocio, Formal
-- Artículo : Abrigo
-- Forro : Forro de poliéster para una sensación cómoda
 - Cuello : Cuello italiano
+- Bolsillos : Bolsillos delanteros
+- Artículo : Abrigo
+- Modo de vida : Negocio, Formal
+- Cierre : Cierre de botones
+- Forro : Forro de poliéster para una sensación cómoda
+- Largo/talla : Largo por las rodillas
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DQM5RK8X{{</world>}}

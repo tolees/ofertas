@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Philips OneBlade 360 Auténtico Recortadora y afeitadora eléctrica para barba 2 cuchillas 360 3 peines para barba incipiente 1 3 5 mm QP2724/31'
-date: 2026-12-08 23:40:36
+date: 2026-12-10 16:32:34
 image: 'https://m.media-amazon.com/images/I/51lQazOMKBL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DCFP3Z14/?tag=tolees-21'
 descuento: '40.01'
-average: '35.786323529411774'
+average: '35.6207142857143'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

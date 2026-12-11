@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- PUMA Detalles de la marca
 - Parte superior de cuero y material mixto
 - Cierre de cordones
+- PUMA Detalles de la marca
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D2KSYJ3L{{</world>}}

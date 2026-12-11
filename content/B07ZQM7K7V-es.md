@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Ofrecen una comodidad óptima
+- Pierna recta
 - Este producto es original Levis
 - Un básico veraniego
-- Pierna recta
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07ZQM7K7V{{</world>}}

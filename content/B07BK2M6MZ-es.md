@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Camisetas versátiles para cualquier ocasión
 - Cómodo cuello redondo.
 - Disponible en varios colores y diseños
 - Hecho de materiales suaves y duraderos.
 - Ideal para combinar con vaqueros o pantalones cortos.
-- Camisetas versátiles para cualquier ocasión
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07BK2M6MZ{{</world>}}

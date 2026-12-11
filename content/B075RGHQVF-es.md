@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- FIBER CREAM ACABADO NATURAL Es una crema de peinado que ofrece una fijación media y brillo natural, su fórmula fibrosa combina flexibilidad con control, proporcionando al cabello una textura refinada y un acabado de brillo natural
 - FIJACIÓN MEDIA SIN RESIDUOS Proporciona una fijación media y control del estilo, mientras que su textura fibrosa permite una aplicación suave y uniforme, además, ofrece un brillo natural sin dejar residuos grasos
 - INGREDIENTES SELECCIONADOS Contiene cera de abeja, que ayuda a proporcionar una fijación firme y flexible al cabello sin dejarlo rígido, también tiene glicerina, que ayuda a hidratar y suavizar el cabello previniendo la sequedad y la rotura
-- FIBER CREAM ACABADO NATURAL Es una crema de peinado que ofrece una fijación media y brillo natural, su fórmula fibrosa combina flexibilidad con control, proporcionando al cabello una textura refinada y un acabado de brillo natural
 - RECOMENDACIONES Para garantizar la frescura y eficacia, asegúrate de cerrar bien el envase después de cada uso, almacenar en un lugar fresco y seco, alejado de la luz directa del sol, se recomienda su uso dentro de un periodo de 12 meses después de abierto
 - CONSEJOS DE USO Aplica una pequeña cantidad sobre el cabello seco o húmedo y trabaja hasta conseguir el estilo que te guste, se recomienda secar al aire si se aplica sobre el cabello húmedo para un acabado más natural
 

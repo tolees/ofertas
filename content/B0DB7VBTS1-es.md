@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Tipo de producto: COIN_PURSE_POUCH
 - Color: Varios
 - Marca: Anekke
-- Tipo de producto: COIN_PURSE_POUCH
 - Monedero pequeño 3 compartimentos Anekke Core - Diseño funcional - Medidas: 15/10/4 cm - Accesorios y complementos mujer
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Amortiguación cómoda
 - Inspirada en los modelos de running de los años 70
 - Para uso cotidiano
-- Amortiguación cómoda
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DMSZJGM1{{</world>}}

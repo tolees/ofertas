@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- 2 Hojas de pegatinas para poder personalizar la agenda
+- Agenda con Pizarra Blanca en el interior de las 2 tapas: ideal para cálculos, esquemas, dictados,… ¡Escribe, borra y vuelve a escribir!.
 - Distribución: Día página
 - Interior NUDE azul: un interior limpio y depurado para poder planificar y organizar el curso
-- 2 Hojas de pegatinas para poder personalizar la agenda
 - Compatible con Scribzee para sincronizar tus citas y deberes con tu teléfono
-- Agenda con Pizarra Blanca en el interior de las 2 tapas: ideal para cálculos, esquemas, dictados,… ¡Escribe, borra y vuelve a escribir!.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0GXZSX6B1{{</world>}}

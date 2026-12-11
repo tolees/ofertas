@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Corte ajustado
-- 100% poliéster (reciclado)
-- Cuello redondo
 - Mangas de malla
+- Corte ajustado
+- Cuello redondo
+- 100% poliéster (reciclado)
 - AEROREADY
 
 [🛒 Aquí!!!]({{< param buyurl >}})

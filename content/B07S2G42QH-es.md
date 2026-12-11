@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Ofrece una comodidad óptima
-- Este producto es original Levis
 - Adecuada para días calurosos
 - Tiene un diseño casual
+- Ofrece una comodidad óptima
+- Este producto es original Levis
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07S2G42QH{{</world>}}

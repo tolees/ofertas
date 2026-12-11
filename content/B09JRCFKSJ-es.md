@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Para 1-4 jugadores, también es divertido en solitario.
-- El nuevo juego favorito para la divertida noche de juegos, como regalo o simplemente para entre.
 - El juego de mesa simplemente ingenioso para toda la familia: piedra sobre piedra para la victoria.
-- Siempre emocionante - hasta el último segundo.
 - Con aplicación explicativa gratuita. Se puede jugar con y sin aplicación
 - Increíblemente simple: reglas cortas para empezar a jugar directamente.
 - Divertido juego para jóvenes y mayores a partir de 8 años.
+- El nuevo juego favorito para la divertida noche de juegos, como regalo o simplemente para entre.
+- Para 1-4 jugadores, también es divertido en solitario.
+- Siempre emocionante - hasta el último segundo.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09JRCFKSJ{{</world>}}

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Bolsillos traseros
 - Etiqueta de G-STAR Originals en la parte delantera de la cadera
-- Bolsillos con cremallera en el muslo
 - Bragueta de cremallera
+- Bolsillos traseros
+- Bolsillos con cremallera en el muslo
 - Bolsillos insertados
 
 [🛒 Visítala!!!]({{< param buyurl >}})

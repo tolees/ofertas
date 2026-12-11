@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Mediasuela de EVA
-- Suela de goma para moqueta
 - Forro textil
 - Horma clásica
+- Mediasuela de EVA
 - Empeine de Fiberskin con estampado Sprintgrid
+- Suela de goma para moqueta
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DHV3ZDQ3{{</world>}}

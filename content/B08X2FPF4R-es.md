@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- En color blanco
-- Horno de cocina
 - Requiere instalación
+- Horno de cocina
+- En color blanco
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08X2FPF4R{{</world>}}

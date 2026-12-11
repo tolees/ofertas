@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- favorece la hidratación profunda y duradera de la piel protegiéndola de las agresiones externas
 - código de barras: 3504105035952
-- crema
 - marca mustela
+- crema
+- favorece la hidratación profunda y duradera de la piel protegiéndola de las agresiones externas
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00ZY6NKXE{{</world>}}

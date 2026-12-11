@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - POLO CLÁSICO: diseño versátil apto para entornos informales y semiformales
 - PIQUÉ DE ALGODÓN: el piqué de algodón 100% ofrece textura y transpirabilidad
-- DETALLES: solapa de dos botones, cuello y puños acanalados, aberturas laterales y costuras de hombro reforzadas
 - CORTE ESTÁNDAR: corte ajustado en los hombros, el pecho y la cintura
+- DETALLES: solapa de dos botones, cuello y puños acanalados, aberturas laterales y costuras de hombro reforzadas
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B08P68WQ6C{{</world>}}

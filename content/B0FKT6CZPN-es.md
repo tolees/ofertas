@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Ufesa TotalChef RK10 Robot Cocina Multifunción Inteligente Pantalla Táctil 10" 30 Funciones WIFI Capacidad Máxima 4 5L con Asa Capacidad Útil 3L Interactiva Báscula 15 Programas Accesorios'
-date: 2026-12-06 13:10:47
+date: 2026-12-10 23:43:08
 image: 'https://m.media-amazon.com/images/I/41iqEaL9-4L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FKT6CZPN/?tag=tolees-21'
 descuento: '41.11'
-average: '517.99'
+average: '519.49'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- materialFabricComposition: Outer: 100% Polyester; Lining: 100% Polyester
-- Reverse
-- Care Label:
-- Detail
 - Coat
+- Care Label:
+- Reverse
+- materialFabricComposition: Outer: 100% Polyester; Lining: 100% Polyester
+- Detail
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08B5LG54J{{</world>}}

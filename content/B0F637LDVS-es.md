@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Suela de goma
+- Cierre de cordones
 - Ancho normal
 - PUMA Tira en los laterales
-- Suela de goma
 - Empeine de gamuza
-- Cierre de cordones
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F637LDVS{{</world>}}

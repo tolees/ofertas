@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Básicos, Ropa casual, Ropa de Calle
+- Descubre todas las marcas de EMP!
 - Leggins con las siguientes características:
+- Básicos, Ropa casual, Ropa de Calle
 - Ajuste : Pitillo
 - Leggings || Longitud: Normal || altura de la cintura: Talla Mediana
-- Descubre todas las marcas de EMP!
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B01BD2CKPQ{{</world>}}

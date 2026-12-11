@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Protector de sobretensión triplite y protección de sobrecarga
-- Protege sus dispositivos de los la rayos y sobretensiones
-- appareillage eléctrica doméstica
 - Indicador protección
+- Protector de sobretensión triplite y protección de sobrecarga
+- appareillage eléctrica doméstica
+- Protege sus dispositivos de los la rayos y sobretensiones
 - Certificación NF y CE
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

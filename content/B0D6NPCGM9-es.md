@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ofrecen amortiguación y comodidad
 - Plantilla desmontable
+- Ofrecen amortiguación y comodidad
 - Ligeras y flexibles
 
 [🛒 Comprar!!!]({{< param buyurl >}})

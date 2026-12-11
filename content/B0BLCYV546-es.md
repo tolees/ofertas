@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello acolchado y cosido
-- Diseño de ojal actualizado
 - Superior de cuero
 - Cierre de cordones para un ajuste cómodo
+- Cuello acolchado y cosido
+- Diseño de ojal actualizado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BLCYV546{{</world>}}

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Corte normal
 - Composición: 100% poliéster
+- Corte normal
 - Pantalón
 
 [🛒 Comprar!!!]({{< param buyurl >}})

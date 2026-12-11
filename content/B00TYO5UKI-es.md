@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bonita y detallada calidad.
 - Juegos
+- Bonita y detallada calidad.
 - Figuras realista y reales.
 - Se envia en un tubo, almacenamiento reutilizable transparente.
 

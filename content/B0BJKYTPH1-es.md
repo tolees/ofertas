@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Forro textil
 - Horma clásica
-- Parte de nobuk sintético
 - Mediasuela de aspecto vulcanizado
+- Forro textil
+- Parte de nobuk sintético
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BJKYTPH1{{</world>}}

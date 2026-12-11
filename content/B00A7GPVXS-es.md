@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - De los creadores de UNO
-- Gran juego de la familia
 - 2-6 Jugadores
-- Edad 8 +
+- Gran juego de la familia
 - Un juego de cartas tipo Rummy con un toque desafiante y emocionante
+- Edad 8 +
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B00A7GPVXS{{</world>}}

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Detalles distintivos de la marca
 - Correa ajustable
+- Detalles distintivos de la marca
 - Diseño práctico y funcional
 
 [🛒 Aquí!!!]({{< param buyurl >}})

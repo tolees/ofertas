@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Carpeta clasificadora de fuelle
-- Gran calidad y durabilidad
-- Con 13 departamentos
-- Realizada en polipropileno de color transparente
 - Tamaño A5
+- Con 13 departamentos
+- Gran calidad y durabilidad
+- Realizada en polipropileno de color transparente
+- Carpeta clasificadora de fuelle
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00PDROS6C{{</world>}}

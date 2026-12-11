@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 52813 NVY
 - SUMMITS FORTON
 - Hombres
+- 52813 NVY
 - Parte superior baja
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Acabado resplandeciente de aspecto natural y cobertura media
+- Hidratar/humectar; de larga duración; cuidado; cubriente; iluminador; luminoso
 - Enriquecido con ácido hialurónico y niacinamidas
 - 18 horas de duración
-- Hidratar/humectar; de larga duración; cuidado; cubriente; iluminador; luminoso
-- Acabado resplandeciente de aspecto natural y cobertura media
 - Nos oponemos a los experimentos con animales; cosnova aparece internacionalmente con essence y CATRICE tanto en PETA Alemania como en PETA
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

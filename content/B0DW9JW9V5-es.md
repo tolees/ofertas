@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Desigual
-- Color: Liso
-- Fit: Straight
 - Bolsillos delanteros
-- Cuello: de Camisa
+- Desigual
 - Manga: Larga
+- Fit: Straight
+- Cuello: de Camisa
+- Color: Liso
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DW9JW9V5{{</world>}}

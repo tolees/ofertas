@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Material exterior: Cuero
 - Cierre: Cordones
+- Material exterior: Cuero
 - Tipo de tacón: Plano
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Revestimiento: Sintético
 - Cierre: Sin cordones
 - Tipo de tacón: Plano
-- Revestimiento: Sintético
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0B3MLQ3DH{{</world>}}

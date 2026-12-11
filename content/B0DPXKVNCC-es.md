@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Dura hasta 7 días sin base ni top coat
-- Color intenso y cobertura
 - Nos oponemos a los experimentos con animales; cosnova aparece internacionalmente con essence y CATRICE tanto en PETA Alemania como en PETA
+- Dura hasta 7 días sin base ni top coat
 - De larga duración; fácil de retirar; brillante; intensivo; color intenso
+- Color intenso y cobertura
 - Acabado similar al gel sin lámpara UV
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

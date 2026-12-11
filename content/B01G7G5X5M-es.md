@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Siempre como parte de una dieta equilibrada
-- Brand: Arquivet
 - Snack premium para perros con sabores variados, en bote de 300 gramos
+- Brand: Arquivet
 - Puede utilizarlo como snack de bienvenida o como recompensa durante el entrenamiento
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

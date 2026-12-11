@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Color: dos tonos
-- Material: acero inoxidable
-- Tipo de cierre: cierre de mosquetón
 - Acabado: pulido
+- Color: dos tonos
+- Tipo de cierre: cierre de mosquetón
+- Material: acero inoxidable
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CQXTXMX6{{</world>}}

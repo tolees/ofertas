@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- 100% algodón
 - Camiseta: cuello redondo
-- Pantalón corto: cintura elástica
-- Contiene al menos un 70% de material reciclado y renovable
 - Corte clásico
+- 100% algodón
+- Contiene al menos un 70% de material reciclado y renovable
+- Pantalón corto: cintura elástica
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CZY1KZ38{{</world>}}

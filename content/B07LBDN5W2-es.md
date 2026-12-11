@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Suela: sintética
-- Fijación: Cremallera
-- Forro: textil
 - Altura del talón: 2,5 cm
 - Top: Sintético
+- Fijación: Cremallera
+- Forro: textil
+- Suela: sintética
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07LBDN5W2{{</world>}}

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Pantalón largo
-- Ajuste: corte holgado
 - Instrucciones de cuidado: lavable a máquina
-- Composición: 60 por ciento de algodón 38 por ciento de poliéster y 2 por ciento de elastano
+- Pantalón largo
 - Cierre: cremallera y botón
+- Ajuste: corte holgado
+- Composición: 60 por ciento de algodón 38 por ciento de poliéster y 2 por ciento de elastano
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CRFT5WBT{{</world>}}

@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Estación: SIEMPRE DISPONIBLE
 - Color: BLACK
-- Artículo: 15213525 FEVER STRETCH
 - Designer: ONLY
+- Artículo: 15213525 FEVER STRETCH
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B085VWW1MN{{</world>}}

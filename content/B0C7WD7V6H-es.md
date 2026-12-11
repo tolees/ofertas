@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Regular fit
 - V-neck
 - Deep V-Neck Tee
+- Regular fit
 - Short sleeves
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

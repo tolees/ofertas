@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- La siguiente información se aplica a cada unidad del paquete
 - Adecuado para válvulas de doble enjuague viejas y nuevas de Roca.
 - Producto de alta calidad
+- La siguiente información se aplica a cada unidad del paquete
 - Contenido del envío: solo anillo de sellado.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

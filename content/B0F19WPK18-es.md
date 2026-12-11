@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Estuche de 22 cm x 12 cm x 5 cm fabricado en poliéster.
-- Tres compartimentos cerrados con cremallera para mejorar la organización.
 - De Joumma Bags.
+- Tres compartimentos cerrados con cremallera para mejorar la organización.
 - Tamaño perfecto para llevarlo en la mochila, carterón o bolso.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

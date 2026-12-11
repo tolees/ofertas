@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Especialmente indicado para cabellos rizados, encrespados o para los niños.
 - Usalo con el cabello húmedo o en seco.
 - Desenreda sin tirones y sin encrespamiento.
+- Especialmente indicado para cabellos rizados, encrespados o para los niños.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09T6XS2JJ{{</world>}}

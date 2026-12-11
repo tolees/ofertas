@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Hecho con tinta de agua. Ideal para dar más color a sus fiestas, para personalizar su dulce mesa y eventos de todo tipo.
 - Pajitas imaginativas en papel biodegradable.
+- Hecho con tinta de agua. Ideal para dar más color a sus fiestas, para personalizar su dulce mesa y eventos de todo tipo.
 - Embalaje: 80 piezas. Producto biodegradable, FSC certificado.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

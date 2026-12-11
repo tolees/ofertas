@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Black+Decker BCF611CK-QW - Atornillador a Batería 3.6 V 1.5 Ah Litio 5.5 Nm de Carga Rápida'
-date: 2026-11-28 20:31:03
+date: 2026-12-10 15:20:12
 image: 'https://m.media-amazon.com/images/I/41OJQ+FQ1lL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07TFHGZXF/?tag=tolees-21'
 descuento: '36.82'
-average: '27.201956521738957'
+average: '27.120208333333167'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

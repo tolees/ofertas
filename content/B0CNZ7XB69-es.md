@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Escote cuadrado contemporáneo
-- Tirante ancho
-- Copas transpirables y extraíbles
-- Varios colores y tallas disponibles
 - Sujeción ligera
+- Tirante ancho
+- Varios colores y tallas disponibles
 - Sujetador sin corchetes
+- Copas transpirables y extraíbles
+- Escote cuadrado contemporáneo
 - Sin aros, costuras ni etiquetas
 - Acabado satinado para una sensación más suave al tacto
 

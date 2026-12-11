@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Top para damas de danés
+- Detalles: ribete con volantes
+- Longitud/tamaño: acortado
 - Cuello: cuello redondo
 - Tipo de producto: Top
-- Top para damas de danés
-- Longitud/tamaño: acortado
-- Detalles: ribete con volantes
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0B3N9RSNT{{</world>}}

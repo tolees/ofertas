@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Pantalón vaquero corto
 - Trabillas para cinturón
+- Pantalón vaquero corto
 - Cierre con botón y cremallera
 
 [🛒 Aquí!!!]({{< param buyurl >}})

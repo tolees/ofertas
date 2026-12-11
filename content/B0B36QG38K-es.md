@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Formula 100% vegana que incluye ácido hialurónico, escualeno y un complejo hidratante
 - Acabado radiante y natural
 - Larga duración
 - Disponible en 4 colores vivos y de fácil difuminado
-- Formula 100% vegana que incluye ácido hialurónico, escualeno y un complejo hidratante
 - Nuevo colorete que cuida y mejora tu piel
 
 [🛒 Aquí!!!]({{< param buyurl >}})

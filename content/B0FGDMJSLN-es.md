@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Manga larga
-- Punto acanalado
-- Botones decorativos en el hombro
-- Cuello alto
 - Punto medio
+- Botones decorativos en el hombro
+- Punto acanalado
 - Detalles con hilos metalizados
+- Manga larga
+- Cuello alto
 - Corte recto
 - Jersey manga larga con botones
 

@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Cierre del compartimento: Con cremallera
-- 30,5 x 15 x 9 centímetros
 - Tamaño de la bolsa: Pequeña (no cabe en tamaño A4)
+- 30,5 x 15 x 9 centímetros
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DNRBS2L3{{</world>}}

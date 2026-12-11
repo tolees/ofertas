@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material: 100% poliéster
-- Esta camiseta hummel también está equipada con la tecnología Beecool material, que te mantiene fresco y seco gracias a su alta transpirabilidad y al diseño de secado rápido
 - El jersey está hecho de material de poliéster de doble punto duradero que resiste el uso
+- Esta camiseta hummel también está equipada con la tecnología Beecool material, que te mantiene fresco y seco gracias a su alta transpirabilidad y al diseño de secado rápido
+- Material: 100% poliéster
 - La sudadera HmlCORE XK POLY S/S está diseñada tanto para deportes de interior como de exterior y se puede llevar durante el entrenamiento o el juego
 
 [🛒 Comprar!!!]({{< param buyurl >}})

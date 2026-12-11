@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Sistemático y rápido: la tecnología LogiCut traza planos del césped y permite cortar en líneas paralelas eficientes en menos tiempo
-- Gestión de tramos estrechos: ideal para tramos de hasta 75 cm de ancho entre los cables (sin necesidad de utilizar un cable guía)
-- Incluye: Indego S 500, batería de 18 V y 2,5 Ah, base de carga y tornillos de fijación, fuente de alimentación de 7 m, cable perimetral de 150 m, conector de cable, 200 estacas de fijación y caja de cartón
 - Corte eficiente: con la función MultiArea, el Indego S 500 corta hasta tres áreas de césped con un total de 500 m²
 - BorderCut para bordes impecables: el Indego comienza cada sesión de corte de césped completa cortando los bordes, lo que garantiza un acabado limpio
+- Gestión de tramos estrechos: ideal para tramos de hasta 75 cm de ancho entre los cables (sin necesidad de utilizar un cable guía)
+- Incluye: Indego S 500, batería de 18 V y 2,5 Ah, base de carga y tornillos de fijación, fuente de alimentación de 7 m, cable perimetral de 150 m, conector de cable, 200 estacas de fijación y caja de cartón
+- Sistemático y rápido: la tecnología LogiCut traza planos del césped y permite cortar en líneas paralelas eficientes en menos tiempo
 - POWER FOR ALL ALLIANCE: 1 BATERÍA, 10+ MARCAS, 150+ PRODUCTOS.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

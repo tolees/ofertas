@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre : Bragueta con cremallera
 - Cintura : Talle medio
 - Detalles de la pierna : Dobladillos arremangados
+- Cierre : Bragueta con cremallera
 - Corte : Ajuste relajado con cintura media, muslo, rodillas y parte baja holgados
-- Artículo : Pantalones de ajuste relajado
 - Bolsillos : Bolsillos traseros, Bolsillos delanteros
+- Artículo : Pantalones de ajuste relajado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DW4C4LZT{{</world>}}

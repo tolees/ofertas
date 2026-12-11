@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Segundo encaje
-- Collab
-- Skech-Air
 - Goldcrown
+- Collab
 - Espuma viscoelástica refrigerada por aire
+- Segundo encaje
+- Skech-Air
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DSTR6C1R{{</world>}}

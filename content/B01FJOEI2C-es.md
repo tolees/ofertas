@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Nylon Forro: 100% nylon,
 - Guata: 100% poliéster,
+- Nylon Forro: 100% nylon,
 - Bomber Chaqueta
 - Chaqueta de Alpha Industries Ma 1 VF 59
 - Tejido exterior: 100% nailon,

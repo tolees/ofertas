@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Asa lateral para colgarlo
-- Estuche de tubo de 23 cm x 9 cm x 9 cm fabricado en Poliéster.
 - Tamaño ideal para llevarlo en la mochila o en el carterón.
-- De Joumma Bags.
 - Perfecto para organizar y llevar recogidos los lapices y bolígrafos.
+- De Joumma Bags.
+- Estuche de tubo de 23 cm x 9 cm x 9 cm fabricado en Poliéster.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0B4DK3KZB{{</world>}}

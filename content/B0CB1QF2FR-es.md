@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- La parte superior contiene al menos un 50% de material reciclado
-- Parte superior de nobuk sintético
-- Mediasuela de aspecto vulcanizado
-- Suela de goma
-- Forro textil
 - Horma clásica
+- Parte superior de nobuk sintético
+- Forro textil
+- Mediasuela de aspecto vulcanizado
+- La parte superior contiene al menos un 50% de material reciclado
+- Suela de goma
 - Cierre de cordones
 
 [🛒 Visítala!!!]({{< param buyurl >}})

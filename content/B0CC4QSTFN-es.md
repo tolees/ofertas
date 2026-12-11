@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ligero, cómodo y moderno
-- Skechers Nombre del estilo: SPORTS
 - Material: textil
+- Skechers Nombre del estilo: SPORTS
+- Ligero, cómodo y moderno
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CC4QSTFN{{</world>}}

@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Capucha desmontable con la parte delantera alzada y cordones ajustables
 - Cierre de cremallera
-- Ribete elástico en las mangas y el bajo
 - Bolsillos con ribete en la cintura, botón a presión oculto
+- Ribete elástico en las mangas y el bajo
 - Trabilla para colgarla en el interior
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cuello acanalado
 - Estampado flocado de G-STAR en el pecho
 - Proporciona comodidad
-- Mangas con vuelta fija con remaches
 - Una mirada original
-- Cuello acanalado
+- Mangas con vuelta fija con remaches
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D8WNL5ZD{{</world>}}

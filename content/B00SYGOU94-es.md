@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- No se mancha, no coge olores, no se deforma.
-- Hecho en nuestra fábrica de Reus.
-- Apto para microondas, lavavajillas y congelador (-20ºC hasta 200ºC).
-- Termoplástico (PBT) adecuado para contacto con alimentos, libre de BPA.
 - 100% hermético gracias a sus 4 puntos de anclaje y junta estanca.
+- No se mancha, no coge olores, no se deforma.
+- Termoplástico (PBT) adecuado para contacto con alimentos, libre de BPA.
+- Apto para microondas, lavavajillas y congelador (-20ºC hasta 200ºC).
+- Hecho en nuestra fábrica de Reus.
 - Tapa translúcida con ventana para ver claramente el interior.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

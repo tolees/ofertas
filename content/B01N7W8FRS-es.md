@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Opciones para más fácil y más desafiante juego
 - Un primer juego de juego
 - Características quirky monster caracteres
 - Adecuado para edades de 2.–.6
+- Opciones para más fácil y más desafiante juego
 - Apto para 2.–.4.jugadores
 
 [🛒 Aquí!!!]({{< param buyurl >}})

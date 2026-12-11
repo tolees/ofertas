@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Aporta volumen
-- Protege el cabello de la deshidratación
+- Aplicar sobre el pelo húmedo
 - Fijación fuerte
-- Espuma fijadora y volumizante
 - Protección contra el calor del secador
 - Combínalo con los champús, los acondicionadores y las mascarillas de Wella Profesionals para un cabello cuidado y con acabado profesional
-- Aplicar sobre el pelo húmedo
+- Aporta volumen
+- Protege el cabello de la deshidratación
+- Espuma fijadora y volumizante
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0825CPZWD{{</world>}}

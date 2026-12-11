@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - 2 bolsillos laterales con cremallera
-- Forro polar Polartec Power Grid ligero y muy elástico con excelente gestión de la humedad
 - Secado rápido y transpirable
 - Contenido de poliéster reciclado
+- Forro polar Polartec Power Grid ligero y muy elástico con excelente gestión de la humedad
 - Cuello alto y bien ajustado
 
 [🛒 Aquí!!!]({{< param buyurl >}})

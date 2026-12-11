@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Actúa rápidamente con los microconmutadores omron para los botones izquierdo/derecho (50 millones de clics).
-- Muestra tu estilo con RGB de 16,8 millones de colores con 3 zonas (logotipo, rueda de desplazamiento, parte inferior).
 - Disfruta de un control total con 8 botones (7 botones programables: izquierda, derecha, rueda, costado x2, dpi x2; 1 botón de perfil).
 - Navega sin problemas con hasta 16000 dpi gracias al sensor de 400 ips de 50 g (pixart pmw 3389) y al conmutador de dpi sobre la marcha.
+- Actúa rápidamente con los microconmutadores omron para los botones izquierdo/derecho (50 millones de clics).
+- Muestra tu estilo con RGB de 16,8 millones de colores con 3 zonas (logotipo, rueda de desplazamiento, parte inferior).
 - Cómodos agarres laterales con textura para un mejor control.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

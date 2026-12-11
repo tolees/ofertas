@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - ACABADOS PREMIUM - Estos pins, insignias o broches vienen en todo tipo de acabados metálicos, con técnicas que ayudan a ampliar los límites de lo que suele ser un pin esmaltado
 - MISTERIO Y SORPRESA - ¿Qué Pin sorpresa encontrarás? Vive la emoción de abrir el envoltorio ciego para revelar tu pin de esmalte coleccionable!
+- REGALO PERFECTO PARA LOS FANS DE DEADPOOL - Ideal para fiestas, cumpleaños u ocasiones especiales y como regalo esta exclusiva figurita es un complemento imprescindible en cualquier colección de merchandising de Deadpool
 - SOPORTE DE CORONA INCLUIDO - También incluido, es un soporte de corona Funko único, para ayudarte a mostrar tu pin, ¡o puedes decorar tu mochila, bolso u otros!
 - ¡COLECCIONALOS TODOS - Estos simpáticos Pop! Pins son la gama ultra coleccionable de las licencias más populares de Funko, desde éxitos de taquilla a clásicos de culto
-- REGALO PERFECTO PARA LOS FANS DE DEADPOOL - Ideal para fiestas, cumpleaños u ocasiones especiales y como regalo esta exclusiva figurita es un complemento imprescindible en cualquier colección de merchandising de Deadpool
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CTKDHY8N{{</world>}}

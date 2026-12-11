@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Se utiliza para adaptar un cable con conexión Micro Usb a un puerto con conexión USB-C
 - NormativaS: RoHS. Test de Funcionamiento: 100% testado.
-- Apto para carga y datos
-- Longitud: N/A
 - Color: Gris
+- Se utiliza para adaptar un cable con conexión Micro Usb a un puerto con conexión USB-C
+- Longitud: N/A
+- Apto para carga y datos
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09SQ2W2BV{{</world>}}

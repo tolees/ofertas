@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- 100% poliéster (reciclado)
 - Talle medio
 - Cintura elástica con cordón
-- 100% poliéster (reciclado)
 - Corte clásico
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

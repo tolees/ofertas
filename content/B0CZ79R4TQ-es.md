@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Corte ajustado
+- Forro en la entrepierna
 - Pernera de corte medio
 - 78% poliamida (reciclada) / 22% elastano
-- Forro en la entrepierna
 - Tejido Infinitex
 
 [🛒 Comprar!!!]({{< param buyurl >}})

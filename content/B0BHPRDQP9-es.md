@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Ruffle Edges
 - Camiseta de manga corta
 - Cuello redondo
-- Ruffle Edges
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BHPRDQP9{{</world>}}

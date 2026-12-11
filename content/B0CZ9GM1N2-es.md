@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Corte ajustado
-- AEROREADY
 - Material Principal: 100% Poliéster(100% Reciclado)
+- AEROREADY
+- Corte ajustado
 - Cuello redondo de canalé
 
 [🛒 Visítala!!!]({{< param buyurl >}})

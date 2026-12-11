@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Altura del producto: 35.5 Centímetros
-- Ancho del producto: 31.5 Centímetros
 - Material: metal
+- Ancho del producto: 31.5 Centímetros
 - Longitud del producto: 18.5 Centímetros
 
 [🛒 Comprar!!!]({{< param buyurl >}})

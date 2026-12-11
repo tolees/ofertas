@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Empeine de piel
-- Suela de goma resistente a la abrasión que añade una capacidad de respuesta duradera
-- Suela exterior de goma resistente al desgaste que proporciona una respuesta duradera
 - Parte superior en piel
+- Suela exterior de goma resistente al desgaste que proporciona una respuesta duradera
+- Suela de goma resistente a la abrasión que añade una capacidad de respuesta duradera
+- Empeine de piel
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BGBYZ7TH{{</world>}}

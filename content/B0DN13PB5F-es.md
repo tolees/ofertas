@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'SockWaddles 10 Pares Calcetines Tobilleros Hombre Mujer Calcetines Cortos Verano Finos Transpirables de Algodón Unisex Ideales para Deporte Running Trabajo y Uso Diario 10 Negro 43-46'
-date: 2026-11-05 19:15:32
+date: 2026-12-11 10:35:31
 image: 'https://m.media-amazon.com/images/I/41MyHSf24wL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0DN13PB5F-es SockWaddles 10 Pares Calcetines Tobilleros Hombre Mujer...'
 sku: 'B0DN13PB5F-es'
 tags: [ '🇪🇸', ]
-actualPrice: 11.99 EUR
+actualPrice: 11.39 EUR
 currency: EUR
-price: 11.99
+price: 11.39
 comparePrice: 22.99 EUR
 prodname: 'SockWaddles 10 Pares Calcetines Tobilleros Hombre Mujer Calcetines Cortos Verano Finos Transpirables de Algodón Unisex Ideales para Deporte Running Trabajo y Uso Diario 10 Negro 43-46'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DN13PB5F/?tag=tolees-21'
-descuento: '47.85'
-average: '11.99'
+descuento: '50.46'
+average: '11.950000000000001'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

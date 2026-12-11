@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Estimula el metabolismo celular gracias a una combinación de ingredientes activos de papaya, ATP y algin
 - Usar mañana y noche
-- Sérum nutritivo y tonificante para pieles cansadas que necesitan regenerarse
 - El serum revitalizante con ingredientes activos, promueve la actividad de autodepuración de la piel y refuerza el microbioma
+- Sérum nutritivo y tonificante para pieles cansadas que necesitan regenerarse
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09YLY389F{{</world>}}

@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Training
 - Mujeres - Shorts
 - 100% Poliéster
-- Training
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DH73LX7H{{</world>}}

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Diseñado en Barcelona
-- Detalles bordados a contraste
-- Colección SS25
 - Suela de goma reciclada
+- Diseñado en Barcelona
+- Colección SS25
+- Detalles bordados a contraste
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D9JZP76D{{</world>}}

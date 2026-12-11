@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Bolsillos de rosca
-- Logotipo "C" impreso en la costada
-- Cintura ajustable con cordón
-- Instrucciones de cuidado: lavado a máquina a 30 °c, no apto para secadora
 - Puños elásticos
+- Cintura ajustable con cordón
+- Logotipo "C" impreso en la costada
+- Instrucciones de cuidado: lavado a máquina a 30 °c, no apto para secadora
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09KCLQ1W6{{</world>}}

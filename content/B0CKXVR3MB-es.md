@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Forro textil
-- Suela y mediasuela de EVA
-- Horma clásica
-- Contiene al menos un 20% de material reciclado
 - Empeine de malla
+- Forro textil
+- Contiene al menos un 20% de material reciclado
+- Horma clásica
+- Suela y mediasuela de EVA
 - Forro textil
 
 [🛒 Aquí!!!]({{< param buyurl >}})

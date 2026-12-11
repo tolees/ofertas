@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'DANISH ENDURANCE Calzoncillos Boxer Deportivos 6 Pack Negro L | Calzoncillos Bóxer Deportivos Transpirables de Secado Rápido y Ajuste sin Bragueta para Correr y Entrenar'
-date: 2026-12-09 21:36:10
+date: 2026-12-11 08:42:49
 image: 'https://m.media-amazon.com/images/I/31r2B2p8K6L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09HTTYYRF/?tag=tolees-21'
 descuento: '40.05'
-average: '35.048571428571428'
+average: '34.785000000000004'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Cuello redondo
-- Tommy Hilfiger Marca:
 - Jersey de algodón puro
+- Tommy Hilfiger Marca:
 - Cinta distintiva en el interior del cuello
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Vaqueros || Merch para fans y divertido || Patrón: Liso
-- Medidas: tamaño estándar
-- Básicos, Ropa de Calle
 - Tejanos con las siguientes características:
+- Vaqueros || Merch para fans y divertido || Patrón: Liso
+- Básicos, Ropa de Calle
+- Medidas: tamaño estándar
 - Descubre todas las marcas de EMP!
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

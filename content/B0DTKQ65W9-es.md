@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Lavar a máquina
 - Chaqueta: cremallera completa
-- Pantalones: cintura elástica con cordón.
 - Cuerpo: 100% poliéster
+- Pantalones: cintura elástica con cordón.
+- Lavar a máquina
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DTKQ65W9{{</world>}}

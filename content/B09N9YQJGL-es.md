@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Felpa de algodón ecológico cepillado: un tejido ecológico y respetuoso con el medioambiente
-- Classic fit; comodidad natural: una silueta contemporánea
-- Cocodrilo bordado y cosido en el pecho: estilo Lacoste
 - Capucha con forro de punto: comodidad y protección durante todo el año
+- Cocodrilo bordado y cosido en el pecho: estilo Lacoste
+- Classic fit; comodidad natural: una silueta contemporánea
 - Bolsillo tipo canguro: tan práctico como siempre
 
 [🛒 Comprar!!!]({{< param buyurl >}})

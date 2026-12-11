@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Corte normal
-- Camiseta Para hombre
-- Cuello redondo y serigrafía estampada en el pecho
 - Cómodo
+- Cuello redondo y serigrafía estampada en el pecho
+- Camiseta Para hombre
 - Clásico
 
 [🛒 Visítala!!!]({{< param buyurl >}})

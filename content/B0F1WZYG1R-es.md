@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cordones
-- Plantilla textil
-- Empeine de piel y textil
 - Suela de goma
+- Empeine de piel y textil
 - Horma clásica
+- Plantilla textil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F1WZYG1R{{</world>}}

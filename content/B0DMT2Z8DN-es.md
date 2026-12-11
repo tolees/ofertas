@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Con una amortiguación óptima
 - Disponen de un diseño cómodo
+- Con una amortiguación óptima
 - Ligeras y transpirables
 
 [🛒 Aquí!!!]({{< param buyurl >}})

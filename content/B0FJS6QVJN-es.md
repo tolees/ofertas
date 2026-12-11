@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Diseño gráfico
 - Una mirada original
-- Un ajuste cómodo
-- Bajo recto
 - Cuello redondo
+- Bajo recto
+- Un ajuste cómodo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FJS6QVJN{{</world>}}

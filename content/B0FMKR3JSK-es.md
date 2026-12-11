@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Looks a la última
 - Consigue el look NEXT
-- NEXT - la marca inglesa para el hogar y la familia
 - La marca inglesa para toda la familia
+- NEXT - la marca inglesa para el hogar y la familia
 - Básicos atemporales
+- Looks a la última
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FMKR3JSK{{</world>}}

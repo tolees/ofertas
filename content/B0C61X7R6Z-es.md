@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Espigas muy separadas para todo tipo de vajilla
+- Base antideslizante
 - Base inclinada para evitar la acumulación del agua
 - Recipiente para cubiertos extraíble para mayor comodidad
-- Base antideslizante
-- Espigas muy separadas para todo tipo de vajilla
 - Boca integrada para un drenaje directo en el fregadero
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

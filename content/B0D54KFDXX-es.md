@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Detalles distintivos de la marca
 - Con un estilo casual
+- Detalles distintivos de la marca
 - Tejido suave y ligero
 
 [🛒 Comprar!!!]({{< param buyurl >}})

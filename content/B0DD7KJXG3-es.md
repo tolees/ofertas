@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Fokky Gomas Elasticas Musculacion [Set de 4] 1.8M Bandas Elasticas Fitness | Bandas Elasticas Musculacion con Bolsa de Transporte Cintas Elasticas Musculacion para Crossfit Musculación Yoga Pilates'
-date: 2026-12-08 16:23:23
+date: 2026-12-10 18:58:07
 image: 'https://m.media-amazon.com/images/I/41-TmFxy9TL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DD7KJXG3/?tag=tolees-21'
 descuento: '38.49'
-average: '7.6000000000000005'
+average: '7.678'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

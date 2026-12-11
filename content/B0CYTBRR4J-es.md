@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela de goma vulcanizada
 - Mediasuela con amortiguación
-- Horma clásica
 - Forro textil
-- Cierre de cordones
+- Horma clásica
 - Parte superior de piel
+- Suela de goma vulcanizada
+- Cierre de cordones
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CYTBRR4J{{</world>}}

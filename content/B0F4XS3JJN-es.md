@@ -28,15 +28,15 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Largo normal
-- Logotipo reflectante de Performance
-- Bolsillo con cremallera para teléfono
 - Confección en tejido técnico
-- Costuras Formotion
-- Tecnología CLIMACOOL
-- Cierre de cremallera y capucha ajustable
-- 100% poliéster (100% reciclado)
 - Corte clásico
+- 100% poliéster (100% reciclado)
+- Logotipo reflectante de Performance
+- Costuras Formotion
+- Bolsillo con cremallera para teléfono
+- Cierre de cremallera y capucha ajustable
+- Largo normal
+- Tecnología CLIMACOOL
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F4XS3JJN{{</world>}}

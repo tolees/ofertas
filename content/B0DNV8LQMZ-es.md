@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Manos libres
+- Cierre adaptable con almohadilla para el talón
 - Lavable a máquina
 - Plantilla de espuma viscoelástica refrigerada por aire
-- Cierre adaptable con almohadilla para el talón
-- Manos libres
 - Tenis sin cordones con espuma viscoelástica refrigerada por aire
 
 [🛒 Aquí!!!]({{< param buyurl >}})

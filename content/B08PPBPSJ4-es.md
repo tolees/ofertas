@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bolsillos frontales con cremallera
-- Punto doble 100% poliéster reciclado
 - Puños elásticos
 - Cuello alzado y cremallera hasta el pecho
+- Punto doble 100% poliéster reciclado
 - Corte entallado
+- Bolsillos frontales con cremallera
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08PPBPSJ4{{</world>}}

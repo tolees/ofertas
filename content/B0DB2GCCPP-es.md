@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Logotipo del equipo Mercedes - AMG Petronas Formula One Team
 - Ala flexible tipo pescador
+- Logotipo del equipo Mercedes - AMG Petronas Formula One Team
 - Talla única
 
 [🛒 Visítala!!!]({{< param buyurl >}})

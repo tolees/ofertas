@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tecnología antigoteo
-- Botella reciclable
 - Elimina hasta el 100 % de los restos de jabón
 - Fabricado con electricidad 100 % renovable
+- Botella reciclable
+- Tecnología antigoteo
 - Limpio y reluciente
 
 [🛒 Comprar!!!]({{< param buyurl >}})

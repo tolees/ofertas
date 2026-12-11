@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Edad y valores: recomendado a partir de 6 años, la Cyklone 360 no solo proporciona diversión, sino que también ayuda a desarrollar habilidades manuales, mejorar la orientación espacial y fomentar la imaginación.
+- Luces y efectos: la moto está equipada con luces brillantes que añaden un toque espectacular a cada acrobacia, permitiendo disfrutar de carreras y piruetas incluso en la oscuridad. ¡La diversión no tiene límites!
+- Funciones: el mando opera a una frecuencia de 2.4 GHz, lo que permite un control preciso en seis direcciones (adelante, atrás, izquierda, derecha y giros en ambas direcciones). La moto funciona con 4 pilas AA y el mando con 2 pilas AAA (no incluidas)
 - Modelo Cyklone 360: moto teledirigida de Maisto Tech RC con capacidad para realizar giros completos de 360 grados
 - 2 modos de habilidad: elige entre dos modos diferentes para realizar maniobras sorprendentes y poner a prueba tus habilidades
-- Funciones: el mando opera a una frecuencia de 2.4 GHz, lo que permite un control preciso en seis direcciones (adelante, atrás, izquierda, derecha y giros en ambas direcciones). La moto funciona con 4 pilas AA y el mando con 2 pilas AAA (no incluidas)
-- Luces y efectos: la moto está equipada con luces brillantes que añaden un toque espectacular a cada acrobacia, permitiendo disfrutar de carreras y piruetas incluso en la oscuridad. ¡La diversión no tiene límites!
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BFRVM53Z{{</world>}}

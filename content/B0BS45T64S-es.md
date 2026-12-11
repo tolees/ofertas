@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- De camales cortos
 - Varios colores disponibles
 - 93% Poliéster, 7% Elastano
+- De camales cortos
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BS45T64S{{</world>}}

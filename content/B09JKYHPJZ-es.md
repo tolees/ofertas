@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- 1373362-410-MD
 - Pantalones de forro polar para hombre
+- 1373362-410-MD
 - Hombres
 
 [🛒 Comprar!!!]({{< param buyurl >}})

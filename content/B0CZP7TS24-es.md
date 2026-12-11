@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Contiene al menos un 70% de material reciclado y renovable
-- Capucha con cordón ajustable
-- Corte holgado
-- Bolsillo canguro
 - Puños y dobladillo de canalé
+- Bolsillo canguro
+- Capucha con cordón ajustable
 - 55% algodón / 36% poliéster (reciclado) / 9% viscosa
+- Corte holgado
+- Contiene al menos un 70% de material reciclado y renovable
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZP7TS24{{</world>}}

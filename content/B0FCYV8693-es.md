@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Enriquecido con un acorde de segunda piel de almizcle, cachemira y notas de ámbar gris.
 - Leche de Coco
 - Hidratante ; Mejora el ánimo. ; Sin género. ; Ligera ; Fácil de aplicar, no pegajoso ni graso. ;
 - Almizcle sensual
 - Piña
+- Enriquecido con un acorde de segunda piel de almizcle, cachemira y notas de ámbar gris.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FCYV8693{{</world>}}

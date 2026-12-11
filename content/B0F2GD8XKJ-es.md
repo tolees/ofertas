@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Empeine textil con puntera reforzada
-- RAIN.RDY
-- Cierre de cordones
 - Horma clásica
+- Cierre de cordones
+- RAIN.RDY
+- Empeine textil con puntera reforzada
 - Mediasuela de EVA
 
 [🛒 Aquí!!!]({{< param buyurl >}})

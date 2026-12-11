@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte extensible
 - Producto vegano
 - Espuma viscoelástica refrigerada por aire
+- Corte extensible
 - Cojín del talón
 - Lavable a máquina
 

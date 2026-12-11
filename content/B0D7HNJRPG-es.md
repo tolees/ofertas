@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Al pulsar la caja del dado, este se mueve automáticamente.
 - 2 juegos clásicos en un solo producto.
 - Óptima superficie de juego en formato de viaje.
 - Con tapa para guardar tus fichas en un lugar seguro.
 - Recomendado a partir de 3 años.
-- Al pulsar la caja del dado, este se mueve automáticamente.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D7HNJRPG{{</world>}}

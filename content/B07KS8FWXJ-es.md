@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Logotipo de Hummel impreso en el dobladillo inferior
-- Dos bolsillos
 - Largo Largo
-- Material de sudadero
 - Cordón de ajuste
+- Logotipo de Hummel impreso en el dobladillo inferior
+- Material de sudadero
+- Dos bolsillos
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07KS8FWXJ{{</world>}}

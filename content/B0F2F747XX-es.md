@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Cierre de cordones
+- La parte superior contiene al menos un 50% de material reciclado
 - Suela de goma de aspecto vulcanizado
 - Horma clásica
 - Empeine de nobuk sintético
-- Cierre de cordones
-- La parte superior contiene al menos un 50% de material reciclado
 - Tirador de tela en el talón
 
 [🛒 Visítala!!!]({{< param buyurl >}})

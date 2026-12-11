@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cuello de polo
 - Algodón suave
 - Corte normal para uso diario
-- Cuello de polo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F4QM4N86{{</world>}}

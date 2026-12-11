@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tamaño compacto con línea suave.
 - Cuero martillado con logotipo frontal.
+- Tamaño compacto con línea suave.
 - Interior forrado con bolsillo con cremallera y bolsillos abiertos.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

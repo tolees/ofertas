@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cintura alta
 - Composición del material: 100% algodón
 - Jeans de pierna ancha
+- Cintura alta
 - Longitud normal
 
 [🛒 Visítala!!!]({{< param buyurl >}})

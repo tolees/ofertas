@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Capucha con cordón ajustable
+- Bolsillo canguro
 - 70% algodón / 30% poliéster (reciclado)
 - Puños y dobladillo de canalé
-- Capucha con cordón ajustable
-- Corte clásico
-- Bolsillo canguro
 - Hombros con la costura caída
+- Corte clásico
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZP775VD{{</world>}}

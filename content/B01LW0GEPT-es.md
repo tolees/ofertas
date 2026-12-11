@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'Balay Placa Modular de Inducción 2 Fuegos 30 cm 3EB930LQ'
-date: 2026-08-24 09:12:51
+title: 'Balay Placa Modular de Inducción 2 Fuegos 30 cm 3EB930LQ | Reduce el tiempo de calentamiento a la mitad con la función Sprint.'
+date: 2026-12-10 23:45:36
 image: 'https://m.media-amazon.com/images/I/31RNyy5jXLL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B01LW0GEPT-es Balay Placa Modular de Inducción 2 Fuegos 30 cm 3EB930LQ'
+slug: 'B01LW0GEPT-es Balay Placa Modular de Inducción 2 Fuegos 30 cm 3EB930LQ |...'
 sku: 'B01LW0GEPT-es'
 tags: [ '🇪🇸', ]
-actualPrice: 239.67 EUR
+actualPrice: 289.0 EUR
 currency: EUR
-price: 239.67
+price: 289.0
 comparePrice: 495.0 EUR
-prodname: 'Balay Placa Modular de Inducción 2 Fuegos 30 cm 3EB930LQ'
+prodname: 'Balay Placa Modular de Inducción 2 Fuegos 30 cm 3EB930LQ | Reduce el tiempo de calentamiento a la mitad con la función Sprint.'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B01LW0GEPT/?tag=tolees-21'
-descuento: '51.58'
-average: '293.910294117648'
+descuento: '41.62'
+average: '293.63750000000084'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
@@ -28,11 +28,6 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Consigue todos los sistemas de cocción que necesitas combinando esta Placa de Inducción con otras placas de gas o vitrocerámicas, gracias el accesorio de unión que Balay pone a tu disposición.
-- Dispone de Limitación de Potencia Máxima, evitando que salte el diferencial en aquellos hogares con potencia limitada contratada.
-- Esta Placa de Inducción de 2 Fuegos con control deslizante, táctil y programable: uno de 21 cm y otro de 15 cm.
-- La Placa de inducción Balay tiene Función Sprint (boost) es Rápida al cocinar y muy Fácil de limpiar. Segura para los hogares con niños gracias a la Opción de Bloqueo Permanente o Temporal.
-- Las dimensiones de la placa son de 51mm (alto) x 288mm (ancho) x 522mm (profundo). Para su instalación se necesita un nicho de 522mm (alto) x 288mm (ancho) x 51 mm (fondo).
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B01LW0GEPT{{</world>}}

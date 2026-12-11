@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Etiqueta de G-Star RAW tejida en la costura lateral inferior
-- Extremos de las mangas con vuelta fija
-- Cuello acanalado
 - Bordado de G-Star RAW en el pecho
+- Extremos de las mangas con vuelta fija
+- Etiqueta de G-Star RAW tejida en la costura lateral inferior
+- Cuello acanalado
 - Bajo curvado
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

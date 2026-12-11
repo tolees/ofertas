@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Tanga
+- Plano
+- Adjuntar
 - Punta redonda
 - Caucho
-- Plano
 - Sintético
-- Adjuntar
-- Tanga
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BGQ2H3NY{{</world>}}

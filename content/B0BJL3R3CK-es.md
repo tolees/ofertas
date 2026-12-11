@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'adidas Unisex adulto Vs Pace 2.0 Shoes Legend Ink / Cloud White / Cloud White 43 1/3 EU'
-date: 2026-08-01 12:15:46
-image: 'https://m.media-amazon.com/images/I/21y35e6Hp1L._SL500_._SL400_.jpg'
+title: 'adidas Unisex adulto Vs Pace 2.0 Shoes Legend Ink/Ftwr White/Ftwr White 43 1/3 EU'
+date: 2026-12-10 19:11:06
+image: 'https://m.media-amazon.com/images/I/21kJWE3NOML._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B0BJL3R3CK-es adidas Unisex adulto Vs Pace 2.0 Shoes Legend Ink / Cloud...'
+slug: 'B0BJL3R3CK-es adidas Unisex adulto Vs Pace 2.0 Shoes Legend Ink/Ftwr...'
 sku: 'B0BJL3R3CK-es'
 tags: [ '🇪🇸', ]
-actualPrice: 27.5 EUR
+actualPrice: 30.28 EUR
 currency: EUR
-price: 27.5
+price: 30.28
 comparePrice: 55.0 EUR
-prodname: 'adidas Unisex adulto Vs Pace 2.0 Shoes Legend Ink / Cloud White / Cloud White 43 1/3 EU'
+prodname: 'adidas Unisex adulto Vs Pace 2.0 Shoes Legend Ink/Ftwr White/Ftwr White 43 1/3 EU'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BJL3R3CK/?tag=tolees-21'
-descuento: '50.00'
-average: '35.2873913043478'
+descuento: '44.95'
+average: '34.88679999999998'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
@@ -28,10 +28,6 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Horma clásica
-- Parte de nobuk sintético
-- Mediasuela de aspecto vulcanizado
-- Forro textil
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BJL3R3CK{{</world>}}

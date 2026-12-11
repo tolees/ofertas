@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre : Cierre de botones
-- Corte : Corte slim
-- Artículo : Camisa
-- Modo de vida : Tradicional
-- Cuello : Cuello de camisa
 - Manga : Manga larga
+- Cuello : Cuello de camisa
+- Artículo : Camisa
+- Corte : Corte slim
+- Modo de vida : Tradicional
+- Cierre : Cierre de botones
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0B696JJD7{{</world>}}

@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Pantalones vaqueros, pantalones largos
-- Tipo elástico: no elástico
-- Ajuste: recto regular
 - Instrucciones de cuidado: lavable a máquina
+- Pantalones vaqueros, pantalones largos
+- Ajuste: recto regular
 - Composición: 100 % algodón
+- Tipo elástico: no elástico
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D6NKJ7LL{{</world>}}

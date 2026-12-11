@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cierre: cuerda
 - Código: DQ5601
 - Marca: Nike
+- Cierre: cuerda
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0B6G376SR{{</world>}}

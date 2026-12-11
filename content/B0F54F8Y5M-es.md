@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tejido técnico
-- 100% poliéster (100% reciclado)
-- Tecnología CLIMACOOL
-- Cintura totalmente elástica
-- Corte clásico
 - Bolsillos laterales con cremallera
+- 100% poliéster (100% reciclado)
+- Corte clásico
+- Tejido técnico
+- Cintura totalmente elástica
+- Tecnología CLIMACOOL
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F54F8Y5M{{</world>}}

@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Dispone de 5 ranuras para tarjetas
 - Diseño elegante
+- Dispone de 5 ranuras para tarjetas
 - Cartera minimalista
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

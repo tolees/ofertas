@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Helly Hansen Hombres Chaqueta Dubliner Negro L'
-date: 2026-12-07 19:24:37
+date: 2026-12-10 20:24:25
 image: 'https://m.media-amazon.com/images/I/31FyL7P0xPL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B01EOX0B6Q/?tag=tolees-21'
 descuento: '56.96'
-average: '68.020769230769261'
+average: '67.653333333333364'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

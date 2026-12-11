@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- ELABORADA PARA COCTELES CREATIVOS: Perfecta para reinventar bebidas clásicas de ginebra o crear cócteles deslumbrantes que celebren el carácter audaz e inventivo de esta ginebra excepcional
-- SABOR EXQUISITO CON UN TOQUE DRAMATICO: Disfruta de notas de enebro y flores, elevadas por la lujosa adición de botánicos tentadores, evocando la magia y el misterio del cabaret
 - UNA GINEBRA ESPECTACTULARMENTE UNICA: Hendrick’s Grand Cabaret es una ginebra teatral infusionada con una encantadora mezcla de botánicos, ofreciendo una experiencia de sabor rica y caprichosa
-- UN REGALO IMPRESIONANTE PARA LOS AFICIONADOS A LA GINEBRA: Presentada en una elegante botella teatral, Hendrick’s Grand Cabaret es un regalo inolvidable para los amantes de la ginebra o una adición destacada a cualquier colección de bar
+- ELABORADA PARA COCTELES CREATIVOS: Perfecta para reinventar bebidas clásicas de ginebra o crear cócteles deslumbrantes que celebren el carácter audaz e inventivo de esta ginebra excepcional
 - UNA OBRA MEASTRA DE LA INNOVACION: Producida en pequeños lotes, Grand Cabaret encarna el compromiso de Hendrick’s con la creatividad, la calidad y el arte de la destilación
+- UN REGALO IMPRESIONANTE PARA LOS AFICIONADOS A LA GINEBRA: Presentada en una elegante botella teatral, Hendrick’s Grand Cabaret es un regalo inolvidable para los amantes de la ginebra o una adición destacada a cualquier colección de bar
+- SABOR EXQUISITO CON UN TOQUE DRAMATICO: Disfruta de notas de enebro y flores, elevadas por la lujosa adición de botánicos tentadores, evocando la magia y el misterio del cabaret
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CQRTLLWM{{</world>}}

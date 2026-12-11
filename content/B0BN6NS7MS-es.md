@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Transpirable y transpirable
-- Piel: charol
 - Cierre: goma
+- Piel: charol
+- Transpirable y transpirable
 - 13,7795 pulgadas
 
 [🛒 Visítala!!!]({{< param buyurl >}})

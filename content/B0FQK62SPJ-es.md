@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Este modelo es una L.
-- La parte frontal está decorada con dos detalles en relieve en los extremos.
 - La montura RXable permite la aplicación de lentes oftálmicas.
 - La bisagra integrada en el marco añade valor al diseño.
+- La parte frontal está decorada con dos detalles en relieve en los extremos.
+- Este modelo es una L.
 - La estructura rectangular está fabricada con un material de resina vegetal.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Dimensiones con soporte (An x P x Al) 53,58 x 20,22 x 45,98 cm; Peso 3,45 kg (con soporte)
-- Elegante bisel ultrafino en tres de los lados que te permite permanecer inmerso y concentrado en el contenido de la pantalla
-- Pantalla con inclinación ajustable hacia adelante 5° o hacia atrás 25°, soporte ajustable en altura de 100 mm y amplios ángulos de visión de 178°, para que puedas maximizarla productividad y trabajar cómodamente
-- Contenido de la caja: Monitor, Cable HDMI, Adaptador de corriente, Cable de alimentación de CA, Kit de documentación
-- Panel IPS de 23,8 pulgadas, Full HD (1920 x 1080p) a 100 Hz, con una diagonal de 60,5 cm, campo de visión 16:9, 300 Nits, tiempo de respuesta de 5 ms, contraste 1500:1, Volumen de color 99% sRGB
-- Personaliza tu pantalla y adaptarlo para tu confort con el sencillo e intuitivo software HP Display Center
 - Conéctalo fácilmente con los puertos HDMI 1.4 y VGA
+- Dimensiones con soporte (An x P x Al) 53,58 x 20,22 x 45,98 cm; Peso 3,45 kg (con soporte)
+- Pantalla con inclinación ajustable hacia adelante 5° o hacia atrás 25°, soporte ajustable en altura de 100 mm y amplios ángulos de visión de 178°, para que puedas maximizarla productividad y trabajar cómodamente
+- Elegante bisel ultrafino en tres de los lados que te permite permanecer inmerso y concentrado en el contenido de la pantalla
+- Panel IPS de 23,8 pulgadas, Full HD (1920 x 1080p) a 100 Hz, con una diagonal de 60,5 cm, campo de visión 16:9, 300 Nits, tiempo de respuesta de 5 ms, contraste 1500:1, Volumen de color 99% sRGB
+- Contenido de la caja: Monitor, Cable HDMI, Adaptador de corriente, Cable de alimentación de CA, Kit de documentación
+- Personaliza tu pantalla y adaptarlo para tu confort con el sencillo e intuitivo software HP Display Center
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CVNLM4ZN{{</world>}}

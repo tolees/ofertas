@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Back welt pockets
-- Side pockets
 - Provides comfort
 - An original look
+- Back welt pockets
 - Zip & button closure
+- Side pockets
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D8WMDM9F{{</world>}}

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Tirantes y escote ribeteados
+- Espalda de nadador
 - Ribete elástico con el logotipo en el bajo
 - Una mirada original
-- Espalda de nadador
-- Tirantes y escote ribeteados
 - Proporciona comodidad
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

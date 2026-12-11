@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Chándal de dos piezas formado por chaqueta con cuello alto y pantalón largo con bolsillos y cintura elástica ajustable. Logotipo estampado.
-- Rib en puños y bajo
-- Pantalón con cordones
 - Chaqueta con cremallera
+- Pantalón con cordones
+- Rib en puños y bajo
+- Chándal de dos piezas formado por chaqueta con cuello alto y pantalón largo con bolsillos y cintura elástica ajustable. Logotipo estampado.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08Y3NHMW9{{</world>}}

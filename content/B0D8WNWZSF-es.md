@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Proporciona comodidad
-- Cuello y puños acanalados
-- Aberturas laterales
 - Bordado de G-STAR en el pecho
+- Cuello y puños acanalados
 - Cuello de polo
+- Aberturas laterales
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D8WNWZSF{{</world>}}

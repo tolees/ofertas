@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Plantilla cómoda diseñada para proporcionar una amortiguación suave gracias a su talón extragrueso
 - PUMA Logotipo de gato en el talón
+- Plantilla cómoda diseñada para proporcionar una amortiguación suave gracias a su talón extragrueso
 - PUMA Tira de forma en los lados medial y lateral
 
 [🛒 Visítala!!!]({{< param buyurl >}})

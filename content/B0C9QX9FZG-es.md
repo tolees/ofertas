@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cómodos de llevar
 - Pantalones cortos para hombre
+- Cómodos de llevar
 - Material de calidad
 
 [🛒 Comprar!!!]({{< param buyurl >}})

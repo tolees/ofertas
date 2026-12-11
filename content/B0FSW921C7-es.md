@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Amazon Kids Tablet 8 última generación : pantalla HD de 8 7" batería para todo el día incluye 1 año de Kids+ con vídeos apps juegos y audiolibros y una funda rígida fina turquesa'
-date: 2026-12-08 09:42:42
+date: 2026-12-11 11:40:51
 image: 'https://m.media-amazon.com/images/I/21ZDDAV3GsL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FSW921C7/?tag=tolees-21'
 descuento: '50.43'
-average: '147.62000000000003'
+average: '143.88444444444448'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

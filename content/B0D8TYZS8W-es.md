@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Asmodee Monkey Palace: Un Juego de Mesa de Lego Juego Divertido | Construye Tu Camino hacia La Victoria Pieza A Pieza para Familias Niños y Adultos Edad 10+ 2-4 Jugadores 45 Min'
-date: 2026-11-29 11:15:48
+date: 2026-12-10 12:34:32
 image: 'https://m.media-amazon.com/images/I/51cDjL7oOaL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0D8TYZS8W/?tag=tolees-21'
 descuento: '35.26'
-average: '29.53258064516136'
+average: '29.311818181818246'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

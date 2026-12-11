@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Altura del tacón: 0,25 pulgadas
-- Suela sintética
-- Diseño cómodo
 - Diseño único del material exterior
+- Diseño cómodo
+- Suela sintética
 - Correa elástica para poner y quitar fácilmente
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Sudadera con capucha de ajuste regular
 - 100 % algodón
+- Sudadera con capucha de ajuste regular
 - Con un gran logotipo impreso en la parte delantera
 
 [🛒 Aquí!!!]({{< param buyurl >}})

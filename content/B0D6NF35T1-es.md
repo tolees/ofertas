@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Zapatos ligeros
 - Cierre con cordones
-- Plantilla extraíble
 - Transpirable
+- Zapatos ligeros
+- Plantilla extraíble
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D6NF35T1{{</world>}}

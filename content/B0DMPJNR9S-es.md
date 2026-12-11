@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Toques inspirados en el tenis
 - Estilo casual y cotidiano
 - Ajuste regular
-- Toques inspirados en el tenis
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DMPJNR9S{{</world>}}

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- productGroup : Personal Computer
 - isMemorabilia : false
-- Brand : Asus
-- packageQuantity : 1
+- productGroup : Personal Computer
 - isAutographed : false
+- packageQuantity : 1
+- Brand : Asus
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00ALKN98E{{</world>}}

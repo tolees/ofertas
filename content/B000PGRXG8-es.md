@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Kit de parches para reparar pequeños poros o pinchazos
-- Lleva incorporadas 2 resistentes asas para una mayor sujeción y estabilidad en el agua.
-- Ballena hinchable INTEX con forma de ballena. Medidas ballena hinchada: 193x119 cm
-- Color de la ballena: blanca y negra con ojos azules
 - La colchoneta está diseñada para que sea utilizada por niños a partir de 3 años de edad
+- Color de la ballena: blanca y negra con ojos azules
+- Ballena hinchable INTEX con forma de ballena. Medidas ballena hinchada: 193x119 cm
+- Lleva incorporadas 2 resistentes asas para una mayor sujeción y estabilidad en el agua.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B000PGRXG8{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Lékué Grill para cocinar en microondas Microwave grill 1 2 pers. Rojo'
-date: 2026-11-18 22:58:40
+date: 2026-12-11 11:33:58
 image: 'https://m.media-amazon.com/images/I/41uOrGWciXL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07RL945PM/?tag=tolees-21'
 descuento: '37.04'
-average: '26.046320754716984'
+average: '26.017500000000002'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

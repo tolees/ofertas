@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Plantilla acolchada
 - Botin piel trenzada
-- moda y confort
 - piel trenzada artesanalmente
+- moda y confort
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DTV11VYD{{</world>}}

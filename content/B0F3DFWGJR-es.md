@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- CLIMACOOL
-- 80% poliéster (reciclado) / 20% elastano
 - Tejido suave Adisoft
-- Tejido LYCRA ADAPTIV
+- CLIMACOOL
 - Talle alto
+- Tejido LYCRA ADAPTIV
+- 80% poliéster (reciclado) / 20% elastano
 - Cintura elástica
 - Corte ajustado
 

@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cortavientos con las siguientes características:
 - Básicos
 - Cortavientos || Ajuste normal || Color intenso || Material duradero
+- Cortavientos con las siguientes características:
 - Ajuste : Normal
 - Descubre todas las marcas de EMP!
 

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Parte delantera con cordones anchos
 - Skechers Detalle del logotipo
-- Peso ligero
 - Parte superior de cuero sintético duradero
+- Peso ligero
+- Parte delantera con cordones anchos
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0C9M3Z3Z4{{</world>}}

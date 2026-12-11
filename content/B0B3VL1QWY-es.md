@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cintura elástica
 - Conjunto de dos piezas
+- Cuello redondo
 - Bolsillos laterales
+- Logotipo tachonado
 - Viscosa fluida
 - Mangas fruncidas
-- Logotipo tachonado
-- Cuello redondo
+- Cintura elástica
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0B3VL1QWY{{</world>}}

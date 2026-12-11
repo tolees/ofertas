@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Corte normal
+- Cuello con escote redondo abierto y FOIL Dorado y estampado en la parte delantera
 - Punto jersey de algodón ligero
 - Cómodo
-- Cuello con escote redondo abierto y FOIL Dorado y estampado en la parte delantera
 - Clásico
+- Corte normal
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0825PYHT4{{</world>}}

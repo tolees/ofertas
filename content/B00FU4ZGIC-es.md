@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Algodón peinado
+- Calcetines versátiles para hombre
 - El toque Tommy adecuado para tu look
 - Costura de los dedos cerrada a mano para evitar la irritación
-- Calcetines versátiles para hombre
-- Algodón peinado
 - Un básico por naturaleza para hombre
 
 [🛒 Comprar!!!]({{< param buyurl >}})

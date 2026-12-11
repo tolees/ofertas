@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Empeine sintético y de piel
-- Horma clásica
-- Suela de goma
 - Mediasuela Cloudfoam
+- Suela de goma
+- Horma clásica
 - Forro textil
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - ¡Un auténtico destacado para tu casa!
-- Tu artículo favorito de EMP!
 - ¡Funko Pop! con las siguientes características:
+- Tu artículo favorito de EMP!
 - Disney, Fan merch, Series TV
 - Merch para fans y divertido
 

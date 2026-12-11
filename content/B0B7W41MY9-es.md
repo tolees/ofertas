@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Correa ajustable para el hombro
 - Incluye Mammut Mini Biner
 - Bolsillo frontal con cremallera
-- Correa ajustable para el hombro
 - Bolsillo con cremallera con llavero
 
 [🛒 Comprar!!!]({{< param buyurl >}})

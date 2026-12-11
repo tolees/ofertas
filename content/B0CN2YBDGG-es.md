@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - La siguiente información se aplica a cada unidad del paquete
-- Fácil aplicación y larga duración
-- Resistente al moho, al agua, a agentes atmosféricos y a rayos UV
-- No pintable
 - Resistente a los productos de limpieza comunes
+- Fácil aplicación y larga duración
+- No pintable
+- Resistente al moho, al agua, a agentes atmosféricos y a rayos UV
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CN2YBDGG{{</world>}}

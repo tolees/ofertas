@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cuello de camisa
 - Panel en los hombros
+- Cuello de camisa
 - Bolsillos con solapa en el pecho con cierre de botón
 - Costura diagonal en la parte trasera de la manga
 - Cierre de botones

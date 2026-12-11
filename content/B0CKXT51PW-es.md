@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Empeine sintético
-- Compra una talla más pequeña
 - Suela de goma
+- Compra una talla más pequeña
 - Cierre con correas autoadherentes
 - Horma clásica
 - Forro textil
+- Empeine sintético
 - Forro textil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

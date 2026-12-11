@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Gorra Infantil de la marca Puma
 - Medidas: 4,85 x 4,74 x 4,63 centímetros
-- ¡Si lo que quieres es calidad al mejor precio no sigas buscando!
 - Color: Multicolor
+- ¡Si lo que quieres es calidad al mejor precio no sigas buscando!
+- Gorra Infantil de la marca Puma
 - Referencia: S6451216
 
 [🛒 Visítala!!!]({{< param buyurl >}})

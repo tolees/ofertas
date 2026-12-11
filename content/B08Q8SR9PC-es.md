@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- zapatos de baloncesto
 - estilo retro
+- zapatos de baloncesto
 - Amortiguación
 
 [🛒 Comprar!!!]({{< param buyurl >}})

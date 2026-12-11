@@ -28,16 +28,16 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Ribetes acanalados
-- Reebok Marca:
-- Manga corta
-- Ligeros
 - Camiseta
-- Cuenta con un ribete acanalado para mayor comodidad y es una construcción ligera
-- Logotipo de la firma
-- Reebok Paquete de 3 camisetas para hombre. Esta camiseta Reebok está fabricada con mangas cortas y cuello redondo para un aspecto clásico
-- Esta camiseta está diseñada con un logotipo de la firma y está completa con la marca Reebok
 - Cuello redondo
+- Manga corta
+- Ribetes acanalados
+- Ligeros
+- Reebok Marca:
+- Esta camiseta está diseñada con un logotipo de la firma y está completa con la marca Reebok
+- Cuenta con un ribete acanalado para mayor comodidad y es una construcción ligera
+- Reebok Paquete de 3 camisetas para hombre. Esta camiseta Reebok está fabricada con mangas cortas y cuello redondo para un aspecto clásico
+- Logotipo de la firma
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FLQ7L742{{</world>}}

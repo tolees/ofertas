@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Alta calidad
 - Muy práctico
+- Alta calidad
 - Muy útil para la oficina
 
 [🛒 Comprar!!!]({{< param buyurl >}})

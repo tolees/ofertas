@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Corte normal
 - Composición: Exterior: 100% Poliéster; Padding: 100% Poliéster; Forro: 100% Poliéster
+- Corte normal
 - Manga larga
 
 [🛒 Aquí!!!]({{< param buyurl >}})

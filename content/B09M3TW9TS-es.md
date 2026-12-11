@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Vaqueros acampanados
-- Lavado a maquina
-- Material sostenible
 - Ajuste regular en la cintura
+- Vaqueros acampanados
+- Material sostenible
+- Lavado a maquina
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09M3TW9TS{{</world>}}

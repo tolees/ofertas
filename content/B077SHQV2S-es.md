@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- El material absorbe el calor y se seca rápidamente
 - Tiene mangas largas y cuello redondo
+- El material absorbe el calor y se seca rápidamente
 - Ofrece una comodidad óptima
 - Camiseta deportiva para hombres
 

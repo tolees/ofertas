@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Estilo deportivo
 - Prenda de vestimenta
 - Para uso diario
+- Estilo deportivo
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08LP2TD3C{{</world>}}

@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Presentación: caja individual/regalo de regalo
 - Tamaño ideal para todas la ocasiones
 - Cristal de borosilicato
-- Presentación: caja individual/regalo de regalo
 - Apto para lavavajillas
 
 [🛒 Aquí!!!]({{< param buyurl >}})

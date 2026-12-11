@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Parafarmacia
 - Cosmética Facial
+- Parafarmacia
 - 0
 - REPARACIÓN INMEDIATA balsamo nariz-labios 15 ml
 

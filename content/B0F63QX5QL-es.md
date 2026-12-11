@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Correa Fit Plus para un amplio bloqueo de cordones
 - Puntera redondeada
+- Correa Fit Plus para un amplio bloqueo de cordones
 - Goma Protread que proporciona durabilidad y gran tracción
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

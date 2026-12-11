@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Material exterior de cuero y ante
-- Cierre con cordones para ajuste cómodo
 - Con el logotipo de PUMA visible
+- Cierre con cordones para ajuste cómodo
 - Suela de goma
 - Zapatillas con diseño urbano deportivo de la marca PUMA
 

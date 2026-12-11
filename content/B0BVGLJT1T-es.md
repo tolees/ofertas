@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- BENEFICIOS: limpia con suavidad respetando la delicada piel del bebé y ayuda a relajar el bebé
-- MODO DE EMPLEO: diluir en el agua del baño y despues aclarar con agua tibia al final del baño
-- SIN LAGRIMAS: no irrita los ojos del bebé ni del recién nacido
 - GEL DE BAÑO: natutal sensation 500 ml para la higiene diaria de la piel; gracias a los ingredientes como el Aloe y la Camomila cuidamos de la piel del bebé y deja una sensación de hidratación y perfumada
 - INGREDIENTES: fórmula suave enriquecida con Aloe y Camomila; respeta el pH fisiológico de la piel
+- MODO DE EMPLEO: diluir en el agua del baño y despues aclarar con agua tibia al final del baño
+- SIN LAGRIMAS: no irrita los ojos del bebé ni del recién nacido
+- BENEFICIOS: limpia con suavidad respetando la delicada piel del bebé y ayuda a relajar el bebé
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BVGLJT1T{{</world>}}

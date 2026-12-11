@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Echo Show 5 Última generación | Pantalla táctil inteligente diseñada para controlar tus dispositivos de Hogar digital y más | Antracita con Acceso Anticipado a Alexa+'
-date: 2026-12-09 11:20:08
+date: 2026-12-10 14:50:46
 image: 'https://m.media-amazon.com/images/I/319GdgSqWzL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09B2S8WKD/?tag=tolees-21'
 descuento: '45.84'
-average: '73.251761363636561'
+average: '73.158932584269849'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

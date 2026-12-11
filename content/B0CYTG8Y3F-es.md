@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Forro textil
-- Cierre de cordones con detalles textiles
 - Horma clásica
+- Cierre de cordones con detalles textiles
 - Amortiguación LIGHTMOTION
 - Empeine de malla con mezcla de materiales
+- Forro textil
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CYTG8Y3F{{</world>}}

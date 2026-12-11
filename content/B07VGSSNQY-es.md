@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Zapatillas bajas
 - No son resistentes al agua
+- Zapatillas bajas
 - Puntera cerrada
 
 [🛒 Visítala!!!]({{< param buyurl >}})

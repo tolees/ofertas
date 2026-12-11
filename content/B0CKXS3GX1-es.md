@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte clásico
 - Cierre de cordones con correa superior autoadherente
-- Forro textil
-- Contiene al menos un 20% de material reciclado
-- Mediasuela y suela combinadas de EVA
 - Empeine de malla
+- Corte clásico
+- Contiene al menos un 20% de material reciclado
+- Forro textil
+- Mediasuela y suela combinadas de EVA
 - Forro textil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

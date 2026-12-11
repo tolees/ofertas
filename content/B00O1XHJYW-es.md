@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'EASTPAK OUT OF OFFICE Mochila'
-date: 2026-11-20 00:13:14
+date: 2026-12-10 15:46:14
 image: 'https://m.media-amazon.com/images/I/41GlWudcaSL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B00O1XHJYW/?tag=tolees-21'
 descuento: '44.78'
-average: '38.411764705882355'
+average: '40.837600000000009'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

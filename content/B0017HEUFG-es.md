@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Mina protegida contra la rotura por el proceso de encolado SV
-- Zona de agarre suave a base de puntos de realce antideslizantes
-- Forma triangular ergonómica
 - Barniz ecológico a base de agua
+- Forma triangular ergonómica
+- Zona de agarre suave a base de puntos de realce antideslizantes
+- Mina protegida contra la rotura por el proceso de encolado SV
 - Graduación HB
 
 [🛒 Visítala!!!]({{< param buyurl >}})

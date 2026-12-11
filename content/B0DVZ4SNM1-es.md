@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cordones elásticos
 - La espuma elástica amortigua cada pisada para ofrecer la suavidad
+- Cordones elásticos
 - Presillas en la lengüeta y el talón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

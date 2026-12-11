@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - flexible y ligero
 - a la moda
-- bailarina plana con perfodados y tachas
 - Material : piel
+- bailarina plana con perfodados y tachas
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DTYSMGQC{{</world>}}

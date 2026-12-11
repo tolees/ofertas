@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Revestimiento: Tela
 - Cierre: Con cordones
+- Revestimiento: Tela
 - Material exterior: Sintético
 
 [🛒 Comprar!!!]({{< param buyurl >}})

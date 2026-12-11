@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suave con la piel
-- 0% alcohol
 - Protección 48h
+- Suave con la piel
 - Fragancia fresca a limones
+- 0% alcohol
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00X9UTO9G{{</world>}}

@@ -29,13 +29,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Suela con compuesto de caucho Continental
-- Desnivel de la mediasuela: 12 mm (talón: 32 mm, antepié: 20 mm)
-- Plantilla OrthoLite y membrana de GORE-TEX
 - Mediasuela de EVA LIGHTMOTION
 - Corte clásico
+- Desnivel de la mediasuela: 12 mm (talón: 32 mm, antepié: 20 mm)
+- Plantilla OrthoLite y membrana de GORE-TEX
+- Peso: 430,1 g (talla 38 2/3)
 - Empeine de tejido ripstop con refuerzos
 - Cierre de cordones
-- Peso: 430,1 g (talla 38 2/3)
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DHVV438V{{</world>}}

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- G-Star RAW bordado en el pecho
 - Un ajuste cómodo
+- G-Star RAW bordado en el pecho
 - Un aspecto original
 - Cuello con borde acanalado
 - Proporciona comodidad

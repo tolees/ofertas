@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Producto de calidad óptima
 - Cuidado personal
+- Producto de calidad óptima
 - Complementa la alimentación habitual
 
 [🛒 Visítala!!!]({{< param buyurl >}})

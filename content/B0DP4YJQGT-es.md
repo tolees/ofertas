@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- La siguiente información se aplica a cada unidad del paquete
+- La combinación óptima, lo mejor del mar y lo mejor de la tierra
 - Tu nueva forma de consumir atún gracias al nuevo envase Vuelca Fácil
 - Se debe conservar en un lugar fresco y seco
 - Adecuado para toda la familia
-- La combinación óptima, lo mejor del mar y lo mejor de la tierra
-- La siguiente información se aplica a cada unidad del paquete
 - Atún claro en aceite de oliva virgen extra
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Contiene al menos un 70% de material reciclado y renovable
+- Bolsillo canguro
 - Felpa 70% algodón / 30% poliéster reciclado
 - Interior cepillado
-- Capucha con cordón ajustable
-- Bolsillo canguro
+- Contiene al menos un 70% de material reciclado y renovable
 - Corte holgado
+- Capucha con cordón ajustable
 - Puños y dobladillo de canalé
 
 [🛒 Aquí!!!]({{< param buyurl >}})

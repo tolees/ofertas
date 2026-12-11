@@ -28,15 +28,15 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Mediasuela Cloudfoam
-- Cierre de cordones
-- Forro textil
 - Suela Adiwear
-- Horma clásica
-- Peso: 304 g (talla 42 2/3)
-- Plantilla OrthoLite
+- Mediasuela Cloudfoam
 - Empeine de malla
+- Peso: 304 g (talla 42 2/3)
+- Horma clásica
 - Drop: 10 mm (talón: 33 mm / antepié: 23 mm)
+- Forro textil
+- Plantilla OrthoLite
+- Cierre de cordones
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F2G45XQD{{</world>}}

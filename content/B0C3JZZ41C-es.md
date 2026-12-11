@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Parte de malla acolchada
 - Forro textil
+- Parte de malla acolchada
 - Horma clásica
 - Amortiguación LIGHTMOTION
 

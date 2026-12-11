@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Cuello y lengüeta acolchados. Plantilla OrthoLite moldeada
-- Cierre con cordones
-- Parte superior de malla con superposiciones sintéticas. Lengüeta en el talón de grogrén
-- Parche con logotipo en la lengüeta. Entresuela FuelFoam
 - Forro textil. Suela de goma con ranuras
+- Parche con logotipo en la lengüeta. Entresuela FuelFoam
+- Parte superior de malla con superposiciones sintéticas. Lengüeta en el talón de grogrén
+- Cierre con cordones
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DM6LWVB3{{</world>}}

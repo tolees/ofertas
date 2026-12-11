@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Pilas multifuncionales adecuadas para dispositivos cotidianos
-- De la marca Varta
 - Tiene una potencia de 1.5 V
+- De la marca Varta
+- Pilas multifuncionales adecuadas para dispositivos cotidianos
 - Tipo del producto: juego de 24 pilas
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

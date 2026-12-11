@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Detalles de la marca PUMA
+- Tejido interlock
 - Sin mangas
 - Corte ajustado
-- Tejido interlock
-- Detalles de la marca PUMA
 - Largo estándar
 
 [🛒 Comprar!!!]({{< param buyurl >}})

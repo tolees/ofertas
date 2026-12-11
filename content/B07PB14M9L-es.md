@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Producto de alta calidad
 - Resistente y con diseño funcional
+- Producto de alta calidad
 - Multicolor
 
 [🛒 Comprar!!!]({{< param buyurl >}})

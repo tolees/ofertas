@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Complemento nutricional clínicamente testado
 - 60 Gummies
-- convierte el entrenamiento en tu forma de vida
 - Número de modelo del producto: WGU.101143
+- convierte el entrenamiento en tu forma de vida
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B01IVQ1Z1C{{</world>}}

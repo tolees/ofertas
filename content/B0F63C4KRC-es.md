@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Puntera redondeada
 - Cierre de cordones
 - Diseño minimalista y sencillo con comodidad para todo el día
+- Puntera redondeada
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F63C4KRC{{</world>}}

@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Forro textil
-- Parte superior de piel
 - Horma clásica
 - Cierre de cordones
+- Parte superior de piel
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C53ZXXWY{{</world>}}

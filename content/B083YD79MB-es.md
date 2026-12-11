@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Logotipo de Kipling redondo
-- 3 bolsillos interiores: 1 con cremallera y 2 abiertos
 - Compartimento principal con cremallera
 - Repelente al agua
+- Logotipo de Kipling redondo
+- 3 bolsillos interiores: 1 con cremallera y 2 abiertos
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B083YD79MB{{</world>}}

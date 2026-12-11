@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Algodón
-- Cremallera
-- Lavar a máquina
 - Brand: ARMANI EXCHANGE
-- Articolo: Cardigan
+- Cremallera
 - Suéter
+- Articolo: Cardigan
+- Algodón
+- Lavar a máquina
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B081W37NLF{{</world>}}

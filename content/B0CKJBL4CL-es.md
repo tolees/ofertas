@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Puma Logotipo de archivo n.º 1 en la lengüeta
-- Puma formstrip en el lateral
 - Puma Logotipo n.º 2 en el lateral
+- Puma formstrip en el lateral
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CKJBL4CL{{</world>}}

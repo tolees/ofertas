@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Cuñas incluidas.
-- Hecho de latón de alta resistencia.
 - Ajuste de 2 mm izquierdo y derecho.
 - Patrón de 2 pernos
 - Ángulo de liberación: 10 grados.
+- Hecho de latón de alta resistencia.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07GSHH8QJ{{</world>}}

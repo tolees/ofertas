@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- MF refrigerado por aire
 - Skech-Air
+- MF refrigerado por aire
 - Espuma viscoelástica
 
 [🛒 Visítala!!!]({{< param buyurl >}})

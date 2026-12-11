@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Composición: 100% algodón
-- Cómodo algodón de calidad
 - Blusa clásica con botones
 - Mangas largas con puños, estilo Oxford, 100% algodón
+- Cómodo algodón de calidad
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0772L3BKZ{{</world>}}

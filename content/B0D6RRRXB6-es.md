@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Jeans Pantalones Largos
 - Ajuste: Slim
-- Tipo de estiramiento: Medium Stretch
 - Instrucciones de cuidado: lavable a máquina
+- Tipo de estiramiento: Medium Stretch
+- Jeans Pantalones Largos
 - Composición: 81 por ciento algodón 18 por ciento poliéster 1 por ciento elastano
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

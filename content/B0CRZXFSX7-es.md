@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Una mirada original
 - Bolsillos delanteros
 - Proporciona comodidad
 - Bolsillos traseros
+- Una mirada original
 - Cierre de botones y cremallera
 
 [🛒 Visítala!!!]({{< param buyurl >}})

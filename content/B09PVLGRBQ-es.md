@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Longitud de la manga: manga larga
 - Ribete de volantes
+- Longitud de la manga: manga larga
 - Ajuste: ajuste cómodo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

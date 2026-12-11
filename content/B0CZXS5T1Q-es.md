@@ -28,14 +28,14 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Contiene al menos un 70% de material reciclado y renovable
-- Corte clásico
-- 70% algodón / 30% poliéster (reciclado)
-- Cierre de cordones
-- Perneras ajustadas
 - Puños de canalé
 - Bolsillos laterales
+- Contiene al menos un 70% de material reciclado y renovable
+- Corte clásico
+- Perneras ajustadas
+- 70% algodón / 30% poliéster (reciclado)
 - Bolsillos tipo cargo
+- Cierre de cordones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZXS5T1Q{{</world>}}

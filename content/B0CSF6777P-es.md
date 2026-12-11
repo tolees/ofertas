@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Hecho de tela mixta de alta calidad
-- Cuello redondo clásico
-- Elegante camiseta de Lonsdale
 - Corte regular
+- Elegante camiseta de Lonsdale
+- Cuello redondo clásico
+- Hecho de tela mixta de alta calidad
 - Impresiones llamativas en el pecho
 
 [🛒 Visítala!!!]({{< param buyurl >}})

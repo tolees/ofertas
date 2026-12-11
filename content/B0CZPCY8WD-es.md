@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Forro de malla
 - Cintura elástica con cordón
-- Puños elásticos
+- Forro de malla
 - Corte clásico
 - N/D
+- Puños elásticos
 - 100% poliéster (reciclado)
 - Tiro medio
 

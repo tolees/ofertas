@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'Columbia Zapatillas de Montaña para Hombre PEAKFREAK II MID OUTDRY'
-date: 2026-08-04 08:57:09
+title: 'Columbia Men s Peakfreak 2 Mid Outdry Waterproof Mid Rise Trekking and Hiking Boots Black/Red Quartz 6.5'
+date: 2026-12-10 12:51:08
 image: 'https://m.media-amazon.com/images/I/41mtvAYS30L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B0D4CD3JVF-es Columbia Zapatillas de Montaña para Hombre PEAKFREAK II...'
+slug: 'B0D4CD3JVF-es Columbia Men s Peakfreak 2 Mid Outdry Waterproof Mid Rise...'
 sku: 'B0D4CD3JVF-es'
 tags: [ '🇪🇸', ]
-actualPrice: 57.8 EUR
+actualPrice: 58.8 EUR
 currency: EUR
-price: 57.8
+price: 58.8
 comparePrice: 140.0 EUR
-prodname: 'Columbia Zapatillas de Montaña para Hombre PEAKFREAK II MID OUTDRY'
+prodname: 'Columbia Men s Peakfreak 2 Mid Outdry Waterproof Mid Rise Trekking and Hiking Boots Black/Red Quartz 6.5'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0D4CD3JVF/?tag=tolees-21'
-descuento: '58.71'
-average: '63.15'
+descuento: '58.00'
+average: '61.7'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
@@ -28,11 +28,6 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Zapatillas de senderismo Columbia para hombre, ideales para senderos, excelente agarre en seco y mojado
-- Fabricado con material de malla sin costuras, sistema Navic Fit para una sujeción natural del mediopié e impresión 3D para una estabilidad ligera.
-- La entresuela de espuma Techlite+ proporciona una amortiguación con gran capacidad de respuesta, un confort y una estabilidad superiores, sin necesidad de periodo de adaptación.
-- Equipado con tecnología impermeable OutDry y diseño transpirable, agarre Adapt Trax y confort OrthoLite Eco.
-- Contenido: 1x Columbia Zapatillas de Montaña para Hombre, PEAKFREAK II MID OUTDRY, Talla: 40,5 EU, Color: Negro
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D4CD3JVF{{</world>}}

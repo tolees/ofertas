@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Hood with String Regulation
+- Care Label:
 - materialFabricComposition: 98% Cotton, 2% Elastane
 - Jacket
 - Long Sleeves
-- Care Label:
+- Hood with String Regulation
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BTYWHFYV{{</world>}}

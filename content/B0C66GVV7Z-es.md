@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'SOXCO 10 Pares Calcetines de Trabajo Hombre WORK Socks 39-42'
-date: 2026-12-10 06:34:55
+date: 2026-12-11 11:24:16
 image: 'https://m.media-amazon.com/images/I/51P18zfo-cL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0C66GVV7Z/?tag=tolees-21'
 descuento: '41.97'
-average: '14.856511627907006'
+average: '14.711777777777806'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

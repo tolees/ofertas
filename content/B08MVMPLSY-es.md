@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Fabricado con algodón orgánico
-- JACK & JONES apoya la iniciativa Better Cotton usando algodón orgánico o reciclado
 - Mezcla de algodón (95% algodón y 5% elastano)
-- Durabilidad con material sostenible
-- Ropa interior de diseño ligero de la marca Jack&Jones
 - Suave y transpirable
+- Fabricado con algodón orgánico
+- Ropa interior de diseño ligero de la marca Jack&Jones
+- Durabilidad con material sostenible
+- JACK & JONES apoya la iniciativa Better Cotton usando algodón orgánico o reciclado
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08MVMPLSY{{</world>}}

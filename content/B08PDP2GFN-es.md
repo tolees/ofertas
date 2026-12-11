@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Resistente al agua
 - Crea una película elástica
-- Proporciona un alto impacto de color
 - Delineador deslizante para un look de duración
+- Proporciona un alto impacto de color
 - Para definir y exaltar los ojos
 
 [🛒 Visítala!!!]({{< param buyurl >}})

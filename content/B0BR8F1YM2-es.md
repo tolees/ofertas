@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Mecánicas variadas.
 - Desafío intelectual.
-- Dificultad progresiva.
 - Exploración de puzzles.
+- Mecánicas variadas.
+- Dificultad progresiva.
 - Historia de intriga.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

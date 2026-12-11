@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Etiqueta G-STAR en la parte trasera
-- Bragueta de botones
 - Tela rígida
 - Cinco bolsillos
+- Bragueta de botones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F4X9T6RN{{</world>}}

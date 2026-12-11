@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ajuste: corte central
 - Longitud regular
+- Ajuste: corte central
 - Elásticos y duraderos
 - Pantalones cortos chinos Billabong cómodos
 

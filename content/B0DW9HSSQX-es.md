@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Fit: Regular
 - Cuello: de Camisa
-- Bolsillo frontal
-- Estampado de cuadros
 - Cierre: de cremallera
+- Fit: Regular
 - Desigual
+- Estampado de cuadros
+- Bolsillo frontal
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DW9HSSQX{{</world>}}

@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- 4 posiciones de altura que se ajustan fácilmente.
+- Presenta números y colores en inglés, español y francés
 - Sumérgete a descubrir actividades marinas en todas las direcciones.
 - Se envía en un embalaje totalmente cerrado
-- El asiento gira 360º para alcanzar todos los juguetes
-- Presenta números y colores en inglés, español y francés
-- 4 posiciones de altura que se ajustan fácilmente.
 - Tortuga marina electrónica removible.
+- El asiento gira 360º para alcanzar todos los juguetes
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B01EUNA0WK{{</world>}}

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Corte clásico
 - Confección en tejido de punto
 - 100% poliéster (100% reciclado)
 - Cuello con cierre de botones
-- Corte clásico
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F3NNMG3B{{</world>}}

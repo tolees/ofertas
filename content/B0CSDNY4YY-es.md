@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Instrucciones de cuidado: lavable a máquina
-- Ajuste: ajuste regular
-- Cierre: cremallera y botón
 - Jean; pantalones; largo
+- Cierre: cremallera y botón
 - Composición: 80% algodón, 18% poliéster, 2% elastano
+- Ajuste: ajuste regular
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CSDNY4YY{{</world>}}

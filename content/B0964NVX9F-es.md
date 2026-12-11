@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Dardos delanteros
-- Cintura ancha
 - Corte regular
+- Cintura ancha
+- Dardos delanteros
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0964NVX9F{{</world>}}

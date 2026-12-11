@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- An original look
 - A comfortable fit
-- Chest pockets
 - Button closure
+- Chest pockets
+- An original look
 - Provides comfort
 
 [🛒 Comprar!!!]({{< param buyurl >}})

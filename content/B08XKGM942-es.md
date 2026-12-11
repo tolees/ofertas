@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - En Nutribén realizamos una mezcla homogénea, garantizando que el bebé siempre coma una proporción adecuada de nutrientes.
-- Sin sal y sin azúcares añadidos, sin aditivos, colorantes, ni conservantes y sin aceite de palma.
 - Controlamos y seleccionamos cada uno de los ingredientes desde su origen asegurándonos de que sean de la mejor calidad.
+- Sin sal y sin azúcares añadidos, sin aditivos, colorantes, ni conservantes y sin aceite de palma.
 - Potito de manzana, naranja, plátano y pera, sin almidones, sin agua y 100% fruta ideal para las meriendas de tu bebé a partir de los 4 meses.
 - Este potito está elaborado siguiendo las recomendaciones de la ESPGHAN y es sometido a más de 1.600 controles de calidad. No contiene gluten, ni leche ni huevo.
 

@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Desigual
-- Estampado Arty
 - Manga: Larga
-- Fit: Slim
-- Combinación de colores
 - Cuello: Redondo
+- Estampado Arty
+- Combinación de colores
+- Fit: Slim
+- Desigual
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DVC9ZH6Z{{</world>}}

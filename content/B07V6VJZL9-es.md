@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Lencería con un diseño atemporal: ajuste excepcionalmente cómodo
 - TRIUMPH - La puesta en escena adecuada del cuerpo femenino
-- Colección icónica de encaje con un look delicado
 - AMOURETTE CHARM - encaje elástico para un ajuste adecuado
+- Colección icónica de encaje con un look delicado
+- Lencería con un diseño atemporal: ajuste excepcionalmente cómodo
 - TRIUMPH "The Maker of Lingerie" - lenceria y lenceria
 
 [🛒 Comprar!!!]({{< param buyurl >}})

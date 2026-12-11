@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Diseño moderno
 - Ajuste holgado
+- Diseño moderno
 - Fácil de llevar
 
 [🛒 Aquí!!!]({{< param buyurl >}})

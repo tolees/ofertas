@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Instrucciones de cuidado: Lavar a máquina
 - Estilo: Traje
-- Número de modelo: 12195449
 - Composición del material: 74 % poliéster, 23 % viscosa, 3 % elastano
 - Tipo de manga: Manga larga
-- Instrucciones de cuidado: Lavar a máquina
+- Número de modelo: 12195449
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09FLX4S6D{{</world>}}

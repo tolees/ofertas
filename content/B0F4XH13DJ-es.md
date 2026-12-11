@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Un bolsillo en el pecho
-- Tela rígida
-- Cuello de camisa
 - Cierre de botones
+- Cuello de camisa
+- Tela rígida
+- Un bolsillo en el pecho
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F4XH13DJ{{</world>}}

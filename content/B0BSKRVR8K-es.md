@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Hecho de algodón puro y poliéster
-- Corte regular
-- Impresionante impresión en la pierna izquierda del pantalón
 - Pantalones cortos deportivos Lonsdale
+- Hecho de algodón puro y poliéster
+- Impresionante impresión en la pierna izquierda del pantalón
 - Ajuste ideal gracias a la cintura elástica con cordón
+- Corte regular
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BSKRVR8K{{</world>}}

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela sintética
 - Contiene al menos un 20% de material reciclado
+- Suela sintética
+- Empeine sintético
 - Forro textil
 - Mediasuela Cloudfoam
-- Empeine sintético
 - Compra 1 talla más grande
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

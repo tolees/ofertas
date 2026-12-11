@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Neumático para bici
 - Requiere instalación
 - Forro de cuero transpirable
-- Neumático para bici
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08WLW8RGT{{</world>}}

@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Incluye 1 hoja de pegatinas.
-- Libreta de tamaño A5 con encuadernación en espiral, tapas duras y un simpático tiburón Mr. Wonderful squishy (de memory foam) en su portada.
 - Con certificación FSC, que garantiza que ha sido fabricada con papel proveniente de bosques gestionados de manera responsable.
 - Con 160 páginas blancas.
+- Libreta de tamaño A5 con encuadernación en espiral, tapas duras y un simpático tiburón Mr. Wonderful squishy (de memory foam) en su portada.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DR2H2V4B{{</world>}}

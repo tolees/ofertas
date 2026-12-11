@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'POP Funko Animation: Netflix Netflix KPOP Demon Hunters - Zoey | Merchandising Oficial - Figura de Vinilo Coleccionable para Decoración - Regalo Friki de Cumpleaños'
-date: 2026-12-03 12:09:15
+date: 2026-12-10 23:43:30
 image: 'https://m.media-amazon.com/images/I/41TYe0+u6eL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0G36DYL88/?tag=tolees-21'
 descuento: '50.00'
-average: '11.3675'
+average: '10.693999999999999'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

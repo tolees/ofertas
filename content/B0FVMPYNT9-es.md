@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Largo regular
-- Estampado gráfico en el pecho
 - Cuello redondo
-- Bajo recto
+- Estampado gráfico en el pecho
 - Corte regular
+- Largo regular
+- Bajo recto
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FVMPYNT9{{</world>}}

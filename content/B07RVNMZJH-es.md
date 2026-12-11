@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'SMARTGYRO Speedway - Patinete Eléctrico para Adultos con Motor de 500W 48V Batería 12.500 mAh Doble suspensión Reforzada Frenos de Disco 4 Intermitentes Scooter 3 Modos de conducción'
-date: 2026-12-09 16:44:55
+date: 2026-12-11 13:22:15
 image: 'https://m.media-amazon.com/images/I/41-nlUmmIUL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07RVNMZJH/?tag=tolees-21'
 descuento: '38.85'
-average: '535.35914893616825'
+average: '532.51833333333138'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Bolsillos con solapa en el pecho
 - Cierre de botones
-- Cuello de camisa
-- Puños ajustables con cierre de botón
+- Bolsillos con solapa en el pecho
 - Panel en los hombros con detalle de trabilla debajo
+- Puños ajustables con cierre de botón
+- Cuello de camisa
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CS18WSYH{{</world>}}

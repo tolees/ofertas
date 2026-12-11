@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Paneles laterales y cintura acanalados
+- Proporciona comodidad
 - Puños acanalados, bajo redondeado
 - Bordado de G-STAR en el pecho
-- Proporciona comodidad
-- Paneles laterales y cintura acanalados
 - Cuello redondo de canalé con pieza triangular insertada
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Estampado floral
-- Fit: Regular
 - Abotonadura frontal
 - Cuello: de Camisa
+- Estampado floral
+- Fit: Regular
 - Manga: Larga
 
 [🛒 Visítala!!!]({{< param buyurl >}})

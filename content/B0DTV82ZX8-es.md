@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Cuello: Redondo
 - Fit: Regular
-- Confeccionado con materiales sostenibles
 - Manga: Larga
+- Confeccionado con materiales sostenibles
 - Combinación de colores
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Material de la suela: Goma
-- Parte superior de material sintético y tela
-- Tipo de tacón: Plano
 - Material: Sintético
 - Mediasuela de EVA ligera
+- Parte superior de material sintético y tela
+- Tipo de tacón: Plano
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BGC4912W{{</world>}}

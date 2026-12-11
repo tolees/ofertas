@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Lavado a máquina
 - Material: 100% poliéster
 - Colección multilicense cottage
 - Pijama de manga larga pantalón largo
+- Lavado a máquina
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FDGHHSHQ{{</world>}}

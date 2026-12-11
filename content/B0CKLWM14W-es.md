@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Suela de goma vulcanizada
-- Parte superior de piel
-- Forro textil
 - Mediasuela con amortiguación
+- Forro textil
+- Parte superior de piel
 - Compra 1 talla más grande
 
 [🛒 Comprar!!!]({{< param buyurl >}})

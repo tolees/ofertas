@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuello con cierre de botones
-- Corte clásico
-- Material Principal: 100% Poliéster(100% Reciclado)
 - Confección en tejido de punto
+- Cuello con cierre de botones
+- Material Principal: 100% Poliéster(100% Reciclado)
+- Corte clásico
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F3NDZ3R4{{</world>}}

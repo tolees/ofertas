@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Corte entallado
 - CLIMACOOL
-- 48 % poliéster (reciclado), 46 % poliamida (reciclada), 6 % elastano
 - Cierre con cremallera
+- Corte entallado
+- 48 % poliéster (reciclado), 46 % poliamida (reciclada), 6 % elastano
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F38BXSGS{{</world>}}

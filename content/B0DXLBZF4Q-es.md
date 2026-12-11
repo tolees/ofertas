@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Philips OneBlade 360 Auténtico Barbero afeitadora y recortadora eléctrica facial y corporal 3x 360 cuchillas 3x peine para barba incipiente 1 3 5mm 1x kit corporal QP2824/31'
-date: 2026-12-08 23:31:33
+date: 2026-12-10 14:51:09
 image: 'https://m.media-amazon.com/images/I/4177kRFp5gL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DXLBZF4Q/?tag=tolees-21'
 descuento: '45.01'
-average: '39.515222222222256'
+average: '39.373369565217423'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Capacidad: 2 l
+- Bolsillo interior con cremallera
 - Correa para el hombro ajustable, asas de transporte con botón a presión
 - Compartimento principal con cremallera bidireccional
-- Bolsillo interior con cremallera
+- Capacidad: 2 l
 - Dimensiones: 13,5 cm (alt.) x 22,5 cm (an.) x 10 cm (prof.)
 
 [🛒 Visítala!!!]({{< param buyurl >}})

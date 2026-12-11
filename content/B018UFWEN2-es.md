@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Esta hecho con material antiadherente
-- Producto apto para horno
 - Material de calidad
+- Producto apto para horno
 - Se puede limpiar en el lavavajillas
 
 [🛒 Visítala!!!]({{< param buyurl >}})

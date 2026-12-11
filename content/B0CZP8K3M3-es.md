@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Hombros con la costura caída
 - Cierre de cremallera y capucha ajustable con cordón
 - Corte clásico
-- Hombros con la costura caída
 - 55% algodón / 36% poliéster (reciclado) / 9% viscosa
 
 [🛒 Aquí!!!]({{< param buyurl >}})

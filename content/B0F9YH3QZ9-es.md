@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Sanex Dermo+ Invisible Desodorante Antitranspirante Roll-On 72h 6x50ml | Roll-on 72h Fórmula antimanchas y anti-irritación 0% Alcohol Testado dermatológicamente'
-date: 2026-12-09 17:48:36
+date: 2026-12-10 23:20:48
 image: 'https://m.media-amazon.com/images/I/41ZaT7yl7mL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F9YH3QZ9/?tag=tolees-21'
 descuento: '35.18'
-average: '10.594814814814866'
+average: '10.542857142857192'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

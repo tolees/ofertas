@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Parte superior de cuero con empeine perforado
-- PUMA Tira en los lados medial y lateral
-- Entresuela y suela de goma
 - Líneas verticales más anchas en el talón
+- Parte superior de cuero con empeine perforado
+- Entresuela y suela de goma
 - PUMA Logotipo de gato en el talón
+- PUMA Tira en los lados medial y lateral
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09L5KNHV6{{</world>}}

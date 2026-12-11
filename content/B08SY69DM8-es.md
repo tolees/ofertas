@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- 45 cm de alto x 40,5 cm de ancho x 20 cm de profundidad
 - 2,25 kg de peso y 25 L de volumen
+- Repele el agua
+- 45 cm de alto x 40,5 cm de ancho x 20 cm de profundidad
 - Bolsa grande con ruedas
 - 62 % poliéster, 38 % poliéster reciclado
-- Repele el agua
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08SY69DM8{{</world>}}

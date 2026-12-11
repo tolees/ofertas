@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Detalles distintivos de la marca
 - Dobladillo y puños acanalados
+- Detalles distintivos de la marca
 - Con un tejido suave
 
 [🛒 Comprar!!!]({{< param buyurl >}})

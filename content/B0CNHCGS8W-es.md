@@ -29,14 +29,14 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - ELASTICIDAD: 0% SIN ELASTICIDAD - Espera un ajuste muy ceñido inicialmente. Se aflojará con el tiempo pero no recuperará su forma. Perfecto para un look de denim clásico y rígido.
-- Se llama perfecto por una razón
-- MATERIAL: 100% ALGODÓN
+- La modelo mide 173 cm, Cintura 25", Lleva una talla S
 - Diseñado para comodidad, estilo y versatilidad
 - Un cuello redondo clásico y suave que combina con todo
-- ETIQUETA ROJA LEVIS: Existen diferentes variaciones de nuestra conocida etiqueta roja. Algunas dicen LEVIS, otras dicen Levis, algunas no muestran la marca en absoluto. Para ediciones especiales, a veces incluso cambiamos el color.
-- La modelo mide 173 cm, Cintura 25", Lleva una talla S
-- DISEÑO CLÁSICO LEVIS: Las camisetas casuales como nuestra Camiseta Perfect fueron hechas para combinar con jeans, especialmente una tan cómoda y bien construida.
 - Lo llamamos perfecto porque lo es—y sería muy largo decir versátil, ultra-cómodo y duradero.
+- Se llama perfecto por una razón
+- DISEÑO CLÁSICO LEVIS: Las camisetas casuales como nuestra Camiseta Perfect fueron hechas para combinar con jeans, especialmente una tan cómoda y bien construida.
+- ETIQUETA ROJA LEVIS: Existen diferentes variaciones de nuestra conocida etiqueta roja. Algunas dicen LEVIS, otras dicen Levis, algunas no muestran la marca en absoluto. Para ediciones especiales, a veces incluso cambiamos el color.
+- MATERIAL: 100% ALGODÓN
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CNHCGS8W{{</world>}}

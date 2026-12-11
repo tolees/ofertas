@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Con dos bolsillos
-- Pantalones de jogging
 - Con un cordón en la cintura
+- Pantalones de jogging
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F4QP6R5H{{</world>}}

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela: goma
 - Material interior: sintético
-- Pull On
+- Suela: goma
 - Material exterior: sintético
+- Pull On
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B08CN1FMHJ{{</world>}}

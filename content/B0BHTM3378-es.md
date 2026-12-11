@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Talle superalto
+- Bolsillos traseros con ribete doble y un botón
 - Bolsillos en las costuras laterales
 - Prenda ajustada de arriba abajo
-- Bolsillos traseros con ribete doble y un botón
 - Costuras con forma en la parte posterior
 
 [🛒 Aquí!!!]({{< param buyurl >}})

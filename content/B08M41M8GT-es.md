@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Ver descripción del producto para obtener más información
 - A estrenar y genuina; somos un vendedor autorizado de vans
 - Brand: Vans
-- Ver descripción del producto para obtener más información
 - Vans negro zapatillas filmore decon suede canvas
 
 [🛒 Aquí!!!]({{< param buyurl >}})

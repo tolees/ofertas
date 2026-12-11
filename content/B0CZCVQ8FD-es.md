@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre de cremallera, cuello alto y capucha
-- Corte clásico
 - 87% poliéster (reciclado) / 13% elastano
 - Bolsillos laterales con cremallera compatibles con mochila
 - Puños semielásticos
+- Cierre de cremallera, cuello alto y capucha
+- Corte clásico
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CZCVQ8FD{{</world>}}

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- G-Star label at the back
+- An original look
 - Zip fly
 - Provides comfort
 - 5 pockets
-- An original look
+- G-Star label at the back
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D1XZRWP9{{</world>}}

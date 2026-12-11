@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Características del interior:
-- Ajuste: __ normal
 - Bolsos: __ Ribbed Collar, Cuff and Bottom Hem
+- Ajuste: __ normal
 - Material: algodón, poliéster
 
 [🛒 Visítala!!!]({{< param buyurl >}})

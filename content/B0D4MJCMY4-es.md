@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre de cordones
-- Suela de goma
 - Forro textil
-- Empeine sintético
-- Suela con plataforma
+- Suela de goma
 - Plantilla de EVA
+- Suela con plataforma
+- Cierre de cordones
+- Empeine sintético
 - Horma clásica
 
 [🛒 Comprar!!!]({{< param buyurl >}})

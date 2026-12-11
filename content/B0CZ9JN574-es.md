@@ -28,16 +28,16 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Refuerzos bajo las sisas
+- Cuello redondo
 - Protección contra los rayos UV
-- 100% poliéster (71% reciclado)
+- Costuras de los hombros desplazadas hacia atrás
 - CLIMACOOL
 - Tecnología de control de olores Polygiene (ingrediente activo: cloruro de plata)
+- 100% poliéster (71% reciclado)
+- Corte clásico
 - Contiene al menos un 70% de material reciclado y renovable
 - Tejido Twistknit elástico
-- Cuello redondo
-- Corte clásico
-- Refuerzos bajo las sisas
-- Costuras de los hombros desplazadas hacia atrás
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZ9JN574{{</world>}}

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Parche con logo en el frente
 - Correa ajustable
+- Parche con logo en el frente
 - Bolsa utilitaria para tripulación
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

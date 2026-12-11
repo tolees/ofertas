@@ -1,8 +1,8 @@
 ---
 layout: post
 title: 'PUMA Camiseta Unisex W Cloudspun Relaxed Paquete de 1'
-date: 2026-11-27 12:37:36
-image: 'https://m.media-amazon.com/images/I/31naUvfeQgL._SL500_._SL400_.jpg'
+date: 2026-12-11 09:12:12
+image: 'https://m.media-amazon.com/images/I/21JAFWIZNrL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DJDPRMCQ/?tag=tolees-21'
 descuento: '82.74'
-average: '6.9933333333333332'
+average: '10.476'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

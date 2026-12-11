@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre de cordones
-- Máxima comodidad
 - Plantilla OrthoLite
+- Máxima comodidad
+- Cierre de cordones
 - Suela de goma para tracción
 
 [🛒 Visítala!!!]({{< param buyurl >}})

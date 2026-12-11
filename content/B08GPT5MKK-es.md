@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Suela: goma
 - Material exterior: piel
-- Cordones
 - Material interior: sintético
+- Cordones
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B08GPT5MKK{{</world>}}

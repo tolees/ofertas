@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Colores surtidos
+- Se pueden eliminar de la ropa utilizando un ciclo normal de lavado a máquina de 40º
 - Tintas seguras de base de agua, de muy larga duración y lavables de la piel con agua y jabón
 - 12 colores por 8 unidades de cada color (repetidos)
-- Se pueden eliminar de la ropa utilizando un ciclo normal de lavado a máquina de 40º
 - Bote de 96 unidades
+- Colores surtidos
 - Rotulador turbocolor
 
 [🛒 Visítala!!!]({{< param buyurl >}})

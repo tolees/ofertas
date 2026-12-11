@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Presión máxima del aire de trabajo: 0,03 bar
 - Embarcación neumática Explorer 50 para silla infantil.
 - Número máximo de personas permitidas: 1 niño.
-- Componentes incluidos: Juguete
 - Número de modelo: 58354NP
-- Presión máxima del aire de trabajo: 0,03 bar
+- Componentes incluidos: Juguete
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B017UV0C9U{{</world>}}

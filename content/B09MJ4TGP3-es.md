@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Adecuada para días calurosos
-- Este producto es original Levis
 - Presenta el logotipo de la marca en el pecho
+- Este producto es original Levis
+- Adecuada para días calurosos
 - Ofrece una comodidad óptima
 
 [🛒 Aquí!!!]({{< param buyurl >}})

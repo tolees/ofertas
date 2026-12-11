@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Amortiguación óptima para correr
 - Ofrece comodidad
+- Amortiguación óptima para correr
 - Cierre con cordones
 
 [🛒 Comprar!!!]({{< param buyurl >}})

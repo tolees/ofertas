@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Manga: Larga
-- Fit: Regular
-- Desigual
 - Acabados rib
-- Cuello: Tortuga
+- Fit: Regular
 - Color: Liso
+- Manga: Larga
+- Desigual
+- Cuello: Tortuga
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DW9H967R{{</world>}}

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Perforaciones en la puntera
 - Logo de la marca en el talón
+- Perforaciones en la puntera
 - Con una plantilla cómoda
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Colgate Max White Pincel Blanqueador Dental Nocturno 2 5ml | Revierte 15 Años de Manchas Mientras Duermes Seguro para el Esmalte'
-date: 2026-11-17 14:24:42
+date: 2026-12-10 21:33:26
 image: 'https://m.media-amazon.com/images/I/41dRCeh9-pL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0G3PX9Y31/?tag=tolees-21'
 descuento: '51.08'
-average: '9.962'
+average: '9.9405882352941184'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

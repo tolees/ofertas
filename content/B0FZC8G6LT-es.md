@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tela repelente al agua
 - Tamaño compacto ideal para lo esencial del día a día.
-- EK30Y|30 años
 - Elegante diseño estampado de hojas en tonos negros y grises.
 - La tela repelente al agua mantiene el contenido protegido de la lluvia ligera.
+- EK30Y|30 años
+- Tela repelente al agua
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FZC8G6LT{{</world>}}

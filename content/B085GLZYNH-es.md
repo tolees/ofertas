@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Se puede lavar en máquina, máximo 30 grados en programa para prendas delicadas. Dejar secar al aire.
 - Vegano, respetuoso con el medio ambiente, comercio ético (ETI)
-- Material exterior: tela de algodón orgánico, transpirable
+- Se puede lavar en máquina, máximo 30 grados en programa para prendas delicadas. Dejar secar al aire.
 - Ajuste: recomendamos una talla más de la habitual.
 - Suela: caucho natural vulcanizado (sin adhesivos animales)
+- Material exterior: tela de algodón orgánico, transpirable
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B085GLZYNH{{</world>}}

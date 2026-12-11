@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Resistencia al agua: no resistente al agua
 - Plantilla: EVA preformada
 - Material exterior: cinta EVA preformada con efecto 3D y logotipo Roxy repetitivo
+- Resistencia al agua: no resistente al agua
 - Suela exterior: EVA texturizada para mayor agarre
 
 [🛒 Visítala!!!]({{< param buyurl >}})

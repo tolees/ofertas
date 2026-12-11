@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Remineralizante
 - Previene la sensibilidad dental asociada al uso de blanqueantes
 - Colutorio sin alcohol
+- Remineralizante
 - El primer blanqueante dental con tecnología Pro-Whitening Tech, que genera una acción blanqueante, antimanchas y remineralizante fortaleciendo y protegiendo el esmalte
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

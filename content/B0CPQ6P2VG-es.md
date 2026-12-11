@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Correas internas
 - Cierre de cordones
 - Efecto amortiguador
-- Correas internas
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CPQ6P2VG{{</world>}}

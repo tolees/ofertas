@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Grosor de la caja de 10,8mm / Diámetro de la caja: 44 mm
 - Movimiento multifunción de cuarzo con tres subesferas
 - Pulsera de dos tonos de acero inoxidable y de chapado iónico oro amarillo
-- Grosor de la caja de 10,8mm / Diámetro de la caja: 44 mm
 - 5 ATM de resistencia al agua Se puede utilizar en la ducha o para nadar, pero no para bucear en aguas profundas.
 - Esfera negra de efecto rayo de sol con detalles dorados y anillo de acabado reflectante con textura
 

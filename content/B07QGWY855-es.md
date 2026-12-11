@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Figura de colección de la marca Funko
-- El producto se envía en una caja ilustrada con ventana
 - El artículo es adecuado para todos los fanáticos de The Purge
 - Recomendado para niños a partir de 3 años
+- El producto se envía en una caja ilustrada con ventana
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B07QGWY855{{</world>}}

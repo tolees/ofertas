@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Ventilación innovadora para mantener el frescor todo el día.
 - Protección solar certificada UPF 50. Máxima protección para actividad al aire libre en tiempo soleado.
+- Ventilación innovadora para mantener el frescor todo el día.
 - Tejido elástico bidireccional para mejorar el ajuste y la comodidad.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

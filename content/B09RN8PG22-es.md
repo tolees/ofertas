@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- El famoso personaje de Pesadilla antes de Navidad, Jack Skellington, en figura de metal de 10cm de altura
-- Adecuado a partir de 8 años
 - Jack Skellington va vestido con su ropa clasica
-- Figura coleccionable con caja expositora ideal para coleccionistas o jugadores
-- Licencia 100% oficial Disney
 - Un personaje de las pelicula pelicula de Tim burton de la factoria Disney fabricado en metal fundido a presión
+- Licencia 100% oficial Disney
+- Figura coleccionable con caja expositora ideal para coleccionistas o jugadores
+- Adecuado a partir de 8 años
+- El famoso personaje de Pesadilla antes de Navidad, Jack Skellington, en figura de metal de 10cm de altura
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09RN8PG22{{</world>}}

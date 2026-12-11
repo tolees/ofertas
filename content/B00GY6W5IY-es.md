@@ -31,9 +31,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - Antideslizante
 - Protección anti-uva, tambien apta para exterior. Multiusos
 - Acabado efecto de madera
-- Vataje (W): 50.0 watts
-- Tarima ducha plástico, acabado efecto madera. Antideslizante
 - Tacos de goma en la base, mayor estabilidad y fijación
+- Tarima ducha plástico, acabado efecto madera. Antideslizante
+- Vataje (W): 50.0 watts
 - Rectangular
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

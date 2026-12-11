@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- IDEAL PARA: Sesiones de entrenamiento y entrenamientos de alta intensidad
-- SHORTS LIGEROS DE RENDIMIENTO: Diseñados para movimientos fáciles y rendimiento confiable
-- ESTILO LIMPIO: Color Gris 5 con silueta atlética para un look definido y versátil durante sesiones intensas
 - AJUSTE: Regular
+- IDEAL PARA: Sesiones de entrenamiento y entrenamientos de alta intensidad
+- ESTILO LIMPIO: Color Gris 5 con silueta atlética para un look definido y versátil durante sesiones intensas
+- SHORTS LIGEROS DE RENDIMIENTO: Diseñados para movimientos fáciles y rendimiento confiable
 - TEJIDO TRANSPIRABLE: Punto de poliéster 100 % para sensación suave, ligera y flexible
 
 [🛒 Comprar!!!]({{< param buyurl >}})

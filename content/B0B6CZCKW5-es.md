@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cierre de cremallera
-- Paneles laterales y cintura acanalados
 - Bolsillo estilo canguro dividido
+- Paneles laterales y cintura acanalados
+- Cierre de cremallera
 - Puños acanalados, bajo redondeado
 - Capucha con parte delantera alzada y cordón ajustable
 

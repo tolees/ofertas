@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Acabado: cepillado
-- Color plata
 - Medidas: longitud: 525 mm, ancho: 24 mm, altura: 11.95 mm
+- Color plata
 - Tipo de cierre: cierre de langosta
 - Material: Acero inoxidable
 

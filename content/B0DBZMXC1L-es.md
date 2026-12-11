@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cierre de cordones
 - Horma comfort
 - Plantilla extraíble
-- Cierre de cordones
 - Zapatillas unisex
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

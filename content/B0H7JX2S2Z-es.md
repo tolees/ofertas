@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Just Dance: Decades of Hits Code in Box - Switch Actualización gratuita a Switch 2'
-date: 2026-12-08 19:20:30
+date: 2026-12-10 23:43:50
 image: 'https://m.media-amazon.com/images/I/51f4nWnjosL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H7JX2S2Z/?tag=tolees-21'
 descuento: '39.23'
-average: '25.645'
+average: '25.196666666666669'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

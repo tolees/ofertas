@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- color AZUL
 - marca VANS
 - Forro de Textil. Exterior de Piel. Tipo de construcción: Vulcanizado. Fabricado en Vietnam.
 - Talla: 37
-- color AZUL
-- modelo KNU SKOOL
 - Sneakers Hombre
+- modelo KNU SKOOL
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C9V3Q3MC{{</world>}}

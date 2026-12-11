@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cremallera completa
-- Material principal: 100 % poliéster (100 % reciclado)
-- Corte entallado
 - Construcción de doble punto
+- Corte entallado
+- Material principal: 100 % poliéster (100 % reciclado)
+- Cremallera completa
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F3JHF4PL{{</world>}}

@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Artículo : Jeans de corte slim
+- Cierre : Bragueta con cremallera
 - Klavado/acabado : Lavado a la piedra para un acabado desgastado y desteñido
 - Corte : Vaqueros ajustados con talla media, muslo fino, rodilla fina, apertura ajustada en la pierna
-- Cierre : Bragueta con cremallera
 - Bolsillos : Bolsillos traseros, Bolsillo relojero, Bolsillos delanteros
-- Cintura : Tiro bajo
 - Modo de vida : Tradicional
+- Cintura : Tiro bajo
+- Artículo : Jeans de corte slim
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DKK5QSG9{{</world>}}

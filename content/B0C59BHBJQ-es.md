@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Empeine de piel sintética
-- Suela de goma vulcanizada
-- Forro textil
 - Cierre de cordones
-- Mediasuela con amortiguación
+- Forro textil
 - Horma clásica
+- Mediasuela con amortiguación
+- Suela de goma vulcanizada
+- Empeine de piel sintética
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0C59BHBJQ{{</world>}}

@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- hidratante
 - Protege la piel del fotoenvejecimiento.
 - Crema BB ultraligera
-- hidratante
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07Q9HT1P2{{</world>}}

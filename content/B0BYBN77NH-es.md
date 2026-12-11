@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Suela de tracción flexible
 - Empeine de piel
 - Skechers Detalle del logotipo
-- Suela de tracción flexible
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BYBN77NH{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Roomba Plus 676 Robot Aspirador 2 en 1 + Base AutoWash Fregado Caliente | iRobot 30.000 Pa Vaciado Automático Pulverización SprayForce Fregado con Calor Lava y Seca con Calor la Mopa LiDAR Negro'
-date: 2026-12-09 12:25:15
+date: 2026-12-10 12:53:22
 image: 'https://m.media-amazon.com/images/I/41I-JSOYLxL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H9YW4LLT/?tag=tolees-21'
 descuento: '41.22'
-average: '537.33333333333337'
+average: '531.85714285714289'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

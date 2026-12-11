@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'adidas Unisex Adulto Essentials Linear Duffel Bag Duffel Bag Black/Black/White XS'
-date: 2026-12-09 09:37:44
+date: 2026-12-11 04:22:18
 image: 'https://m.media-amazon.com/images/I/31WgcTNM0kL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CZS3K762/?tag=tolees-21'
 descuento: '38.04'
-average: '15.583750000000069'
+average: '15.578235294117713'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

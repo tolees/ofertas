@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Jersey para mujer de la marca danesa PIECES
 - Manga larga
-- Hombros superpuestos
 - Ajuste informal
-- Cuello redondo
-- Costuras en el dobladillo, cuello y puños
+- Hombros superpuestos
+- Jersey para mujer de la marca danesa PIECES
 - Color liso
+- Costuras en el dobladillo, cuello y puños
+- Cuello redondo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0968S9YWL{{</world>}}

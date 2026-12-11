@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Cuello y lengüeta acolchados en el tobillo
 - Parte superior sintética ligera
-- Zapatillas de Reebok diseñadas para el deporte
 - Puntera reforzada
+- Zapatillas de Reebok diseñadas para el deporte
 - Logotipo en el talón y el lateral
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Fácil de desmaquillar con agua templada
-- Volumen instantáneo y duración óptima
-- Captura todas las pestañas para dar un volumen óptimo
-- Cepillo cónico para dar densidad a tus pestañas
 - Hasta 24 horas de impacto
+- Volumen instantáneo y duración óptima
+- Cepillo cónico para dar densidad a tus pestañas
+- Captura todas las pestañas para dar un volumen óptimo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B08FNC77P1{{</world>}}

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cordones
 - Suela de goma cosida
 - Plantilla textil
-- Horma clásica
+- Cordones
 - Empeine de material sintético
+- Horma clásica
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FT3ZQBJ9{{</world>}}

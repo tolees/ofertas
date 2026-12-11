@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Diseño retro inspirado en los modelos de running de los años 70.
-- Entresuela de espuma y suela exterior tipo gofre para una comodidad clásica
 - Acabados vintage y combinaciones de colores de archivo
+- Entresuela de espuma y suela exterior tipo gofre para una comodidad clásica
+- Diseño retro inspirado en los modelos de running de los años 70.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F8JDNP98{{</world>}}

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Parte superior de cuero sintético
+- Suela de goma
 - Elásticos y cierre de velcro.
 - Franja característica PUMA en los lados lateral y medial
-- Suela de goma
-- Parte superior de cuero sintético
 - Entresuela de goma
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

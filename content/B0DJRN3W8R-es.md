@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cuello redondo
-- Jersey individual
-- Longitud regular
 - Manga corta
+- Jersey individual
+- Cuello redondo
+- Longitud regular
 - Corte regular
 
 [🛒 Aquí!!!]({{< param buyurl >}})

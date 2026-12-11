@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Bolsillos: bolsillos con cremallera
-- Material principal: tejido spacer
-- Largo: estándar
 - Talle: medio
+- Largo: estándar
+- Material principal: tejido spacer
 - Corte: estándar
+- Bolsillos: bolsillos con cremallera
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F83YKPWP{{</world>}}

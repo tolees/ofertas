@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte holgado
-- Cremallera y cuello mao
-- Bolsillos frontales
 - Cintura elástica
+- Corte holgado
 - Mangas con puños
+- Cremallera y cuello mao
 - 55% algodón / 36% poliéster (reciclado) / 9% viscosa
+- Bolsillos frontales
 - Contiene al menos un 70% de material reciclado y renovable
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

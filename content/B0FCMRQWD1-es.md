@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Philips Recortadora todo en uno de 10 en 1 Serie 5000 - Afeitadora y cortapelos hombre para rostro cabeza y cuerpo cuchillas de acero autoafilables 11 longitudes 0 5-16 mm recargable MG5918/15'
-date: 2026-12-08 23:40:44
+date: 2026-12-10 17:52:52
 image: 'https://m.media-amazon.com/images/I/41S3yc9kGYL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FCMRQWD1/?tag=tolees-21'
 descuento: '36.37'
-average: '43.1525'
+average: '42.245555555555562'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

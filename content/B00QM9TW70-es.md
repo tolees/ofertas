@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Conexión de agua que gira libremente
 - Selección del día de la semana y determinación del momento y duración de cada ciclo de riego
-- Función de seguridad: cuando la batería se agota, cierra la válvula y se detiene el caudal de agua
 - Indicación del estado de la batería y función de memoria para el cambio de batería
+- Función de seguridad: cuando la batería se agota, cierra la válvula y se detiene el caudal de agua
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00QM9TW70{{</world>}}

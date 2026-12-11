@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Hebilla de metal pintada y pulida
 - Correa de piel gruesa con acabado cuarteado
-- Logotipo estampado en el extremo
 - Proporciona comodidad
+- Logotipo estampado en el extremo
 - Hebilla con el grabado de G-STAR
 
 [🛒 Visítala!!!]({{< param buyurl >}})

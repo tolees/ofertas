@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Sudadera de manga larga
+- Ajuste regular
 - Tela suave
 - Detalles distintivos de la marca
-- Ajuste regular
+- Sudadera de manga larga
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09H6VPG27{{</world>}}

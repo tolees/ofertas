@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Estampado G-STAR en el pecho
-- Ofrece comodidad
-- Cuello acanalado
-- Un aspecto original
 - Etiqueta G-STAR tejida en la costura lateral inferior
+- Un aspecto original
+- Cuello acanalado
+- Ofrece comodidad
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DK5F255H{{</world>}}

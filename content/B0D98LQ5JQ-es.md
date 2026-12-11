@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- manga corta
 - Corte holgado
-- Camiseta
 - Composición del material: 100% algodón – En conversión directa a granja
+- manga corta
+- Camiseta
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D98LQ5JQ{{</world>}}

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Care Label:
-- Detail
-- Cotton
 - Trunks
+- Care Label:
+- Cotton
 - materialFabricComposition: 95% Cotton, 5% Elastane
+- Detail
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07YMZT589{{</world>}}

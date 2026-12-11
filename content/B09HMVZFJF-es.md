@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Correa de pecho ajustable
-- Correa ajustable y extraíble
-- Correas de hombro acolchadas
 - Correas de hombro ajustables
+- Correas de hombro acolchadas
+- Correa ajustable y extraíble
 - US Cooper Daypack 8070 BRANDIT olive OS UNISEX ADULTOS
 
 [🛒 Comprar!!!]({{< param buyurl >}})

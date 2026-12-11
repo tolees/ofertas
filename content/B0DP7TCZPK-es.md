@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Repelente al agua
-- Alfombrilla Goga refrigerada por aire
-- Zancada suave
-- Nuestro planeta importa: reciclado
 - Trail
+- Alfombrilla Goga refrigerada por aire
+- Repelente al agua
+- Nuestro planeta importa: reciclado
+- Zancada suave
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DP7TCZPK{{</world>}}

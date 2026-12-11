@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tracción de goma zonificada
 - PUMA Detalles de la marca
+- Tracción de goma zonificada
 - Plantilla Softfoam Plus
 
 [🛒 Aquí!!!]({{< param buyurl >}})

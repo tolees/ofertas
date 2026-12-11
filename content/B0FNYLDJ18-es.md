@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- CELESTE
 - ANCHO
 - SANDALIAS PLANAS
-- V-26
 - MUJER
+- CELESTE
+- V-26
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FNYLDJ18{{</world>}}

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tipo de estiramiento: Medium Stretch
-- Instrucciones de cuidado: lavable a máquina
 - Composición: 97 por ciento algodón 3 por ciento elastano
+- Tipo de estiramiento: Medium Stretch
 - Pantalón largo
 - Ajuste: auténtico recto
+- Instrucciones de cuidado: lavable a máquina
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D6RV763T{{</world>}}

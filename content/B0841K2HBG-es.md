@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre de dos botones
-- Ajuste regular
 - Tela suave
+- Ajuste regular
+- Cierre de dos botones
 - Detalles distintivos de la marca
 
 [🛒 Visítala!!!]({{< param buyurl >}})

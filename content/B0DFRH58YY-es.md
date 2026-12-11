@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Hecho de algodón puro
 - Corte entallado
 - Polo clásico liso
+- Hecho de algodón puro
 - Con discreto logotipo bordado en el pecho tono sobre tono
 
 [🛒 Aquí!!!]({{< param buyurl >}})

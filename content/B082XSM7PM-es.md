@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Color intenso
 - Aplicación de tacto de seda creando una película fina y cómoda
 - Respeta la luminosidad del color
-- Color intenso
 - Espejo incorporado para retoques durante todo el día
 - Nueva fórmula Best in class: formulación altamente avanzada
 

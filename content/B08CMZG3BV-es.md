@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Material interior: sintético
 - Suela: goma
+- Material interior: sintético
 - Pull On
 - Material exterior: sintético
 

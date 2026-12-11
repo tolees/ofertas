@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 💡 Iluminación LED Ajustable: Cuenta con 15 bombillas LED y 3 modos de luz (cálida, neutra, fría) para una visibilidad perfecta en cualquier entorno.
-- 🎁 Regalo Perfecto: Un regalo elegante y práctico para cualquier entusiasta del maquillaje, mejorando su rutina de belleza diaria.
-- 🔍 Espejo con Aumento: Incluye una sección de aumento para detalles precisos, perfecto para aplicaciones meticulosas de maquillaje.
 - 🤚 Control Táctil Intuitivo: Cambia fácilmente entre modos de luz y ajusta el brillo con un simple toque.
+- 🔍 Espejo con Aumento: Incluye una sección de aumento para detalles precisos, perfecto para aplicaciones meticulosas de maquillaje.
+- 🎁 Regalo Perfecto: Un regalo elegante y práctico para cualquier entusiasta del maquillaje, mejorando su rutina de belleza diaria.
+- 💡 Iluminación LED Ajustable: Cuenta con 15 bombillas LED y 3 modos de luz (cálida, neutra, fría) para una visibilidad perfecta en cualquier entorno.
 - 🔋 USB Recargable: Diseño inalámbrico para mayor comodidad y portabilidad, ideal para viajes y espacios ordenados.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

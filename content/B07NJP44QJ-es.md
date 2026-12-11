@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Tipo de tacón: Plano
 - Material exterior: Lona
+- Material de la suela: Goma
 - Cierre: Cordones
 - Revestimiento: Tela
-- Material de la suela: Goma
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07NJP44QJ{{</world>}}

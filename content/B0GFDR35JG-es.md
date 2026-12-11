@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'AEG Horno Eléctrico Empotrable de Vapor TU5AB21FSB 72 L | 72 litros de capacidad sistema de limpieza Aqua Clean 9 funciones mandos escamoteables carriles telescópciso en 1 nível'
-date: 2026-11-27 15:31:27
+date: 2026-12-10 14:37:41
 image: 'https://m.media-amazon.com/images/I/319Ihx-nP1L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0GFDR35JG-es AEG Horno Eléctrico Empotrable de Vapor TU5AB21FSB 72 L |...'
 sku: 'B0GFDR35JG-es'
 tags: [ '🇪🇸', ]
-actualPrice: 353.73 EUR
+actualPrice: 299.0 EUR
 currency: EUR
-price: 353.73
+price: 299.0
 comparePrice: 559.0 EUR
 prodname: 'AEG Horno Eléctrico Empotrable de Vapor TU5AB21FSB 72 L | 72 litros de capacidad sistema de limpieza Aqua Clean 9 funciones mandos escamoteables carriles telescópciso en 1 nível'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GFDR35JG/?tag=tolees-21'
-descuento: '36.72'
-average: '321.20312499999994'
+descuento: '46.51'
+average: '319.89705882352939'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

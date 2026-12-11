@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tejido elástico
-- Tela ligera
-- Secado rápido
-- Tiene bolsillos laterales
-- Cordones interiores para ajustar adecuado la prenda
 - El corte cómodo permite una comodidad y un movimiento natural
+- Tejido elástico
+- Cordones interiores para ajustar adecuado la prenda
+- Secado rápido
+- Tela ligera
+- Tiene bolsillos laterales
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08L94GQXW{{</world>}}

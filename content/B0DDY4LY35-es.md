@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Trust Liro Barra de Sonido PC 12W Soundbar con Iluminación LED Negro | Estéreo Conexión Audio 3 5 mm Altavoces PC Alimentación USB Altavoz PC RGB Ordenador Portátil Tablet Smartphone TV'
-date: 2026-12-03 18:40:14
+date: 2026-12-11 09:02:24
 image: 'https://m.media-amazon.com/images/I/6189rw2Gc6L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DDY4LY35/?tag=tolees-21'
 descuento: '35.73'
-average: '19.144285714285701'
+average: '19.081891891891878'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Philips PowerPro Compact Aspiradora sin Bolsa 900 W 1 5L PowerCyclone 5 | Aspiradora 900 W filtro HEPA H13 PowerCyclone 5 boquilla TriActive ligera y antialérgica FC9332/09'
-date: 2026-12-08 20:03:29
+date: 2026-12-10 17:25:44
 image: 'https://m.media-amazon.com/images/I/31fNPgC++yL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B01MTF06KN/?tag=tolees-21'
 descuento: '44.84'
-average: '84.104404761904689'
+average: '84.008255813953412'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

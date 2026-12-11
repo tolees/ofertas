@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 55% algodón / 36% poliéster (reciclado) / 9% viscosa
 - Diseño con capucha
+- 55% algodón / 36% poliéster (reciclado) / 9% viscosa
 - Bolsillo canguro
-- Contiene al menos un 70% de material reciclado y renovable
-- Puños y dobladillo de canalé
 - Corte clásico
+- Puños y dobladillo de canalé
+- Contiene al menos un 70% de material reciclado y renovable
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D1976JBB{{</world>}}

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Talón rígido.
-- Punta redondeada y suave.
 - Suela acanalada.
+- Punta redondeada y suave.
+- Talón rígido.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D8JNSY4G{{</world>}}

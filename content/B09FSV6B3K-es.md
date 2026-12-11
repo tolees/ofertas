@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'WEILY Espejo de Maquillaje Luminoso con 72 Luces LED en 3 Colores Pantalla t¡ctil Espejo de Maquillaje de Brillo Ajustable Espejo de Viaje Ultrafino Compacto y f¡CIL de Transportar. Negro'
-date: 2026-12-01 06:34:23
+date: 2026-12-10 22:27:10
 image: 'https://m.media-amazon.com/images/I/31u-qLLnX9L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09FSV6B3K/?tag=tolees-21'
 descuento: '40.01'
-average: '22.656666666666663'
+average: '22.989999999999995'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Serigrafía frontal y trasera de tacto suave
 - Etiqueta sellada con calor en el cuello
+- Serigrafía frontal y trasera de tacto suave
 - Manga corta
 
 [🛒 Comprar!!!]({{< param buyurl >}})

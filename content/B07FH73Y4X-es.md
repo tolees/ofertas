@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Perforación hasta 100 mm
-- Broca para hormigón
 - La punta de centrado facilita la colocación y previene que la broca se deslice
+- Broca para hormigón
+- Perforación hasta 100 mm
 - Las cuatro puntas impiden que la broca se quede bloqueada en el refuerzo del hormigón
 
 [🛒 Comprar!!!]({{< param buyurl >}})

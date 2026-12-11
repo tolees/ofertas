@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Crema fundente, nutre la piel sin recargarla
 - Por la mañana y por la noche, aplicar en el rostro y en el cuello con un ligero masaje; combina la crema con el concentrado y el contorno de ojos RIGENERA para un ritual completo con buenos resultados
 - SIN ingredientes de origen animal, siliconas, alérgenos del perfume o alcohol
-- Crema fundente, nutre la piel sin recargarla
 - Reduce las arrugas y afina la textura de la piel
 - Estimula la regeneración celular profunda
 

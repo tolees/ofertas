@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Interior con revestimiento Ready2Clean más fácil de limpiar, ya que repele la suciedad. Tecnología 3DWave con un sistema de ondas más eficiente que envuelve al 100 % los alimentos.
-- 700 W en 6 niveles de potencia.
-- Controles manuales giratorios. Temporizador hasta 30 minutos. Avisador acústico de final de cocción.
 - Modo de descongelación para todos los alimentos.
+- Controles manuales giratorios. Temporizador hasta 30 minutos. Avisador acústico de final de cocción.
+- 700 W en 6 niveles de potencia.
 - Microondas de 20 litros de capacidad. Diseño plateado elegante con frontal MirrorDoor efecto espejo y detalles metalizados.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

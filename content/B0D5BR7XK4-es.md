@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ribete con logotipo
 - Cordones y cierre de velcro
 - Plantillas suaves y cómodas
+- Ribete con logotipo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D5BR7XK4{{</world>}}

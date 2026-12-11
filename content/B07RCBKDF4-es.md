@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Color negro
 - Hecho de acero inoxidable duradero
+- Color negro
 - Listo para Seat Tarraco 2019
 
 [🛒 Comprar!!!]({{< param buyurl >}})

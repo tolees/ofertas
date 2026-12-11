@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- ¿CÓMO USARLO?: abrir el tapón y apretar suavemente para aplicarlo
-- APTO PARA SEXO VAGINAL, ANAL Y ORAL: lubricante apto para sexo vaginal, anal y oral
-- ALIVIAR LA SEQUEDAD VAGINAL: Destinado para aliviar la sequedad vaginal y las molestias íntimas
-- FRESCOR, COSQUILLEO Y DIVERSIÓN: Durex lubricante Frescor, Cosquilleo y Diversión
 - CALOR Y DIVERSIÓN: Durex lubricante Calor y Diversión
+- FRESCOR, COSQUILLEO Y DIVERSIÓN: Durex lubricante Frescor, Cosquilleo y Diversión
+- ALIVIAR LA SEQUEDAD VAGINAL: Destinado para aliviar la sequedad vaginal y las molestias íntimas
 - COMPATIBLE CON PRESERVATIVOS DE LÁTEX: únicamente compatible con preservativos de látex de caucho natural y poliisopreno
+- APTO PARA SEXO VAGINAL, ANAL Y ORAL: lubricante apto para sexo vaginal, anal y oral
+- ¿CÓMO USARLO?: abrir el tapón y apretar suavemente para aplicarlo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07HS7DZPY{{</world>}}

@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Fabricante: FILA
-- Fila
 - Marca: FILA
+- Fila
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09W69DWCY{{</world>}}

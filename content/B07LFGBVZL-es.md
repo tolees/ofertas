@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Chaqueta acolchada de corte regular
-- Cremallera completa
 - Forro polar interior
+- Cremallera completa
+- Chaqueta acolchada de corte regular
 - Ajuste regular
 
 [🛒 Visítala!!!]({{< param buyurl >}})

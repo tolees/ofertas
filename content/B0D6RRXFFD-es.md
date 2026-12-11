@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Jeans Pantalones Largos
 - Ajuste: recto relajado
-- Composición: 100% algodón
 - Instrucciones de cuidado: lavable a máquina
 - Tipo de estiramiento: no elástico
+- Jeans Pantalones Largos
+- Composición: 100% algodón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D6RRXFFD{{</world>}}

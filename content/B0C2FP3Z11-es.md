@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Jeans Pantalones Largos
-- Tipo de estiramiento: elasticidad media
 - Ajuste: llamarada
 - Instrucciones de cuidado: lavable a máquina
 - Composición: 80% algodón, 18% poliéster, 2% elastano
+- Tipo de estiramiento: elasticidad media
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0C2FP3Z11{{</world>}}

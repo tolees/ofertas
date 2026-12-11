@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Producto de alta calidad
-- Cortaúñas con recogeuñas
 - Con lima cromada
 - Dimension de 5 cm
+- Producto de alta calidad
+- Cortaúñas con recogeuñas
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B01I2Y7OLI{{</world>}}

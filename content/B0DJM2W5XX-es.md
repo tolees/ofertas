@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - 100 % poliéster (reciclado)
 - Cierre de cremallera
-- Corte clásico
 - CLIMAWARM
+- Corte clásico
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DJM2W5XX{{</world>}}

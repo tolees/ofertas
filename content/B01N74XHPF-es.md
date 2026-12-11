@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Fácil de usar
+- Lavar a mano
 - Hecho de 100% Poliéster
 - Rendimiento óptimo
-- Lavar a mano
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B01N74XHPF{{</world>}}

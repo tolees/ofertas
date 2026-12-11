@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- COMODIDAD TODO EL DÍA: Entresuela ligera que garantiza confort para el uso diario.
 - ESTILO DE LIFESTYLE ELEGANTE: Aporta un toque refinado a tu día a día con una silueta clásica y versátil.
 - DISEÑO HERITAGE ICÓNICO: Lanzadas originalmente en 1983 como zapatillas de running, conservando líneas atemporales inspiradas en el rendimiento.
+- COMODIDAD TODO EL DÍA: Entresuela ligera que garantiza confort para el uso diario.
 - SUELA FIABLE: Suela que ofrece estabilidad y tracción para la ciudad y el uso casual.
 - VERSÁTIL EN LA TRANSICIÓN: Diseño elegante que se adapta fácilmente de lo deportivo al estilo urbano.
 

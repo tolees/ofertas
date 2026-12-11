@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Lentes polarizadas de triacetato
 - Patillas de policarbonato negro con decoración metálica dorada con patrón grabado con láser
 - Logotipo de Polaroid en la lente izquierda y píxel icónico de Polaroid en la punta de la patilla
+- Lentes polarizadas de triacetato
 - Gafas negras con lentes polarizadas para hombre y mujer
 - Frente en policarbonato negro
 

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Chaqueta deportiva
 - 100% Poliéster
-- Lavar a mano
 - Cierre: Cremallera
+- Lavar a mano
+- Chaqueta deportiva
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09T3FJNR6{{</world>}}

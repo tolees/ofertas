@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Papel de 95 gr/m² de alta calidad, microperforado.
-- La siguiente información se aplica a cada unidad del paquete
-- Libreta A4 encolada (sin grapas) y tapa flexible.
-- 48 hojas de papel en blanco.
 - Color azul. Colección MILAN nata 624 since 1918, inspirada en los colores y diseño originales de las gomas de borrar MILAN, fabricadas en España desde 1918.
+- 48 hojas de papel en blanco.
+- Papel de 95 gr/m² de alta calidad, microperforado.
+- Libreta A4 encolada (sin grapas) y tapa flexible.
+- La siguiente información se aplica a cada unidad del paquete
 - Cubierta de cartón flexible con dos acabados distintos, brillante y mate.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

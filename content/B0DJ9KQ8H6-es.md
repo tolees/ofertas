@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Detalles distintivos de la marca
 - Diseño ligero y cómodo
+- Detalles distintivos de la marca
 - Con una suela flexible
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

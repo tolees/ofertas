@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Panel alrededor del tobillo y forro de malla
-- Cierre de cordones
-- Horma clásica
 - Empeine de piel y ante sintéticos
+- Horma clásica
+- Cierre de cordones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CKY26TWM{{</world>}}

@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Suela de tracción súper flexible
-- Altura del tacón: 3/4 pulgadas
 - Cordones de entrenamiento ligeros con malla diseñada y parte superior sintética
 - Entresuela acolchada flexible
+- Altura del tacón: 3/4 pulgadas
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CB22VPQ3{{</world>}}

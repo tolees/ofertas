@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Diseño con capucha
-- Botón a presión y cierre con cremallera
-- Un ajuste cómodo
 - Manga larga
 - Diseño sin relleno
+- Botón a presión y cierre con cremallera
+- Diseño con capucha
+- Un ajuste cómodo
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FJ8ZLMDM{{</world>}}

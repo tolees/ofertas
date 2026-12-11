@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Ácido Fólico 400µg - 400 Tabletas +1 año - Soporte Inmune* | Vitamina B9 alta dosificación y bioactivo - Vegano sin aditivos probado en laboratorio'
-date: 2026-12-07 23:07:42
+date: 2026-12-10 22:51:51
 image: 'https://m.media-amazon.com/images/I/311dlGDd1VL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09BVFPXF9/?tag=tolees-21'
 descuento: '45.03'
-average: '9.2164285714285725'
+average: '9.163125'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

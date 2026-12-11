@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen | medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen'
-date: 2026-12-09 12:59:14
+date: 2026-12-11 10:04:29
 image: 'https://m.media-amazon.com/images/I/31VILHUZDGL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DGTMR754/?tag=tolees-21'
 descuento: '36.84'
-average: '12.871249999999934'
+average: '12.84484848484842'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

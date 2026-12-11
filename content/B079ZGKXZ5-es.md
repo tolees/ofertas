@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Sin recubrimiento
 - Taquitos redondos sabor intenso a regaliz negro con relleno de sabor a limón y fresa
+- Sin recubrimiento
 - Geles dulces
 - Conservar en lugar fresco y seco
 

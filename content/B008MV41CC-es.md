@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Funciona con todo de tipo de redes de comunicaciones del hogar como pueden ser BT o Virgin
-- Tradicional diseño de disco para marcar y cable en espiral
-- Compatible con los sistemas de telefonía actuales, menús digitales, etc.
-- Diseño icónico de los años 60 y 70 en Gran Bretaña
 - Timbre tradicional auténtico
+- Compatible con los sistemas de telefonía actuales, menús digitales, etc.
+- Tradicional diseño de disco para marcar y cable en espiral
+- Funciona con todo de tipo de redes de comunicaciones del hogar como pueden ser BT o Virgin
+- Diseño icónico de los años 60 y 70 en Gran Bretaña
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B008MV41CC{{</world>}}

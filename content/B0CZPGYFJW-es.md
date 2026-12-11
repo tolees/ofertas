@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte clásico
-- 100% poliéster (reciclado)
-- Cintura elástica con cordón ajustable
-- CLIMACOOL
 - Bolsillos en las costuras laterales
+- 100% poliéster (reciclado)
+- CLIMACOOL
+- Cintura elástica con cordón ajustable
+- Corte clásico
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZPGYFJW{{</world>}}

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Participa en el metabolismo muscular
 - Aminoácido no esencial
-- Contiene la forma libre del aminoácido para mejorar su absorción
 - Apto para veganos, vegetarianos y kosher
+- Participa en el metabolismo muscular
+- Contiene la forma libre del aminoácido para mejorar su absorción
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B000US24KG{{</world>}}

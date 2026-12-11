@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tiene tacón plano
-- Parte superior de material sintético
 - Cierre con velcro
+- Parte superior de material sintético
+- Tiene tacón plano
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B096HK9SDK{{</world>}}

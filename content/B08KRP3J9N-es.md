@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Chaqueta bomber para hombre en tallas grandes
 - Bolsillo lateral con cremallera
+- Chaqueta bomber para hombre en tallas grandes
 - Cierre: cremallera
 
 [🛒 Comprar!!!]({{< param buyurl >}})

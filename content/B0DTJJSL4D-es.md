@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- 100 % algodón
 - Azul claro con un efecto vintage lavado a la piedra
 - La versatilidad de una camisa vaquera se traduce en esta blusa femenina, hecha de algodón ligero
-- 100 % algodón
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DTJJSL4D{{</world>}}

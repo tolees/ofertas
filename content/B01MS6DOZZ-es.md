@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cinturón tejido ajustable
 - Impresión completa
+- Cinturón tejido ajustable
 - Marca clásica Vans
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

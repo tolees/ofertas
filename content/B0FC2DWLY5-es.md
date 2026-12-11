@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Ariel Detergente Lavadora Líquido Brisa Limpia 150 Lavados Paquete de 6'
-date: 2026-11-27 17:47:56
+date: 2026-12-11 13:04:58
 image: 'https://m.media-amazon.com/images/I/41ihAHOMDCL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FC2DWLY5/?tag=tolees-21'
 descuento: '38.60'
-average: '30.374615384615339'
+average: '30.347142857142814'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

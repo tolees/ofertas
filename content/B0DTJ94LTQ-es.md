@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- 98 % algodón, 2 % elastano
 - Auténtica mezclilla elástica azul medio
+- 98 % algodón, 2 % elastano
 - La pierna cónica se ajusta perfectamente a la cintura
 
 [🛒 Comprar!!!]({{< param buyurl >}})

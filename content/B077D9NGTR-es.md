@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'KIKO Milano Smart Colour Blush - 09 | Colorete de color intenso con resultado modulable'
-date: 2026-11-30 22:50:42
+date: 2026-12-10 20:43:36
 image: 'https://m.media-amazon.com/images/I/41npcZRlOML._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

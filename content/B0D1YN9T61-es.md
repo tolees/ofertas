@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Construcción sin cordones de corte bajo
 - Ajuste regular a estrecho
+- Construcción sin cordones de corte bajo
 - Parte superior de malla ligera
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

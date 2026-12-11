@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- 🔒 Bolsa con autocierre para una conservación ideal.
+- 👌Con un tamaño adaptado a sus pequeñas manitas.
 - 👶 Crackers adaptados para bebés a partir de 12 meses
 - 🚫 Sin aceite de palma.
-- 👌Con un tamaño adaptado a sus pequeñas manitas.
-- 🔒 Bolsa con autocierre para una conservación ideal.
 - 🍀 Con ingredientes ecológicos y vitamina B1
 
 [🛒 Aquí!!!]({{< param buyurl >}})

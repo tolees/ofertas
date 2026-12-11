@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Sisas y hombros con la costura caída
-- 100% algodón
-- Corte holgado
 - Cuello redondo de canalé
+- Sisas y hombros con la costura caída
+- Corte holgado
+- 100% algodón
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZP512J5{{</world>}}

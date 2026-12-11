@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Capucha ampliada con parte delantera alzada y cordones ajustables
-- Bolsillos con cremallera detrás de los bolsillos de la cintura con botones a presión
 - Puño con acabado interior elástico
 - Ancho ajustable, cordón elástico en el interior
+- Bolsillos con cremallera detrás de los bolsillos de la cintura con botones a presión
+- Capucha ampliada con parte delantera alzada y cordones ajustables
 - Cierre de cremallera con cortavientos debajo
 
 [🛒 Aquí!!!]({{< param buyurl >}})

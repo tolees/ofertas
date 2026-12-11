@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Parte superior de material sintético
-- Calzado deportivo de la marca Reebok
 - Plantilla OrthoLite con Memory Tech
 - Zapatillas de running ideales para Running de Mujer
+- Calzado deportivo de la marca Reebok
 - Zapatillas de running REEBOK GLIDE RIPPLE CLIP (ID1963)
 
 [🛒 Comprar!!!]({{< param buyurl >}})

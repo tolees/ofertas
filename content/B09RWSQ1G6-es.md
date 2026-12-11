@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- De algodón orgánico con etiquetas orgánicas
-- Cuello acanalado
-- Corte grande
 - Vestido informal para mujer con hombros descubiertos
+- Corte grande
+- Cuello acanalado
+- De algodón orgánico con etiquetas orgánicas
 - El material agradable y el buen acabado garantizan una excelente comodidad
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

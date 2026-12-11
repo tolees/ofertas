@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Piqué de algodón
 - Tapeta con botones en la parte delantera
 - Logo de HH bordado en la manga
-- Piqué de algodón
-- Artículos entregados: 1x Helly Hansen Mens Crew Polo - SS Polo EBONY S
 - Cuello y puños de canalé
+- Artículos entregados: 1x Helly Hansen Mens Crew Polo - SS Polo EBONY S
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B095L8THDQ{{</world>}}

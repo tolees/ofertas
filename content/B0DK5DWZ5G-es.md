@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Un ajuste cómodo
+- Un aspecto original
+- G-Star Bordado RAW en el pecho
 - Cuello acanalado
 - Etiqueta tejida G-Star Originals en la parte inferior de la parte delantera
-- G-Star Bordado RAW en el pecho
-- Un aspecto original
+- Un ajuste cómodo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DK5DWZ5G{{</world>}}

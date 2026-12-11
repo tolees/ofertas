@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Puntera redondeada
-- Goma de longitud completa
 - Talón y ojal moldeados
+- Goma de longitud completa
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DJ98ZPVJ{{</world>}}

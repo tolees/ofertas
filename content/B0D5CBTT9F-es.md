@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Dimensiones: 50 cm (anchura) / 21,5 cm (profundidad) / 29 cm (altura)
-- Bolsillo delantero con cremallera
-- Funda interior de forro suave
 - Correa ajustable para el hombro
+- Bolsillo delantero con cremallera
+- Dimensiones: 50 cm (anchura) / 21,5 cm (profundidad) / 29 cm (altura)
 - Compartimento principal con cremallera bidireccional
+- Funda interior de forro suave
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D5CBTT9F{{</world>}}

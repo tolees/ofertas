@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ajuste regular
 - Material muy cómodo, ligero, de secado rápido y duradero
 - Bolsillo canguro y manga larga
+- Ajuste regular
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DJDFN69K{{</world>}}

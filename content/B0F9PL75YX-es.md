@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Nike M NK TF PARK26 FALL JKT Rain jacket'
-date: 2026-12-09 09:22:25
+date: 2026-12-10 13:34:32
 image: 'https://m.media-amazon.com/images/I/41sT2xIQizL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F9PL75YX/?tag=tolees-21'
 descuento: '49.45'
-average: '40.413333333333334'
+average: '44.21'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Modelo clásico de 5 bolsillos
-- Bermudas Cool Leisure para hombre
-- Cierre: botones
-- Mezclilla elástica
 - Ajuste: entallado
+- Cierre: botones
+- Modelo clásico de 5 bolsillos
+- Mezclilla elástica
+- Bermudas Cool Leisure para hombre
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C8PLQXVJ{{</world>}}

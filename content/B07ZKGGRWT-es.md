@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- PLATEADO
 - Zapatillas casual para hombre
 - 60%FABRIC- 40%PU
-- PLATEADO
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07ZKGGRWT{{</world>}}

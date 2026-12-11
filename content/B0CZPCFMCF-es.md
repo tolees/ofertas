@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte holgado
-- Cintura elástica con cierre de cordón elástico
 - Bolsillo trasero con solapa
+- Corte holgado
 - Perneras anchas
+- Cintura elástica con cierre de cordón elástico
 - 100% poliamida (reciclada)
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

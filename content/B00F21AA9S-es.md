@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuentan con logotipo
-- Adecuadas para entrenamiento
 - Diseño moderno y colorido
+- Adecuadas para entrenamiento
 - Durabilidad y comodidad
+- Cuentan con logotipo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00F21AA9S{{</world>}}

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- algodón
-- Enhebrar
 - Lavar a máquina
 - Mango largo
+- Enhebrar
+- algodón
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09RJMFKFW{{</world>}}

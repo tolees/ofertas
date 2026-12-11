@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Material: 95% algodón, 5% elastano
-- Jeans casuales
 - Ajuste cómodo
+- Jeans casuales
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BNBXHLYC{{</world>}}

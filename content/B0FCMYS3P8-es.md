@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- camisa bordada
 - Ribete a rayas en la parte interior del cuello
+- Camisa oxford
 - Tejido oxford 100% algodón
 - Camisa de manga larga con cuello y plumón
-- Camisa oxford
-- Botón nacarado
 - Árbol bordado en contraste
+- Botón nacarado
+- camisa bordada
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FCMYS3P8{{</world>}}

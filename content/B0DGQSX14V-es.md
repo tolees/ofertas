@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'L Oréal Paris Color Riche Lip Crayon Liner Perfilador 570 Worth It Int | Color Intenso y Duradero Definición Precisa Aplicación Fácil y Cómoda Evita que el Color se Difumine Color Riche'
-date: 2026-11-26 23:37:13
+date: 2026-12-11 12:27:32
 image: 'https://m.media-amazon.com/images/I/21if8pjvTCL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DGQSX14V/?tag=tolees-21'
 descuento: '37.62'
-average: '7.1499999999999995'
+average: '7.1433333333333335'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

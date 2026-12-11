@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Material único: goma
-- Tipo de tacón: plano
-- Material interior: textil
-- Material de la plantilla: goma
-- Material exterior: sintético
 - Tipo de cierre: cordones
+- Material de la plantilla: goma
+- Tipo de tacón: plano
+- Material exterior: sintético
+- Material interior: textil
+- Material único: goma
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0C33RVJ1G{{</world>}}

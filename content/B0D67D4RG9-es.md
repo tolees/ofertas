@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Longitud más larga, generalmente llega a la mitad del muslo o la rodilla
 - Bolsillos laterales
+- Longitud más larga, generalmente llega a la mitad del muslo o la rodilla
 - Con un logotipo en contraste en la pierna
 
 [🛒 Comprar!!!]({{< param buyurl >}})

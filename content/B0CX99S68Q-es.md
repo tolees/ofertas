@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Un escenario de la historia exclusivo
-- Increibles características en línea
 - Gráficos anime de gran calidad
+- Increibles características en línea
+- Un escenario de la historia exclusivo
 - Espectaculares combates 3 vs 3
 
 [🛒 Aquí!!!]({{< param buyurl >}})

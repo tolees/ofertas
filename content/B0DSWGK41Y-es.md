@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Lightweight fabric
-- Shirt collar
-- Provides comfort
-- Long sleeves
 - Button fly
+- Long sleeves
+- Provides comfort
+- Shirt collar
+- Lightweight fabric
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DSWGK41Y{{</world>}}

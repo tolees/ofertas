@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ventilado.
 - Soporte para caña.
-- Secado rápido.
+- Ventilado.
 - Omni-Wick.
+- Secado rápido.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00261DXXC{{</world>}}

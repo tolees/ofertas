@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Reciclable , Ecológico , 100% higiénico , Transportable , Material 100% saludable
-- Facil de limpiar
-- Apto lavavajillas , Recomendado lavar a mano
 - No Apto Microondas
+- Reciclable , Ecológico , 100% higiénico , Transportable , Material 100% saludable
+- Apto lavavajillas , Recomendado lavar a mano
+- Facil de limpiar
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07YXFC63D{{</world>}}

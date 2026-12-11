@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Tapo C200 - Cámara de Vigilancia WiFi Interior 360º 1080p Detección IA | Detección Movimiento Personas y Llanto de Bebé. Visión Nocturna. Alarma Luz y Sonido. Almacenamiento Local o Nube. App Tapo.'
-date: 2026-12-06 20:12:35
+date: 2026-12-10 20:06:11
 image: 'https://m.media-amazon.com/images/I/41gbFs1XcBL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07XLML2YS/?tag=tolees-21'
 descuento: '37.61'
-average: '26.948975501114557'
+average: '26.944533333334302'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Dispone de una visera plana
-- Cuenta con un diseño ligero
 - Ofrece un estilo casual
+- Cuenta con un diseño ligero
+- Dispone de una visera plana
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00NLLO0TW{{</world>}}

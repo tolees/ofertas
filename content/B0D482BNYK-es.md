@@ -31,8 +31,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 - Altura de la pila: 28 mm
 - Cojín: moderado
 - Peso: 212 g
-- Suela: goma
 - Suela intermedia: Altra EGO
+- Suela: goma
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D482BNYK{{</world>}}

@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Detalles de cuero y fantasía
-- Zapatillas deportivas/zapatillas de correr
 - Estilo retro
+- Zapatillas deportivas/zapatillas de correr
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CSPMCC4T{{</world>}}

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tenis monocromáticos con cordones y detalle de cierre de un cuarto
-- cierre lateral
 - Refrigerado por aire MF
+- cierre lateral
+- Tenis monocromáticos con cordones y detalle de cierre de un cuarto
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0C4RTJSYR{{</world>}}

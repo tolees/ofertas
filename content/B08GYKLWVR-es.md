@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'SwitchBot - Termohigrómetro Digital con Pantalla LCD | Sensor Digital de Temperatura y Humedad | Bluetooth | Alerta Inteligente | Almacenamiento de Datos'
-date: 2026-12-07 11:35:08
+date: 2026-12-11 09:56:20
 image: 'https://m.media-amazon.com/images/I/31V8JwiEg+L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08GYKLWVR/?tag=tolees-21'
 descuento: '45.75'
-average: '11.341249999999974'
+average: '10.924444444444422'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

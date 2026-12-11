@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Punto jersey de algodón ligero
-- Cuello con escote redondo abierto
 - Bajo en curva y mangas enrollables
-- Corte normal, clásico, cómodo
 - Punto canalé en el cuello
+- Corte normal, clásico, cómodo
+- Cuello con escote redondo abierto
+- Punto jersey de algodón ligero
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0825PNDHB{{</world>}}

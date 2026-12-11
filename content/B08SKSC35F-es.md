@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Tienen una longitud regular
-- Fabricado en material cómodo
 - Pantalones deportivos
+- Fabricado en material cómodo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B08SKSC35F{{</world>}}

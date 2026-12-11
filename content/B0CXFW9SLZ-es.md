@@ -1,8 +1,8 @@
 ---
 layout: post
 title: 'Crocs Via Lined Clog Unisex 39-40 EU Black'
-date: 2026-11-12 10:41:22
-image: 'https://m.media-amazon.com/images/I/41NetDZ5WDL._SL500_._SL400_.jpg'
+date: 2026-12-10 12:34:08
+image: 'https://m.media-amazon.com/images/I/31GEVJU32OL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CXFW9SLZ/?tag=tolees-21'
 descuento: '40.01'
-average: '23.993333333333336'
+average: '28.792'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

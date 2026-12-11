@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Un lienzo en blanco para personalizarlo y expresar tu estilo
+- Nuestro característico corte recto
 - LEVIS TAB: Existen diferentes variaciones de la conocida lengüeta roja. Todos los productos son originales de Levis, no importa si pone LEVIS, Levis, no está escrito o es de otro color.
 - Los jeans azules originales
-- Nuestro característico corte recto
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CNK164VX{{</world>}}

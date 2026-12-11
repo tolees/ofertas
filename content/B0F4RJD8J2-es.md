@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Estructura de felpa
-- 55 % algodón, 36% poliéster (100 % reciclado), 9 % viscosa
 - Cuello redondo
+- 55 % algodón, 36% poliéster (100 % reciclado), 9 % viscosa
+- Estructura de felpa
 - Logotipo de 3 barras impreso en goma
 - Corte holgado
 

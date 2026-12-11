@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- __Waterproofing:__ Durable Water Repellent [DWR] fabric treatment to keep you dry and protected from the elements
 - Coating: Micro Repel water repellent coating keeps fabric light and quick drying
 - __Fabric:__ Recycled polyester surf suede fabric
+- __Waterproofing:__ Durable Water Repellent [DWR] fabric treatment to keep you dry and protected from the elements
 - __Fit:__ Layback fit
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

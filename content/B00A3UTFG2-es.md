@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Aptas café e infusiones
 - Fabricadas en vidrio
 - Con asa inoxidable
 - Set de tazas
+- Aptas café e infusiones
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B00A3UTFG2{{</world>}}

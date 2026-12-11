@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Nutribén Potitos Inicio Verduritas con Pollo y AOVE Eco +4 Meses 6x120g | Con AOVE ecológico. Sin azúcares añadidos ni aditivos. Sabor suave y textura ligera para el inicio. Práctico de llevar.'
-date: 2026-12-05 22:50:44
+date: 2026-12-10 16:07:07
 image: 'https://m.media-amazon.com/images/I/41Jk9MmC36L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B081K96WBS/?tag=tolees-21'
 descuento: '39.10'
-average: '5.18'
+average: '5.0785714285714283'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

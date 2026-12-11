@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Zapatos deportivos/zapatillas de moda
 - Logotipo clásico en el cuarto
+- Zapatos deportivos/zapatillas de moda
 - Combinaciones de materiales y colores
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ribete a rayas en la parte interior del cuello
-- Camisa oxford
-- Árbol bordado en contraste
 - Tejido oxford 100% algodón
-- Botón nacarado
+- Árbol bordado en contraste
 - Camisa de manga larga con cuello y plumón
+- Camisa oxford
 - camisa bordada
+- Botón nacarado
+- Ribete a rayas en la parte interior del cuello
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FCMYRLGL{{</world>}}

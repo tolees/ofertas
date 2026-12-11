@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tienen ajuste regular
 - Con tejido Nike Dry
+- Tienen ajuste regular
 - Pantalones cortos para hombre
 - Cinturilla elástica con cordón
 

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello acanalado
-- Cierre de botón sin ojales
-- Panel en los hombros
 - Aberturas laterales
+- Cierre de botón sin ojales
 - Bolsillos en las costuras laterales
+- Panel en los hombros
+- Cuello acanalado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D8WLQ6VR{{</world>}}

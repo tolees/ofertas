@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Manga: Larga
-- Estampado Arty
-- Desigual
-- Cuello: Redondo
-- Fit: Regular
 - Cierre: de Botón
+- Fit: Regular
+- Estampado Arty
+- Cuello: Redondo
+- Desigual
+- Manga: Larga
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DWBGVV65{{</world>}}

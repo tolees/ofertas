@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Manga larga
 - Corte regular
+- Manga larga
 - Botón
 
 [🛒 Aquí!!!]({{< param buyurl >}})

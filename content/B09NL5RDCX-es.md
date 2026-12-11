@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Parte superior de malla tejida
-- Cordones
 - Ajuste perfecto
+- Cordones
+- Parte superior de malla tejida
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B09NL5RDCX{{</world>}}

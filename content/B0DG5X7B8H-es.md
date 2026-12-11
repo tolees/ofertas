@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Logotipo en la parte delantera
 - Mango de rueda de doble tubo
 - Cuatro ruedas
+- Logotipo en la parte delantera
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DG5X7B8H{{</world>}}

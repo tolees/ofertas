@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- La parte superior contiene al menos un 50% de material reciclado
-- Puntera Adituff
 - Suela Adiwear
+- Puntera Adituff
+- La parte superior contiene al menos un 50% de material reciclado
 - Diseño ligero
 - Compra 1 talla más grande
 

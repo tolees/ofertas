@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- materialFabricComposition: 75% Cotton, 13% Polyester, 10% Organic Cotton, 2% Elastane
+- Regular rise
 - Slim Straight Fit
 - Slim straight-fit jeans
 - Care Label:
-- materialFabricComposition: 75% Cotton, 13% Polyester, 10% Organic Cotton, 2% Elastane
-- Regular rise
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B07FQ92F5J{{</world>}}

@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Relleno: acolchado sintético
-- Bolsillos laterales
-- Exterior: 100% poliéster (reciclado)
+- Ribetes elásticos en los puños
 - Corte clásico
 - Cierre de cremallera y cuello alzado
 - Dobladillo con cordón ajustable
-- Ribetes elásticos en los puños
+- Relleno: acolchado sintético
+- Exterior: 100% poliéster (reciclado)
+- Bolsillos laterales
 - Acabado que repele el agua
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

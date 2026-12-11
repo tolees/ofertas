@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'STOR Botella Térmica Acero Inoxidable One Piece 515ml - Doble Pared Aislante para Bebidas Frías y Calientes - Sin Fugas'
-date: 2026-12-09 12:40:59
+date: 2026-12-10 14:41:12
 image: 'https://m.media-amazon.com/images/I/31PjbDk92QL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BJ2S5HJZ/?tag=tolees-21'
 descuento: '54.53'
-average: '9.945'
+average: '9.96'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

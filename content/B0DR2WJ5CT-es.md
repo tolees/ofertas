@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Artículo : jersey de punto
-- Puños : puños acanalados
 - Cuello : cuello redondo
 - Corte : corte regular
+- Puños : puños acanalados
 - Manga : manga larga
 - Mangas : hombros caídos
 

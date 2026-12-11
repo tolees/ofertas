@@ -31,8 +31,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - Cordones elásticos con correa superior autoadherente
 - Forro textil
 - Horma clásica
-- Empeine textil
 - Forro textil
+- Empeine textil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CYNCZLC6{{</world>}}

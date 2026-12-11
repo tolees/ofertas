@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cintura alta
+- Falda vaquera
 - Detalles:
 - Composición del material: 79 % algodón, 20 % algodón reciclado, 1 % elastano
-- Falda vaquera
+- Cintura alta
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0C5YD6KQW{{</world>}}

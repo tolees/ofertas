@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Plantilla cómoda
 - Proporcionan una suave amortiguación
+- Plantilla cómoda
 - Con un refuerzo en el talón
 
 [🛒 Aquí!!!]({{< param buyurl >}})

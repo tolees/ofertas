@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Una mirada original
 - Cuello redondo
+- Una mirada original
 - Detalles gráficos
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- VERDE
-- SNEAKERS
-- MUJER
 - V-26
+- MUJER
+- VERDE
 - ANCHO
+- SNEAKERS
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F3RP6FGG{{</world>}}

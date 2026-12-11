@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Calvin Klein Camiseta de Manga Corta Hombre March Graphic Seasonal de algodón Negro Black XL'
-date: 2026-12-10 09:18:35
+date: 2026-12-11 09:58:19
 image: 'https://m.media-amazon.com/images/I/31RnzIwLMjL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

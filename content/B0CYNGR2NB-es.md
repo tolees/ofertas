@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Empeine de piel sintética
 - Panel alrededor del tobillo y forro de malla
 - Puntera de ante
 - Horma clásica
 - Suela de goma
+- Empeine de piel sintética
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CYNGR2NB{{</world>}}

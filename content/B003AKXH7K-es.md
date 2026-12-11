@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Fabricante: Pierre Fabre Pharma GmbH, Deutschland (Producto Original desde Alemania)
-- para la protección de la piel contra los rayos UV
 - Dermocosméticos de la Farmacia (PZN: 17293360)
+- Fabricante: Pierre Fabre Pharma GmbH, Deutschland (Producto Original desde Alemania)
 - Crema para uso en la piel
+- para la protección de la piel contra los rayos UV
 - cuidado médico de la piel de alta calidad
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Longitud por encima de la cadera
 - Resistente al agua
-- Pespunte de rombos
 - Corte estándar
+- Pespunte de rombos
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D7QKDBLQ{{</world>}}

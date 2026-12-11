@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ninguna DEWALT garantía
-- NOTA: el embalaje puede variar.
-- Juego de puntas de 31 piezas.
-- entrega
 - Alcance de la garantía
+- NOTA: el embalaje puede variar.
+- entrega
+- Ninguna DEWALT garantía
+- Juego de puntas de 31 piezas.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B07NZXD5DY{{</world>}}

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Confeccionado con materiales sostenibles
-- Con Capucha
+- Manga: Larga
 - Desigual
 - Fit: Regular
-- Manga: Larga
+- Con Capucha
+- Confeccionado con materiales sostenibles
 - Efecto superposición
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

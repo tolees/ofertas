@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- 92,5% algodón, 6% poliéster, 1,5% elastano
 - Jeans ajustados clásicos con uno de nuestros bajos
+- 92,5% algodón, 6% poliéster, 1,5% elastano
 - Fabricado en un lavado índigo claro con un desvanecimiento completo
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte clásico
-- Cuello de polo con dos botones
-- Dobladillo trasero ligeramente más largo
-- Costuras laterales abiertas
-- Contiene al menos un 70% de material reciclado y renovable
 - 100% algodón
+- Dobladillo trasero ligeramente más largo
+- Contiene al menos un 70% de material reciclado y renovable
+- Corte clásico
+- Costuras laterales abiertas
+- Cuello de polo con dos botones
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZXXVYJF{{</world>}}

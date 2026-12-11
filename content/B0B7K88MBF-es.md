@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Philips Azur Serie 8000 Plancha De Vapor - 85 g/min De Vapor Continuo 260 g De Impulso De Vapor Turbo 3000 W Tecnología OptimalTEMP Suela SteamGlide Elite Azul Oscuro DST8050/20'
-date: 2026-12-09 12:04:53
+date: 2026-12-10 17:51:15
 image: 'https://m.media-amazon.com/images/I/418Lmml7RpL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0B7K88MBF/?tag=tolees-21'
 descuento: '50.00'
-average: '96.396818181817991'
+average: '95.02958333333315'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

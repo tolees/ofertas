@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Detalles de la marca PUMA
 - Ancho normal
 - Cierre con cordón
 - Parte superior textil
+- Detalles de la marca PUMA
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DJ91PPFG{{</world>}}

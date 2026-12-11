@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Wizarding World Harry Potter Conjunto de figuras de Micro Magical Moments con figuras inéditas de Harry Hagrid y Dudley y caja de exposición Juguetes para niños y niñas a partir de 6 años'
-date: 2026-12-03 16:03:28
+date: 2026-12-10 19:51:53
 image: 'https://m.media-amazon.com/images/I/512SQ3Omr3L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BRQXGMVD/?tag=tolees-21'
 descuento: '38.54'
-average: '6.4966666666666662'
+average: '6.3475'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

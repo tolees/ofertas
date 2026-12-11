@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Tommy Hilfiger Vestido Mujer Interlock Knot Detail Largo Medio Rojo Fire Red L'
-date: 2026-12-07 10:13:10
+date: 2026-12-10 21:30:24
 image: 'https://m.media-amazon.com/images/I/21Vb0VP8rqL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FVXZHN1W/?tag=tolees-21'
 descuento: '77.28'
-average: '35.94'
+average: '35.309999999999995'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

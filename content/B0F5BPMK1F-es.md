@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- FF BLAST para un mayor retorno de energía
 - PureGEL evolucionado para una comodidad superior
 - Parte superior transpirable y ligera.
+- FF BLAST para un mayor retorno de energía
 - Suela exterior AHAR+ duradera
 - Ideal para entrenamientos diarios y distancias medias.
 

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Estas galletas combina un 49% de cereales, trigo y cacao de calidad, garantizando un snack saludable
-- La siguiente información se aplica a cada unidad del paquete
 - Presentadas en un formato de 250 g, son fáciles de llevar y disfrutar en cualquier momento del día
-- Fontaneda Yayitas son galletas crujientes con pepitas de chocolate y cacao hechas para un desayuno delicioso
+- Estas galletas combina un 49% de cereales, trigo y cacao de calidad, garantizando un snack saludable
 - Con su óptima textura, las galletas Fontaneda son hechas para compartir en meriendas o disfrutar a solas
+- La siguiente información se aplica a cada unidad del paquete
+- Fontaneda Yayitas son galletas crujientes con pepitas de chocolate y cacao hechas para un desayuno delicioso
 - Descubre la tradición de Fontaneda, creando galletas desde 1881 con ingredientes de calidad y sabor excepcional
 
 [🛒 Comprar!!!]({{< param buyurl >}})

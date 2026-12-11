@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Bolso Pequeño en Bandolera
 - Hidrófugo
-- 21 Alto x 25 Ancho x 3 Fondo cm
-- 0.24 kg
 - 100% Poliamida
+- 0.24 kg
+- 21 Alto x 25 Ancho x 3 Fondo cm
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B083YCWH65{{</world>}}

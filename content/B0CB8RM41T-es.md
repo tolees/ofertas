@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Disponible en varios tamaños, Encuentra el tamaño perfecto para tu mesa
 - Teflonado para mayor resistencia y durabilidad
+- Disponible en varios tamaños, Encuentra el tamaño perfecto para tu mesa
 - Superficie suave y antiadherente, Fácil de limpiar y mantener
 - Mantel confeccionado con bordes rematados de forma precisa
 

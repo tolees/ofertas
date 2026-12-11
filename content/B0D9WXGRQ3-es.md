@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cintura : Tiro alto
-- Corte : Pantalones cortos vaqueros extra holgados con entrepierna caída y abertura suelta en la pierna
-- Artículo : Pantalones cortos extra holgados
-- Bolsillos : Bolsillos traseros, Bolsillo relojero, Bolsillos delanteros
 - Cierre : Bragueta de botones
+- Corte : Pantalones cortos vaqueros extra holgados con entrepierna caída y abertura suelta en la pierna
 - Klavado/acabado : Lavado a la piedra para un acabado desgastado y desteñido
+- Bolsillos : Bolsillos traseros, Bolsillo relojero, Bolsillos delanteros
+- Cintura : Tiro alto
+- Artículo : Pantalones cortos extra holgados
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D9WXGRQ3{{</world>}}

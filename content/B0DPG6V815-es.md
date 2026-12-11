@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- __Impermeabilidad:__ inserción impermeable de tecnología ROXY DryFlight
-- __Aislante:__ reciclado [peso del relleno: 170g]
 - __Calor:__ aislante ROXY WarmFlight X3 cálido al máximo, ligero y transpirable para mantenerte cómoda durante los días más fríos del invierno.
 - Mejor impermeabilidad y transpirabilidad para condiciones variables
+- __Aislante:__ reciclado [peso del relleno: 170g]
+- __Impermeabilidad:__ inserción impermeable de tecnología ROXY DryFlight
 - TECNOLOGÍA
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

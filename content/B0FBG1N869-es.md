@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Reebok Zapatillas Unisex Nano X5 Edge Negro/Gris 5 Talla 42 EU'
-date: 2026-11-13 11:26:22
+date: 2026-12-11 08:46:36
 image: 'https://m.media-amazon.com/images/I/21DuJcH3gUL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0FBG1N869-es Reebok Zapatillas Unisex Nano X5 Edge Negro/Gris 5 Talla...'
 sku: 'B0FBG1N869-es'
 tags: [ '🇪🇸', ]
-actualPrice: 72.45 EUR
+actualPrice: 60.0 EUR
 currency: EUR
-price: 72.45
+price: 60.0
 comparePrice: 150.0 EUR
 prodname: 'Reebok Zapatillas Unisex Nano X5 Edge Negro/Gris 5 Talla 42 EU'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FBG1N869/?tag=tolees-21'
-descuento: '51.70'
-average: '72.45'
+descuento: '60.00'
+average: '66.225'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

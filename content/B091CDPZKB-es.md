@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Producto hecho con un material de óptima calidad y resistente
-- Diseño ligero que ofrece comodidad
 - Proporciona libertad de movimiento
+- Diseño ligero que ofrece comodidad
 - Ropa deportiva que se adapta a cualquier actividad deportiva
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,16 +28,16 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Funcionalidad : Resistente al viento
-- Puños : Puños de velcro
-- Bolsillos : Bolsillos delanteros
 - Modo de vida : Al aire libre
 - Forro : Forro de poliéster para una sensación cómoda
-- Cuello : Capucha con cordón de ajuste
 - Artículo : Chaqueta
-- Cierre : Cierre con cordón
-- Largo/talla : Corto
 - Manga : Manga larga
+- Largo/talla : Corto
+- Bolsillos : Bolsillos delanteros
+- Puños : Puños de velcro
+- Cierre : Cierre con cordón
+- Cuello : Capucha con cordón de ajuste
+- Funcionalidad : Resistente al viento
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F445DZC3{{</world>}}

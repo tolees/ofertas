@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Collab
 - Espuma viscoelástica refrigerada por aire
 - Ajuste de cuña
 - Skech-Air
 - Goldcrown
-- Collab
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DW9HR3ZN{{</world>}}

@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Pop! Vinyl
-- Figura coleccionable
 - Producto con licencia oficial
 - Hecho de vinilo
+- Figura coleccionable
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B08XC2YK25{{</world>}}

@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Diseño sin cordones
-- Banda de EVA moldeada de una sola pieza
 - Suela de EVA
+- Banda de EVA moldeada de una sola pieza
 - Plantilla Cloudfoam suave
 - Horma clásica
 

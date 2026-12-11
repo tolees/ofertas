@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Almacenamiento de energía: perfecto para dispositivos con demandas de energía continuas, las pilas AA TYZON almacenan energía de forma especialmente larga y eficiente.
-- Paquete a granel: en 8 unidades, por lo que siempre tendrás suficientes pilas a mano para el uso diario.
 - Respetuoso con el medio ambiente: sin mercurio ni cadmio, nuestras baterías superan las normas de seguridad europeas para tu seguridad.
+- Paquete a granel: en 8 unidades, por lo que siempre tendrás suficientes pilas a mano para el uso diario.
 - Máximo rendimiento: las pilas AA superalcalinas TYZON ofrecen una alta densidad de energía para una larga durabilidad y un rendimiento fiable.
 - Aplicación universal: ideal para electrodomésticos como mandos a distancia, relojes de pared o juguetes electrónicos, TYZON proporciona energía fiable.
 

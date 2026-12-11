@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Longitud regular
-- Corte regular
-- Manga corta
 - Cuello redondo
+- Manga corta
+- Corte regular
+- Longitud regular
 - PUMA Detalles de la marca
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

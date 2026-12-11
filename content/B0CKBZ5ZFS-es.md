@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte fabricado con material sintético y tecnología VTS
-- La plantilla es de piel para dar un ajuste perfecto al calzado
 - Suela fabricada en caucho
+- La plantilla es de piel para dar un ajuste perfecto al calzado
+- Corte fabricado con material sintético y tecnología VTS
 - Cierre autoadherente con velcro
 - Zapatillas deportivas para niño/niña, modelo casual de uso diario
 

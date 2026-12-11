@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- - Forma de la Carcasa: Redondo
 - - Cristal: Cristal Mineral
-- Carcasa
 - - Color de la caja: Oro
+- - Forma de la Carcasa: Redondo
+- Carcasa
 - - Material de la Carcasa: Acero inoxidable
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

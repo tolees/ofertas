@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tienda de campaña
 - La cámara interior está fabricada con un tejido mixto de poliéster y una mosquitera de alta densidad
+- Tienda de campaña
 - Vida al aire libre
 
 [🛒 Visítala!!!]({{< param buyurl >}})

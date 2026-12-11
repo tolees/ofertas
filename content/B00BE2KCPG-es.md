@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- 0
+- Enjuague bucal cuidado personal unisex adulto
 - Gingi kin plus colutorio 500ml (8470001949448)
 - Enjuague bucal gingi
-- Enjuague bucal cuidado personal unisex adulto
+- 0
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B00BE2KCPG{{</world>}}

@@ -29,11 +29,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Tecnología RAIN.RDY de 2 capas y acabado que repele el agua
-- Corte clásico
+- Exterior: 100% poliéster (reciclado); Interior: 100% poliuretano termoplástico
+- Puños parcialmente elásticos
 - Cierre de cremallera y capucha ajustable con gorro impermeable interior
 - Bolsillos laterales con cremallera
-- Puños parcialmente elásticos
-- Exterior: 100% poliéster (reciclado); Interior: 100% poliuretano termoplástico
+- Corte clásico
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CYXJC3CW{{</world>}}

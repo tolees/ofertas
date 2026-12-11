@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ancho estándar
 - Detalles de la marca PUMA
-- Recomendado para: pisada neutra
-- Empeine textil
 - Con cordones
+- Empeine textil
+- Recomendado para: pisada neutra
+- Ancho estándar
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DJ97C9XZ{{</world>}}

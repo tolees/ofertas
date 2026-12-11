@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Puños y bajo con ribete de punto elástico
-- Logotipo bordado en la parte delantera
 - Sudadera de corte clásico
-- Bolsillos tipo canguro
 - Cierre de cordón ajustable
+- Logotipo bordado en la parte delantera
+- Bolsillos tipo canguro
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07C2LVQY3{{</world>}}

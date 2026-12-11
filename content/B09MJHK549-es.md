@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Máscara de pestañas con un cepillo con dos posiciones que hace que las pestañas sean más largas y voluminosas
-- Apta para personas que usan lentes de contacto y ojos sensiibles
 - Probada por oftalmólogos
 - La posición extendida del cepillo alarga las pestañas
 - La posición rotada del cepillo intensifca y da volumen a las pestañas
+- Apta para personas que usan lentes de contacto y ojos sensiibles
+- Máscara de pestañas con un cepillo con dos posiciones que hace que las pestañas sean más largas y voluminosas
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09MJHK549{{</world>}}

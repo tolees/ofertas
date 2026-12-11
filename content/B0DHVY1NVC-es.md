@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Parte superior de cuero y textil
+- Forro textil
 - Cierre de cordones
 - Corte regular
-- Forro textil
+- Parte superior de cuero y textil
 - Suela de goma
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

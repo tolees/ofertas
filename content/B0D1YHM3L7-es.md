@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Juega con o sin cordones
 - Líneas de malla elevadas
+- Juega con o sin cordones
 - Ajuste regular a ancho
 
 [🛒 Visítala!!!]({{< param buyurl >}})

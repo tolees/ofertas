@@ -28,15 +28,15 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 55% algodón / 36% poliéster (reciclado) / 9% viscosa
-- Bolsillo canguro
+- 95% algodón / 5% elastano
 - Corte clásico
+- 55% algodón / 36% poliéster (reciclado) / 9% viscosa
+- Contiene al menos un 70% de material reciclado y renovable
+- Dobladillo trasero ligeramente más corto
+- Capucha con cordón ajustable
 - Puños y dobladillo de canalé
 - Sisas y hombros con la costura caída
-- Contiene al menos un 70% de material reciclado y renovable
-- Capucha con cordón ajustable
-- Dobladillo trasero ligeramente más corto
-- 95% algodón / 5% elastano
+- Bolsillo canguro
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CYHJXFYF{{</world>}}

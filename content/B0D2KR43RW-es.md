@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Logo de la marca en el talón
-- Con una plantilla cómoda
 - Perforaciones en la puntera
+- Con una plantilla cómoda
+- Logo de la marca en el talón
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D2KR43RW{{</world>}}

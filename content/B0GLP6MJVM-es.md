@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cocción eficiente: Control digital con 8 programas preconfigurados que garantizan una cocción uniforme de diferentes tipos de arroz sin ajustes constantes
+- Función Low Carb: Programa específico que reduce el contenido de carbohidratos mediante un proceso de cocción y drenaje separado para comidas más equilibradas
 - Material higiénico: Carcasa de polipropileno resistente que facilita la limpieza y favorece un uso higiénico incluso con preparaciones frecuentes
 - Capacidad práctica: Diseñada para 0,6 L de arroz crudo con 1,6 L de agua, adecuada para hogares pequeños o porciones controladas
-- Función Low Carb: Programa específico que reduce el contenido de carbohidratos mediante un proceso de cocción y drenaje separado para comidas más equilibradas
 - Uso sencillo: Panel digital claro que permite seleccionar programas fácilmente y cocinar de forma cómoda en la rutina diaria
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

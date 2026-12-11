@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bragueta con cremallera
 - Bolsillos traseros ribeteados, uno con botón y el otro con botones ocultos
-- Bolsillos insertados
+- Bragueta con cremallera
 - Trabillas para cinturón en ángulo lateral
+- Bolsillos insertados
 - Etiqueta tejida G-STAR Originals en la parte trasera
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

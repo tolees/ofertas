@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Puertos de ventilación para una mayor transpirabilidad
 - Ligero, resistente al agua y flotante
+- Puertos de ventilación para una mayor transpirabilidad
 - Correas de talón giratorias para un ajuste seguro
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

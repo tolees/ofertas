@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Hisense 85U7S Pro - MiniLED Pro 85 Pulgadas Smart TV 4K 165 Hz | Quantum Dot Color 2.1.2 Sonido Multicanal Anti Reflection & Glare Free Dolby Vision IQ HDR10+Adaptive 4xHDMI 2.1'
-date: 2026-12-09 14:01:37
+date: 2026-12-11 07:14:17
 image: 'https://m.media-amazon.com/images/I/412hyDLhJNL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GT2RHKJX/?tag=tolees-21'
 descuento: '43.20'
-average: '1292.3333333333333'
+average: '1281.5'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

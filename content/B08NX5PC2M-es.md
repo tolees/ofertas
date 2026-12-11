@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Ofrece comodidad y libertad de movimiento
-- Tela suave
 - Tejido elástico
+- Tela suave
 - Ajuste delgado
 
 [🛒 Visítala!!!]({{< param buyurl >}})

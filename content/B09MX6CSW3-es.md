@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tiene cinco bolsillos
 - Con el logotipo en la parte posterior de la cintura
+- Tiene cinco bolsillos
 - Este producto es original Levis
 
 [🛒 Aquí!!!]({{< param buyurl >}})

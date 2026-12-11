@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Razer Cobra - ratón para juegos con cable ligero Chroma RGB 57 g interruptores ópticos Gen-3 iluminación Chroma con brillo degradado en la parte inferior ajustes precisos del sensor Negro'
-date: 2026-12-05 20:02:06
+date: 2026-12-11 10:45:51
 image: 'https://m.media-amazon.com/images/I/31a5tpWQwQL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0C5XNRVWM/?tag=tolees-21'
 descuento: '40.51'
-average: '38.208823529411824'
+average: '37.738333333333387'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

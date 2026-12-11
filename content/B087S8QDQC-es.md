@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Perfecto para combinar con nuestros Satin Kiss Lipliners
 - Formulado para ser rico y cremoso con un acabado de terciopelo
-- Vegano y libre de crueldad
 - Heart Race – un desnudo de melocotón
+- Vegano y libre de crueldad
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B087S8QDQC{{</world>}}

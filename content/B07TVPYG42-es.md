@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Tipo de cierre: cremallera
+- Serie: Basic Plus
+- Volumen en L aprox. 0-10 de EE. UU
 - Soporte para llaves
 - El llavero puede variar
-- Volumen en L aprox. 0-10 de EE. UU
-- Serie: Basic Plus
-- Tipo de cierre: cremallera
 - Características: compartimento para teléfono móvil, bolsillo con cremallera
 
 [🛒 Visítala!!!]({{< param buyurl >}})

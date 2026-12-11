@@ -28,14 +28,14 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Llave combinadas 10 - 11 - 12 - 13 - 14 - 15 - 16 - 17 - 18 - 19 mm
-- En bolsa enrollable de vinilo
+- Hecho de acero al cromo vanadio
 - Extremo del anillo en ángulo de 15°
 - Extra corta
-- Salida del anillo: 12 caras
-- Forjado en frío
-- Hecho de acero al cromo vanadio
 - Cromado mate
+- Salida del anillo: 12 caras
+- Llave combinadas 10 - 11 - 12 - 13 - 14 - 15 - 16 - 17 - 18 - 19 mm
+- En bolsa enrollable de vinilo
+- Forjado en frío
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B001ILG2IE{{</world>}}

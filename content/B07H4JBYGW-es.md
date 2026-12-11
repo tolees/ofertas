@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Camiseta Tiempo libre y sportwear Hombre
-- Ropa deportiva Nike
 - Composición: Compuesto
+- Ropa deportiva Nike
 - M nsw club tee (ar4997-133)
 
 [🛒 Comprar!!!]({{< param buyurl >}})

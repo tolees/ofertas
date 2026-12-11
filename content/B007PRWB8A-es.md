@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cuenta con 3 velocidades de ventilación para que puedas seleccionar la que mejor se ajuste a tus necesidades en cada momento. Además, es muy silencioso para que puedas disfrutar de un descanso sin interrupciones
 - Mando a distancia para un uso cómodo y sencillo y sistema de ventilación reversible con modos para invierno y para verano
 - Dispone de 5 aspas transparentes con un diámetro de 112 cm que garantizan un gran caudal de aire para que puedas disfrutar de una temperatura agradable
 - Plafón con luz tipo E14, 1 x 60 W (no incluidas)
+- Cuenta con 3 velocidades de ventilación para que puedas seleccionar la que mejor se ajuste a tus necesidades en cada momento. Además, es muy silencioso para que puedas disfrutar de un descanso sin interrupciones
 - Ventilador de techo CP 54132 de Orbegozo de 41 cm de altura con potencia de 55 W con el que refrescarte en épocas de calor
 
 [🛒 Aquí!!!]({{< param buyurl >}})

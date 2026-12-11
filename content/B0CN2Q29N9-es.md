@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- COMPATIBLE CON PRESERVATIVOS DE LÁTEX: únicamente compatible con preservativos de látex de caucho natural y poliisopreno
-- ALIVIAR LA SEQUEDAD VAGINAL: Destinado para aliviar la sequedad vaginal y las molestias íntimas
-- La siguiente información se aplica a cada unidad del paquete
-- ¿CÓMO USARLO?: abrir el tapón y apretar suavemente para aplicarlo
 - APTO PARA SEXO VAGINAL, ANAL Y ORAL: lubricante apto para sexo vaginal, anal y oral
+- COMPATIBLE CON PRESERVATIVOS DE LÁTEX: únicamente compatible con preservativos de látex de caucho natural y poliisopreno
+- ¿CÓMO USARLO?: abrir el tapón y apretar suavemente para aplicarlo
+- La siguiente información se aplica a cada unidad del paquete
+- ALIVIAR LA SEQUEDAD VAGINAL: Destinado para aliviar la sequedad vaginal y las molestias íntimas
 - CALOR Y DIVERSIÓN: Durex lubricante Calor y Diversión
 
 [🛒 Comprar!!!]({{< param buyurl >}})

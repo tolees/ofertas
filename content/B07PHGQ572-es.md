@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Camiseta básico
 - Medidas: tamaño estándar
 - Ajuste regular
+- Camiseta básico
 - Estilo informal
 
 [🛒 Visítala!!!]({{< param buyurl >}})

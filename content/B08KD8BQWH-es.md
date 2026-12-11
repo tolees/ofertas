@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Lavable a máquina
-- abrigo; con capucha; acogedor; cremallera
-- 100 % poliéster
 - Chaqueta para mujer, de piel de peluche, chaqueta de peluche
+- 100 % poliéster
+- abrigo; con capucha; acogedor; cremallera
+- Lavable a máquina
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08KD8BQWH{{</world>}}

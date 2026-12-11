@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Colores intensos y duraderos gracias a los pigmentos puros
-- Más de 20 tonos disponibles; Elige el tuyo
-- Su formula incluye rosa mosqueta, cera de abeja y aceites preciosos
 - Tonos versátiles que sientan bien a rubias, morenas, castañas
+- Más de 20 tonos disponibles; Elige el tuyo
+- Colores intensos y duraderos gracias a los pigmentos puros
+- Su formula incluye rosa mosqueta, cera de abeja y aceites preciosos
 - Pintalabios Color Riche con textura cremosa
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

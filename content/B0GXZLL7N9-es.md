@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - 2 Hojas de pegatinas para poder personalizar la agenda
-- Interior NUDE azul: un interior limpio y depurado para poder planificar y organizar el curso
-- Agenda con Pizarra Blanca en el interior de las 2 tapas: ideal para cálculos, esquemas, dictados,… ¡Escribe, borra y vuelve a escribir!.
-- Distribución: Semana Vista
 - Compatible con Scribzee para sincronizar tus citas y deberes con tu teléfono
+- Distribución: Semana Vista
+- Agenda con Pizarra Blanca en el interior de las 2 tapas: ideal para cálculos, esquemas, dictados,… ¡Escribe, borra y vuelve a escribir!.
+- Interior NUDE azul: un interior limpio y depurado para poder planificar y organizar el curso
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0GXZLL7N9{{</world>}}

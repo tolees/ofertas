@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Estilo de pantalones: Cónico
-- Estilo informal: Perfecto para occasions casuales
-- Ajuste: Atlético
 - Cierre: Pull on
+- Estilo informal: Perfecto para occasions casuales
 - Material: 81% algodón, 18% lino, 1% elastano
+- Ajuste: Atlético
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D5HQ58W1{{</world>}}

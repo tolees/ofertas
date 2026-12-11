@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello acanalado
 - Una mirada original
 - Estampado de G-Star RAW en la parte delantera
 - Estampado fotográfico en la parte trasera
+- Cuello acanalado
 - Proporciona comodidad
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

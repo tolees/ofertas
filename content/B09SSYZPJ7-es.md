@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Dimensiones aproximadas: 13 cm de altura
 - Figura de Campanilla - Sentado en Acebo
 - Resina de piedra pintada a mano con efecto tallado de madera
 - Número de artículo: 6010874
+- Dimensiones aproximadas: 13 cm de altura
 - Jim Shore - Tradiciones de Disney
 
 [🛒 Visítala!!!]({{< param buyurl >}})

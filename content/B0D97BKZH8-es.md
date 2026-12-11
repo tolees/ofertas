@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Print
 - Jacket
 - Regular Fit
+- Print
 - materialFabricComposition: 100% Nylon
 
 [🛒 Aquí!!!]({{< param buyurl >}})

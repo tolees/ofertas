@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Forro sintético
 - Suela de goma
+- Forro sintético
 - Empeine sintético
 - Cierre de cordones
 - Horma clásica

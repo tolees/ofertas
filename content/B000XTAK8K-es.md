@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Willow Tree Figura de ángel Rezando Enesco'
-date: 2026-12-08 18:20:14
+date: 2026-12-10 21:52:59
 image: 'https://m.media-amazon.com/images/I/31V7lcvNhJL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B000XTAK8K/?tag=tolees-21'
 descuento: '35.09'
-average: '20.5'
+average: '20.596'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

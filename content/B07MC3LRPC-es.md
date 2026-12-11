@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Tipo de cierre: con cordones.
-- Suela: poliuretano.
+- Material exterior: tejido textil.
 - Material interior: tejido textil.
 - Tacón: ---
-- Material exterior: tejido textil.
+- Suela: poliuretano.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07MC3LRPC{{</world>}}

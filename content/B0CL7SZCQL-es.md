@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Artículo : Pantalones de ajuste relajado
-- Bolsillos : Bolsillos traseros, Bolsillos delanteros, Bolsillos laterales
-- Corte : Ajuste relajado con cintura media, muslo, rodillas y parte baja holgados
 - Cintura : Talle medio
+- Artículo : Pantalones de ajuste relajado
+- Corte : Ajuste relajado con cintura media, muslo, rodillas y parte baja holgados
+- Bolsillos : Bolsillos traseros, Bolsillos delanteros, Bolsillos laterales
 - Cierre : Bragueta con cremallera
 
 [🛒 Visítala!!!]({{< param buyurl >}})

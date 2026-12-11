@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Estampado en el centro del bolsillo
 - __Tejido:__ Tejido de algodón [200 g / m2]
+- Estampado en el centro del bolsillo
 - __ Corte:__ diseño ajustado
 - __ Cuello:__ cuello redondo
 

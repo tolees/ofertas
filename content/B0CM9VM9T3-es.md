@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Cuello acolchado
 - El Cascade es un excursionista ligero, cómodo y estable, de corte bajo y rendimiento
 - Plantilla HH Max-Comfort
-- Cuello acolchado
 - 70% de la parte superior está fabricada con materiales reciclados
 
 [🛒 Aquí!!!]({{< param buyurl >}})

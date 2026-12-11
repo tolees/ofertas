@@ -30,10 +30,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Fuente de alimentación: Funciona con pilas
 - Clip para sujeción y cinta para ajuste de mano
-- Radio digital am/FM
-- Pantalla LCD (modo 24h)
-- Altavoz incorporado; función sleep y snooze
 - Memoria para 20 emisoras (10 emisoras am y 10 emisoras FM)
+- Radio digital am/FM
+- Altavoz incorporado; función sleep y snooze
+- Pantalla LCD (modo 24h)
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0132GY6WQ{{</world>}}

@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Bolsillos : Bolsillo canguro
+- Mangas : Sisa en disminución
+- Manga : Manga larga
 - Artículo : Sudadera con capucha
 - Corte : Corte relaxed
-- Manga : Manga larga
-- Mangas : Sisa en disminución
+- Bolsillos : Bolsillo canguro
 - Cuello : Capucha
 
 [🛒 Visítala!!!]({{< param buyurl >}})

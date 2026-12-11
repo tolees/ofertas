@@ -32,8 +32,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 - Corte clásico
 - 100% algodón
 - Tejido de punto
-- Cuello redondo
 - Pequeño logotipo debajo
+- Cuello redondo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F4RMGRM4{{</world>}}

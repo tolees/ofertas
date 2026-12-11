@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Nuwave Ollas 12 Piezas G10 Cerámica de Duralon en Gris libre de PFAS | Recubrimiento cerámico Generation 10 9H antiarañazos y antimanchas; horno hasta 260 °C; compatible con todas las cocinas'
-date: 2026-12-10 07:05:54
+date: 2026-12-11 11:49:24
 image: 'https://m.media-amazon.com/images/I/41Ztnm+Ox-L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Con cierre de velcro en la parte trasera.
-- Gorra con diseño de Skye y Marshall.
 - Disponible en varios colores y tamaños.
+- Gorra con diseño de Skye y Marshall.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07SX9RMFF{{</world>}}

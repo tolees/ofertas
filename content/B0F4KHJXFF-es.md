@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Puños redondos de un botón
 - Cuello abotonado
-- Tecnología Flex
 - Pliegues en la parte trasera
 - Popelina de algodón melocotón
+- Tecnología Flex
+- Puños redondos de un botón
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F4KHJXFF{{</world>}}

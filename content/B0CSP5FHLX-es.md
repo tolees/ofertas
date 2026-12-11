@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello redondeado
 - Fabricado con 100 % algodón sostenible
+- Cuello redondeado
 - Con logotipo en la parte delantera
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

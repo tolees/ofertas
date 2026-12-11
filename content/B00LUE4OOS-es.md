@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- normale Passform
 - Pflegehinweis: Maschinenwäsche linksrum 30°
 - großer front Print
+- normale Passform
 - Material: 100% Baumwolle
 
 [🛒 Comprar!!!]({{< param buyurl >}})

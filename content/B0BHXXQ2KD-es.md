@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Corte : Corte relaxed
+- Mangas : Sisa en disminución
 - Manga : Manga corta
 - Estampado : Estampado con pigmentos para un acabado delicado en los tejidos más ligeros
-- Mangas : Sisa en disminución
-- Cuello : Cuello redondo
-- Corte : Corte relaxed
 - Artículo : Camiseta
+- Cuello : Cuello redondo
 - Modo de vida : Tradicional
 
 [🛒 Visítala!!!]({{< param buyurl >}})

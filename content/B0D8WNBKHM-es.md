@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Bolsillos de parche en la cintura, botón a presión oculto
 - Cuello acanalado
 - Puños y cintura acanalados
+- Bolsillos de parche en la cintura, botón a presión oculto
 - Cierre de cremallera
 - Bolsillo interior
 

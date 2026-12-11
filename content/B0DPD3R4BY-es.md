@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- 100% cuero
-- Cierre de hebilla
 - zapato de tacón alto
+- Cierre de hebilla
+- 100% cuero
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DPD3R4BY{{</world>}}

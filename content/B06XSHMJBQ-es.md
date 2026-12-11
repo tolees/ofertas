@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Productos de para Unisex adulto
-- CALFOSTONIC 1 KG de CALFOSTONIC
 - Los productos de la marca CALFOSTONIC están fabricados con ingredientes de primera calidad
+- CALFOSTONIC 1 KG de CALFOSTONIC
+- Productos de para Unisex adulto
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B06XSHMJBQ{{</world>}}

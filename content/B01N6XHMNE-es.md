@@ -31,10 +31,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - Notas altas de bergamota y lavanda provenzal
 - Guerlain mon guerlain edp w100; referencia 3346470131408
 - Es una fragancia oriental amaderada
-- Notas de corazón de jazmín sambac y cumarina
-- Nota de base de iris, vainilla de Tahití y sándalo blanco
-- Agua de perfume eau de toilette
 - Agua de perfume perfumería mujer
+- Notas de corazón de jazmín sambac y cumarina
+- Agua de perfume eau de toilette
+- Nota de base de iris, vainilla de Tahití y sándalo blanco
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B01N6XHMNE{{</world>}}

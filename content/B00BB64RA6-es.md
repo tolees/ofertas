@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cocina tortillas de forma saludable, rápida y sencilla al microondas en un par de minutos.
-- Apto para microondas y lavavajillas: Hecho en Silicona 100% Platino y libre de PBA.
-- Gracias a su diseño a partir de una investigación científica en colaboración con la Fundación Alícia aseguras una preparación perfecta.
 - Muy fácil de preparar. Con solo 3 pasos consigue tortillas con su forma perfecta característica, sin ensuciar sartenes u otros utensilios. ¡Hasta un niño podría prepararlas!
 - Incluye ideas con recetas muy sabrosas, variadas y saludables. Añade tus ingredientes favoritos dentro de la Omelette y consigue deliciosas elaboraciones
+- Gracias a su diseño a partir de una investigación científica en colaboración con la Fundación Alícia aseguras una preparación perfecta.
 - Rápida cocción
+- Cocina tortillas de forma saludable, rápida y sencilla al microondas en un par de minutos.
+- Apto para microondas y lavavajillas: Hecho en Silicona 100% Platino y libre de PBA.
 - Contiene recetas
 - Silicona platino
 

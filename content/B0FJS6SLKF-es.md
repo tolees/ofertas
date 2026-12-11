@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Contiene detalles gráficos
-- Manga larga
 - Cuello Granddad
 - Un ajuste cómodo
+- Manga larga
 - Cierre de botones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

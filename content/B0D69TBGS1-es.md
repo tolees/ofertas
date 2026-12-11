@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Calzado para hombre
 - Plantilla estándar
+- Calzado para hombre
 - Zapatillas deportivas
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Sportware
-- Training
 - Nike
+- Training
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07W6YH8JL{{</world>}}

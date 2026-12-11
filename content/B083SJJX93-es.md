@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Patrón inspirado en el pueblo con colores intensos.
-- Figura tradicional de Disney.
 - Diseñado por Jim Shore.
-- Hecha y pintada a mano.
 - Caja de regalo de marca.
+- Figura tradicional de Disney.
+- Hecha y pintada a mano.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B083SJJX93{{</world>}}

@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Corte entallado
 - camisa de negocios popelina
+- Corte entallado
 - Cierre de botón, una buena camisa para cualquier ocasión
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Superposición del panel trasero
 - Cierre de botones
 - Cinturón tejido
 - Bolsillos con solapa en el pecho, bolsillos insertados
+- Superposición del panel trasero
 - Cuello mao
 
 [🛒 Aquí!!!]({{< param buyurl >}})

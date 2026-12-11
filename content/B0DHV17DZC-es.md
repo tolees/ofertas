@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Empeine sintético suave
-- Suela multisuperficie
 - Lengüeta perforada
+- Suela multisuperficie
 - Forro textil
 - Corte clásico
 

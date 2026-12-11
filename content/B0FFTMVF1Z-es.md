@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Camiseta normal
 - Camiseta individual con logotipo impreso en la parte delantera
+- Camiseta normal
 - 100% algodón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

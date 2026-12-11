@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Monster Trucks
-- Acción en compañía
 - Corre con nuevos personajes
 - Acrobacias para ganar
+- Monster Trucks
+- Acción en compañía
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FD3K1P1Q{{</world>}}

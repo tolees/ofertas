@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte: normal
-- Material principal: punto plano
 - Talle: media
 - Largo: normal
+- Corte: normal
+- Material principal: punto plano
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DJDGMWSJ{{</world>}}

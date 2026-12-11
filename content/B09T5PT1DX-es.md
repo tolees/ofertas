@@ -28,14 +28,14 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- A partir de los 6 años.
-- Escala: 1/20. Velocidad máxima: 8km/h.
-- Alimentación: 1 batería recargable (incluida) + 2 pilas LR6 / AA (no incluidas).
-- ¡Increíbles efectos de luz!
-- Modo demo: deja que el coche te muestre lo que puede hacer.
-- Frecuencia de 2,4 GHz para un alcance optimizado y una gran reducción de los problemas de interferencias.
 - Uso duradero gracias a la batería recargable y el cable USB incluidos. Tiempo de carga: 2-3 horas / Tiempo de reproducción: 15 minutos.
+- Modo demo: deja que el coche te muestre lo que puede hacer.
+- Alimentación: 1 batería recargable (incluida) + 2 pilas LR6 / AA (no incluidas).
 - Función de deriva: movimientos laterales y diagonales.
+- Escala: 1/20. Velocidad máxima: 8km/h.
+- A partir de los 6 años.
+- ¡Increíbles efectos de luz!
+- Frecuencia de 2,4 GHz para un alcance optimizado y una gran reducción de los problemas de interferencias.
 - 2 posiciones: el coche se transforma girando las ruedas para realizar nuevas y más impresionantes acrobacias.
 - Un coche teledirigido para todos los terrenos gracias a su tracción a las cuatro ruedas y a sus neumáticos de gran agarre.
 

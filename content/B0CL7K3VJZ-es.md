@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Jeans ajustados
 - Corte entallado
+- Jeans ajustados
 - Composición del material: 71% algodón, 22% poliéster, 5% algodón reciclado, 2% elastano
 
 [🛒 Aquí!!!]({{< param buyurl >}})

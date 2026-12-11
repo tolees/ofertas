@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Plancha inalámbrica y recargable de 2400 vatios de potencia
 - Golpe de vapor de 135 gramos y vapor continuo de 40 gramos/minuto, antical y antigoteo
-- Suela de cerámica, depósito de agua de 300 mililitros y cable de 1,8 metros
 - Tiempo de restablecimiento de 25 segundos, control mecánico de la temperatura con 6 ajustes
+- Suela de cerámica, depósito de agua de 300 mililitros y cable de 1,8 metros
 - Indicador luminoso para los estados de calentamiento, recarga y lista para usar, apagado automático
 
 [🛒 Visítala!!!]({{< param buyurl >}})

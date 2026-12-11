@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Durabilidad y comodidad
 - Cuentan con logotipo
+- Durabilidad y comodidad
 - Diseño moderno y colorido
 - Adecuadas para entrenamiento
 

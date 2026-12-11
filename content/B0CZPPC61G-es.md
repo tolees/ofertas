@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Talle medio
-- Cintura elástica con cordón
-- Puños y dobladillo de canalé
 - 100% poliéster (reciclado)
-- Bolsillos frontales en la chaqueta y el pantalón
-- Corte clásico
+- Cintura elástica con cordón
 - Cierre de cremallera y cuello alzado
+- Puños y dobladillo de canalé
+- Corte clásico
+- Talle medio
+- Bolsillos frontales en la chaqueta y el pantalón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZPPC61G{{</world>}}

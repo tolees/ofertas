@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Cierre a presión
+- Sudadera Sudadera
 - Lavar a máquina
 - Sudadera
-- Sudadera Sudadera
-- Cierre a presión
 - material: 60% algodón, 40% poliéster
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- De manga corta
 - Tela elástica para mayor comodidad
 - Durabilidad con material sostenible
-- Hecho de algodón suave
 - Camiseta con cuello dividido para hombre
+- Hecho de algodón suave
+- De manga corta
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0C36N12SX{{</world>}}

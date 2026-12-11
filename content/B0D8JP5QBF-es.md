@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Con una silueta de línea larga
 - Cuenta con dos bolsillos laterales
-- Una gabardina informal
 - Acabado con un cinturón
+- Una gabardina informal
+- Con una silueta de línea larga
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D8JP5QBF{{</world>}}

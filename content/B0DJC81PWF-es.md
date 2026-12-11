@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Detalles distintivos de la marca
 - Disponen de un diseño ligero
+- Detalles distintivos de la marca
 - Ofrecen un ajuste cómodo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

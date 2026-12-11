@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - logotipo de adidas
-- Calcetines elásticos
 - Puños acanalados
+- Calcetines elásticos
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BY8WP88K{{</world>}}

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tela repelente al agua
 - Equipaje
+- Tela repelente al agua
 - Maleta
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

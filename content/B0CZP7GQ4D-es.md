@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre de cremallera y capucha ajustable con cordón
+- Dobladillo trasero ligeramente más corto
 - Hombros con la costura caída
+- Contiene al menos un 70% de material reciclado y renovable
+- Cierre de cremallera y capucha ajustable con cordón
+- Corte clásico
 - 55% algodón / 36% poliéster (reciclado) / 9% viscosa
 - Puños y dobladillo de canalé
-- Corte clásico
-- Dobladillo trasero ligeramente más corto
-- Contiene al menos un 70% de material reciclado y renovable
 - Bolsillos tipo canguro
 
 [🛒 Comprar!!!]({{< param buyurl >}})

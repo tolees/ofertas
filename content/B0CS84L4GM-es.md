@@ -28,15 +28,15 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Target use body part: eyes
 - Skin type: Todas
+- Target use body part: eyes
+- Scent: Sin fragancia
 - Special feature: Resistente al agua
-- Actúa sobre las arrugas de expresión, alisando la piel.
 - Material type free: Sin cloro
 - Innovadora crema revitalizante, renovadora y regeneradora para el contorno de ojos y labios.
 - Item dimensions: 0.0 inches
+- Actúa sobre las arrugas de expresión, alisando la piel.
 - Item volume: 75.0 milliliters
-- Scent: Sin fragancia
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CS84L4GM{{</world>}}

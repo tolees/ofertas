@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Iris Ohyama 3 Cajas herméticas de plástico con tapa y cierres a presión 20L Transparente sello impermeable apilables antipolvo para ropas camping exteriores cubo de almacenaje box AT-SD'
-date: 2026-12-09 08:28:16
+date: 2026-12-10 15:10:07
 image: 'https://m.media-amazon.com/images/I/414LLJbW09L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -12,14 +12,14 @@ tags: [ '🇪🇸', ]
 actualPrice: 29.99 EUR
 currency: EUR
 price: 29.99
-comparePrice: 47.88 EUR
+comparePrice: 47.58 EUR
 prodname: 'Iris Ohyama 3 Cajas herméticas de plástico con tapa y cierres a presión 20L Transparente sello impermeable apilables antipolvo para ropas camping exteriores cubo de almacenaje box AT-SD'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07P4SC8TQ/?tag=tolees-21'
-descuento: '37.36'
-average: '33.99'
+descuento: '36.97'
+average: '33.418571428571433'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

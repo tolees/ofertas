@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Etiqueta de G-STAR Originals tejida en el lateral
-- Una mirada original
-- Gráfico de G-STAR RAW estampado en el pecho
-- Proporciona comodidad
 - Sisas y cuello ribeteados
+- Una mirada original
+- Etiqueta de G-STAR Originals tejida en el lateral
+- Proporciona comodidad
+- Gráfico de G-STAR RAW estampado en el pecho
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D8WN4NRW{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'La Roche-Posay Anthelios UV-MUNE 400 Dermopediatrics Leche SPF50+ 75 ml | Protección UVB y UVA + UVA ultra largos; muy resistente al agua arena y sudor. Apto para piel con tendencia atópica.'
-date: 2026-12-09 18:01:09
+date: 2026-12-11 11:04:53
 image: 'https://m.media-amazon.com/images/I/41w+gx4RWSL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CX26YRQ3/?tag=tolees-21'
 descuento: '49.37'
-average: '19.396666666666675'
+average: '18.673846153846164'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

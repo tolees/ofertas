@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cremallera oculta con cierre de botón a presión
 - Un bolsillo interior con cremallera
+- Cremallera oculta con cierre de botón a presión
 - Dos bolsillos ribeteados en ángulo en la cintura
 
 [🛒 Visítala!!!]({{< param buyurl >}})

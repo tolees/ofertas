@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Corte recortado
-- Manga larga
 - Ajuste regular
-- Logotipo Batwing de Levis en el pecho
+- Corte recortado
 - Cuello redondo y puños acanalados
+- Logotipo Batwing de Levis en el pecho
+- Manga larga
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B086Y2J9DJ{{</world>}}

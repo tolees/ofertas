@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Talla: S, M, L, XL
-- Patrón: color liso
 - Elástico: no elástico
+- Patrón: color liso
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0GTQB5QQ7{{</world>}}

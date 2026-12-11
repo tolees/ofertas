@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tejido duradero de doble punto
-- Tecnología Beecool
 - Tejido doble resistente
+- Tecnología Beecool
+- Tejido duradero de doble punto
 - Cuello deportivo con inserto frontal
 - Mangas cortas con ángulos característicos
 

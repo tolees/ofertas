@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Tejido transpirable
+- Tiene detalles distintivos de la marca
 - Pantalones térmicos
 - Ofrece comodidad y libertad de movimiento
-- Tiene detalles distintivos de la marca
-- Tejido transpirable
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07G9P8S8C{{</world>}}

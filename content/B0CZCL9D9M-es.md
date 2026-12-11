@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cinta interior para el sudor: punto doble 100% poliéster reciclado
-- Estructura de seis paneles
-- Corona y visera con curvatura media
 - Cierre ajustable en la nuca
+- Cinta interior para el sudor: punto doble 100% poliéster reciclado
+- Corona y visera con curvatura media
 - Exterior: sarga 100% algodón
+- Estructura de seis paneles
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZCL9D9M{{</world>}}

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Empeine de piel sintética y ante
 - Cierre de cordones
 - Clásica puntera con forma de T
-- Empeine de piel sintética y ante
 - Horma clásica
 - Suela de goma
 

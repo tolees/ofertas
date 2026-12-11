@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Resistente al agua
-- Construcción de EVA moldeada de doble densidad para un ajuste cómodo
 - Plantilla texturizada para mayor comodidad con ranuras inferiores para agarre
+- Construcción de EVA moldeada de doble densidad para un ajuste cómodo
+- Resistente al agua
 - Logotipo de PUMA Cat en la parte superior
 
 [🛒 Visítala!!!]({{< param buyurl >}})

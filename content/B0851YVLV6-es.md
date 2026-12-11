@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Paladone Lámpara Piraña Super Mario Bros - Lámpara LED Oficial con Cabeza Móvil 33cm Funciona con USB'
-date: 2026-11-22 11:18:59
+date: 2026-12-10 22:04:05
 image: 'https://m.media-amazon.com/images/I/31bbpU4wRBL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -12,14 +12,14 @@ tags: [ '🇪🇸', ]
 actualPrice: 25.05 EUR
 currency: EUR
 price: 25.05
-comparePrice: 40.49 EUR
+comparePrice: 40.25 EUR
 prodname: 'Paladone Lámpara Piraña Super Mario Bros - Lámpara LED Oficial con Cabeza Móvil 33cm Funciona con USB'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0851YVLV6/?tag=tolees-21'
-descuento: '38.13'
-average: '27.157058823529386'
+descuento: '37.76'
+average: '26.935263157894713'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

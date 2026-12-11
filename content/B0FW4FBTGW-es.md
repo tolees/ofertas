@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material Principal: 100% Algodón / (muñequera ) Banda De Transpiracion: 100% Poliéster(100% Reciclado) / Visera (lam): 100% Polietileno(100% Reciclado)
-- Visera con curvatura media
 - Tejido de sarga
+- Visera con curvatura media
+- Material Principal: 100% Algodón / (muñequera ) Banda De Transpiracion: 100% Poliéster(100% Reciclado) / Visera (lam): 100% Polietileno(100% Reciclado)
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FW4FBTGW{{</world>}}

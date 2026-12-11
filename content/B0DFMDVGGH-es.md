@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - NO
+- Dark havana
 - Talla 52/20/145
 - Garantía internacional de 2 años
-- Dark havana
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DFMDVGGH{{</world>}}

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Bolsillos laterales
-- Cremallera
-- Cintura media
-- Corte estándar
 - Pierna recta
+- Cremallera
+- Bolsillos laterales
+- Corte estándar
+- Cintura media
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BJ7QK3VC{{</world>}}

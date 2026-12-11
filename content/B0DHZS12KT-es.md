@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Empeine de material sintético
-- Suela de goma
-- Cordones
 - Horma clásica
+- Cordones
+- Suela de goma
 - Forro textil
 
 [🛒 Visítala!!!]({{< param buyurl >}})

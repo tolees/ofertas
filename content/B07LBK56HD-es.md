@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Fabricado en:- China
 - Color: negro
+- Fabricado en:- China
 - Coche miniatura de la colección
 - ge recomendado por el fabricante: 14 años o más
 

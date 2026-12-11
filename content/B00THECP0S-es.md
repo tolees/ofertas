@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Para pizarras blancas
-- Magnético
 - Incluye 4 rotuladores
+- Magnético
+- Para pizarras blancas
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00THECP0S{{</world>}}

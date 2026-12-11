@@ -28,17 +28,17 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Lado de montaje: izquierda
-- Altura [mm]: 108
-- Color de carcasa: negro
-- Homologación: E13 9385, E13 9531
-- Funciones iluminación: 5 - Con luces reflectoras/Con luz trasera/Con luz antiniebla trasera/Con luz intermitente/Con luz de freno
-- Tipo de lámpara: P21W/R10W, sin bombillas, Con junta, placa base negra, 4 agujeros Diámetro 6 mm para tornillos de fijación, admisible para remolques si se dispone de una homologación parcial CE para la iluminación
-- Longitud: 210mm - Ancho: 108mm - Altura: 66mm - Tipo de lámpara: R10W/P21W - sin lámparas
-- Piloto trasero reflector función indicador freno-niebla para montaje vertical en vehículos de arrastre y remolques (izquierda) - Con homologación CEE
-- Ancho [mm]: 210
 - Cantidad funciones iluminación: 5
+- Longitud: 210mm - Ancho: 108mm - Altura: 66mm - Tipo de lámpara: R10W/P21W - sin lámparas
+- Lado de montaje: izquierda
+- Color de carcasa: negro
+- Piloto trasero reflector función indicador freno-niebla para montaje vertical en vehículos de arrastre y remolques (izquierda) - Con homologación CEE
 - Verificación ECE
+- Ancho [mm]: 210
+- Homologación: E13 9385, E13 9531
+- Altura [mm]: 108
+- Tipo de lámpara: P21W/R10W, sin bombillas, Con junta, placa base negra, 4 agujeros Diámetro 6 mm para tornillos de fijación, admisible para remolques si se dispone de una homologación parcial CE para la iluminación
+- Funciones iluminación: 5 - Con luces reflectoras/Con luz trasera/Con luz antiniebla trasera/Con luz intermitente/Con luz de freno
 - El piloto trasero tiene 5 funciones lumínicas: luz trasera / luz de freno / indicador / Piloto antiniebla trasero / reflector, luz trasera, luz de freno, Piloto antiniebla trasero y reflector rojos, indicador amarillo
 
 [🛒 Visítala!!!]({{< param buyurl >}})

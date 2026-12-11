@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Empeine de piel
+- Suela de goma resistente a la abrasión y forro textil
 - Cierre de cordones
 - Entresuela de EVA
-- Suela de goma resistente a la abrasión y forro textil
-- Empeine de piel
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DMPJF38W{{</world>}}

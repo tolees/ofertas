@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Forma de media luna de plástico
 - Se puede usar en una variedad de configuraciones, incluyendo karaoke
+- Forma de media luna de plástico
 - Cuenta con un agarre cómodo
 - Tiene diez jingles
 

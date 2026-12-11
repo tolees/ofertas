@@ -32,8 +32,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 - Classic Watch Collection, clásico, purista y, sin embargo, emocionante: inspirado en el diseño danés, Quartz
 - Resistente al agua hasta 3 ATM / 30 metros / 98 pies, resistencia general a la lluvia, salpicaduras, inmersión accidental y ducha, no apto para nadar o bañarse
 - Caja: acero inoxidable de grado médico 316l / oro / 34 mm de diámetro / 6 mm de espesor
-- Correa: acero inoxidable de grado médico 316l / oro / 185 mm de largo / 16 mm de ancho
 - El reloj incluye la caja original de BERING
+- Correa: acero inoxidable de grado médico 316l / oro / 185 mm de largo / 16 mm de ancho
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B01BFCME8C{{</world>}}

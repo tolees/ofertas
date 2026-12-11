@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Horma clásica
 - Mediasuela con amortiguación
+- Horma clásica
 - Parte de piel revestida
 - Forro textil
 

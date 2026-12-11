@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Máxima comodidad
 - Detalles refinados
+- Máxima comodidad
 - Ergonómico
 
 [🛒 Visítala!!!]({{< param buyurl >}})

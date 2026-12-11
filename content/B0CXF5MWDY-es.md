@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Contenido: 1x Garnier Fructis Método Rizos Champú, Volumen: 200 ml
 - Champú Método Rizos de Garnier Fructis: recupera el 100% de la hidratación perdida para disfrutar de rizos deslumbrantes, Hasta 72h de hidratación*, 100h sin encrespamiento*, *Test instrumental después del uso del champú + mascarilla
-- Rizo visiblemente transformado, de aspecto profundamente hidratado y con una definición y elasticidad reavivadas
 - Aplicar en cuero cabelludo y raíces mojadas hasta que haga espuma. Aclarar. Continúa con el paso 2 acondicionador y el paso 3 para conseguir los mejores resultados.
+- Rizo visiblemente transformado, de aspecto profundamente hidratado y con una definición y elasticidad reavivadas
+- Contenido: 1x Garnier Fructis Método Rizos Champú, Volumen: 200 ml
 - Fórmula enriquecida con [5%] COMPLEJO HIDRATANTE HIALURÓNICO + ÁCIDOS GRASOS DE KARITÉ.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

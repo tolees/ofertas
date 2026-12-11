@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Cordones
-- Totalmente forrado
 - Embalaje: caja
+- Totalmente forrado
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D8MWHNY8{{</world>}}

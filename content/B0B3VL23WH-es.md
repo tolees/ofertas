@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Cuello redondo
-- Logotipo impreso
 - Corte entallado
+- Logotipo impreso
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0B3VL23WH{{</world>}}

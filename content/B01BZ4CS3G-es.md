@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Composición: Nobuck
-- Cierre: Cordones
-- Material de la suela: Sintético
 - Material exterior: Cuero
-- Revestimiento: Tela
-- Tipo de tacón: Plano
+- Cierre: Cordones
 - Anchura del zapato: Normal
+- Tipo de tacón: Plano
+- Revestimiento: Tela
+- Composición: Nobuck
+- Material de la suela: Sintético
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B01BZ4CS3G{{</world>}}

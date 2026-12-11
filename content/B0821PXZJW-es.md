@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ropa de baño inferior
 - boxers
+- Ropa de baño inferior
 - Sport type: Multi-deportes
 - Pantalones deportivos cortos
 

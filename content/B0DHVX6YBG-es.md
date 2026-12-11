@@ -30,10 +30,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Plantilla de EVA
 - Horma clásica
-- Forro textil
-- Suela de goma
-- Empeine sintético
 - Suela con plataforma
+- Suela de goma
+- Forro textil
+- Empeine sintético
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DHVX6YBG{{</world>}}

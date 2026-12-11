@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Camiseta de manga corta
-- Set de dos piezas
 - Pantalón corto con cintura elastica ajustable
+- Set de dos piezas
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BVBJZ82D{{</world>}}

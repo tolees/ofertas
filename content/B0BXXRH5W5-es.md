@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Mangas : Sisa en disminución
-- Artículo : Sudadera
-- Cuello : Cuello alto
 - Manga : Manga larga
+- Cuello : Cuello alto
 - Corte : Corte relaxed
+- Artículo : Sudadera
+- Mangas : Sisa en disminución
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BXXRH5W5{{</world>}}

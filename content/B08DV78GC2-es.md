@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Denim Stretch
-- Slim STRAIGHT
 - Spade Pocket
+- Slim STRAIGHT
+- Denim Stretch
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08DV78GC2{{</world>}}

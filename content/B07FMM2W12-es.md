@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Philips Avent vigilabebés con Audio DECT Audio bidireccional sin interferencias Rango de 330 m 24 Horas de duración de la batería Modo ecológico Inteligente luz Nocturna SCD503/26'
-date: 2026-11-28 12:40:12
+date: 2026-12-11 12:46:28
 image: 'https://m.media-amazon.com/images/I/41A6dJOLXXL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07FMM2W12/?tag=tolees-21'
 descuento: '40.01'
-average: '48.732666666666766'
+average: '48.29235294117656'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

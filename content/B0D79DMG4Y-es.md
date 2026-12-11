@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Color: gris medio
 - Suela: 100% caucho vulcanizado
+- Color: gris medio
 - Forro: 60% textil (45% PET reciclado - 35% algodón reciclado - 20% viscosa), 40% PET reciclado
 - Material superior: 100% tela (100% algodón reciclado)
 

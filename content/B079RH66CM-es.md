@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Modo de empleo: Aplicar generosamente sobre la piel del cuerpo de manera uniforme al menos 30 minutos antes de la exposición solar
 - Spray fotoprotector infantil WET-SKIN de pulverización continua y multi-posición 360 de rápida absorción. Indicado para pieles sensibles
-- Formulado sin perfume, sin gas propelente, derivados del trigo, colorantes ni alcohol. Producto hipoalergénico
 - Clínicamente testado bajo control pediátrico y dermatológico. Testado en Níquel, Cobalto, Cromo, Paladio y Mercurio
+- Modo de empleo: Aplicar generosamente sobre la piel del cuerpo de manera uniforme al menos 30 minutos antes de la exposición solar
+- Formulado sin perfume, sin gas propelente, derivados del trigo, colorantes ni alcohol. Producto hipoalergénico
 - Protege la piel de los rayos UVB y UVA, favoreciendo su elasticidad natural y dejándola suave y tersa
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

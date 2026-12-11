@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'BELLOBATH Espejo de Baño Rectangular Marco Dorado 70×60 cm Al×An'
-date: 2026-11-23 06:54:29
+date: 2026-12-11 10:16:00
 image: 'https://m.media-amazon.com/images/I/41YZwH8v6bL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

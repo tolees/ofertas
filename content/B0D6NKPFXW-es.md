@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tipo de estiramiento: no elástico
 - Instrucciones de cuidado: apto para lavadora
 - Composición: 68 por ciento de algodón 32 por ciento lyocell
 - Ajuste: pierna ancha de cintura alta
 - Jeans Pantalones Largos
+- Tipo de estiramiento: no elástico
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D6NKPFXW{{</world>}}

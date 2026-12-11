@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Parte superior de piel
 - Cierre de cordones
 - Forro textil
-- Parte superior de piel
 - Horma clásica
 
 [🛒 Visítala!!!]({{< param buyurl >}})

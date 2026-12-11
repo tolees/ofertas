@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Importado
+- Bolsillos para las manos
 - Ropa deportiva fabricada con materiales de primera calidad que se adaptan a cualquier actividad deportiva
 - Los productos deportivos de la marca Columbia están diseñados para que disfrutes de tu deporte favorito sin preocuparte de nada más que rendir al máximo
 - Bolsillos multifuncionales
-- Importado
-- Bolsillos para las manos
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07RFT649Q{{</world>}}

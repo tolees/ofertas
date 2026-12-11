@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Vans Gafas de sol Spicoli color negro Negro Talla única'
-date: 2026-12-09 20:26:05
+date: 2026-12-11 09:41:53
 image: 'https://m.media-amazon.com/images/I/31xTzInF5UL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F7RPQ93C/?tag=tolees-21'
 descuento: '37.50'
-average: '13.730833333333317'
+average: '13.681599999999985'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

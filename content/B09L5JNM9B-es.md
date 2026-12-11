@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Padded Insole
-- Puma Branding
 - Padded Collar
+- Puma Branding
+- Padded Insole
 - Classic Fit
 
 [🛒 Comprar!!!]({{< param buyurl >}})

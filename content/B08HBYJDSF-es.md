@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Suela de tracción de goma flexible.
-- Ajuste de cuña con tacón oculto de 2,5 cm.
 - Empeine perforado de piel sintética suave “durabuck”.
 - Zapatillas con plantilla de espuma viscoelástica transpirable y cómoda.
+- Ajuste de cuña con tacón oculto de 2,5 cm.
+- Suela de tracción de goma flexible.
 - Entresuela acolchada de aire visible Skech-Air.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

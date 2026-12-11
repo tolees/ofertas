@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Material: cuero
+- Acabado: mate
 - Medidas: mediciones: longitud: 45 cm + 5 cm
 - Tipo de cierre: Garra de langosta
-- Acabado: mate
+- Material: cuero
 - De color negro
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

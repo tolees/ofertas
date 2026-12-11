@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Trolley American Tourister DASHPOP rosa unisex - MG5-90002
+- Tipo de producto: SUITCASE
 - Color: A490 Rosa Azúcar
 - Marca: American Tourister
-- Tipo de producto: SUITCASE
-- Trolley American Tourister DASHPOP rosa unisex - MG5-90002
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D54N3SBP{{</world>}}

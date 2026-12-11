@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Slip-Ins
-- Lavable a máquina
 - Zapato de regreso a clases
 - Plantilla de espuma viscoelástica refrigerada por aire
+- Slip-Ins
 - Tenis sin cordones con espuma viscoelástica refrigerada por aire, perfectos para el regreso a la escuela
+- Lavable a máquina
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D3HYT747{{</world>}}

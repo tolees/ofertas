@@ -28,14 +28,14 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Con prácticos bolsillos
-- Nuestro XX Chino se encuentra con los pantalones cargo
-- Se asienta en la cintura
-- Pierna recta
-- Ajuste holgado en cadera y muslos
-- Ajuste holgado, se ajusta cómodamente a las nalgas y los muslos
 - 100% algodón
+- Pierna recta
+- Se asienta en la cintura
+- Ajuste holgado, se ajusta cómodamente a las nalgas y los muslos
+- Ajuste holgado en cadera y muslos
+- Con prácticos bolsillos
 - Cremallera
+- Nuestro XX Chino se encuentra con los pantalones cargo
 - Lavado a máquina
 
 [🛒 Visítala!!!]({{< param buyurl >}})

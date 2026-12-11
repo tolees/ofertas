@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Horma clásica
-- Cierre con correas autoadherentes
 - Forro textil
+- Cierre con correas autoadherentes
+- Horma clásica
 - Forro textil
 - Empeine sintético
 

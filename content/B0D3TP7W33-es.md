@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Tipo de tacón Plano
 - Altura Tacón Medio (de 3 A 5 cm)
+- Material de la suela De goma
 - Material principal Sintético
 - Tipo de cierre Cordones
-- Material de la suela De goma
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D3TP7W33{{</world>}}

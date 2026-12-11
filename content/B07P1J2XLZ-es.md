@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Altura del tacón: 2 cm
-- Suela: Caucho
 - Cierre: cordones
-- Forma del talón: plano
-- Material interior: sintético
 - Parte superior: cuero
+- Material interior: sintético
+- Suela: Caucho
+- Forma del talón: plano
+- Altura del tacón: 2 cm
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07P1J2XLZ{{</world>}}

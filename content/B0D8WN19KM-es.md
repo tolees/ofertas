@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Etiqueta trasera de G-STAR hecha de un tejido de papel que imita a la piel
+- Bolsillos traseros profundos
 - Bolsillos delanteros, abertura amplia con botones a presión
 - Bolsillos con ribete y cierre a presión oculto en la parte delantera
-- Bolsillos traseros profundos
 - Bragueta de cremallera
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Horma clásica
-- Forro textil
-- Refuerzo y estabilizador del talón de TPU
 - Suela de goma
+- Horma clásica
+- Refuerzo y estabilizador del talón de TPU
 - Empeine de malla
+- Forro textil
 - Cierre de cordones
 
 [🛒 Visítala!!!]({{< param buyurl >}})

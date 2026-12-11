@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Bolsillos cargo multifuncionales en cada pernera
-- Bolsillos cargo multifuncionales en cada pernera
 - Un fit versátil que se entalla hasta el tobillo
+- Bolsillos cargo multifuncionales en cada pernera
+- Bolsillos cargo multifuncionales en cada pernera
 - Este producto es original Levis
 
 [🛒 Visítala!!!]({{< param buyurl >}})

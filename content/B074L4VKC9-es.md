@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Zapatillas deportivas con diseño de deslizamiento
 - Parte superior de punto de malla suave y plana con cordones elásticos en la parte delantera
-- Lavable a
 - Entresuela ligera y flexible que absorbe los golpes
+- Lavable a
+- Zapatillas deportivas con diseño de deslizamiento
 - Skechers Plantilla acolchada de espuma viscoelástica
 
 [🛒 Comprar!!!]({{< param buyurl >}})

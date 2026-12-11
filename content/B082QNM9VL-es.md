@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela original de gofre
 - Vans Marca Sidestripe
 - Construcción vulcanizada
 - Parte superior de doble costura para mayor durabilidad
+- Suela original de gofre
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B082QNM9VL{{</world>}}

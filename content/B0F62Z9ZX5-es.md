@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela de goma
-- Detalles de la marca PUMA
 - Ajuste normal
+- Detalles de la marca PUMA
+- Suela de goma
 - Con cordones
 - Material sintético
 

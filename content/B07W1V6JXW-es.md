@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Diseño superior casi sin costuras
-- Logotipo lateral S
-- Diseño de tenis de entrenamiento atlético con parte delantera elástica
 - Detalle metálico en el logotipo y ribete de la entresuela
+- Logotipo lateral S
 - Sutil malla con diseño de leopardo texturizado tono sobre tono para un aspecto elegante
+- Diseño de tenis de entrenamiento atlético con parte delantera elástica
+- Diseño superior casi sin costuras
 - Tejido de malla de punto texturizado suave de casi una pieza superior
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

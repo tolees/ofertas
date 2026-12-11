@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Gran durabilidad sobre la piel
 - Con Alcohol
+- Gran durabilidad sobre la piel
 - Fragancia para hombre.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

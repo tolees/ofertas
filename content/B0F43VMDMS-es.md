@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Estampado integral
+- Corte regular
 - Camiseta deportiva de Lonsdale
 - Fabricada con tejido mixto de alta calidad con elastano
 - Letras impresas en la parte delantera del pecho
-- Estampado integral
-- Corte regular
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F43VMDMS{{</world>}}

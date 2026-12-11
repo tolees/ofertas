@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'ADIDAS | BodyCare Relaunch Active Start | Gel de ducha | 400 ML'
-date: 2026-12-09 01:11:30
+date: 2026-12-10 20:10:01
 image: 'https://m.media-amazon.com/images/I/41J-VX-POQL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BN8FKY44/?tag=tolees-21'
 descuento: '39.34'
-average: '2.316756756756758'
+average: '2.2928205128205139'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cuello acanalado
-- Un aspecto original
-- G-Star Estampado crudo en el pecho
 - Ajuste cómodo
 - Cómodo de llevar
+- Un aspecto original
+- G-Star Estampado crudo en el pecho
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DK5BWNM5{{</world>}}

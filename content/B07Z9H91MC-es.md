@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Incluye pilas
 - Edad recomendada: a partir de 1 mes
 - Con música
-- Incluye pilas
 - Juguete para niños
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

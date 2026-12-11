@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Camisa || Puños de las mangas || Cuello Redondo Cuello Camiseta || Parche de etiqueta
-- Ajuste : Regular
-- Ropa casual, Ropa Rockera
 - Camisa de Franela con las siguientes características:
+- Ropa casual, Ropa Rockera
 - Descubre todas las marcas de EMP!
+- Ajuste : Regular
+- Camisa || Puños de las mangas || Cuello Redondo Cuello Camiseta || Parche de etiqueta
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00BMLJHHS{{</world>}}

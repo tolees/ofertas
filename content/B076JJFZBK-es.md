@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Proporciona protección frente al calor
-- Proporciona un brillo óptimo y añadiendo cuerpo al peinado
 - Fijación nivel 2
+- Proporciona un brillo óptimo y añadiendo cuerpo al peinado
+- Proporciona protección frente al calor
 - Aplicar sobre el cabello húmedo, enrollar los mechones en el cepillo y secar con secador
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

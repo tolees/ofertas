@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bordado de G-Star RAW en el pecho
-- Proporciona comodidad
 - Cuello y sisas rematados con un ribete
+- Proporciona comodidad
 - Una mirada original
+- Bordado de G-Star RAW en el pecho
 - Paquete de dos
 
 [🛒 Comprar!!!]({{< param buyurl >}})

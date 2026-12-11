@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Lace closure
-- EVA midsole
 - Leather upper
 - High-abrasion-resistant rubber outsole Textile lining
+- Lace closure
+- EVA midsole
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DMPKJSKY{{</world>}}

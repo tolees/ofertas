@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'FOREO UFO Call it a Night mascarilla facial activa para piel seca y envejecida pack de 7 revitaliza y nutre ginseng y aceite de oliva cruelty free compatible con todos los dispositivos UFO'
-date: 2026-11-30 21:44:40
+date: 2026-12-10 14:21:39
 image: 'https://m.media-amazon.com/images/I/51VNTa2Y8EL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07B8K64VY/?tag=tolees-21'
 descuento: '50.96'
-average: '7.5730000000000057'
+average: '7.4923809523809579'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

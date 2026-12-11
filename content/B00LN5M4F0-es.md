@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Número de modelo: T24495
-- Difícil de volcar
 - Cerámica
+- Difícil de volcar
 - Apto para lavavajillas
+- Número de modelo: T24495
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00LN5M4F0{{</world>}}

@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Cómodo de llevar
-- Este es un producto auténtico y original Geox
 - Este estilo ha sido producido de manera sostenible
+- Este es un producto auténtico y original Geox
 - asegura un ajuste óptimo
 
 [🛒 Aquí!!!]({{< param buyurl >}})

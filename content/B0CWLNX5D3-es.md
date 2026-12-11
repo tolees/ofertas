@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Agradable al tacto prendas de punto de algodón
-- Cuello redondo
-- Logotipo TNF en el pecho.
-- Pequeño logotipo de TNF en la parte delantera
 - Camiseta raglán de manga corta
+- Pequeño logotipo de TNF en la parte delantera
+- Cuello redondo
+- Agradable al tacto prendas de punto de algodón
+- Logotipo TNF en el pecho.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CWLNX5D3{{</world>}}

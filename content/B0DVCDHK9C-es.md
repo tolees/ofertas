@@ -29,11 +29,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Desigual
+- Manga: Larga
 - Bolsillos delanteros
 - Multicolor
-- Cintura con goma elástica
-- Manga: Larga
 - Cuello: de Camisa
+- Cintura con goma elástica
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DVCDHK9C{{</world>}}

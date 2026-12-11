@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre de cremallera y botón
 - Etiqueta G-STAR en la parte trasera
 - Diseño con cinco bolsillos
+- Cierre de cremallera y botón
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F4XDX8K7{{</world>}}

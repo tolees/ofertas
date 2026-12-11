@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Espuma viscoelástica refrigerada por aire
-- Lavable a máquina
-- Flex
 - Ultra Go
+- Flex
+- Lavable a máquina
 - Almohada para el talón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

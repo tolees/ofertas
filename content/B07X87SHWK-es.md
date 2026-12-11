@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Parte superior: cuero
-- Forma del talón: plano
-- Suela: goma
 - Material interior: sintético
+- Forma del talón: plano
+- Parte superior: cuero
+- Suela: goma
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07X87SHWK{{</world>}}

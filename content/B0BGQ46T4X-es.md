@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Adjuntar
 - Plano
-- Punta redonda
+- Adjuntar
 - Tanga
+- Punta redonda
 - Sintético
 - Caucho
 

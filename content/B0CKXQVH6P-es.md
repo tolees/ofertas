@@ -28,15 +28,15 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte clásico
-- Peso: 306 g (talla 42 1/2)
 - Suela de goma
+- Peso: 306 g (talla 42 1/2)
+- Plantilla Cloudfoam Plus
+- Corte clásico
+- Mediasuela Bounce 2.0
+- Empeine de malla
 - Cierre de cordones
 - Drop de la mediasuela: 5 mm (talón: 29 mm, antepié: 24 mm)
 - Drop: 5 mm (talón: 29 mm / antepié: 24 mm)
-- Mediasuela Bounce 2.0
-- Empeine de malla
-- Plantilla Cloudfoam Plus
 - Forro textil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

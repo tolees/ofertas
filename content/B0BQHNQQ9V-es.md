@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tres pares por paquete
 - Puntera sin costuras
 - Refuerzo en el arco plantar
 - Largo hasta el tobillo
+- Tres pares por paquete
 - 51% algodón / 46% poliéster reciclado / 2% elastán / 1% nailon
 
 [🛒 Comprar!!!]({{< param buyurl >}})

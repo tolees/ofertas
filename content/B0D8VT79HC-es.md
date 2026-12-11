@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Tela elástica
+- Pack de 1 para hombre
 - De secado rápido
 - La base para look
-- Pack de 1 para hombre
 - Rematado con la icónica marca PUMA
-- Tela elástica
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D8VT79HC{{</world>}}

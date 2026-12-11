@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Gorilla Wear, La marca para culturismo, fitness, estilo de vida y artes marciales
-- Instrucciones de cuidado: lavar a 30 °C, ciclo normal, no usar lejía, no secar en secadora, no planchar en caliente (110 °C), precaución al planchar con vapor, no limpiar en seco
 - Pantalones de chándal cómodos y ajustados.
+- Instrucciones de cuidado: lavar a 30 °C, ciclo normal, no usar lejía, no secar en secadora, no planchar en caliente (110 °C), precaución al planchar con vapor, no limpiar en seco
+- Gorilla Wear, La marca para culturismo, fitness, estilo de vida y artes marciales
 - Color: rojo y negro
 - Ajuste: corte ajustado
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'by Amazon Gel de ducha Miel y Leche 2 x 500ml'
-date: 2026-12-09 08:49:26
+date: 2026-12-10 20:45:38
 image: 'https://m.media-amazon.com/images/I/414IboSKSSL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

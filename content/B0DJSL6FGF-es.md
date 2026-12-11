@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cierre ajustable en la nuca
 - Talla única
+- Cierre ajustable en la nuca
 - 100% algodón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

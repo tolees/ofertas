@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Bolsillos traseros cuadrados con cierre de botones
-- Bolsillos moldeados, bolsillo para monedas en la costura
 - Bragueta con cremallera
+- Bolsillos moldeados, bolsillo para monedas en la costura
 - Pliegues en el frente
 - Trabillas para cinturón en la cintura, trabilla horizontal trasera
 

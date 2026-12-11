@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Body con las siguientes características:
-- Merch para fans y divertido
-- Lencería, Ropa de Calle
 - Body || Materiales de larga duración || Altura del tacón: /
+- Lencería, Ropa de Calle
+- Merch para fans y divertido
+- Body con las siguientes características:
 - Descubre todas las marcas de EMP!
 
 [🛒 Visítala!!!]({{< param buyurl >}})

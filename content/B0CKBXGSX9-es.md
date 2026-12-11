@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Panel en los hombros
-- Puños ajustables con cierre de botón
 - Cuello de camisa
+- Puños ajustables con cierre de botón
+- Panel en los hombros
 - Cierre de botones
 - Bolsillos con solapa en el pecho con cierre de botón
 

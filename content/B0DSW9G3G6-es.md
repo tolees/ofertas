@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Una mirada original
-- Proporciona comodidad
-- Etiqueta de G-STAR en la parte trasera, hecha de un tejido de papel que imita a la piel
 - Bragueta de botones
+- Proporciona comodidad
+- Una mirada original
+- Etiqueta de G-STAR en la parte trasera, hecha de un tejido de papel que imita a la piel
 - Cinco bolsillos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

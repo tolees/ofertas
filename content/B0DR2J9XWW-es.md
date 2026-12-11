@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Para líquidos fríos o calientes
 - Taza para beber
 - Tiene detalles distintivos de la marca "MR WONDERFUL"
-- Para líquidos fríos o calientes
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DR2J9XWW{{</world>}}

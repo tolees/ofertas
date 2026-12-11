@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Corte recto
 - Corte ajustado
+- Corte recto
 - Composición: 77% algodón 21% poliéster 2% elastano
 
 [🛒 Visítala!!!]({{< param buyurl >}})

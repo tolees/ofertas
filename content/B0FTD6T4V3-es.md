@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ideal como regalo o autorregalo irresistible
-- Tamaño práctico para llevar siempre contigo
 - Incluye monedero.
 - Materiales de calidad y toque Mr. Wonderful
+- Ideal como regalo o autorregalo irresistible
+- Tamaño práctico para llevar siempre contigo
 - Set de libreta A5 + monedero + boli borrable con diseño único y lleno de personalidad
 
 [🛒 Aquí!!!]({{< param buyurl >}})

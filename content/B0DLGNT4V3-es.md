@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Clair Obscur: Expedition 33'
-date: 2026-12-09 18:25:50
+date: 2026-12-11 11:41:57
 image: 'https://m.media-amazon.com/images/I/511hD+p7gmL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DLGNT4V3/?tag=tolees-21'
 descuento: '42.39'
-average: '35.826562499999945'
+average: '35.648484848484792'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

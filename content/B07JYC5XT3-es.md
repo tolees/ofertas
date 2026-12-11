@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'CHUPA CHUPS Caramelo con Palo Sabores Variados Pack Ahorro 120 Piruletas'
-date: 2026-12-09 03:51:49
+date: 2026-12-10 15:50:42
 image: 'https://m.media-amazon.com/images/I/41Uo33vafkL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07JYC5XT3/?tag=tolees-21'
 descuento: '42.61'
-average: '15.040869565217232'
+average: '14.964166666666515'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

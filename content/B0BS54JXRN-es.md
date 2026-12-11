@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bolsillos con solapa y un solo bolsillo en el pecho
 - Blazer de un solo pecho con solapa que cae
+- Bolsillos con solapa y un solo bolsillo en el pecho
 - Se cierra con dos botones
 
 [🛒 Comprar!!!]({{< param buyurl >}})

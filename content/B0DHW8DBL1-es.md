@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Forro textil
 - Empeine de ante
-- Fiel a la talla
+- Forro textil
 - Suela de goma vulcanizada
+- Fiel a la talla
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DHW8DBL1{{</world>}}

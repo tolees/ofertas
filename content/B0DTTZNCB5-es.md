@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- punta redonda
 - cierre cremallera
 - Material : piel
-- punta redonda
 - Plantilla acolchada
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

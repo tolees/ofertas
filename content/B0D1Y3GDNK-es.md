@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre de cremallera
-- Puños y cintura acanalados
 - Bolsillos con ribete en la cintura
+- Puños y cintura acanalados
 - Cuello alzado
+- Cierre de cremallera
 - Bordado de G-STAR en el pecho
 
 [🛒 Aquí!!!]({{< param buyurl >}})

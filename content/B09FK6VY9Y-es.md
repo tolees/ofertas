@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ajuste : Regular
 - Básicos
-- Camiseta con las siguientes características:
-- Camiseta Mujer || Ajuste normal || Cuello Redondo || Material duradero
+- Ajuste : Regular
 - Descubre todas las marcas de EMP!
+- Camiseta Mujer || Ajuste normal || Cuello Redondo || Material duradero
+- Camiseta con las siguientes características:
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09FK6VY9Y{{</world>}}

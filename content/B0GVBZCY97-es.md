@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Disponible en 3 colores.
+- Perfecta para la piscina o la playa.
 - Toalla unisex de rayas confeccionada en algodón combinada con dos colores.
 - Mide 1.72 cm de largo.
-- Perfecta para la piscina o la playa.
 - Cuenta con detalle de colgador a contraste en lateral.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

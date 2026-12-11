@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ajuste de cuña
-- MF refrigerado por aire
 - Goldcrown
-- Skech-Air
+- MF refrigerado por aire
 - Collab
+- Ajuste de cuña
+- Skech-Air
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DDTGL73T{{</world>}}

@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Alimentos para mascotas
-- Contiene pescado blanco
 - Para felinos
+- Contiene pescado blanco
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B003TOKSVA{{</world>}}

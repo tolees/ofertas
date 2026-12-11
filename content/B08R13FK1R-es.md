@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tejido: tejido suave, elástico y resistente
-- Tiene manga corta
-- Serigrafía estampada en el pecho
 - De secado rápido
+- Serigrafía estampada en el pecho
+- Tiene manga corta
+- Tejido: tejido suave, elástico y resistente
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B08R13FK1R{{</world>}}

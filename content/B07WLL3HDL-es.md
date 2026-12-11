@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Tela seca
-- Ajuste regular
 - Ropa deportiva
+- Ajuste regular
 - Modelo: BV6883
 
 [🛒 Aquí!!!]({{< param buyurl >}})

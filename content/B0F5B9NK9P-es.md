@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Tres pares por paquete
 - 59% algodón, 37% poliéster, 3% elastano, 1% PA6 (100% reciclado)
 - Diseño con amortiguación
-- Tres pares por paquete
 - Media caña
 
 [🛒 Comprar!!!]({{< param buyurl >}})

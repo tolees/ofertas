@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Dobladillo y puños con punto acanalado
-- 2 estampados con el logo en el pecho
 - tejido: tejido en mezcla de algodón y poliéster
+- Dobladillo y puños con punto acanalado
 - Corte: corte normal, clásico, cómodo
+- 2 estampados con el logo en el pecho
 - Bolsillos: bolsillo amplio
 
 [🛒 Aquí!!!]({{< param buyurl >}})

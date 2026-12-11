@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Braun NEVO Afeitadora Eléctrica Hombre NEVO11005C Plata | Máquina de Afeitar con Tecnología AeroTouch Centro de Limpieza NEVO Care Y Estuche de Viaje Resistente al Agua Recargable'
-date: 2026-11-24 12:29:41
+date: 2026-12-10 22:20:52
 image: 'https://m.media-amazon.com/images/I/51X1WJNg8BL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,9 +9,9 @@ author: 'tole.es'
 slug: 'B0H1YH41XZ-es Braun NEVO Afeitadora Eléctrica Hombre NEVO11005C Plata |...'
 sku: 'B0H1YH41XZ-es'
 tags: [ '🇪🇸', ]
-actualPrice: 399.99 EUR
+actualPrice: 399.98 EUR
 currency: EUR
-price: 399.99
+price: 399.98
 comparePrice: 669.99 EUR
 prodname: 'Braun NEVO Afeitadora Eléctrica Hombre NEVO11005C Plata | Máquina de Afeitar con Tecnología AeroTouch Centro de Limpieza NEVO Care Y Estuche de Viaje Resistente al Agua Recargable'
 country: 'es'
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H1YH41XZ/?tag=tolees-21'
 descuento: '40.30'
-average: '342.59111111111093'
+average: '353.02545454545435'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

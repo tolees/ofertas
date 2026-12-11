@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Modelo con plataforma
+- Plantilla SOFTFOAM
 - Suela de goma rugosa
 - Horma estándar
 - Exterior de piel
-- Plantilla SOFTFOAM
+- Modelo con plataforma
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DJ9KVQ16{{</world>}}

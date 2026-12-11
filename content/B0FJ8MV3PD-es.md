@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre con clip ajustable, para un ajuste seguro
-- Marca G-STAR Originals en la parte delantera
 - Espalda de malla transpirable para ventilación
 - Visera curvada para protección solar
+- Cierre con clip ajustable, para un ajuste seguro
+- Marca G-STAR Originals en la parte delantera
 - Parte delantera con paneles con acabado vaquero
 
 [🛒 Aquí!!!]({{< param buyurl >}})

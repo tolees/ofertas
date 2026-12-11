@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'dreame Matrix10 Pro Robot Aspirador 30.000 Pa Base Cambio de Mopas | Compartimento de 3 Soluciones Sin Enredos Supera Obstáculos 4 cm Evita +280 Tipos de Objetos Autolimpieza a 100 °C'
-date: 2026-12-09 17:48:48
+date: 2026-12-10 20:48:22
 image: 'https://m.media-amazon.com/images/I/41qBuyKTPUL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H1JC29D3/?tag=tolees-21'
 descuento: '45.05'
-average: '688.09090909090924'
+average: '676.50000000000011'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

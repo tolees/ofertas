@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Un clásico vaquero ajustado de cinco bolsillos
-- 99 % algodón, 1 % elastano
 - Es estrecho a través del asiento y el muslo para una silueta moderna
+- 99 % algodón, 1 % elastano
+- Un clásico vaquero ajustado de cinco bolsillos
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FGJQP9V7{{</world>}}

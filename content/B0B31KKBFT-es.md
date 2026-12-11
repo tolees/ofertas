@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela de goma que no deja marcas
 - Cierre autoadherente
 - Horma clásica
+- Suela de goma que no deja marcas
 - Forro textil
 - Parte de piel sintética
 

@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - en muchos bellos colores y muchos formatos
 - adecuado para un paspartú
-- con el soporte hasta el tamaño 20 x 25 cm
 - Marco de plástico de gran valor con el perfil rectangular
+- con el soporte hasta el tamaño 20 x 25 cm
 - perfil ligeramente redondeado
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

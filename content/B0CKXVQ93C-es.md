@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cordones elásticos y cierre autoadherente
-- Horma clásica
-- Puntera de ante
 - Forro textil
+- Puntera de ante
+- Horma clásica
 - Empeine de piel
+- Cordones elásticos y cierre autoadherente
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CKXVQ93C{{</world>}}

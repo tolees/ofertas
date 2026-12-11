@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Logotipo PUMA Cat en la parte derecha del pecho
 - Algodón 100 %
-- Cuello redondo
 - Manga corta
+- Cuello redondo
 - Al comprar productos de algodón de PUMA, apoyas un cultivo de algodón más sostenible. Más información en PUMA.COM/FOREVERBETTER
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

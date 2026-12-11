@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- PROTECCIÓN HELLY TECH
 - Impermeable, a prueba de viento y transpirable.
-- Costura completamente sellada
-- construcción de 2 capas
 - Tratamiento de repelencia al agua duradera (DWR)
+- construcción de 2 capas
+- Costura completamente sellada
+- PROTECCIÓN HELLY TECH
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BKLQKMMK{{</world>}}

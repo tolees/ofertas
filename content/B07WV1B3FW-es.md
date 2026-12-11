@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- abierto para llevar
 - Cuello de solapa
-- Perfecto para la oficina, en tu tiempo libre o para ocasiones festivas
 - Fantástica chaqueta para mujer para looks elegantes
+- Perfecto para la oficina, en tu tiempo libre o para ocasiones festivas
 - Brazos largos de 3/4 con efecto arrugado
+- abierto para llevar
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07WV1B3FW{{</world>}}

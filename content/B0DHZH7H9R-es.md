@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Horma clásica
-- Empeine de material sintético
 - Forro de material sintético
-- Suela de goma
 - Cierre de cordón elástico con correas autoadherentes
+- Suela de goma
+- Empeine de material sintético
+- Horma clásica
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DHZH7H9R{{</world>}}

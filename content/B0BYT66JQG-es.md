@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Gillette Venus Comfortglide Breeze Cuchillas de Afeitar Mujer Pack de 10 | Recambios para Maquinilla de Afeitar Mujer con 3 Hojas para Una Depilación Suave Apurada Y Duradera'
-date: 2026-12-09 16:12:49
+date: 2026-12-11 06:20:18
 image: 'https://m.media-amazon.com/images/I/41bRw6szjiL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BYT66JQG/?tag=tolees-21'
 descuento: '48.66'
-average: '23.11865671641802'
+average: '22.998985507246484'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

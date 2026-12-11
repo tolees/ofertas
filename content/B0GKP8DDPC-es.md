@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Pepe Jeans Denver Cartera Horizontal con Cierre de Clic Azul 11x8 5x1 cms Piel by Joumma Bags'
-date: 2026-11-14 13:50:38
+date: 2026-12-10 19:58:58
 image: 'https://m.media-amazon.com/images/I/41C7GUfWjEL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

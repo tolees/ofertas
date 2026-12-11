@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Fossil Reloj para hombre Grant movimiento cronógrafo de cuarzo caja de acero inoxidable ahumado de 44 mm con correa de piel auténtica FS5061'
-date: 2026-12-09 18:30:02
+date: 2026-12-10 20:46:28
 image: 'https://m.media-amazon.com/images/I/41CSUnDgAmL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B00STAYV6C/?tag=tolees-21'
 descuento: '53.02'
-average: '90.419333333333356'
+average: '89.12176470588237'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

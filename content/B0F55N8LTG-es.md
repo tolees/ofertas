@@ -29,12 +29,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Corte clásico
-- Bolsillo canguro
 - Primegreen
-- 70% algodón / 30% poliéster (reciclado)
 - Interior cepillado
+- Bolsillo canguro
 - Contiene al menos un 70% de materiales reciclados y renovables
 - Capucha con cordón ajustable
+- 70% algodón / 30% poliéster (reciclado)
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F55N8LTG{{</world>}}

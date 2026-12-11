@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Suave tejido vaquero de punto
 - Bolsillos practicos
-- Cadera: Corte slim
 - Cintura regulable
+- Cadera: Corte slim
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09M7VHG1G{{</world>}}

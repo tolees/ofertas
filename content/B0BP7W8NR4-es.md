@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Calcetines elásticos
 - Paquete de dos pares
 - Logotipo de adidas
-- Calcetines elásticos
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BP7W8NR4{{</world>}}

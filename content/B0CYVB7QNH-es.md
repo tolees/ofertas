@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Mediasuela de EVA ligera
-- Horma clásica
 - Forro textil
 - Cierre de cordones
 - Diseño acolchado
+- Horma clásica
+- Mediasuela de EVA ligera
 - Parte superior de malla perforada
 
 [🛒 Visítala!!!]({{< param buyurl >}})

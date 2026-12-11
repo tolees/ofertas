@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Kiehl’s Hydro Plumping Re-Texturizing Serum Concentrate sérum 50ml'
-date: 2026-11-02 19:54:32
+date: 2026-12-10 22:20:35
 image: 'https://m.media-amazon.com/images/I/2151T5bpdaL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

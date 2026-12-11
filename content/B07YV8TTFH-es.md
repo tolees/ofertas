@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Manga larga
 - Una mirada original
 - Un ajuste cómodo
+- Manga larga
 - Diseño con capucha
 - Proporciona comodidad
 

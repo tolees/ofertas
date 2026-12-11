@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Suela: etilvinilacetato
 - Parte superior: cuero
-- Material interior: N/A
+- Suela: etilvinilacetato
 - Forma del tacón: sin tacón
+- Material interior: N/A
 - Cierre: pull-on
 
 [🛒 Visítala!!!]({{< param buyurl >}})

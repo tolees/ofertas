@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - __Parte superior:__ parte superior en cuero, nobuk o malla (dependiendo del color)
 - Tejido interior de malla, mayor confort
+- Logo de TPR moldeado en el panel lateral
 - __Parte superior:__ parte superior con múltiples paneles
 - Lengüeta y cuello acolchados con espuma para mayor confort y sujeción
-- Logo de TPR moldeado en el panel lateral
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07SRSV83L{{</world>}}

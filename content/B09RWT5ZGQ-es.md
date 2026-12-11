@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Sudadera con capucha para un espacio óptimo de movimiento.
 - Color: negro
 - Instrucciones de cuidado: lavar a 30 °C, lavado normal, no usar lejía, no secar en secadora, no planchar, no lavar en seco
-- Sudadera con capucha para un espacio óptimo de movimiento.
 - Corte (corte: corte estándar
 - Gorilla Wear, La marca de culturismo, fitness, estilo de vida y artes marciales
 

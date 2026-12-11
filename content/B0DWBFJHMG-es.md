@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Fit: Regular
 - Color: Liso
 - Capucha extraíble
-- Manga: Larga
-- Desigual
 - Bolsillos delanteros
+- Fit: Regular
+- Desigual
+- Manga: Larga
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DWBFJHMG{{</world>}}

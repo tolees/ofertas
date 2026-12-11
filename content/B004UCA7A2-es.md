@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Elegante cuerpo curvo
 - Calculadora de sobremesa de 12 dígitos compacta
+- Elegante cuerpo curvo
 - Amplias funciones de cálculo financiero y de impuestos
-- Más respetuosa con el medio ambiente gracias al uso de material reciclado de productos de Canon en algunas piezas de plástico
 - Tecla de comprobación automática de 120 pasos de cálculo memorizados
+- Más respetuosa con el medio ambiente gracias al uso de material reciclado de productos de Canon en algunas piezas de plástico
 - Función de apagado automático para ahorrar energía
 
 [🛒 Visítala!!!]({{< param buyurl >}})

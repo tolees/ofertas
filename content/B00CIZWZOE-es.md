@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuadrada
-- Acabado efecto de madera
-- Tacos de goma en la base, mayor estabilidad y fijación
-- Antideslizante
-- Tarima ducha plástico, acabado efecto madera; antideslizante
 - Explora nuestra gama de productos
+- Tacos de goma en la base, mayor estabilidad y fijación
+- Cuadrada
+- Tarima ducha plástico, acabado efecto madera; antideslizante
+- Antideslizante
+- Acabado efecto de madera
 - Protección anti-uva, tambien apta para exterior; multiusos
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

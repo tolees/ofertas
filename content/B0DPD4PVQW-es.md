@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - El 100% del cuero de este producto proviene de curtidurías que reciben la certificación Leather Working Group Gold o Silver
-- Tacón apilado de 3 pulgadas
 - Elaborado en piel con relieve de serpiente y suela.
+- Tacón apilado de 3 pulgadas
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DPD4PVQW{{</world>}}

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Polo TeamGOAL
 - Producto cómodo
 - Duradero y resistente
+- Polo TeamGOAL
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0C4PNYRWF{{</world>}}

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- No asoman por encima de la zapatilla
 - Refuerzo en el arco plantar
-- Puntera sin costuras
 - Tres pares por paquete
+- Puntera sin costuras
+- No asoman por encima de la zapatilla
 - 57% algodón / 37% poliéster reciclado / 3% elastodieno / 2% elastán / 1% nailon reciclado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

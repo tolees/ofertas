@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Pepe jeans Logotipo
 - Uso versátil
+- Pepe jeans Logotipo
 - Estilo contemporáneo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

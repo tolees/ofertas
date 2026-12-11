@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Forro textil
 - Mediasuela de aspecto vulcanizado
+- Forro textil
 - Horma clásica
 - Parte de nobuk sintético
 

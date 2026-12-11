@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Chaqueta ligera
 - Cremallera completa
+- Chaqueta ligera
 - Chaqueta con capucha
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- __Marca:__ Etiqueta tejida Billabong recortada
 - Otras características: impresión gráfica en la parte delantera
+- __Marca:__ Etiqueta tejida Billabong recortada
 - Tela: tejido de punto de algodón [160 g/m2]
 
 [🛒 Comprar!!!]({{< param buyurl >}})

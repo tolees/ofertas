@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Perfil FlankTraction
-- Cromo vanadio
-- Satinado mate
-- 6 cantos
 - En un resistente maletín de plástico
+- 6 cantos
+- Perfil FlankTraction
+- Satinado mate
+- Cromo vanadio
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00DEGW6D6{{</world>}}

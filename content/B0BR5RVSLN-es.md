@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Diseño ligero
 - Marca: Billabong
 - Cuello redondo
+- Diseño ligero
 - Manga corta
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

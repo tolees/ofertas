@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Estilo: tallado.
 - Tipo de tamaño especial: estándar
-- Ajuste: a medida
-- Camisa lisa con cuello pequeño
 - Ajuste: ajustado
+- Estilo: tallado.
+- Camisa lisa con cuello pequeño
+- Ajuste: a medida
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08Q3B34YK{{</world>}}

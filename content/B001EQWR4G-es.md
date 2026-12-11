@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Descripción del artículo: bloc escolar.
-- Tipo de perforación: encolado en la parte superior.
 - Tipo de producto: diseño de Brunnen.
 - Perforación: 4 agujeros.
+- Descripción del artículo: bloc escolar.
+- Tipo de perforación: encolado en la parte superior.
 - Tipo de encuadernación: encolado en la parte superior.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

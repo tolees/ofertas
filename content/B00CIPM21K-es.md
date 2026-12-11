@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tipo de tacón: Plano
 - Revestimiento: Sintético
-- Material de la suela: Sintético
-- Cierre: Cordones
 - Material exterior: Cuero
+- Cierre: Cordones
+- Tipo de tacón: Plano
+- Material de la suela: Sintético
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00CIPM21K{{</world>}}

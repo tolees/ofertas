@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Vuela por el tiempo y protege la historia de Dragon Ball!
 - Te esperan batallas frenéticas, 60 FPS y unos alucinantes gráficos en alta definición
 - Revive momentos emblemáticos de Dragon Ball
-- Vuela por el tiempo y protege la historia de Dragon Ball!
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07SK92TPD{{</world>}}

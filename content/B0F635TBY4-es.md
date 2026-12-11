@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Parte superior sintética y de cuero
 - Diseño actualizado de eyestay
+- Parte superior sintética y de cuero
 - Cuello cosido y acolchado
 
 [🛒 Comprar!!!]({{< param buyurl >}})

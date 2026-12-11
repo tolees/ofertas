@@ -1,7 +1,7 @@
 ---
 layout: post
 title: '1906 - Reserva Especial Cerveza Lager Extra 24 Latas x 33 cl | Maltas Pilsen y Tostada Lúpulo Perle Notas de Café y Caramelo Color Ámbar 6 5% Volumen de Alcohol'
-date: 2026-12-08 23:16:51
+date: 2026-12-10 12:51:26
 image: 'https://m.media-amazon.com/images/I/51aJrhFEcBL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B086KCDWJ9/?tag=tolees-21'
 descuento: '36.55'
-average: '19.484014598539982'
+average: '19.467094430992574'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

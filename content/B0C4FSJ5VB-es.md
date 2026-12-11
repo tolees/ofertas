@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tratamiento anti acné
 - Producto de calidad óptima
+- Tratamiento anti acné
 - Fácil de aplicar
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

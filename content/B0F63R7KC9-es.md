@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Cierre con cordones
 - Puntera redondeada
 - Ofrecen comodidad en cada zancada
-- Cierre con cordones
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F63R7KC9{{</world>}}

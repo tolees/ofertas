@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Incluye: 5 brocas para metal, Ø 3/4/5/6/8 mm; 5 brocas para piedra, Ø 3/4/5/6/8 mm 5 brocas para madera, Ø 3/4/5/6/8 mm
-- Práctico depósito de plástico con una buena disposición de los accesorios que contiene
-- Apropiado para todas las marcas de herramientas eléctricas
-- 5 brocas para metal de acero ultrarrápido para obtener orificios precisos
-- Aviso de seguridad: en función de la aplicación, adoptar las medidas de seguridad laboral adecuadas
 - 5 brocas para madera resistentes con punta centradora
+- 5 brocas para metal de acero ultrarrápido para obtener orificios precisos
+- Práctico depósito de plástico con una buena disposición de los accesorios que contiene
+- Aviso de seguridad: en función de la aplicación, adoptar las medidas de seguridad laboral adecuadas
+- Incluye: 5 brocas para metal, Ø 3/4/5/6/8 mm; 5 brocas para piedra, Ø 3/4/5/6/8 mm 5 brocas para madera, Ø 3/4/5/6/8 mm
+- Apropiado para todas las marcas de herramientas eléctricas
 - 5 brocas para piedra con punta de metal duro resistente a la percusión
 
 [🛒 Visítala!!!]({{< param buyurl >}})

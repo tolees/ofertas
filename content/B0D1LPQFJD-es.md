@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- parte superior delgada hecha de una mezcla de cueros
 - Banda de rodadura adherente y resistente a la abrasión
+- parte superior delgada hecha de una mezcla de cueros
 - punta perforada
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

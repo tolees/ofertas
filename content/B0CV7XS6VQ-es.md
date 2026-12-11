@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- De 0 a 2 años
 - Ergonómica
 - 3,5- 13kg, desde 53cm
+- De 0 a 2 años
 - Ajustable
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

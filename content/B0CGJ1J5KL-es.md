@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Cooler Master Hyper 212 Black Disipador de CPU – Acabado Aluminio 4 Tubos de Calor de Contacto Directo Continuo Compacto Ventilador SickleFlow 120 Edge Soporte LGA1700 y AM5 – Negro'
-date: 2026-12-09 11:09:56
+date: 2026-12-10 12:46:46
 image: 'https://m.media-amazon.com/images/I/510Z25PkHSL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CGJ1J5KL/?tag=tolees-21'
 descuento: '35.58'
-average: '22.05125'
+average: '20.602999999999998'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Diseño moderno y deportivo
 - Parte superior de malla transpirable diseñada con ajuste seguro
-- Suela en forma de flecha para transiciones rápidas
+- Diseño moderno y deportivo
 - Versátil para correr y uso diario.
+- Suela en forma de flecha para transiciones rápidas
 - ADN sensible BioMoGo para viajes suaves
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

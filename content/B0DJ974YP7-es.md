@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Zoned rubber traction
 - Softfoam+ sockliner
 - Puma branding details
-- Zoned rubber traction
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DJ974YP7{{</world>}}

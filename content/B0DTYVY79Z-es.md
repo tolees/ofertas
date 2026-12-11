@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - elástico en el empeine
-- Sneaker tipo bailarina abierta
-- plantilla extraíble
 - terciopelo
+- plantilla extraíble
+- Sneaker tipo bailarina abierta
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DTYVY79Z{{</world>}}

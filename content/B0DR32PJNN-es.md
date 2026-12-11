@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Chaqueta vaquera
 - Composición: 100% algodón
+- Chaqueta vaquera
 - Ajuste: regular
 - Tipo de estiramiento: no elástico
 - Instrucciones de cuidado: lavable a máquina

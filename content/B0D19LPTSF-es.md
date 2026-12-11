@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bolsillo canguro
 - Corte clásico
+- Bolsillo canguro
 - 55% algodón / 36% poliéster (reciclado) / 9% viscosa
 - Capucha con cordón ajustable
 

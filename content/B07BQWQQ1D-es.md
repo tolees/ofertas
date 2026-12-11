@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Long Sleeve
-- Loose Fit
 - Rib knit crew neck
 - Carhartt "Signature Logo" soft hand plastisol graphic print on left sleeve
+- Loose Fit
+- Long Sleeve
 - Rib knit cuffs
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

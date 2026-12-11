@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Medidas: tamaño estándar
 - Descubre todas las marcas de EMP! El regalo de Navidad perfecto
-- Vaqueros || Merch para fans y divertido || Patrón: Liso
 - Básicos, Ropa casual, Ropa de Calle
+- Vaqueros || Merch para fans y divertido || Patrón: Liso
+- Medidas: tamaño estándar
 - Tejanos con las siguientes características:
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

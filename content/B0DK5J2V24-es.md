@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - G-Star Etiqueta RAW trasera, fabricada con material de papel similar a la piel
-- Diseño de 5 bolsillos
 - Un ajuste cómodo
+- Diseño de 5 bolsillos
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DK5J2V24{{</world>}}

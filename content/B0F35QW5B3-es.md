@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- La tecnología de control de olores minimiza el olor
 - Material que capilariza el sudor y se seca rápidamente
 - Tejido UA Tech de secado rápido, ultrasuave y de tacto más natural
+- La tecnología de control de olores minimiza el olor
 - UA Tech es nuestro equipo de entrenamiento original: suelto, ligero y te mantiene fresco
 
 [🛒 Aquí!!!]({{< param buyurl >}})

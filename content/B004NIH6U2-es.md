@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Se puede usar en lavavajillas
 - Silicona platino 100%
+- Se puede usar en lavavajillas
 - Facil limpieza y desmoldado por sus propiedades antiadherentes
 - Soporta altas temperaturas:220ºC
 

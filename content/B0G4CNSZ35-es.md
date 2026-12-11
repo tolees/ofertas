@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Braun Depiladora Luz Pulsada Silk·Expert Pro 5 PL5321 Blanco/Oro | IPL Depilación Láser en Casa Eliminación del Vello Depiladora Laser con Cabezal de Precisión Y Accesorios'
-date: 2026-11-29 14:05:34
+date: 2026-12-11 06:41:32
 image: 'https://m.media-amazon.com/images/I/51o5p7Yj5iL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0G4CNSZ35/?tag=tolees-21'
 descuento: '47.68'
-average: '390.92428571428519'
+average: '398.54999999999961'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

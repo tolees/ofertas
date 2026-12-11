@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Numero de piezas: 1.0
 - 1.4 3.8 2.1 juego de adaptadores, 6 unid.
 - Una unidad
-- Numero de piezas: 1.0
 - Producto de alta calidad
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Diseñó apoyar el drenaje del agua
-- Platillo rectangular
 - Varios colores y tamaños complementan la maceta Venezia XL
+- Platillo rectangular
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0851BXS4G{{</world>}}

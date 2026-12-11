@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Leggings deportivos tiro alto
 - En tejido elástico
+- Leggings deportivos tiro alto
 - Leggings deportivos Nike con logo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

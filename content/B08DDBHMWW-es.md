@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Descripción: Chuck Taylor All Star Move HI
-- Material exterior: textil
-- Color: blanco
 - Modelo: 568498C
+- Descripción: Chuck Taylor All Star Move HI
+- Color: blanco
+- Material exterior: textil
 - Color del fabricante: blanco, marfil natural, negro
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Care Label:
-- Straight Fit
 - Straight fit jeans
+- Straight Fit
 - Belt loops
 - materialFabricComposition: 92% Cotton, 6% Elastomultiester, 2% Elastane
+- Care Label:
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DDWM2VY5{{</world>}}

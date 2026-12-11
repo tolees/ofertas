@@ -28,14 +28,14 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Función antireinicio
-- Interruptor de encendido de botón
 - Ajuste de profundidad suave y preciso, mecanismo de cremallera y piñón
-- Portabrocas de 6 / 6,35 mm / ¼"
 - Lámpara de advertencia de alta temperatura
+- Portabrocas de 6 / 6,35 mm / ¼"
 - Capacidad de inmersión de 0 a 42 mm
-- Base cuadrada de plástico transparente para una visión clara del borde a recortar; 82 x 90 mm y carcasa de plástico
+- Función antireinicio
 - Lámpara LED para indicar el desbloqueo
+- Base cuadrada de plástico transparente para una visión clara del borde a recortar; 82 x 90 mm y carcasa de plástico
+- Interruptor de encendido de botón
 - Botón de bloqueo/desbloqueo con modo de espera de encendido/apagado
 
 [🛒 Aquí!!!]({{< param buyurl >}})

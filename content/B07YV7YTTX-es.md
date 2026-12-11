@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Proporciona comodidad
 - Manga larga
 - Diseño con capucha
-- Proporciona comodidad
 - Un ajuste cómodo
 - Una mirada original
 

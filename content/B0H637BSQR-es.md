@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Trust Yeddi Alfombrilla Ratón Ergonómica con Reposamuñecas Negro | 22.6cm x 22cm reposamuñecas de gel superficie de microfibra base antideslizante'
-date: 2026-12-07 13:46:09
+date: 2026-12-10 21:20:42
 image: 'https://m.media-amazon.com/images/I/31HnWBbgQDL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

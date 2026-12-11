@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Sendero
-- Resistente al agua
-- Plantilla Goga Mat refrigerada por aire
 - Amortiguación ultraligera
+- Sendero
+- Plantilla Goga Mat refrigerada por aire
+- Resistente al agua
 - Nuestro planeta importa: reciclado
 
 [🛒 Aquí!!!]({{< param buyurl >}})

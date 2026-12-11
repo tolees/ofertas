@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Cuello:
-- Tela de algodón orgánico [180 g/m2]
-- Rib 1 x 1 con collar
 - Chest Pocket
+- Rib 1 x 1 con collar
+- Tela de algodón orgánico [180 g/m2]
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FCM3XPZX{{</world>}}

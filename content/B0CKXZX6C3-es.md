@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre de cordones
-- Suela de goma
 - Empeine textil
-- Puntera reforzada
-- Forro textil
-- Forro textil
+- Suela de goma
 - Horma clásica
+- Forro textil
+- Forro textil
+- Puntera reforzada
+- Cierre de cordones
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CKXZX6C3{{</world>}}

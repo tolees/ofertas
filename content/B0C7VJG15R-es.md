@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Construye, juega y explora
 - Recomendado a partir de 6 años.
-- Une entre si las capsulas para hacer Grande tu estación espacial.
+- Construye, juega y explora
 - Contenido: cápsula lunar, astronauta.
 - Conecta varias capsulas para crear una estación espacial óptimo y compleja
+- Une entre si las capsulas para hacer Grande tu estación espacial.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0C7VJG15R{{</world>}}

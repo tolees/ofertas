@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Estamado floral
-- Cuello: Redondo
 - Fit: Regular
-- Tejido con textura
+- Cuello: Redondo
 - Manga: Larga
+- Tejido con textura
+- Estamado floral
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DWBGXSKD{{</world>}}

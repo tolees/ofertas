@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Plantilla textil
-- Empeine textil y sintético
-- Suela de goma que no deja huella
 - Cordones
+- Suela de goma que no deja huella
+- Empeine textil y sintético
+- Plantilla textil
 - Corte clásico
 
 [🛒 Comprar!!!]({{< param buyurl >}})

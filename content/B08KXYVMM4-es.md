@@ -30,10 +30,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Bolsillos : Bolsillo en la pechera
 - Artículo : Camisa informal
-- Cierre : Cierre de botones
-- Manga : Manga larga
 - Cuello : Cuello abotonado
+- Cierre : Cierre de botones
 - Corte : Corte regular
+- Manga : Manga larga
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08KXYVMM4{{</world>}}

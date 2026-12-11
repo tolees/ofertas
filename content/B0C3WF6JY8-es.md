@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Horma clásica
-- Cierre de cordones
-- Compra una talla más grande
-- Forro textil
 - Suela ligera y flexible para una gran variedad de superficies
 - Parte superior sintética con textura Strikeprint
+- Cierre de cordones
+- Forro textil
+- Compra una talla más grande
+- Horma clásica
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C3WF6JY8{{</world>}}

@@ -28,13 +28,13 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Amortiguación LIGHTMOTION
+- Empeine textil y de malla sintética
 - Cierre de cordones
 - Forro textil y sintético
-- Empeine textil y de malla sintética
-- Suela Adiwear
-- Amortiguación LIGHTMOTION
 - Drop: 8 mm (talón: 31 mm / antepié: 23 mm)
 - Peso: 247 g (talla 38 2/3)
+- Suela Adiwear
 - Horma clásica
 
 [🛒 Visítala!!!]({{< param buyurl >}})

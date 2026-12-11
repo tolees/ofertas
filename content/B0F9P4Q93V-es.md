@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Belkin BoostCharge Cargador Inalámbrico Qi Carga Rápida 15W - Negro | Base de Carga Inalámbrica Universal Certificación Qi iPhone Samsung y Pixel Compatible con Fundas y con Cable USB-C'
-date: 2026-11-24 19:49:24
+date: 2026-12-10 14:45:19
 image: 'https://m.media-amazon.com/images/I/218KKQoM-gL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F9P4Q93V/?tag=tolees-21'
 descuento: '37.52'
-average: '10.847142857142858'
+average: '10.74'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

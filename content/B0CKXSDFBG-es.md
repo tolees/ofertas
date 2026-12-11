@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'adidas Unisex Kids Zapatilla Runfalcon 5'
-date: 2026-11-22 23:15:55
+date: 2026-12-10 22:44:08
 image: 'https://m.media-amazon.com/images/I/31gUUOm7w0L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0CKXSDFBG-es adidas Unisex Kids Zapatilla Runfalcon 5'
 sku: 'B0CKXSDFBG-es'
 tags: [ '🇪🇸', ]
-actualPrice: 28.99 EUR
+actualPrice: 27.59 EUR
 currency: EUR
-price: 28.99
+price: 27.59
 comparePrice: 45.0 EUR
 prodname: 'adidas Unisex Kids Zapatilla Runfalcon 5'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CKXSDFBG/?tag=tolees-21'
-descuento: '35.58'
-average: '28.99'
+descuento: '38.69'
+average: '28.64'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

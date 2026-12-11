@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Philips Wake-up Light HF3531/01 Despertador de luz natural 7 sonidos naturales radio FM alarma con cargador móvil plástico Blanco Con cargador móvil 1 kilogramo'
-date: 2026-11-29 21:26:51
+date: 2026-12-11 14:10:55
 image: 'https://m.media-amazon.com/images/I/41x4zBwpn9L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B01J9WQP76/?tag=tolees-21'
 descuento: '40.28'
-average: '117.9418181818189'
+average: '116.44583333333399'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

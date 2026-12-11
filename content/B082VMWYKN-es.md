@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Master Lock Candado bici con cable y esposa llaves 100 cm x 8 mm negro'
-date: 2026-12-09 14:08:05
+date: 2026-12-10 14:22:10
 image: 'https://m.media-amazon.com/images/I/41YNYb7e2mL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

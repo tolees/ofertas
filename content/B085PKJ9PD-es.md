@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Con espacio para todos tus equipos gaming
-- Creada para que tu ratón vuele
-- Bordado resistente al desgaste
 - Base de goma roja antideslizante
+- Bordado resistente al desgaste
+- Creada para que tu ratón vuele
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B085PKJ9PD{{</world>}}

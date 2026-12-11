@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Plantilla Air Cooled Goga Mat
-- Máxima amortiguación:
 - Amortiguación ultraligera
 - Tecnología Natural Rocker
+- Plantilla Air Cooled Goga Mat
+- Máxima amortiguación:
 - Zancada suave
 
 [🛒 Visítala!!!]({{< param buyurl >}})

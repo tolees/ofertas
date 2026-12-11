@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Etiqueta G-STAR en la parte trasera
 - Cinco bolsillos
-- Bragueta de cremallera
 - Proporciona comodidad
+- Etiqueta G-STAR en la parte trasera
+- Bragueta de cremallera
 - Una mirada original
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

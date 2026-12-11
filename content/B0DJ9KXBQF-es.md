@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Puntera redondeada
 - Cierre con cordones
+- Puntera redondeada
 - Ofrecen comodidad en cada zancada
 
 [🛒 Comprar!!!]({{< param buyurl >}})

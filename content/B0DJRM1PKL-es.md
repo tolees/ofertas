@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Manga corta
-- Marca PUMA Cat termotransferible en el pecho derecho
-- Longitud regular
-- Corte regular
 - Impresión completa en el panel frontal e inserción de malla en las mangas
+- Marca PUMA Cat termotransferible en el pecho derecho
+- Corte regular
+- Manga corta
+- Longitud regular
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DJRM1PKL{{</world>}}

@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Suela flexible y resistente
-- Con un ajuste cómodo
 - Detalles distintivos de la marca
+- Con un ajuste cómodo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DJ918T6Z{{</world>}}

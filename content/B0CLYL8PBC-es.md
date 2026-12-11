@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Suela ligera Ortholite con botones de goma para mayor agarre
 - Parte superior de piel impermeable
+- Suela ligera Ortholite con botones de goma para mayor agarre
 - Película para el calor
 
 [🛒 Aquí!!!]({{< param buyurl >}})

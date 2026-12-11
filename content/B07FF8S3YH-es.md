@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Diseño de tenis de entrenamiento atlético con cordones
-- Parte superior de cuero liso, sintético y malla
 - Tacón de 1 pulgada
+- Parte superior de cuero liso, sintético y malla
+- Diseño de tenis de entrenamiento atlético con cordones
 - Suela de tracción de goma flexible
 
 [🛒 Aquí!!!]({{< param buyurl >}})

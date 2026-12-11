@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre: goma
 - Forma del talón: plano
 - Material exterior: sintético
-- Cuero: Cuero
-- Material interior: piel
 - Talla del zapato: Medium
+- Cierre: goma
+- Material interior: piel
+- Cuero: Cuero
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09QLJLJHN{{</world>}}

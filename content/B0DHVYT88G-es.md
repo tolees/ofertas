@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Empeine textil y sintético
-- Horma clásica
-- Amortiguación Cloudfoam
-- Forro textil
-- Suela sintética
 - Contiene al menos un 20% de material reciclado
+- Forro textil
+- Empeine textil y sintético
+- Suela sintética
+- Amortiguación Cloudfoam
+- Horma clásica
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DHVYT88G{{</world>}}

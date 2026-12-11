@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Suela de goma
-- Horma clásica
 - Cierre de cordones
 - Empeine perforado
+- Horma clásica
 - Forro textil
 - Empeine de piel y material sintético
 

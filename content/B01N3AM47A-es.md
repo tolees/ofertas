@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Calidad probada Vero Moda.
 - Color único.
 - Vero Moda Camiseta sin mangas para mujer.
+- Calidad probada Vero Moda.
 - Cuello redondo.
 - Cómodo de llevar.
 

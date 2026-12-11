@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- PUMA Detalles de la marca
-- Ajuste de alto rendimiento
 - Detalles moldeados
+- Ajuste de alto rendimiento
+- PUMA Detalles de la marca
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D1YJGJCF{{</world>}}

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tecnología TWISTRUSS
 - Tecnología FLYTEFOAM
+- Tecnología TWISTRUSS
 - Tecnología ASICS GRIP
 
 [🛒 Comprar!!!]({{< param buyurl >}})

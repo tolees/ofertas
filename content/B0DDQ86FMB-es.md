@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Slip-Ins
 - Lavable a máquina
 - Vegano
+- Slip-Ins
 - Espuma de lujo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

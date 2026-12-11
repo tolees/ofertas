@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cierre : Cierre de botones
+- Manga : Manga corta
 - Corte : Corte relaxed
 - Cuello : Cuello cubano
-- Manga : Manga corta
 - Artículo : Camisa
-- Cierre : Cierre de botones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D1C33S6K{{</world>}}

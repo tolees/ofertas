@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Two patch pockets and one welt breast pocket
-- Stain Defender: Non-PFAS performance technology repels water-based stains
-- Long sleeves
-- Dockers Herren SIGNATURE REFINED BLAZER SHIRT
 - Regular fit
 - Signature Blazer Jacket
+- Long sleeves
+- Two patch pockets and one welt breast pocket
+- Stain Defender: Non-PFAS performance technology repels water-based stains
+- Dockers Herren SIGNATURE REFINED BLAZER SHIRT
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DNML8MDV{{</world>}}

@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 100% algodón
 - Corte holgado
+- 100% algodón
 - Cuello redondo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

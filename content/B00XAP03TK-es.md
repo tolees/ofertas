@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Surtido de caramelos de goma
-- Varias formas y sabores
 - Delicioso mix de diferentes piezas
+- Varias formas y sabores
 - Bolsa de 1 kg
+- Surtido de caramelos de goma
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00XAP03TK{{</world>}}

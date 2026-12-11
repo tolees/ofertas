@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Collab
 - Espuma de vapor
 - Snoop Dogg
 - Vegano
+- Collab
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F5CYTY2G{{</world>}}

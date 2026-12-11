@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Robusto diseño de marco con bisagras de calidad.
 - Acabado de carey de marrón.
 - Para la lectura en el sol (protección UV400, bloquea los rayos UVA y UVB).
-- Robusto diseño de marco con bisagras de calidad.
 - Elegante hombres / mujeres / unisex estilo diseñador lectores de sol gafas de lectura.
 - Fuerza +1,50.
 

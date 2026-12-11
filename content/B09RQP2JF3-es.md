@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tapa simplificada
 - Para cocinas de inducción, de gas, eléctricas, 7,5 L
+- Tapa simplificada
 - Base sandwich triple capa
 - Función baja y alta presión
 

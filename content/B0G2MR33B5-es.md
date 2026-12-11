@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Textura ligera y combinable que mejora el brillo natural
-- Diseño de tubo inspirado en cristales para un brillo instantáneo dondequiera que vayas.
-- natural; brillante; reluciente
 - Nos oponemos a los experimentos con animales. Cosnova aparece internacionalmente con essence y CATRICE tanto en PETA Alemania como en PETA.
+- natural; brillante; reluciente
+- Diseño de tubo inspirado en cristales para un brillo instantáneo dondequiera que vayas.
 - Iluminador cremoso con brillo holográfico para un acabado jugoso y luminoso.
+- Textura ligera y combinable que mejora el brillo natural
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0G2MR33B5{{</world>}}

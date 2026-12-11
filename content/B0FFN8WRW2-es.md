@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- punta perforada
 - Etiqueta tejida en la lengüeta
+- punta perforada
 - Marca "New Balance" en el cuello del talón
 
 [🛒 Visítala!!!]({{< param buyurl >}})

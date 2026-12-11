@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Skinny Fit
 - materialFabricComposition: 70% Cotton, 28% Polyester, 2% Elastane
 - Low rise
 - Skinny fit jeans
+- Skinny Fit
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07YZQ38TJ{{</world>}}

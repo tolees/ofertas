@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Tecnología Color Protect para un color inalterable
+- La siguiente información se aplica a cada unidad del paquete
 - Textura cremosa y suave
 - Color intenso
-- La siguiente información se aplica a cada unidad del paquete
 - Larga duración, hasta 8h
 - Comodidad
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'STANLEY 1913 Quencher H2.0 FlowState Trinkbecher 1.18L - Rose Quartz | Termo Conserva el Frío 11 Horas - Helada Durante 48 Horas - Botella Agua Acero Inoxidable - Vaso Termico Sin BPA'
-date: 2026-11-30 12:48:22
+date: 2026-12-11 09:16:26
 image: 'https://m.media-amazon.com/images/I/21pPOtj+sjL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CNTWY3VM/?tag=tolees-21'
 descuento: '36.36'
-average: '39.89533333333334'
+average: '39.319411764705883'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

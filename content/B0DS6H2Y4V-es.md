@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Marca bordada en el pecho en contraste
 - Cuello y puños en tejido de concha
+- Marca bordada en el pecho en contraste
 - Polo de manga larga con doble botón en piqué con tinte para prendas
 
 [🛒 Comprar!!!]({{< param buyurl >}})

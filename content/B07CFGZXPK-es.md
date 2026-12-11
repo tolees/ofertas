@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tiene detalles distintivos de la marca
-- Corte cargo
-- Tejido cómodo y suave
-- Hecho de material duradero y ligero
 - Cuenta con un diseño ligero
+- Hecho de material duradero y ligero
+- Corte cargo
+- Tiene detalles distintivos de la marca
+- Tejido cómodo y suave
 - JACK & JONES apoya la iniciativa Better Cotton usando algodón orgánico o reciclado
 
 [🛒 Visítala!!!]({{< param buyurl >}})

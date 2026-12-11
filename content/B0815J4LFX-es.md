@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Columbia Hombre Chaqueta Steens Mountain Full Zip 2.0 | Tejido MTR cálido corte clásico y bolsillos seguros para combinar; Color: Gris Grey ; Talla: M'
-date: 2026-12-08 09:37:21
+date: 2026-12-10 22:51:41
 image: 'https://m.media-amazon.com/images/I/41OUsb64qzL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0815J4LFX/?tag=tolees-21'
 descuento: '50.73'
-average: '31.247894736842216'
+average: '30.852857142857243'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

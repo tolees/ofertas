@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - El tejido de punto índigo es extremadamente cómodo
-- Composición: 75% algodón, 23% poliéster, 2% elastano
 - Pantalones vaqueros clásicos y sin complicaciones
-- Hecho de material duradero y ligero
 - Corte cargo
+- Composición: 75% algodón, 23% poliéster, 2% elastano
+- Hecho de material duradero y ligero
 - Ajuste cómodo: muslos anchos que dan comodidad
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Cierre con correas autoadherentes
+- Horma clásica
+- Suela de goma
+- Puntera de ante
 - Empeine de piel sintética
 - Forro textil
-- Horma clásica
-- Cierre con correas autoadherentes
-- Puntera de ante
-- Suela de goma
 - Forro textil
 
 [🛒 Comprar!!!]({{< param buyurl >}})

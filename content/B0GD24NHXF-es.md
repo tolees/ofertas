@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Detalles metálicos de color dorado
-- Bolso
 - Altura del asa: 8,9 cm
+- Detalles metálicos de color dorado
 - Correa de hombro ajustable: 53-61 cm
+- Bolso
 - 25,4 cm de ancho x 18,4 cm de alto x 12 cm de profundidad
 
 [🛒 Comprar!!!]({{< param buyurl >}})

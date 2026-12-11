@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Marca: SIKU
-- BMW M4 Racing 2016
 - Producto en color Multicolor
+- BMW M4 Racing 2016
 - Duradera y resistente
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

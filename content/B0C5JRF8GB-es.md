@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Extras: default
 - Gattung: Socken
-- Futter: default
+- Extras: default
 - Ausschnitt: default
+- Futter: default
 - Mannschaft: default
 
 [🛒 Aquí!!!]({{< param buyurl >}})

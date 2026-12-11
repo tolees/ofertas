@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Logitech G G203 LIGHTSYNC Ratón Gaming Negro 6 Botones Programables | Ratón con cable para ordenador Iluminación RGB personalizable sensor 8000 DPI ultra-ligero 16 8 millones de colores'
-date: 2026-12-07 21:13:40
+date: 2026-12-10 16:26:42
 image: 'https://m.media-amazon.com/images/I/31Q4oU1le-L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07W5JKFQC/?tag=tolees-21'
 descuento: '48.27'
-average: '22.416892307692056'
+average: '22.390489296635835'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

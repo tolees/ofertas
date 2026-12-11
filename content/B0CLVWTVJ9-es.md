@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuenta con un estilo casual
 - Ajustable y flexible
 - Adecuado para uso diario
+- Cuenta con un estilo casual
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CLVWTVJ9{{</world>}}

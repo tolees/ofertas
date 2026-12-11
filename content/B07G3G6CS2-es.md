@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Mid Rise
 - Corte ajustado
+- Mid Rise
 - Vaqueros Ajustados
 - Composición: 99% algodón, 1% elastano
 

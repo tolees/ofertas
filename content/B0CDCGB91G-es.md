@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- La elegancia de este estilo masculino se ve realzada por la construcción metálica
-- Un diseño nuevo y atemporal que amplía la familia Neo Heritage
 - Las almohadillas nasales ajustables garantizan una mayor comodidad
+- Un diseño nuevo y atemporal que amplía la familia Neo Heritage
 - Tamaño grande y ajuste global con montura RXable
+- La elegancia de este estilo masculino se ve realzada por la construcción metálica
 - Las patillas metálicas presentan una línea verde a juego con el logotipo en relieve
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

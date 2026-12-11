@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Zapato retro hinchado de caña baja
-- Suela de gofre inversa con ranuras flexibles y logotipo de Vans de gran tamaño
 - Lengüeta de gran tamaño y cuello acolchado para mayor comodidad
+- Suela de gofre inversa con ranuras flexibles y logotipo de Vans de gran tamaño
+- Zapato retro hinchado de caña baja
 - Cordones de gran tamaño para un estilo audaz y ajuste seguro y ajustable
 - Parte superior de gamuza duradera diseñada para durar
 

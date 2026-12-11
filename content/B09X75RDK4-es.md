@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Diseño ajustado
-- Pantalón corto deportivo
 - Logo de la marca en el frente
+- Pantalón corto deportivo
+- Diseño ajustado
 - Fabricado en poliéster y elastano
 
 [🛒 Comprar!!!]({{< param buyurl >}})

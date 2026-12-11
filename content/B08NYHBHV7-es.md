@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cintura elástica con cordón
 - Ajuste regular
+- Cintura elástica con cordón
 - Tejido transpirable
 
 [🛒 Visítala!!!]({{< param buyurl >}})

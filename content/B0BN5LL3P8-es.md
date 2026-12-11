@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Dobladillo recto
 - Bolsillo tipo canguro
-- Patrón todo over
-- Cierre de cremallera
 - Cuello alto
+- Cierre de cremallera
+- Patrón todo over
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BN5LL3P8{{</world>}}

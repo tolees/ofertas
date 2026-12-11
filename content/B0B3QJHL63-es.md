@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Equipación deportiva de la marca Columbia
-- Columbia Midweight Tight capa base ajustada para niños
 - Ofrece comodidad y libertad de movimiento
+- Columbia Midweight Tight capa base ajustada para niños
+- Equipación deportiva de la marca Columbia
 - Tiene detalles distintivos de la marca
 
 [🛒 Aquí!!!]({{< param buyurl >}})

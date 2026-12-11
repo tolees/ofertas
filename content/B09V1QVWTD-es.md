@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Cricut Hat Press | Placa térmica curva de 12 7 cm x 7 6 cm | Prensa térmica para proyectos de sombreros y gorras | Para usar con vinilo termoadhesivo HTV Infusible Ink y sublimación'
-date: 2026-12-08 21:59:15
+date: 2026-12-10 20:14:04
 image: 'https://m.media-amazon.com/images/I/41NBCwpU2dL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

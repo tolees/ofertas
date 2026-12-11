@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Elastic waistband with lanyard
 - Soft fabric
 - Regular fit
+- Elastic waistband with lanyard
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B07NJNRHL5{{</world>}}

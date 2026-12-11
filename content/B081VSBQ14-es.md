@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Longitud estándar
 - Cintura media
 - Cómodo de llevar y suave al tacto
-- Longitud estándar
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B081VSBQ14{{</world>}}

@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Wrinkle-free stretch cotton fabric with water- and stain-repellent protection
+- Dockers Herren SIGNATURE STAIN DEFENDER SLIM PANTS
+- Welt pockets
+- Slim fit
 - Refined chino pant with water- repellent, stain-proof, no-iron technology
 - Flexible waistband for added stretch and extra comfort
-- Dockers Herren SIGNATURE STAIN DEFENDER SLIM PANTS
-- Slim fit
-- Welt pockets
-- Wrinkle-free stretch cotton fabric with water- and stain-repellent protection
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D63FVH1T{{</world>}}

@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Cuello: Redondo
-- Acabados deshilachados
 - Manga: Larga
 - Desigual
 - Fit: Loose
+- Acabados deshilachados
 - Fit: Regular
 
 [🛒 Comprar!!!]({{< param buyurl >}})

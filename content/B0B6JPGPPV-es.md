@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ideal para yoga, entrenamiento o ropa relajada
 - Leggings cómodos para ocio y deporte
-- Materiales suaves y elásticos para mayor libertad de movimiento
+- Ideal para yoga, entrenamiento o ropa relajada
 - Combinable con camisas largas y sudaderas con capucha
 - Varios colores y patrones para elegir
+- Materiales suaves y elásticos para mayor libertad de movimiento
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0B6JPGPPV{{</world>}}

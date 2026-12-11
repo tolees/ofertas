@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Ateroll Calefactor Bajo Consumo 1500 W Oscilación 75° 3 Modos | Modo ECO de ahorro energético calefactor silencioso con termostato temporizador 8H bloqueo infantil y protección antivuelco'
-date: 2026-12-06 22:53:33
+date: 2026-12-11 07:13:09
 image: 'https://m.media-amazon.com/images/I/51+sAkMuTEL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

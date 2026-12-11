@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Zapatillas VAPOR GLOVE 6 - MONUMENT Merrell MONUMENT 40 Hombre
 - Merrell La construcción Barefoot 2 está diseñada para mantener el pie en una posición natural
-- Suela Vibram EcoStep diseñada con un 30% de goma reciclada que proporciona mayor durabilidad y un mejor agarre en superficies húmedas y secas
+- Zapatillas VAPOR GLOVE 6 - MONUMENT Merrell MONUMENT 40 Hombre
 - Plantilla de malla 100% reciclada
+- Suela Vibram EcoStep diseñada con un 30% de goma reciclada que proporciona mayor durabilidad y un mejor agarre en superficies húmedas y secas
 - Plantilla de espuma EVA integrada 30% reciclada
 
 [🛒 Comprar!!!]({{< param buyurl >}})

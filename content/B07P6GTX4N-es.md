@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ofrece comodidad y libertad de movimiento
 - Tiene detalles distintivos de la marca
 - Falda con pantalón interior
+- Ofrece comodidad y libertad de movimiento
 - Cintura elástica ajustable con cordón
 
 [🛒 Comprar!!!]({{< param buyurl >}})

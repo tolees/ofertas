@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre de cordones
-- Suela de goma que no deja marcas
-- Horma clásica
 - La parte superior contiene al menos un 50% de material reciclado
+- Horma clásica
 - Parte superior de malla de doble capa
 - Antepié de TPU resistente al desgaste
+- Suela de goma que no deja marcas
+- Cierre de cordones
 - Mediasuela Bounce
 
 [🛒 Aquí!!!]({{< param buyurl >}})

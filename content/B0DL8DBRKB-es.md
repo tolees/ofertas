@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- CUIDADO CAPILAR: Transforma el cabello seco y apagado en un cabello brillante y radiante. El regalo perfecto para el cuidado del cabello.
-- FRAGANCIA DELICADA: Un aroma envolvente para el cabello que te transporta a las dunas de arena blanca de Oriente.
-- HASTA 3 VECES MÁS SUAVE* con luminosidad y brillo instantáneo. *Champú, mascarilla y aceite vs. champú sin acondicionador.
-- FÓRMULA HIDRATANTE: Con pantenol para equilibrar la hidratación y dejar el cabello suave y nutrido.
 - MASCARILLA CAPILAR REBOOST: Aporta suavidad y brillo a todo tipo de cabello.
+- FÓRMULA HIDRATANTE: Con pantenol para equilibrar la hidratación y dejar el cabello suave y nutrido.
+- HASTA 3 VECES MÁS SUAVE* con luminosidad y brillo instantáneo. *Champú, mascarilla y aceite vs. champú sin acondicionador.
+- FRAGANCIA DELICADA: Un aroma envolvente para el cabello que te transporta a las dunas de arena blanca de Oriente.
+- CUIDADO CAPILAR: Transforma el cabello seco y apagado en un cabello brillante y radiante. El regalo perfecto para el cuidado del cabello.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DL8DBRKB{{</world>}}

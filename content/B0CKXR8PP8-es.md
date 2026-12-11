@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Horma clásica
-- Cierre de cordones
-- Suela de goma
 - Forro textil
+- Horma clásica
+- Suela de goma
 - Mediasuela Bounce 2.0
+- Cierre de cordones
 - Empeine de malla
 
 [🛒 Aquí!!!]({{< param buyurl >}})

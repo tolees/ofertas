@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Hidratación intensiva: Sebamed Leche Corporal 400ml calma y suaviza pieles sensibles.
-- Sebamed es una marca de confianza que se esfuerza continuamente para proporcionar productos que cuidan la piel de manera efectiva. Garantía sello ECARF.
-- Calma la piel: Con Camomila y Alantíona para reparar y mitigar la irritación cutánea.
 - Absorción rápida: Textura ligera, no grasa, perfecta para el uso diario y rápida absorción.
+- Sebamed es una marca de confianza que se esfuerza continuamente para proporcionar productos que cuidan la piel de manera efectiva. Garantía sello ECARF.
 - pH 5,5: Respeto al pH natural de la piel, promueve barrera protectora.
+- Hidratación intensiva: Sebamed Leche Corporal 400ml calma y suaviza pieles sensibles.
+- Calma la piel: Con Camomila y Alantíona para reparar y mitigar la irritación cutánea.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00TTWVIGU{{</world>}}

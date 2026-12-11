@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Ajuste : Más Grande
 - Descubre todas las marcas de EMP!
-- Camiseta || Ajuste normal || Cuello Redondo || Material duradero
-- Básicos, Ropa de Calle
 - Camiseta con las siguientes características:
+- Básicos, Ropa de Calle
+- Camiseta || Ajuste normal || Cuello Redondo || Material duradero
+- Ajuste : Más Grande
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BCVQ57DM{{</world>}}

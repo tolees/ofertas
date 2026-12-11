@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Apto para lavavajillas
+- Presentación: caja individual/regalo, con 2 vasos
 - Apto para microondas
 - El vaso térmico de doble pared, original de Bodum
-- Presentación: caja individual/regalo, con 2 vasos
-- Apto para lavavajillas
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B001HX4IYS{{</world>}}

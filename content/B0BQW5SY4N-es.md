@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Compra 1 talla más pequeña
-- AEROREADY
-- Diseño New Lift
 - Tejido transpirable
+- Compra 1 talla más pequeña
+- Diseño New Lift
+- AEROREADY
 - Punto 92% poliéster reciclado / 8% elastán
 
 [🛒 Comprar!!!]({{< param buyurl >}})

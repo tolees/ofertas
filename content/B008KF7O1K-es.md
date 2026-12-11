@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Incorpora inyector antigoteo y tapón enroscable
 - Tecnología de impresión: chorro de tinta
+- Incorpora inyector antigoteo y tapón enroscable
 - Hasta 6.500 páginas
 - Tipo de consumible: frasco de tinta para recarga
 

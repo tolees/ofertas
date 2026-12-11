@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela de goma resistente a la abrasión
 - Forro de malla
-- Construcción de copa envolvente
 - Lengüeta acolchada de espuma y entrada para mayor comodidad y apoyo
+- Suela de goma resistente a la abrasión
+- Construcción de copa envolvente
 - Parte superior de cuero, nobuck y/o ante
 
 [🛒 Comprar!!!]({{< param buyurl >}})

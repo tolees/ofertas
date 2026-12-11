@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Bolsillo oculto con entrada lateral
-- Cuello alzado acanalado en el interior y lengüeta desmontable para cubrir la garganta
+- Lengüeta ajustable en la manga con botón a presión oculto
 - Botones a presión ocultos y solapa cortavientos debajo
 - Bolsillos en la cintura, botón a presión oculto
-- Lengüeta ajustable en la manga con botón a presión oculto
+- Cuello alzado acanalado en el interior y lengüeta desmontable para cubrir la garganta
+- Bolsillo oculto con entrada lateral
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CRZTZ83Q{{</world>}}

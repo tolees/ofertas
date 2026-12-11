@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela deportiva y antideslizante
 - Presentan detalles distintivos de la marca
+- Suela deportiva y antideslizante
 - Cuentan con un estilo casual
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,13 +28,13 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Bolsillo con cremallera en la parte trasera de la cintura
-- Bolsillos laterales con cremallera
-- Detalles reflectantes
-- Corte clásico
 - AEROREADY
-- 100% poliéster (reciclado)
+- Bolsillo con cremallera en la parte trasera de la cintura
+- Corte clásico
+- Detalles reflectantes
+- Bolsillos laterales con cremallera
 - Talle alto
+- 100% poliéster (reciclado)
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CKTR4K2B{{</world>}}

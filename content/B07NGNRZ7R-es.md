@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Los materiales sintéticos son cómodos y duraderos.
-- 75% poliéster, 25% poliuretano.
 - Paquete
+- 75% poliéster, 25% poliuretano.
 - La pestaña de cierre incorporada proporciona el ajuste perfecto y personalizado
 - Palma texturizada para agarre mejorado
 

@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Tiene detalles distintivos de la marca
-- Material transpirable y resistente
 - Tejido suave
+- Material transpirable y resistente
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B079G1PBHY{{</world>}}

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Presenta el logo de la marca en el pecho
 - Tiene botones personalizados en el cuello
 - Polo para hombre
 - Con aberturas laterales en la cintura
-- Presenta el logo de la marca en el pecho
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B06XJ3M9K9{{</world>}}

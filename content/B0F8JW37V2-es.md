@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Cuello : Polo
+- Corte : Corte regular
 - Artículo : Polo
 - Manga : Manga corta
 - Detalles : Insignia
-- Corte : Corte regular
 - Modo de vida : Tradicional
 
 [🛒 Visítala!!!]({{< param buyurl >}})

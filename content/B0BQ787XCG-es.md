@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Dove Men +Care Advanced Desodorante Roll-On Invisible Dry Protección 72 horas Antitranspirante 50 ml pack de 6 Unidades'
-date: 2026-11-30 17:17:01
+date: 2026-12-11 07:49:34
 image: 'https://m.media-amazon.com/images/I/41jbgQokXyL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BQ787XCG/?tag=tolees-21'
 descuento: '51.20'
-average: '7.4354545454545455'
+average: '7.4233333333333338'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

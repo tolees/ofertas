@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - La combinación perfecta de Skinny y Taper
 - Ajuste estrecho en el muslo
-- Con una pierna hacia abajo para un aspecto ligeramente más ajustado
 - Pierna estrecha
+- Con una pierna hacia abajo para un aspecto ligeramente más ajustado
 - Se coloca debajo de la cintura
 
 [🛒 Visítala!!!]({{< param buyurl >}})

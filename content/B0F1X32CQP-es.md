@@ -28,13 +28,13 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Suela de goma
+- Contiene al menos un 20% de material reciclado
+- Horma clásica
 - Empeine de piel sintética y malla
 - Diseño transpirable
-- Contiene al menos un 20% de material reciclado
-- Mediasuela con amortiguación
 - Cierre de cordones
-- Horma clásica
+- Suela de goma
+- Mediasuela con amortiguación
 - Puntera Adituff
 
 [🛒 Visítala!!!]({{< param buyurl >}})

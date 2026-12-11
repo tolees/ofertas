@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Mono robot Kipling
-- Bolsillo trasero con cremallera
 - Correas de mochila ajustables
+- Bolsillo trasero con cremallera
 - Empuñadura superior
+- Mono robot Kipling
 - Empuñadura superior
 
 [🛒 Comprar!!!]({{< param buyurl >}})

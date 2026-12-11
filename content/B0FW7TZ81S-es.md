@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Empeine textil y sintético
 - Suela de goma
 - Plantilla textil
-- Empeine textil y sintético
 - Cordones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

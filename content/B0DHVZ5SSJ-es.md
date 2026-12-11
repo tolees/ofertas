@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Plantilla OrthoLite
 - Horma clásica
+- Mediasuela de EVA LIGHTMOTION
+- Cierre de cordones
+- Peso: 350 g (talla 38 2/3)
 - Empeine de tejido ripstop con refuerzos
 - Suela con compuesto de caucho Continental
-- Cierre de cordones
-- Mediasuela de EVA LIGHTMOTION
 - Desnivel de la mediasuela: 10 mm (talón: 32 mm, antepié: 22 mm)
-- Peso: 350 g (talla 38 2/3)
+- Plantilla OrthoLite
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DHVZ5SSJ{{</world>}}

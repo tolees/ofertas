@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Esto significa que si uno establece un objetivo, ayuda a aplastarlo.
 - 100% poliéster
+- Esto significa que si uno establece un objetivo, ayuda a aplastarlo.
 - Under Armour La misión es simple: hacer que uno sea mejor.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

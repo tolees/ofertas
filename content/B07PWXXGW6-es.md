@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - País de fabricación: Vietnam
-- Ancho del zapato: Medium
 - Cordones, zapatillas bajas
 - Aspecto elegante
+- Ancho del zapato: Medium
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07PWXXGW6{{</world>}}

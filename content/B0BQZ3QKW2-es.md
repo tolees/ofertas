@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Color: Multicolor
 - ¡Si lo que quieres es calidad al mejor precio no sigas buscando!
 - Perfilador de Labios de la marca Catrice
-- Color: Multicolor
 - Referencia: S05119386
 - Medidas: 1,5 x 1,5 x 9,5 centímetros
 

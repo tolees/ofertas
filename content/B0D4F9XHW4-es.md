@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Contenido: 1x Columbia Cortavientos Youth Unisex Challenger II, Color: Safari (Verde), Talla: XS
 - Confeccionada en tejido resistente al agua, incluye bolsillos para las manos, puños elásticos y dobladillo ajustable con cordón para un ajuste seguro.
 - Corte regular para una mayor libertad de movimiento, Interior: 100% poliéster Exterior: 100% nailon
-- Contenido: 1x Columbia Cortavientos Youth Unisex Challenger II, Color: Safari (Verde), Talla: XS
 - Cortavientos ligero con caparazón resistente al agua, perfecto para aventuras al aire libre y condiciones meteorológicas impredecibles
 - El ajuste regular permite una cómoda amplitud de movimiento. Interior: 100% poliéster; Exterior: 100% nailon para mayor durabilidad
 

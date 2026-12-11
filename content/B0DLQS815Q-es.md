@@ -28,16 +28,16 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Puños ajustables en las mangas
+- Solapa frontal central
+- Forro polar
 - Puños cómodos con agujero para el pulgar.
 - Bolsillos con cremallera
-- Puños ajustables en las mangas
-- Forro polar
+- Cola caída
+- Omni-Tech impermeable/transpirable con costuras selladas
+- Cremallera central de 2 vías
 - Capucha ajustable con cordón
 - Cintura ajustable con cordón
-- Cola caída
-- Cremallera central de 2 vías
-- Solapa frontal central
-- Omni-Tech impermeable/transpirable con costuras selladas
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DLQS815Q{{</world>}}

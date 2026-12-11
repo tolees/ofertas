@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Correas pivotantes en el talón para un ajuste más seguro
-- Raya en la entresuela para un look deportivo
 - Fácil de limpiar
 - Es pequeño. Aumenta la talla si estás entre tallas.
+- Raya en la entresuela para un look deportivo
+- Correas pivotantes en el talón para un ajuste más seguro
 - Personalizable con charms Jibbitz
 
 [🛒 Visítala!!!]({{< param buyurl >}})

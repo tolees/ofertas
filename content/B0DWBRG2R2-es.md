@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Estampado Art
 - Fit: Regular
 - Cuello: Redondo
-- Manga: Larga
 - Tejido ligero
 - Desigual
+- Manga: Larga
+- Estampado Art
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DWBRG2R2{{</world>}}

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Logotipo estampado en el extremo
 - Una mirada original
 - Correa de piel gruesa
-- Logotipo estampado en el extremo
 - Proporciona comodidad
 - Hebilla de metal pintado
 

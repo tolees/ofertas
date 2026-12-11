@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Una gorra básica perfecta para el día a día
-- Levis D7723-0030 Red TAB MAINLINE 98PL 2EA WVN Cap Mens One Size
 - Lavado a mano
+- Levis D7723-0030 Red TAB MAINLINE 98PL 2EA WVN Cap Mens One Size
+- Una gorra básica perfecta para el día a día
 - Cierre de piel ajustable
 
 [🛒 Aquí!!!]({{< param buyurl >}})

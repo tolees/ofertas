@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Material: algodón, poliéster nep jersey fabric [160 g/m2]
-- Quiksilver woven label at side seam
 - Cuello:
+- Quiksilver woven label at side seam
+- Material: algodón, poliéster nep jersey fabric [160 g/m2]
 - Logotipo embroidery on chest
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

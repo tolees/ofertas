@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Haribo Favoritos Classic 1Kg & Favoritos 1Kg'
-date: 2026-12-10 08:04:28
+date: 2026-12-11 08:19:58
 image: 'https://m.media-amazon.com/images/I/311hIywPqcL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

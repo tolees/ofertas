@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Elementos con un diseño reflexivo
 - Razón icónico de Nikes V en el frente
+- Elementos con un diseño reflexivo
 - Tecnología DRI-FI
 
 [🛒 Aquí!!!]({{< param buyurl >}})

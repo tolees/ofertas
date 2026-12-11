@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Moldea y define tus labios
 - Consigue unos labios suaves y flexibles
+- Formato en lápiz fácil de aplicar
+- Moldea y define tus labios
 - Los tonos combinan con las barras de labios Colour Elixir
 - Perfilador de labios firme que se siente suave en su aplicación
-- Formato en lápiz fácil de aplicar
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B08WBJPBG5{{</world>}}

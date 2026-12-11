@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Punta redonda
 - Cierre de cordones
+- Punta redonda
 - Cómodos
 
 [🛒 Visítala!!!]({{< param buyurl >}})

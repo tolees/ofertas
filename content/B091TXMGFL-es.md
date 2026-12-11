@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Polo de manga corta
-- Tipo de ajuste: regular
-- Cuello estilo polo
-- Durabilidad con material sostenible
 - Hecho de algodón para mayor suavidad y comodidad
 - JACK & JONES apoya la iniciativa Better Cotton usando algodón orgánico o reciclado
+- Polo de manga corta
+- Cuello estilo polo
+- Durabilidad con material sostenible
+- Tipo de ajuste: regular
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B091TXMGFL{{</world>}}

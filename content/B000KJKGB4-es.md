@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Fácil de borrar
 - Tizas para pizarra de colores intensos
-- No producen polvo ni arena
 - Envoltura de papel
+- No producen polvo ni arena
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B000KJKGB4{{</world>}}

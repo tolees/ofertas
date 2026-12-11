@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Proporcionan una amortiguación suave
 - Ofrecen una ventilación óptima
+- Proporcionan una amortiguación suave
 - Ligeras y cómodas
 
 [🛒 Comprar!!!]({{< param buyurl >}})

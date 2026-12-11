@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- La atrevida forma rectangular se suaviza con una silueta fluida, ofreciendo un look original y sin género.
 - La montura se realza con la icónica interpretación Monogram recortada transparente y un sutil bloque de color que separa el frontal de las patillas.
 - La montura RXable permite la adaptación de lentes graduadas.
+- La atrevida forma rectangular se suaviza con una silueta fluida, ofreciendo un look original y sin género.
 - Las patillas metálicas hacen juego con el frontal y están adornadas con el logotipo CK grabado.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

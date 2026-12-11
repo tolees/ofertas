@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Tejido reciclado: Tejido Repreve trazable de poliéster reciclado, elástico en 4 direcciones, fabricado a base de botellas de plástico
+- corte: corte de longitud media
 - Cintura: Cintura con cordón totalmente elástica
 - Logo serigrafiado en la pierna izquierda
-- corte: corte de longitud media
-- Tejido reciclado: Tejido Repreve trazable de poliéster reciclado, elástico en 4 direcciones, fabricado a base de botellas de plástico
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B08PFZ3V5X{{</world>}}

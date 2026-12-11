@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- No microondas
 - Fabricado en francia
 - 41cl
 - Apto frigorífico
 - Facil de limpiar
+- No microondas
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0054SIHLM{{</world>}}

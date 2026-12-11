@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Welt pockets
 - Refined chino pant with water- repellent, stain-proof, no-iron technology
 - Wrinkle-free stretch cotton fabric with water- and stain-repellent protection
 - Flexible waistband for added stretch and extra comfort
 - Slim fit
+- Welt pockets
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FC6L8PCV{{</world>}}

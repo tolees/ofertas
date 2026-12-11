@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'La Casas de Muñecas de Gabby - El Baño de Siregata de Gabby s Dollhouse con 1 Figura 3 Accesorios 2 Caja Sorpresa y 3 Muebles - Juguetes Niñas 3 años +'
-date: 2026-12-07 12:08:11
+date: 2026-12-10 15:25:40
 image: 'https://m.media-amazon.com/images/I/51o2bU9SUcL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09RP56GBF/?tag=tolees-21'
 descuento: '42.00'
-average: '16.83875'
+average: '16.371000000000002'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

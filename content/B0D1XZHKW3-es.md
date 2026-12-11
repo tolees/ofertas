@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Zip fly
 - G-Star label at the back
-- 5 pockets
-- Provides comfort
 - An original look
+- Zip fly
+- Provides comfort
+- 5 pockets
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D1XZHKW3{{</world>}}

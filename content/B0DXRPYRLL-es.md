@@ -28,16 +28,16 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela: AG
-- Público: Unisex
-- Color: Negro Negro
-- Material de la suela: TPU
 - Tecnologías: Estrobel, MG Outsole, Polyurethane, Pro Lace
-- Deporte: Fútbol
-- Tipo de cierre: Cordones
+- Suela: AG
+- Color: Negro Negro
 - Composición: 85% Piel sintética + 15% Textil
-- Tallaje correcto, elige tu talla habitual
+- Material de la suela: TPU
+- Tipo de cierre: Cordones
 - Instrucciones de lavado: Humedecer con un paño, limpiar con un cepillo suave con jabón neutro y aclarar de nuevo con un paño. Dejar secar al sol.
+- Tallaje correcto, elige tu talla habitual
+- Deporte: Fútbol
+- Público: Unisex
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DXRPYRLL{{</world>}}

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Composición: 68 por ciento de algodón 32 por ciento lyocell
-- Instrucciones de cuidado: apto para lavadora
 - Tipo de estiramiento: no elástico
-- Jeans Pantalones Largos
+- Composición: 68 por ciento de algodón 32 por ciento lyocell
 - Ajuste: pierna ancha de cintura alta
+- Instrucciones de cuidado: apto para lavadora
+- Jeans Pantalones Largos
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D6NK9P8B{{</world>}}

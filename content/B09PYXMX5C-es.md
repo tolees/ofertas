@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Philips 6000 Centro de Planchado OptimalTEMP 8 bares 1 8L Negro | Golpe de vapor 600g 150g/min continuo 2400W Generador de vapor con OptimalTEMP suela SteamGlide Advanced PSG6064/80'
-date: 2026-12-09 11:16:37
+date: 2026-12-10 22:07:44
 image: 'https://m.media-amazon.com/images/I/31dxPcES-KL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09PYXMX5C/?tag=tolees-21'
 descuento: '50.00'
-average: '161.30723404255255'
+average: '160.43714285714225'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

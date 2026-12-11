@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Diseño moderno
+- Ajuste cómodo
 - Jersey de punto
 - Hecho de material duradero y ligero
-- Ajuste cómodo
+- Diseño moderno
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07TZH9WHT{{</world>}}

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Funda acolchada para portátil para la mayoría de los dispositivos de 17 pulgadas
 - EK30Y, 30 años
-- Tela repelente al agua
 - Tamaño de cabina para la mayoría de las principales aerolíneas
+- Tela repelente al agua
+- Funda acolchada para portátil para la mayoría de los dispositivos de 17 pulgadas
 - Soporte para botellas de bebidas laterales
 
 [🛒 Aquí!!!]({{< param buyurl >}})

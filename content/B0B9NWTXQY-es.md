@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Obra de arte - Logotipo de impresión HH
 - Tela: elástica, softshell en 4 direcciones
-- Artículos entregados: 1 x Helly Hansen Brono Softshell Shorts - Short Pebble 2XL
 - Bolsillo: bolsillos para las manos
+- Obra de arte - Logotipo de impresión HH
+- Artículos entregados: 1 x Helly Hansen Brono Softshell Shorts - Short Pebble 2XL
 - Características: trabillas para cinturón
 
 [🛒 Comprar!!!]({{< param buyurl >}})

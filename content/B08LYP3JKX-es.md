@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Bolsillos laterales y en el pecho con cremallera ykk
-- Cremallera ykk
-- Aislamiento soplable sintético
 - Artículos entregados: 1x helly hansen womens w blossom puffy parka - parka navy xs
+- Aislamiento soplable sintético
 - Etiqueta con el logo de hh de metal
+- Cremallera ykk
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08LYP3JKX{{</world>}}

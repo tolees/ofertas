@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Los dos puertos USB-A suministran 12 vatios cada uno, incluso cuando se utilizan simultáneamente
 - Total output: 24W
-- Circuito de protección contra sobrecargas y cortocircuitos
 - Optimización de la carga para proteger la batería
 - 2 puertas USB-A
-- Los dos puertos USB-A suministran 12 vatios cada uno, incluso cuando se utilizan simultáneamente
+- Circuito de protección contra sobrecargas y cortocircuitos
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CNKQ4J8Z{{</world>}}

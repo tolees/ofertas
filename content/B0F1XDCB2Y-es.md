@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Mediasuela CLOUDFOAM
+- Horma clásica
+- Cordones
 - Plantilla OrthoLite
 - Empeine textil y sintético
-- Cordones
-- Horma clásica
-- Mediasuela CLOUDFOAM
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F1XDCB2Y{{</world>}}

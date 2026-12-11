@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Pointe ronde
 - Semelle : caoutchouc
+- Pointe ronde
 - Fermeture en dentelle
 
 [🛒 Visítala!!!]({{< param buyurl >}})

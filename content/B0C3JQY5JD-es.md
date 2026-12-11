@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Horma clásica
-- Parte de malla
 - Mediasuela Cloudfoam
+- Parte de malla
 - Forro textil
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

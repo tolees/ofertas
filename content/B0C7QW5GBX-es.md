@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Fabricado en España
-- Aceitunas verdes rellenas de pasta de anchoa en salmuera
-- Este envase contiene aproximadamente 14 porciones
 - Listo para consumir
+- Este envase contiene aproximadamente 14 porciones
+- Aceitunas verdes rellenas de pasta de anchoa en salmuera
+- Fabricado en España
 - Recolectadas a mano
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

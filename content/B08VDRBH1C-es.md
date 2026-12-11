@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Taurus - Aspirador escoba HS-2900 3-in-1: escoba eléctrica de mano y vertical Autonomía 50 min Filtro EPA Modo Eco y Turbo Zapata con 2 cepillos intercambiables Set accesorios Negro'
-date: 2026-12-07 14:15:11
+date: 2026-12-10 21:42:05
 image: 'https://m.media-amazon.com/images/I/41UFvlrjPjL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08VDRBH1C/?tag=tolees-21'
 descuento: '46.25'
-average: '98.984651162790911'
+average: '98.200681818182034'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Horma clásica
 - Plantilla de EVA
 - Diseño acolchado
-- Suela de goma
+- Horma clásica
 - Forro textil
+- Suela de goma
 - Parte superior de piel sintética
 
 [🛒 Aquí!!!]({{< param buyurl >}})

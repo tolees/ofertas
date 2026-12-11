@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Corte entallado
 - Cuello redondo
+- Corte entallado
 - 100% algodón
 
 [🛒 Aquí!!!]({{< param buyurl >}})

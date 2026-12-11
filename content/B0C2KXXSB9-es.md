@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Clarks Detalles de la marca
 - Puntera cerrada
+- Clarks Detalles de la marca
 - No es resistente al agua
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'adidas Adilette Shower Slides Chanclas Unisex adulto Core Black Core Black Core Black Core S96 54 2/3 EU'
-date: 2026-12-06 16:04:15
+date: 2026-12-10 16:27:11
 image: 'https://m.media-amazon.com/images/I/21-HlI0hHVL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DHWKXSN4/?tag=tolees-21'
 descuento: '62.50'
-average: '12.614999999999998'
+average: '12.191999999999998'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

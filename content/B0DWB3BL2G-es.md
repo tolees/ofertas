@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Sin mangas
+- Estampado geomñetrico
 - Desigual
 - Cuello: Redondo
 - Largo: Midi
-- Estampado geomñetrico
 - Fit: Regular
 
 [🛒 Visítala!!!]({{< param buyurl >}})

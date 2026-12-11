@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Capucha con cordel de ajuste.
-- Puños elásticos.
-- Bolsillo tipo canguro.
 - Con cinta/cordón.
+- Capucha con cordel de ajuste.
+- Bolsillo tipo canguro.
+- Puños elásticos.
 - Tacto suave.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

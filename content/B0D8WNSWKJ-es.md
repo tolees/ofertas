@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Cierre de botones con un botón a presión
 - Puños con botones
-- Panel en los hombros con trabilla, pinza cogida debajo para dar volumen
-- Proporciona comodidad
 - Cuello de camisa
+- Proporciona comodidad
+- Panel en los hombros con trabilla, pinza cogida debajo para dar volumen
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D8WNSWKJ{{</world>}}

@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Puños con botones
 - Panel en los hombros, pinza para crear volumen debajo
-- Cuello de camisa con trabilla en el interior
 - Etiqueta de G-STAR tejida en la costura lateral
+- Cuello de camisa con trabilla en el interior
 - Cierre de botones
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Imprime 2500 páginas con una cobertura del 5%
 - Tipo de producto: cartucho de tóner negro
+- Imprime 2500 páginas con una cobertura del 5%
 - De la marca Brother
 - Fácil de instalar
 

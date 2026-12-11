@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cuello acolchado
-- Zapatos de skate de perfil bajo
-- Forro textil con plantilla acolchada
 - Cordones frontales con ojales de metal
+- Zapatos de skate de perfil bajo
 - Parte superior de lona
+- Forro textil con plantilla acolchada
+- Cuello acolchado
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07VCLGWJG{{</world>}}

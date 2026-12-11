@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'adidas Unisex niños Essentials 3 Stripes Shirt White/Black 15-16 Years'
-date: 2026-12-08 06:02:40
+date: 2026-12-11 09:40:11
 image: 'https://m.media-amazon.com/images/I/21+uLsekNUL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CZP5NLL5/?tag=tolees-21'
 descuento: '46.00'
-average: '12.9875'
+average: '12.55'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Acabado natural
 - Textura ligera
 - Fácil aplicación gracias a su esponja integrada
+- Acabado natural
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D6NFRK2J{{</world>}}

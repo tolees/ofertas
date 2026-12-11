@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Skechers Uno Stand On Air Zapatillas Hombre Black Durabuck Trim 43 EU'
-date: 2026-10-16 16:34:15
+date: 2026-12-11 12:20:58
 image: 'https://m.media-amazon.com/images/I/31ib8r+tm+L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B07NYTJGW5-es Skechers Uno Stand On Air Zapatillas Hombre Black Durabuck...'
 sku: 'B07NYTJGW5-es'
 tags: [ '🇪🇸', ]
-actualPrice: 45.99 EUR
+actualPrice: 42.49 EUR
 currency: EUR
-price: 45.99
+price: 42.49
 comparePrice: 79.95 EUR
 prodname: 'Skechers Uno Stand On Air Zapatillas Hombre Black Durabuck Trim 43 EU'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07NYTJGW5/?tag=tolees-21'
-descuento: '42.48'
-average: '56.695625'
+descuento: '46.85'
+average: '55.117222222222225'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

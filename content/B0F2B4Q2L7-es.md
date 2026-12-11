@@ -28,13 +28,13 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Empeine de material sintético
-- Horma clásica
 - Logotipo lineal en la lengüeta y refuerzo del talón
+- Horma clásica
 - Suela de goma, estructura Cold Cement
-- Cordones
-- Plantilla textil
 - Diseño de perfil fino
+- Cordones
+- Empeine de material sintético
+- Plantilla textil
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F2B4Q2L7{{</world>}}

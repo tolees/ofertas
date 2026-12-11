@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- De Joumma Bags.
 - Estuche de 22 cm x 10 cm x 9 cm fabricado en Poliéster.
 - Tres compartimentos cerrados con cremallera para mejorar la organización.
+- De Joumma Bags.
 - Tamaño perfecto para llevarlo en la mochila, carterón o bolso.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Minimalistic design
 - An original look
-- Provides comfort
 - Buckle closure
+- Minimalistic design
+- Provides comfort
 - A comfortable fit
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

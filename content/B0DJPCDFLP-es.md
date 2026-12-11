@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Colorete en polvo con resultado modulable de larga duración
 - Es perfecto para los retoques en cualquier lugar, gracias a la práctica polvera con espejo integrado
-- Tiene una textura en polvo compacta aterciopelada y ultrapigmentada, que permite realzar el rostro con un toque de color que dura hasta 12 horas
 - Dermatológicamente testado, no comedogénico
+- Colorete en polvo con resultado modulable de larga duración
+- Tiene una textura en polvo compacta aterciopelada y ultrapigmentada, que permite realzar el rostro con un toque de color que dura hasta 12 horas
 - Se adhiere a la piel al instante, ofreciendo una agradable sensación de confort
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

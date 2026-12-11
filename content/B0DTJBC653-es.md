@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Chaleco acolchado con cuello embudo
 - 100% nailon
+- Chaleco acolchado con cuello embudo
 - Forro de contraste; bolsillos con forro polar tipo polo
 
 [🛒 Aquí!!!]({{< param buyurl >}})

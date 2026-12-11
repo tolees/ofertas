@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Scuf ENVISION PRO V2 2025 Mando Inalámbrico Sólo Para PC – Gris Acero | Pulgares Antideriva Cinco Teclas G Extraíbles Palas Traseras Extraíbles Activadores Instantáneos'
-date: 2026-11-30 08:06:46
+date: 2026-12-10 18:07:31
 image: 'https://m.media-amazon.com/images/I/31Fwj7CBNuL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FJFNNG7P/?tag=tolees-21'
 descuento: '35.00'
-average: '152.2125925925929'
+average: '150.68000000000029'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

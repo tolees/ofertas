@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Material de la suela: Goma
 - Material exterior: Malla
 - Cierre: Cordones
 - Revestimiento: Tela
-- Tipo de tacón: Plano
-- Material de la suela: Goma
 - Anchura del zapato: Mediano
+- Tipo de tacón: Plano
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07FBR11GV{{</world>}}

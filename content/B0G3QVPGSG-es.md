@@ -28,14 +28,14 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Elaboradas en España por Galletas Gullón
 - Con deliciosas pepitas de chocolate
-- Sin Gluten
 - Con aceite de girasol alto oleico, sin aceite de palma
 - No podrás resistirte a la fusión de una galleta de chocolate con chips de chocolate, ¡una auténtica tentación sin gluten, sin frutos secos y sin huevo!
-- La siguiente información se aplica a cada unidad del paquete
-- Elaboradas en España por Galletas Gullón
 - Con alto contenido en fibra
 - Sin Frutos Secos, Sin Huevo
+- Sin Gluten
+- La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0G3QVPGSG{{</world>}}

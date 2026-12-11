@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bolsillos: dos bolsillos laterales; dos bolsillos traseros
-- Material: 98% algodón, 2% elastano
 - Con trabillas
+- Material: 98% algodón, 2% elastano
+- Corte ajustado
 - Corte delgado en el muslo sin que quede demasiado apretado
 - Cierre de pantalón: botón con cremallera
-- Corte ajustado
+- Bolsillos: dos bolsillos laterales; dos bolsillos traseros
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0C36RL6QY{{</world>}}

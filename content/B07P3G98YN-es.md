@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Patrulla Canina Paw Patrol Coche Teledirigido Chase Coche RC niños 3+ años | Vehículo teledirigido RC 2 4 GHz con Chase mando incluido y alcance de hasta 76 m. Juguetes Patrulla Canina +3 años.'
-date: 2026-12-06 07:26:20
+date: 2026-12-11 14:23:24
 image: 'https://m.media-amazon.com/images/I/41l8duoqkdL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07P3G98YN/?tag=tolees-21'
 descuento: '45.70'
-average: '21.26404761904767'
+average: '21.161136363636409'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

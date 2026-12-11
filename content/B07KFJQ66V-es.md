@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Una mirada original
 - Cierre de botones
-- Proporciona comodidad
 - Un ajuste cómodo
+- Una mirada original
+- Proporciona comodidad
 - Cuello de polo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - 0
-- Pieles Sensibles y secas
 - Bebés, niños, adultos
 - Hidrata 24h & penetra al instante
+- Pieles Sensibles y secas
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B01HQV5TG0{{</world>}}

@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello : Cuello levantado
-- Cierre : Cierre de cremallera
-- Bolsillos : Bolsillos frontales con cierre de cremallera
-- Artículo : Chaqueta bomber
-- Largo/talla : Corto
-- Mangas : Sisa en disminución
-- Puños : Puños acanalados
 - Manga : Manga larga
+- Cierre : Cierre de cremallera
+- Mangas : Sisa en disminución
+- Artículo : Chaqueta bomber
+- Bolsillos : Bolsillos frontales con cierre de cremallera
+- Puños : Puños acanalados
+- Largo/talla : Corto
+- Cuello : Cuello levantado
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B091TWVS5D{{</world>}}

@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Amortiguación LIGHTMOTION
-- Horma clásica
-- Suela Adiwear
-- Cierre de cordones
 - Peso: 247 g (talla 38 2/3)
 - Forro textil y sintético
-- Empeine textil y de malla sintética
+- Horma clásica
 - Drop: 8 mm (talón: 31 mm / antepié: 23 mm)
+- Empeine textil y de malla sintética
+- Suela Adiwear
+- Amortiguación LIGHTMOTION
+- Cierre de cordones
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CYTFK5YQ{{</world>}}

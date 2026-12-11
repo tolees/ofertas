@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Logotipo redondo de Kipling
+- Bolsillo con cremallera
 - Compartimento principal magnético y con cremallera con
 - Compartimentos para teléfonos móviles
-- Bolsillo con cremallera
-- Logotipo redondo de Kipling
 - Bandolera ajustable
 
 [🛒 Visítala!!!]({{< param buyurl >}})

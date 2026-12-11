@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'EASTPAK READER S + Bolsa de Viaje 24 x 53 x 26 cm 40 L - Black Negro'
-date: 2026-11-20 00:15:29
+date: 2026-12-11 08:08:08
 image: 'https://m.media-amazon.com/images/I/31zx91qWkzL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07DP71X9S/?tag=tolees-21'
 descuento: '37.01'
-average: '37.510909090909081'
+average: '36.970769230769221'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

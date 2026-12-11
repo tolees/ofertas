@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cremallera completa
 - Estampado de logotipo integral
+- Cremallera completa
 - Chaqueta acolchada de corte cuadrado
 - Ajuste regular
 

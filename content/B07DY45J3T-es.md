@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Femenino
-- 12615 WINE
-- Baja
-- Graceful Get Connected
 - Para todo el año
+- Baja
+- 12615 WINE
+- Femenino
+- Graceful Get Connected
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07DY45J3T{{</world>}}

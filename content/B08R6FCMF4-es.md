@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Educa - Puzzle 1000 Piezas Maravillas del Mundo | Puzzle 14+ Años | Puzzle 1000 piezas. Montado mide 68 x 48 cm. Incluye cola FIX PUZZLE. Desde 14 años. Montaje por zonas. Un puzzle adultos.'
-date: 2026-12-07 18:52:06
+date: 2026-12-10 20:38:45
 image: 'https://m.media-amazon.com/images/I/61pmaOAqPNL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08R6FCMF4/?tag=tolees-21'
 descuento: '40.03'
-average: '9.6800000000000015'
+average: '9.5937500000000018'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

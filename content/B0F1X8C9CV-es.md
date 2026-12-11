@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Empeine perforado
-- Cierre de cordones
+- Empeine de piel y material sintético
 - Suela de goma
 - Horma clásica
-- Empeine de piel y material sintético
+- Empeine perforado
+- Cierre de cordones
 - Forro textil
 
 [🛒 Comprar!!!]({{< param buyurl >}})

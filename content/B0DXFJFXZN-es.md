@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Girmi PS86 - Báscula de cocina eléctrica'
-date: 2026-11-21 08:22:15
+date: 2026-12-10 22:54:21
 image: 'https://m.media-amazon.com/images/I/31LNfp7HgML._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -12,13 +12,13 @@ tags: [ '🇪🇸', ]
 actualPrice: 17.99 EUR
 currency: EUR
 price: 17.99
-comparePrice: 34.45 EUR
+comparePrice: 30.45 EUR
 prodname: 'Girmi PS86 - Báscula de cocina eléctrica'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DXFJFXZN/?tag=tolees-21'
-descuento: '47.78'
+descuento: '40.92'
 average: '17.99'
 ---
 

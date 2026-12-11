@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Corte clásico
 - Tejido suave y ligero
 - 100% poliéster (reciclado)
-- Corte clásico
 - Cuello interior en contraste
 - Cuello alzado con cremallera hasta el pecho
 

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- De alto rendimiento
-- Rf & Am Alarma
-- Guepardo
 - Dispositivos compatibles: Epson Stylus SX600FW
+- De alto rendimiento
 - Número de páginas impresas: 250
+- Guepardo
+- Rf & Am Alarma
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B01NAMU2O3{{</world>}}

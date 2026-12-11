@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Forro de malla para óptimo ventilación
 - Logotipo de Levis en la parte delantera y a lo largo de la manga
+- Forro de malla para óptimo ventilación
 - Ajuste regular
 
 [🛒 Aquí!!!]({{< param buyurl >}})

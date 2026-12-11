@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- La cintura es media alta
 - Aspecto elegante
 - La pieza se puede vestir fácilmente de manera formal o informal
+- La cintura es media alta
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B095K4GSN1{{</world>}}

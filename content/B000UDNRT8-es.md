@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Eastpak Doggy Bag Riñonera 3 L - Black Negro'
-date: 2026-11-20 00:11:27
+date: 2026-12-10 16:00:16
 image: 'https://m.media-amazon.com/images/I/31SaKujIxIL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B000UDNRT8/?tag=tolees-21'
 descuento: '43.33'
-average: '18.977678571428658'
+average: '18.909482758620772'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

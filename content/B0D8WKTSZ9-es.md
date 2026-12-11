@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Costuras en la parte para conseguir un ajuste o
-- Proporciona comodidad
-- Una mirada original
 - Gorro de punto
 - Etiqueta de G-STAR Originals tejida en el pliegue
+- Una mirada original
+- Costuras en la parte para conseguir un ajuste o
+- Proporciona comodidad
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D8WKTSZ9{{</world>}}

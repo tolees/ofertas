@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela de goma para moqueta artificial
-- Horma clásica
 - Empeine de Fiberskin con estampado Sprintgridcarcasa
 - Forro textil
+- Suela de goma para moqueta artificial
+- Horma clásica
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DHW9LQYM{{</world>}}

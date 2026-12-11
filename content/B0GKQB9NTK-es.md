@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- __construcción:__ construcción de 6 paneles con forma de J
-- Talla única: 55 cm
 - __Marca:__ parche de cuero con el logo
-- __Visera:__ visera curva
+- __construcción:__ construcción de 6 paneles con forma de J
 - __Tejido:__Tejido en sarga mezcla de 65% poliéster reciclado 35% poliéster
+- Talla única: 55 cm
+- __Visera:__ visera curva
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0GKQB9NTK{{</world>}}

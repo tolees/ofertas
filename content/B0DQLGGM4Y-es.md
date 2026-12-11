@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Logotipo clásico en el lateral
 - Tenis para correr con combinaciones de materiales y colores
+- Logotipo clásico en el lateral
 - Detalles de fantasía, plantilla extraíble, suela de plataforma de espuma y suela de goma, estabilizador
 
 [🛒 Comprar!!!]({{< param buyurl >}})

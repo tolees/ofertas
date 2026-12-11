@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - ¡Sube a la cima de la montaña rusa y prepárate para una emocionante aventura con Tobogán Rapid!
 - El juego contiene todo lo necesario para la diversión, incluye: una bolsa de bolitas de gomaespuma, un cubilete, un tobogán, una ruleta, una rueda y una barca.
-- También puedes usar agua en la piscina en vezde las bolas de gomaespuma para subir la adrenalina, la diversión y empaparte de verdad
 - Juego infantil indicado para niños y niñas a partir de 4 años ¡Prepárate para reír, competir y disfrutar de momentos emocionantes con amigos y familiares!
 - Para comenzar a jugar, cada jugador gira la ruleta y sigue las indicaciones: avanza, retrocede, salta un turno... ¡Todo para evitar caer por la montaña rusa y salpicar! Pero cuidado, ¡el primer jugador que caiga será eliminado!
+- También puedes usar agua en la piscina en vezde las bolas de gomaespuma para subir la adrenalina, la diversión y empaparte de verdad
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D5DWT41P{{</world>}}

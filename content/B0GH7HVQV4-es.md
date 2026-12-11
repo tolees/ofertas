@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'DREAME A2 1200 Robot Cortacésped Inalámbrico Sin RTK Para 1200 m² | LiDAR 3D de 360° y Visión AI Capacidad de Escalada Hasta el 50 % 26 5° Corte de Precisión de 5 cm Control Dual de Mapas'
-date: 2026-11-25 14:02:03
+date: 2026-12-10 20:40:46
 image: 'https://m.media-amazon.com/images/I/41J-5P0yo1L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GH7HVQV4/?tag=tolees-21'
 descuento: '45.75'
-average: '795.66666666666663'
+average: '827.25875000000008'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

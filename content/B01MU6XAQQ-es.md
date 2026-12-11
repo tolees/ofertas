@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Set para la reparación
-- Diferentes opciones de abertura de puertas
 - Construcción auto portante
+- Diferentes opciones de abertura de puertas
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B01MU6XAQQ{{</world>}}

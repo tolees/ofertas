@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Helly Hansen Men s HH Tech Logo T-Shirt Lagoon M'
-date: 2026-11-28 17:36:11
+date: 2026-12-11 13:41:55
 image: 'https://m.media-amazon.com/images/I/31nETUnBKmL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DSCBC11W/?tag=tolees-21'
 descuento: '48.60'
-average: '18.485'
+average: '18.32'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

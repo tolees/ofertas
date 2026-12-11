@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuello acanalado con pequeño triángulo, dobladillo y puños acanalados.
 - Ajuste regular
+- Cuello acanalado con pequeño triángulo, dobladillo y puños acanalados.
 - Logotipo TNF a base de agua en el pecho y el hombro.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'SukModen 12/24 Pares de Calcetines de Sneaker para Hombres y Mujeres en Bambú Anti-Olor Transpirable Medias Cómodas Calcetines Cortos para Uso Diario Tiempo Libre Compras y Casa'
-date: 2026-10-22 12:16:58
+date: 2026-12-11 12:46:14
 image: 'https://m.media-amazon.com/images/I/412BREcJCML._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0GH5RDBRK-es SukModen 12/24 Pares de Calcetines de Sneaker para Hombres...'
 sku: 'B0GH5RDBRK-es'
 tags: [ '🇪🇸', ]
-actualPrice: 14.99 EUR
+actualPrice: 12.84 EUR
 currency: EUR
-price: 14.99
+price: 12.84
 comparePrice: 35.98 EUR
 prodname: 'SukModen 12/24 Pares de Calcetines de Sneaker para Hombres y Mujeres en Bambú Anti-Olor Transpirable Medias Cómodas Calcetines Cortos para Uso Diario Tiempo Libre Compras y Casa'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GH5RDBRK/?tag=tolees-21'
-descuento: '58.34'
-average: '15.375'
+descuento: '64.31'
+average: '14.9525'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

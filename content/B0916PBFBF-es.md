@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Con el logo del póster Levis de la temporada en ante degradado
-- Elaborada en punto suave
 - Confeccionada con un corte relajado y más holgado
+- Elaborada en punto suave
 - Este producto es original Levis
 - Una versión moderna de la camiseta clásica
 

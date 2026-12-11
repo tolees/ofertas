@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre de botones
 - Cuello de polo
-- Cuello y puños acanalados
+- Cierre de botones
 - Aberturas laterales
+- Cuello y puños acanalados
 - Bordado de G-STAR en el pecho
 
 [🛒 Aquí!!!]({{< param buyurl >}})

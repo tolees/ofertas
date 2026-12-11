@@ -31,8 +31,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - Correas/acolchado: cinturón de cadera ajustable
 - Compartimentos/cierre: 1 bolsillo con cremallera, 1 bolsillo con cremallera en la parte posterior
 - Refuerzo:
-- Tejido: poliéster reciclado 600D
 - Tipo: riñonera
+- Tejido: poliéster reciclado 600D
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CB8ZQW6T{{</world>}}

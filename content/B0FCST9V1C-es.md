@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Camiseta regular
-- logo springfield bordado a contraste
 - camiseta bordada
 - Camiseta básica de manga larga en tejido suave con textura «peach"
+- logo springfield bordado a contraste
+- Camiseta regular
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FCST9V1C{{</world>}}

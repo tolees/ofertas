@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'STARWAX Limpiador Alfombras y Tapicería para Máquinas Limpiamoquetas 1L | Limpiador sofá alfombras y moquetas para máquinas de inyección extracción fórmula concentrada quita manchas sin aclarado'
-date: 2026-11-20 09:33:34
+date: 2026-12-10 18:37:30
 image: 'https://m.media-amazon.com/images/I/410W+7q2gLL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

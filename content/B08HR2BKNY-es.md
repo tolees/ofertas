@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Chaqueta
 - Manga larga
-- Cierre: Cremallera
-- Capucha con cordón, mangas con puños
 - Material Ripstop de alta calidad, forro interior de malla
+- Cierre: Cremallera
+- Chaqueta
+- Capucha con cordón, mangas con puños
 - Lavado a máquina
 
 [🛒 Visítala!!!]({{< param buyurl >}})

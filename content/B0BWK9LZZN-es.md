@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Corona de poliéster contorneada en azul del equipo
-- Correa de velcro ajustable con etiqueta tejida en la parte trasera
 - Bandera negra de New Era bordada en el lado izquierdo
 - Ajuste ajustable 9FORTY
+- Correa de velcro ajustable con etiqueta tejida en la parte trasera
+- Corona de poliéster contorneada en azul del equipo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BWK9LZZN{{</world>}}

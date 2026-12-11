@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Un diseño duradero hecho para proteger tu teléfono durante años.
 - Resistente a las caídas. Agradable a la vista.
+- Un diseño duradero hecho para proteger tu teléfono durante años.
 - Probada durante cientos de horas para proteger tu teléfono de caídas y arañazos.
 - La funda Pixelsnap funciona con distintos accesorios magnéticos como Google Pixelsnap.
 

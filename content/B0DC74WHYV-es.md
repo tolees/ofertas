@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Philips OneBlade Pro 360 Barbero afeitadora y recortadora eléctrica facial y corporal 2 cuchillas 360º peine de 14 longitudes kit corporal soporte de carga funda de viaje Negro QP6652/30'
-date: 2026-11-15 15:26:08
+date: 2026-12-10 14:15:31
 image: 'https://m.media-amazon.com/images/I/410S2tudKjL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DC74WHYV/?tag=tolees-21'
 descuento: '42.73'
-average: '76.42'
+average: '74.74125'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

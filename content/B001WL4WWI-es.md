@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Confort icónico de Crocs: ligero. Flexible. Comodidad de 360 grados.
 - Fabricado con nuestro innovador compuesto Croslite, que ahora contiene un 25% de materiales biocirculares como aceite de cocina de otras industrias.
 - Increíblemente ligero, amigable con el agua y flotante
+- Confort icónico de Crocs: ligero. Flexible. Comodidad de 360 grados.
 - Va a lo grande. Talla menos si es entre tallas.
 - Personalizable con amuletos Jibbitz
 

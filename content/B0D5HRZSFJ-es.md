@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Estos vaqueros están fabricados en Levis Ease: cómodo, con porcentaje elástico para una comodidad óptima
-- Extra ancho para mayor comodidad
 - Ajuste regular en el muslo
 - Un clásico Taper para el día a día
+- Extra ancho para mayor comodidad
 - Una alternativa elegante y moderna a los vaqueros rectos
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

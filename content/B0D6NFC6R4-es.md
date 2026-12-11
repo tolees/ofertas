@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Con un estilo informal
 - Ofrecen una amortiguación óptima
+- Con un estilo informal
 - Transpirables y ligeras
 
 [🛒 Comprar!!!]({{< param buyurl >}})

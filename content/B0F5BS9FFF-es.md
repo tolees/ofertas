@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Amortiguación ligera AMPLIFOAM
 - Gel en el talón para mayor protección
 - Ideal para niños y adolescentes en rutas mixtas
 - Suela con tacos para mayor agarre en terrenos mixtos.
-- Amortiguación ligera AMPLIFOAM
 - Parte superior reforzada y resistente
 
 [🛒 Comprar!!!]({{< param buyurl >}})

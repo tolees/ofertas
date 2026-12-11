@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'L Oréal Paris Polvos Compactos Mate Infalible 24H Larga Duración Cobertura Media-Alta Resistente al Agua Fórmula No Comedogénica Tono: 140 Neutral 50 g'
-date: 2026-03-11 22:38:40
+title: 'L Oréal Paris Infaillible 24H Fresh Wear Base en Polvo 140 Golden Beige | Cobertura Mate Suave Fórmula de Líquido a Polvo Textura Ligera Fácil de Difuminar Matifica la Piel Infallible'
+date: 2026-12-11 12:15:19
 image: 'https://m.media-amazon.com/images/I/31kAZGwf8GL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B08LWNZ24R-es L Oréal Paris Polvos Compactos Mate Infalible 24H Larga...'
+slug: 'B08LWNZ24R-es L Oréal Paris Infaillible 24H Fresh Wear Base en Polvo 140...'
 sku: 'B08LWNZ24R-es'
 tags: [ '🇪🇸', ]
-actualPrice: 9.97 EUR
+actualPrice: 8.2 EUR
 currency: EUR
-price: 9.97
-comparePrice: 16.09 EUR
-prodname: 'L Oréal Paris Polvos Compactos Mate Infalible 24H Larga Duración Cobertura Media-Alta Resistente al Agua Fórmula No Comedogénica Tono: 140 Neutral 50 g'
+price: 8.2
+comparePrice: 14.09 EUR
+prodname: 'L Oréal Paris Infaillible 24H Fresh Wear Base en Polvo 140 Golden Beige | Cobertura Mate Suave Fórmula de Líquido a Polvo Textura Ligera Fácil de Difuminar Matifica la Piel Infallible'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08LWNZ24R/?tag=tolees-21'
-descuento: '38.04'
-average: '12.313552631579'
+descuento: '41.80'
+average: '12.208076923076975'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
@@ -28,11 +28,6 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Aplicar con la esponja en seco como si fuese una base o con la esponja mojada para una cobertura aún mayor
-- Contenido: 1 x Polvos compactos mate de larga duración Infalible 24H LOréal Paris, Tono: 140 Golden Beige, Cantidad: 50 g
-- Fórmula no comedogénica, Apta para pieles todo tipo de pieles
-- Base de maquillaje en polvo para conseguir un acabado mate impecable resistente hasta 24H
-- Piel impecable mate durante todo el día, Cobertura media-alta sin efecto máscara, Resistente a roces, agua, calor o humedad
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08LWNZ24R{{</world>}}

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Hombre
 - Azul
-- Adultos
-- Plástico (sintético)
 - Textil
+- Adultos
+- Hombre
+- Plástico (sintético)
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CFN32B9M{{</world>}}

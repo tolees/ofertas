@@ -28,16 +28,16 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bombilla LED de bajo consumo con tecnología SMD de 4000K (luz blanca)
 - Tiene un IRC mayor de 80, lo cual hacen que reproduzcan los colores de las cosas fielmente tal y como son ( la luz de sol tiene un IRC de 100 )
-- Medidas: 11 x 6 x 6 cm
-- Estilo clásico y decorativo
-- Bombillas indicadas solamente para uso de interior
+- Bombilla LED de bajo consumo con tecnología SMD de 4000K (luz blanca)
 - Ideales para crear o mejorar diferentes estilos decorativos
-- Su luz te acompañará durante 50.000 horas
-- Casquillo E27, 20W y 2500 Lúmenes
 - Garantía de 2 años
 - 240º de ángulo de iluminación
+- Estilo clásico y decorativo
+- Su luz te acompañará durante 50.000 horas
+- Bombillas indicadas solamente para uso de interior
+- Medidas: 11 x 6 x 6 cm
+- Casquillo E27, 20W y 2500 Lúmenes
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08PC1X64W{{</world>}}

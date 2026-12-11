@@ -28,14 +28,14 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Suela con compuesto de caucho Continental
-- Mediasuela de EVA
 - Lengüeta reforzada y membrana GORE-TEX
 - Peso: 335,5 g (talla 38 2/3)
-- Contiene al menos un 20% de material reciclado y renovable
+- Suela con compuesto de caucho Continental
+- Mediasuela de EVA
 - Empeine textil y sintético con refuerzos sin costuras
-- Drop: 17 mm (talón: 27 mm / antepié: 10 mm)
+- Contiene al menos un 20% de material reciclado y renovable
 - Forro textil
+- Drop: 17 mm (talón: 27 mm / antepié: 10 mm)
 - Horma clásica
 
 [🛒 Aquí!!!]({{< param buyurl >}})

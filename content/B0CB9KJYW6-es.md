@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Icónico isotipo lateral y estabilizador personalizado
 - Zapatos de correr retro con combinaciones de colores frescos
-- Lengüeta de contraste en el talón
+- Icónico isotipo lateral y estabilizador personalizado
 - Logotipo clásico en el lateral
+- Lengüeta de contraste en el talón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CB9KJYW6{{</world>}}

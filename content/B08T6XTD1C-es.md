@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Peluche de Luigi, Super Mario 30cm
-- 30 cm
 - Adecuado para niños a partir de los primeros meses de vida
+- 30 cm
+- Peluche de Luigi, Super Mario 30cm
 - Diseñado para embellecer los momentos del juego
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

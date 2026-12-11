@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Artículo : Corte loose
-- Corte : Vaqueros holgados de tiro alto, muslo relajado, rodilla holgada, abertura de pierna holgada
-- Cintura : Tiro alto
 - Bolsillos : Bolsillos traseros, Bolsillo relojero, Bolsillos delanteros
+- Cintura : Tiro alto
+- Artículo : Corte loose
 - Klavado/acabado : Lavado a la piedra para un acabado desgastado y desteñido
+- Corte : Vaqueros holgados de tiro alto, muslo relajado, rodilla holgada, abertura de pierna holgada
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0C3BKT665{{</world>}}

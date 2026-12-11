@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Botella con un diseño apto para portavasos
 - A prueba de fugas cuando está cerrada
+- Botella con un diseño apto para portavasos
 - Fabricada en material duradero, es rellenable y reutilizable
 
 [🛒 Visítala!!!]({{< param buyurl >}})

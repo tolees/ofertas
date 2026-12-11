@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Coderas acolchadas
 - AEROREADY
-- Corte entallado
+- Coderas acolchadas
 - 100% poliéster (reciclado)
+- Corte entallado
 - Cuello redondo de canalé
 
 [🛒 Visítala!!!]({{< param buyurl >}})

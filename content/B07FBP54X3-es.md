@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Material de la suela: Goma
+- Cierre: Cordones
+- Anchura del zapato: Mediano
+- Tipo de tacón: Plano
 - Revestimiento: Tela
 - Material exterior: Malla
-- Anchura del zapato: Mediano
-- Cierre: Cordones
-- Tipo de tacón: Plano
+- Material de la suela: Goma
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07FBP54X3{{</world>}}

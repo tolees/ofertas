@@ -1,7 +1,7 @@
 ---
 layout: post
 title: '[Mizon] Crema Reparadora para los ojos con extracto de baba de caracoles 25ml Tratamiento de ojeras arrugas y patas de gallo antienvejecimiento hidratante Snail repair eye cream'
-date: 2026-11-22 07:59:15
+date: 2026-12-10 18:59:30
 image: 'https://m.media-amazon.com/images/I/41PVCQY4uDL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07L7QC2VF/?tag=tolees-21'
 descuento: '44.92'
-average: '14.308'
+average: '14.03'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

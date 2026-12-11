@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Oral-B Pro Series 1 Cepillo de Dientes Eléctrico 1 Cabezal Rosa | con Mango Recargable Y 1 Recambio 3 Modos de Cepillado Temporizador Y Sensor de Presión Diseñado por Braun'
-date: 2026-12-09 15:05:12
+date: 2026-12-10 16:54:01
 image: 'https://m.media-amazon.com/images/I/41xIz9LvkgL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0C6MBSN9Q/?tag=tolees-21'
 descuento: '40.04'
-average: '36.705416666666743'
+average: '36.185769230769303'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

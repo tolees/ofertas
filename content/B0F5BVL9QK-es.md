@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Parte superior sintética transpirable
-- Suela duradera para pistas duras
-- Ideal para jóvenes principiantes
 - Estabilidad para movimientos laterales
+- Suela duradera para pistas duras
+- Parte superior sintética transpirable
+- Ideal para jóvenes principiantes
 - Amortiguación EVA y tecnología GEL
 
 [🛒 Comprar!!!]({{< param buyurl >}})

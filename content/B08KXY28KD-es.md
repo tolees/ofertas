@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - materialFabricComposition: 85% Cotton, 15% Polyester
+- Regular Fit
+- Care Label:
 - Zip Hoodie
 - Long Sleeves
-- Care Label:
-- Regular Fit
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08KXY28KD{{</world>}}

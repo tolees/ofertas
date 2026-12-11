@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Esta fabricada en algodón
 - Tiene una banda que absorbe la humedad
+- Cuenta con cierre ajustable y seis orificios de aire
 - Con el logotipo de New Era bordado
 - Gorra de béisbol para niños
-- Cuenta con cierre ajustable y seis orificios de aire
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00DI9RSFK{{</world>}}

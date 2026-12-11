@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Adecuado para uso diario.
-- Ideal para el rostro y el cuerpo, para pieles sensibles o delicadas.
 - Fórmula eficaz con ingredientes naturales y orgánicos, veganos.
-- Perfume de sandía jugosa.
 - El aceite no contiene filtro solar UV.
+- Perfume de sandía jugosa.
+- Ideal para el rostro y el cuerpo, para pieles sensibles o delicadas.
+- Adecuado para uso diario.
 - Resultados rápidos y visibles con menos tiempo al sol.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

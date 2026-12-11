@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Headwear
 - Beanie
+- Headwear
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DPB99FYX{{</world>}}

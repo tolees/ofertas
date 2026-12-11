@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 20 cm de alto x 25 cm de ancho x 13,5 cm de profundidad
 - 0,26 kg de peso y 8 L de volumen
 - Bolsa de almuerzo mediana aislada con funda para carrito
 - 62 % poliéster, 38 % poliéster reciclado
 - Repele el agua
+- 20 cm de alto x 25 cm de ancho x 13,5 cm de profundidad
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07V5Q11LC{{</world>}}

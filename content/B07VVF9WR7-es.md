@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Correa elástica para un ajuste cómodo
+- Color: negro
 - Parte superior: cuero (piel de vacuno)
 - Costuras alrededor para mayor durabilidad
-- Color: negro
 - Suela/características: suela de TPU con tecnología Contact Earth para una alta resistencia a la abrasión
 
 [🛒 Visítala!!!]({{< param buyurl >}})

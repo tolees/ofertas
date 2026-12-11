@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Diseño ligero y cómodo
 - Con una amortiguación óptima
+- Diseño ligero y cómodo
 - Detalles distintivos de la marca
 
 [🛒 Aquí!!!]({{< param buyurl >}})

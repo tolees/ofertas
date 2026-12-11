@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Libre de BPA: fabricado de polipropileno
-- La siguiente información se aplica a cada unidad del paquete
-- Producto de alta calidad
-- Fabricado en España
 - Medidas: 7.5 x 7.5 x 36 cm
+- Libre de BPA: fabricado de polipropileno
+- Producto de alta calidad
+- La siguiente información se aplica a cada unidad del paquete
+- Fabricado en España
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0G5FXVHSQ{{</world>}}

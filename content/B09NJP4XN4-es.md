@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Parte superior de piel sintética
 - Forro textil
-- Plantilla de EVA
+- Parte superior de piel sintética
 - Diseño acolchado
+- Plantilla de EVA
 - Horma clásica
 - Suela de goma
 

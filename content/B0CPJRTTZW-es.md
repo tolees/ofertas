@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Espuma viscoelástica refrigerada por aire
-- Nuestro planeta importa: reciclado
 - Lavable a máquina
-- Ajuste relajado
 - Vegano
+- Ajuste relajado
+- Nuestro planeta importa: reciclado
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CPJRTTZW{{</world>}}

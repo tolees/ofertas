@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tela suave
-- Ajuste regular
-- Tiene detalles distintivos de la marca
 - Tejido transpirable
+- Tela suave
+- Tiene detalles distintivos de la marca
+- Ajuste regular
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B08QZ5C4V5{{</world>}}

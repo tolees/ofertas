@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Corte clásico
 - Contiene al menos un 70% de material reciclado y renovable
 - Cierre de cordón
 - 55% algodón / 36% poliéster (reciclado) / 9% viscosa
-- Corte clásico
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D1NNFT2Y{{</world>}}

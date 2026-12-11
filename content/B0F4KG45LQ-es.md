@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tommy Hilfiger Bandera bordada en el pecho
 - Dos bolsillos laterales con cremallera
+- Tommy Hilfiger Bandera bordada en el pecho
 - Tommy Hilfiger Marca:
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

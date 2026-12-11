@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Empeine de malla con refuerzos sintéticos
-- Horma clásica
-- Plantilla OrthoLite
 - Amortiguación LIGHTMOTION
 - Cierre de cordones
+- Horma clásica
+- Plantilla OrthoLite
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F2GJ33QX{{</world>}}

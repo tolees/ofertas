@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Diseño moderno con suela elevada para un toque de estilo.
 - Plantilla LiteRide para una amortiguación superior.
+- Diseño moderno con suela elevada para un toque de estilo.
 - Correa ajustable para un ajuste personalizado y seguro.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

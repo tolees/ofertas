@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Marie con collar y lazo emblemáticos
 - Producto inspirado en Los Aristogatos
 - Expresión característica del personaje
 - Diseño clásico del personaje
+- Marie con collar y lazo emblemáticos
 - Detalles bordados
 
 [🛒 Comprar!!!]({{< param buyurl >}})

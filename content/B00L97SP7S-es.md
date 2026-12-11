@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- La cuerda lynx está hecha para tenistas de torneos con juego agresivo o para jugadores de club que busquen un toque enérgico y un control perfecto
 - Length: 12 m / 40 ft
+- La cuerda lynx está hecha para tenistas de torneos con juego agresivo o para jugadores de club que busquen un toque enérgico y un control perfecto
 - Gauge: 1.20 mm / 18 g, 1.25 mm / 17 g, 1.30mm / 16 g
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'medicube Dúo PDRN Intensivo para Ojos y Rostro - PDRN Eye Cream Neck GuaSha Cream'
-date: 2026-12-07 07:46:51
+date: 2026-12-10 20:40:25
 image: 'https://m.media-amazon.com/images/I/31uE11S1T1L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

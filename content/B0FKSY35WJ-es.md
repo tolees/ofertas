@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Soundcore C50i de Anker Auriculares Abiertos con Clip diseño FlexiClip | Drivers de 12 mm con Graves potentes Llamadas nítidas con IA 28 h de Uso Ajuste Seguro IP55 Bluetooth 6.0'
-date: 2026-11-12 16:49:59
+date: 2026-12-10 23:20:06
 image: 'https://m.media-amazon.com/images/I/21MoINoCDKL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FKSY35WJ/?tag=tolees-21'
 descuento: '45.72'
-average: '41.59'
+average: '40.870000000000005'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

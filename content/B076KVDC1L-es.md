@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Gerovital Derma+ Premium Care Crema Facial Noche Antiedad Reafirmante 50 ml | Efecto lifting e hidratación intensa para piel madura. Cuidado antiedad para mujeres y hombres ideal para uso nocturno.'
-date: 2026-11-22 14:35:33
+date: 2026-12-10 20:37:56
 image: 'https://m.media-amazon.com/images/I/31Fk1mXJxrL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

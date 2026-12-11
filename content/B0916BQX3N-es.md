@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Panel con inserción de malla cortada y cosida
 - dryCELL: La denominación de PUMA para las propiedades repelentes de la humedad que ayudan a que la piel permanezca seca y cómoda
-- Contiene material reciclado: Producto elaborado con fibras recicladas. Una de las soluciones de PUMA para reducir el impacto ambiental
-- Cuello redondo
 - Costura lateral orientada hacia delante para mejorar la silueta
+- Cuello redondo
+- Panel con inserción de malla cortada y cosida
+- Contiene material reciclado: Producto elaborado con fibras recicladas. Una de las soluciones de PUMA para reducir el impacto ambiental
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0916BQX3N{{</world>}}

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Parte superior alta
-- Botas
-- Composición del material: 100 % malla
 - Poliuretano
+- Parte superior alta
+- Composición del material: 100 % malla
+- Botas
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DZDBXH2N{{</world>}}

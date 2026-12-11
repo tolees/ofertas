@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Paladone- R2-D2 Taza de viaje -Producto oficial de Star Wars'
-date: 2026-12-08 21:36:39
+date: 2026-12-10 22:37:20
 image: 'https://m.media-amazon.com/images/I/41zT3KfifvL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B074VJ2HPT/?tag=tolees-21'
 descuento: '42.32'
-average: '14.01142857142861'
+average: '13.8286363636364'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

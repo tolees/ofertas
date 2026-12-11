@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Large loop easily attaches to key rings
 - Multiple colour options by capacity
+- Large loop easily attaches to key rings
 - Practical cap protects the USB plug
 
 [🛒 Aquí!!!]({{< param buyurl >}})

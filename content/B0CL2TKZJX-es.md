@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Diseño estilizado y ajustado
-- Corte ajustado de talle alto
 - Cintura elástica
 - 73% poliéster (reciclado) / 27% elastano
+- Corte ajustado de talle alto
+- Diseño estilizado y ajustado
 - AEROREADY
 
 [🛒 Visítala!!!]({{< param buyurl >}})

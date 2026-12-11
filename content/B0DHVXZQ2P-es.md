@@ -28,14 +28,14 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Peso: 350 g (talla 38 2/3)
 - Desnivel de la mediasuela: 10 mm (talón: 32 mm, antepié: 22 mm)
-- Suela con compuesto de caucho Continental
 - Cierre de cordones
-- Mediasuela de EVA LIGHTMOTION
 - Empeine de tejido ripstop con refuerzos
-- Plantilla OrthoLite
+- Suela con compuesto de caucho Continental
+- Peso: 350 g (talla 38 2/3)
 - Horma clásica
+- Plantilla OrthoLite
+- Mediasuela de EVA LIGHTMOTION
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DHVXZQ2P{{</world>}}

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Diseño moderno
-- Dureza hb
-- Calidad alemana
 - Superficie barnizada
+- Diseño moderno
+- Calidad alemana
+- Dureza hb
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00NON59TW{{</world>}}

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Temperatura hasta 30⁰C por debajo temperatura ambiente y función calor hasta 65⁰C
-- Modo inteligente de ahorro energético cuando alcanza la temperatura deseada
-- Ventilación interior dinámica
 - Tolerancia de posiciones inclinadas
+- Modo inteligente de ahorro energético cuando alcanza la temperatura deseada
+- Temperatura hasta 30⁰C por debajo temperatura ambiente y función calor hasta 65⁰C
+- Ventilación interior dinámica
 - Nevera termoeléctrica 20 litros, 12/24 230V A++
 
 [🛒 Comprar!!!]({{< param buyurl >}})

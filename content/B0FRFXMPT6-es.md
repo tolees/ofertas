@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Aussie Rizos Definidos Champú Sin Sulfatos + Mascarilla + Crema De Peinado | Pelo Rizado 48h Anti Frizz Limpia Suavemente e Hidrata Vegano y Cruelty-Free'
-date: 2026-12-09 01:29:41
+date: 2026-12-10 12:46:22
 image: 'https://m.media-amazon.com/images/I/41VRzq7WbJL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FRFXMPT6/?tag=tolees-21'
 descuento: '36.13'
-average: '15.990000000000018'
+average: '15.823333333333348'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

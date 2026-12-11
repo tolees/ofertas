@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Material: nailon
 - Cierre: cremallera
+- Material: nailon
 - Bolsillos: 2 antideslizantes, 4 con cremallera, 4 exteriores
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Carhartt Logotipo de la firma en el pecho
-- Corte holgado
-- Cuello redondo de punto acanalado
-- Costura plana con dos agujas
 - Manga corta
+- Corte holgado
+- Carhartt Logotipo de la firma en el pecho
+- Costura plana con dos agujas
+- Cuello redondo de punto acanalado
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FBHZSBH3{{</world>}}

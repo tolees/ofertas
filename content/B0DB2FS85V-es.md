@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Borde precurvado
 - Correa trasera ajustable
 - 100 % algodón
-- Borde precurvado
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DB2FS85V{{</world>}}

@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Ajuste clásico
-- MF refrigerado por aire
 - Tecnología Goga Mat
+- MF refrigerado por aire
 - Goga Mat Arch
 
 [🛒 Aquí!!!]({{< param buyurl >}})

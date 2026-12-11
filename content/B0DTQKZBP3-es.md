@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Mochila preescolar ligera con un compartimento con cremallera
 - Trasera acolchada transpirable para mayor comodidad
+- Mochila preescolar ligera con un compartimento con cremallera
 - Dimensiones: 10 x 22 x 27 cm
 - Cuerpo exterior con bolsillo frontal
 

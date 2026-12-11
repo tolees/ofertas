@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - 35 altura x 25.5 ancho x 16 profundidad cm
 - 0.5kg peso x 14L volumen
-- Mochila pequeña con funda para tableta
 - Hidrófugo
+- Mochila pequeña con funda para tableta
 - 100% Poliamida
 
 [🛒 Aquí!!!]({{< param buyurl >}})

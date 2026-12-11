@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Hombros con la costura caída
-- 70% algodón / 30% poliéster (reciclado)
-- Contiene al menos un 70% de material reciclado y renovable
 - Corte clásico
-- Puños y dobladillo de canalé
 - Cuello redondo
+- 70% algodón / 30% poliéster (reciclado)
+- Puños y dobladillo de canalé
+- Contiene al menos un 70% de material reciclado y renovable
+- Hombros con la costura caída
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZV29CSK{{</world>}}

@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Con un estilo casual
 - Disponen de una plantilla cómoda
+- Con un estilo casual
 - Detalles distintivos de la marca
 
 [🛒 Visítala!!!]({{< param buyurl >}})

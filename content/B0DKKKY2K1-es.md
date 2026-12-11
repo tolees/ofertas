@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cuello : Capucha
 - Corte : Corte relaxed
 - Manga : Manga larga
-- Cuello : Capucha
 - Mangas : Sisa en disminución
 - Artículo : Sudadera con capucha
 

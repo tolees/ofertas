@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Valores: favorece el desarrollo sensorial, la lógica, la motricidad fina, la coordinación ojo-mano y la habilidad manual
-- Ayuda a las crías a llegar a su hogar montando este puzzle Giocare Educare Montessori de Lisciani y siguiendo los caminos
 - Edad: recomendado a partir de 2 años
+- Ayuda a las crías a llegar a su hogar montando este puzzle Giocare Educare Montessori de Lisciani y siguiendo los caminos
 - Método Montessori: juguete diseñado para fomentar la exploración, la independencia y el aprendizaje autodirigido de los niños a través del uso de los sentidos
 - Incluye: 15 piezas de puzzle con doble cara, 5 casitas de cartón 3D y 4 animales bebés de madera caballo, vaca, perro, gato y pájaro
 

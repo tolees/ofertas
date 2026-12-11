@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Alta protección contra el secado sin tapón.
-- Ancho de línea 0,4 mm
 - Punta revestida de metal para una larga vida útil
+- Ancho de línea 0,4 mm
 - Adecuado para reglas y plantillas.
 - Disponible en 65 colores, incluidos 6 colores fluorescentes
 

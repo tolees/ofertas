@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Calzado ligero
 - Cierre de encaje y cremallera
 - Rápido y fácil de poner
-- Calzado ligero
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D6NPN12Y{{</world>}}

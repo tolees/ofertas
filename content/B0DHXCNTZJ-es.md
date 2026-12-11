@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Mediasuela Dreamstrike
-- Forro textil
-- Horma clásica
 - Empeine de malla
 - Suela con inserciones de goma
 - Drop: 9 mm (talón: 34 mm / antepié: 25 mm)
+- Horma clásica
+- Forro textil
+- Mediasuela Dreamstrike
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DHXCNTZJ{{</world>}}

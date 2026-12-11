@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Kiehl s Calendula Deep Cleansing Foaming Face Wash Gel Limpiador 230ml | Limpiador facial con textura gel espumoso para pieles sensibles. Calma hidrata y repara la piel.'
-date: 2026-12-01 23:25:30
+date: 2026-12-11 12:33:48
 image: 'https://m.media-amazon.com/images/I/31grfIgCr8L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B00O19W9UA/?tag=tolees-21'
 descuento: '35.03'
-average: '18.07'
+average: '19.843333333333334'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Exterior: 100% poliéster
 - Artículos entregados: 1x Helly Hansen Junior Unisex Pantalón Moss,14,Negro
 - Nuestros clásicos pantalones de lluvia HELOX+ ofrecen una protección total frente a la lluvia
+- Exterior: 100% poliéster
 - Nuestros pantalones impermeables y cortaviento HELOX+ tienen costuras soldadas y un forro de secado rápido para una buena protección y comodidad; tanto la cintura como los dobladillos inferiores son ajustables, para que puedas personalizar el ajuste a tu medida
 
 [🛒 Aquí!!!]({{< param buyurl >}})

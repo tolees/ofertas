@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Corrector del esmalte en formato rotulador
 - Nos oponemos a los experimentos con animales; cosnova aparece internacionalmente con essence y CATRICE tanto en PETA Alemania como en PETA
 - Sin acetona
-- Para corregir rápidamente los fallos al aplicar el esmalte
-- Corrector del esmalte en formato rotulador
 - Expresión del resultado
+- Para corregir rápidamente los fallos al aplicar el esmalte
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BQYZPP4Y{{</world>}}

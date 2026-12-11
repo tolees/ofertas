@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Alto porcentaje de algodón
 - Chino
-- Número de modelo: 1505222
 - Cierre: gancho y ojal
+- Número de modelo: 1505222
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BG58K45X{{</world>}}

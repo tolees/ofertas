@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- WOMAN
-- SHOPPING
-- Bolsa de transporte
 - VALENTINO ALEXIA BIANCO/CUOIO WOMAN
+- SHOPPING
+- WOMAN
+- Bolsa de transporte
 - BIANCO/CUOIO
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

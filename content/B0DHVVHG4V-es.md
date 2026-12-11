@@ -28,16 +28,16 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Membrana GORE-TEX
-- Drop: 10 mm (talón: 29 mm / antepié: 19 mm)
-- Suela con compuesto de caucho Continental
 - Empeine textil y sintético con refuerzos de gran resistencia al desgaste
-- Horma clásica
-- Mediasuela de EVA
 - Lengüeta reforzada
+- Suela con compuesto de caucho Continental
+- Horma clásica
 - Peso: 393,5 g (talla 42 2/3)
-- Contiene al menos un 20% de material reciclado
 - Cierre de cordones
+- Contiene al menos un 20% de material reciclado
+- Membrana GORE-TEX
+- Mediasuela de EVA
+- Drop: 10 mm (talón: 29 mm / antepié: 19 mm)
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DHVVHG4V{{</world>}}

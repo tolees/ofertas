@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Soporte medio
 - Copas removibles
+- Soporte medio
 - Tecnología Dri-FIT
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

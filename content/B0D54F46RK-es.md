@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Girmi MX17 - Batidora de mano 3 en 1 400 W motor CC 2 velocidades cuchillas de acero inoxidable vaso medidor de 700 ml color blanco'
-date: 2026-06-23 22:44:49
+date: 2026-12-10 21:00:05
 image: 'https://m.media-amazon.com/images/I/316yXA3RCFL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -28,11 +28,6 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Motor de CC
-- 2 velocidades de funcionamiento
-- Cuchillas de acero inoxidable
-- 3 en 1: batidora, batidora y picadora
-- Potencia: 400 W
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D54F46RK{{</world>}}

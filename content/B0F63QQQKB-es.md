@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Suela versátil FG/AG para suelo firme o artificial
 - Tracción fiable durante giros rápidos y sprints
+- Suela versátil FG/AG para suelo firme o artificial
 - Parte superior sintética ligera para un mejor control del balón
 
 [🛒 Aquí!!!]({{< param buyurl >}})

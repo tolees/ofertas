@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- 98 % algodón, 2 % elastano
 - Mezclilla blanca elástica cómoda
 - Jeans cónicos con cintura alta
+- 98 % algodón, 2 % elastano
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FGJN2293{{</world>}}

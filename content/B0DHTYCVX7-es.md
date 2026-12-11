@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Empeine de Fiberskin con estampado Sprintgrid
-- Suela de goma para campos de moqueta
-- Horma clásica
 - Forro textil
+- Suela de goma para campos de moqueta
+- Empeine de Fiberskin con estampado Sprintgrid
+- Horma clásica
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DHTYCVX7{{</world>}}

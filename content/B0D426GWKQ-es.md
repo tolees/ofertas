@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Merch para fans y divertido
+- Tu artículo favorito de EMP!
 - ¡Funko Pop! con las siguientes características:
 - Bandas, Fan merch, Película
-- Tu artículo favorito de EMP!
+- Merch para fans y divertido
 - ¡Un auténtico destacado para tu casa!
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

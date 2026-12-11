@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Reciclable , Ecológico , 100% higiénico
-- 11x11x25,5CM-2L
 - Tape cierre conserva
 - Apto lavavajillas
+- 11x11x25,5CM-2L
 - Tape cierre conserva
+- Reciclable , Ecológico , 100% higiénico
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BDZHP2SM{{</world>}}

@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Forro textil
+- Plantilla de EVA
 - Horma clásica
 - Suela de goma
-- Plantilla de EVA
 - Diseño acolchado
 - Parte superior de piel sintética
 

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Básicos, Ropa casual, Ropa de Calle
 - Sudadera capucha con cremallera || Ajuste normal || Color intenso || Material duradero
-- Descubre todas las marcas de EMP!
 - Capucha con cremallera con las siguientes características:
 - Ajuste : Regular
-- Básicos, Ropa casual, Ropa de Calle
+- Descubre todas las marcas de EMP!
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08KXYCJ4M{{</world>}}

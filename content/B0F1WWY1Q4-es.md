@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Forro Y Plantilla: Textil
-- Empeine: Otros Materiales / Textil
 - Suela: Otros Materiales
+- Empeine: Otros Materiales / Textil
 - Cordones
 - Horma clásica
+- Forro Y Plantilla: Textil
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F1WWY1Q4{{</world>}}

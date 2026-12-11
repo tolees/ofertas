@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Largo: Largo
+- Cintura con goma
 - Detalle de logo en purpurina
 - Color: Liso
 - Fit: Flare
-- Cintura con goma
 - Desigual
 
 [🛒 Comprar!!!]({{< param buyurl >}})

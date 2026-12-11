@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Detalles : Cordón de ajuste en la cintura, Cinturilla elástica
+- Bolsillos : Bolsillos delanteros
+- Cintura : Talle medio
+- Corte : Corte relaxed
 - Artículo : Shorts
 - Modo de vida : Aptitud, Corriente
-- Detalles : Cordón de ajuste en la cintura, Cinturilla elástica
-- Corte : Corte relaxed
-- Cintura : Talle medio
-- Bolsillos : Bolsillos delanteros
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D98T82YZ{{</world>}}

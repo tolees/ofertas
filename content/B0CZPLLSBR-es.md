@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cintura plana elástica
-- 90% algodón / 10% elastano
 - Corte ajustado
-- Talle medio
+- Cintura plana elástica
 - Logotipo de las 3 bandas
+- 90% algodón / 10% elastano
+- Talle medio
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZPLLSBR{{</world>}}

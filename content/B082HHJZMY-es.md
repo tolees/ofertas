@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- País de origen: Japón
-- De la marca S&B
-- Contenido: 1 x 30 gram
 - Tofu instantáneo para sopa de miso de S&B
+- De la marca S&B
+- País de origen: Japón
+- Contenido: 1 x 30 gram
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B082HHJZMY{{</world>}}

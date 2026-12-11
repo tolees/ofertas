@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Acabados perfectos
 - Corte cónico para mezclar como un profesional
 - Ideal para rubor en crema o en polvo
 - El pincel para rubor real techniques se prefiere 2 a 1 sobre la marca líder de una tienda por departamentos para un acabado impecable
-- Acabados perfectos
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B004TSFBJO{{</world>}}

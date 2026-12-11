@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Presentan tacón plano
-- Tiene punta cubierta
 - Cierre con cordones
+- Tiene punta cubierta
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09WRDMXYN{{</world>}}

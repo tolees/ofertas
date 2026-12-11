@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cuello acolchado para mayor comodidad alrededor del tobillo.
 - Suela de goma para un agarre óptimo en diversas superficies.
+- Cuello acolchado para mayor comodidad alrededor del tobillo.
 - Diseño inspirado en el baloncesto de los años 80 para un look vintage.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

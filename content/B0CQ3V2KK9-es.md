@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Maquillaje: Bases, sombras, labiales y delineadores para realzar la belleza.
-- Accesorios de belleza: Brochas, esponjas y herramientas para la aplicación de maquillaje.
 - Fragancias: Perfumes y colonias que ofrecen aromas únicos y atractivos.
 - Cuidado de la piel: Hidratantes, limpiadores, exfoliantes y sérums para una piel saludable.
+- Accesorios de belleza: Brochas, esponjas y herramientas para la aplicación de maquillaje.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CQ3V2KK9{{</world>}}

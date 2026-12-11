@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material Principal: 100% Poliéster(100% Reciclado)
 - Corte clásico
 - AEROREADY
+- Material Principal: 100% Poliéster(100% Reciclado)
 - Cintura elástica con cordón
 
 [🛒 Comprar!!!]({{< param buyurl >}})

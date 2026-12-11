@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Color: Gris
-- Country Of Origin: España
-- Modelo: 251341
 - Genero: Femenino
 - Tamaño: 24
+- Color: Gris
+- Modelo: 251341
+- Country Of Origin: España
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DVZHSR7Y{{</world>}}

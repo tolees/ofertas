@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- a la moda
 - flexible y ligero
 - Material : piel
-- a la moda
 - bailarina plana
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

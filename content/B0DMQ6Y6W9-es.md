@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Con un estilo casual
 - Ofrecen una comodidad óptima
+- Con un estilo casual
 - Detalles distintivos de la marca
 
 [🛒 Comprar!!!]({{< param buyurl >}})

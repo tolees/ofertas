@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Puma Logotipo de gato en el talón
 - Puma formstrip en los lados medial y lateral
+- Puma Logotipo de gato en el talón
 - Puma Logotipo n.º 1 en la lengüeta
 
 [🛒 Comprar!!!]({{< param buyurl >}})

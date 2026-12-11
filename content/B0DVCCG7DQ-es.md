@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Maga: Corta
-- Combinación de colores
 - Desigual
 - Cuello: Redondo
+- Maga: Corta
+- Combinación de colores
 - Confeccionado con materiales sostenibles
 - Estampado Arty
 

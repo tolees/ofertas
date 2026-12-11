@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Zapatillas de Reebok diseñadas para el deporte
-- Rayas en grosgrain en el talón
-- Suela gruesa de goma
-- Tejido transpirable
 - Tobillo acolchado
+- Zapatillas de Reebok diseñadas para el deporte
+- Suela gruesa de goma
+- Rayas en grosgrain en el talón
+- Tejido transpirable
 - Etiqueta del logo en la lengüeta
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

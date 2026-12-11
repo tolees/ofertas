@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Check
-- Slim Fit
 - 42% Cotton, 30% Cotton (organic), 27% Polyester, 1% Elastane
+- Slim Fit
 - PETROL INDUSTRIES Men Shorts Denim M-ROS-SHO005 Oil Green XXL
+- Check
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FJ2HVCKV{{</world>}}

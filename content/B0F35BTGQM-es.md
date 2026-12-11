@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Material que capilariza el sudor y se seca rápidamente
-- Tejido ligero para una comodidad y durabilidad superiores
 - Bajo con abertura lateral
+- Material que capilariza el sudor y se seca rápidamente
 - Bolsillos laterales abiertos
+- Tejido ligero para una comodidad y durabilidad superiores
 - Cintura elástica con revestimiento y cordón interior
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

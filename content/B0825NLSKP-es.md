@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Corte normal
 - Cómodo
-- Clásico
 - Camiseta Para hombre
+- Clásico
 - Cuello redondo y serigrafía estampada en el pecho
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

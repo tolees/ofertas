@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Con capucha
 - Puños acanalados
+- Con capucha
 - Ajuste normal
 - Longitud estándar
 - Mango largo

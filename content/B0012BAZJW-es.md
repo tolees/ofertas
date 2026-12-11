@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Unidades: 1.0
-- Tipo de fábrica: Metal
 - Palanca de conmutación para el giro a la derecha e izquierda
 - Mecanismo de desbloqueo: los insertos se desbloquean pulsando simplemente un botón
+- Unidades: 1.0
 - Varios de los 52 dientes se engranan simultáneamente para transferir elevados pares de torsión
+- Tipo de fábrica: Metal
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0012BAZJW{{</world>}}

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Marca: Philips
 - ‎Montaje en pared
-- Función especial: Atenuable
+- Marca: Philips
 - Material: ‎Aluminio
+- Función especial: Atenuable
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B01N6O2GFD{{</world>}}

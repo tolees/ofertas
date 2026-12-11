@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Gourmet Revelations Mousse con Salsa Pollo comida húmeda gato 24x57 g'
-date: 2026-12-09 08:57:27
+date: 2026-12-10 19:36:56
 image: 'https://m.media-amazon.com/images/I/41GxixKyHVL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0989WQ8LP/?tag=tolees-21'
 descuento: '43.73'
-average: '16.881388888888893'
+average: '16.5971052631579'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

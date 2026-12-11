@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'by Amazon Jabón de manos para pieles sensibles 4 x 500 ml'
-date: 2026-12-04 22:49:58
+date: 2026-12-10 17:51:33
 image: 'https://m.media-amazon.com/images/I/41c-UBl-KRL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CS623NCL/?tag=tolees-21'
 descuento: '35.17'
-average: '4.3146666666666667'
+average: '4.2776470588235291'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

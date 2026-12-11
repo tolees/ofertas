@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Material exterior: 100% tela (100% PET reciclado)
-- Sintéticos reciclados
-- Color: negro
 - Suela: 40% caucho natural - 37% caucho vulcanizado - 23% caucho vulcanizado reciclado
+- Material exterior: 100% tela (100% PET reciclado)
+- Color: negro
+- Sintéticos reciclados
 - Forro: 63% piel de cerdo - 37% tela (100% poliéster reciclado)
 
 [🛒 Aquí!!!]({{< param buyurl >}})

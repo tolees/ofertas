@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Manfrotto PIXI Minitrípode para Cámaras CSC DSLR de Nivel de Entrada Material Adapto Negro MTPIXIMII-B'
-date: 2026-11-21 11:44:30
+date: 2026-12-11 11:42:46
 image: 'https://m.media-amazon.com/images/I/31QK7i3JJ0L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09GKLCP95/?tag=tolees-21'
 descuento: '42.78'
-average: '24.28'
+average: '22.66'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

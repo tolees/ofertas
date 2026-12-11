@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Momentos de entretenimiento
 - Adecuado para disfrutar solo, en familia o con amigos
+- Momentos de entretenimiento
 - Producto de calidad óptima
 
 [🛒 Comprar!!!]({{< param buyurl >}})

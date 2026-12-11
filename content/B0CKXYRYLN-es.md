@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Lengüeta reforzada
-- Parte superior textil con refuerzos sintéticos sin costuras
-- Compra una talla más grande
 - Amortiguación Lightstrike
 - Placa protectora de TPU
+- Compra una talla más grande
+- Parte superior textil con refuerzos sintéticos sin costuras
+- Lengüeta reforzada
 - Cierre de cordones
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

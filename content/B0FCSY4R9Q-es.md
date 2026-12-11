@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Dobladillo acampanado
+- Camiseta con cuello en v
 - Top de manga corta con escote en v
 - Corte debajo del busto
-- Camiseta con cuello en v
+- Dobladillo acampanado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FCSY4R9Q{{</world>}}

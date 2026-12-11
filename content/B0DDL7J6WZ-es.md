@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- No inflamable
-- Ligero y cómodo
 - ALTA RESISTENCIA
 - Lograr el cumplimiento
+- No inflamable
+- Ligero y cómodo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DDL7J6WZ{{</world>}}

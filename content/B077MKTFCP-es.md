@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Suela exterior de goma duradera y adherente.
 - aplastar zapatillas de deporte
 - Inspirado en el tenis. Disfrutado como calzado diario.
-- Suela exterior de goma duradera y adherente.
 - Parte superior de ante/cuero suave
 - Ajuste actualizado y mejorado.
 

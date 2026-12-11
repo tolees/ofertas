@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Empeine textil y sintético
 - Amortiguación Lightstrike
-- Cierre de cordones
+- Empeine textil y sintético
 - Forro textil y sintético
 - Horma clásica
+- Cierre de cordones
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CYQ4TGX2{{</world>}}

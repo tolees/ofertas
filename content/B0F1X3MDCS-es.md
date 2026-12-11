@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Plantilla textil
-- Horma clásica
 - Empeine de piel y material sintético
-- Cordones
+- Plantilla textil
 - Suela de goma
+- Cordones
+- Horma clásica
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F1X3MDCS{{</world>}}

@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Visera curvada
+- Talla única
+- 100% poliéster (reciclado)
 - Cierre autoadherente ajustable en la nuca
 - Cinta transpirable para el sudor de la frente
-- 100% poliéster (reciclado)
 - CLIMACOOL
-- Talla única
-- Visera curvada
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F3DHT5PB{{</world>}}

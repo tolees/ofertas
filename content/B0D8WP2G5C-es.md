@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Estampado gráfico de G-STAR en el bolsillo
 - Cuello acanalado
-- Proporciona comodidad
 - Costura adicional para darle forma en la parte trasera de la manga
+- Estampado gráfico de G-STAR en el bolsillo
 - Bolsillo en el pecho
+- Proporciona comodidad
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D8WP2G5C{{</world>}}

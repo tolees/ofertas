@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Plantilla de piel curtida de forma sostenible muy acolchada
 - La hilatura de los tejidos del forro tienen sello de garantía certificada Global Recycle Standard (GRS)
 - Altura tacón 2 cm
+- Plantilla de piel curtida de forma sostenible muy acolchada
 - Bailarinas efecto charol con elástico, punta fina y suela track estilo «balletcore»
 
 [🛒 Comprar!!!]({{< param buyurl >}})

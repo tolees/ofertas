@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Bajo en curva y mangas enrollables
+- Cuello con escote redondo abierto
 - Punto canalé en el cuello
 - Corte normal, clásico, cómodo
-- Cuello con escote redondo abierto
-- Bajo en curva y mangas enrollables
 - Punto jersey de algodón ligero
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

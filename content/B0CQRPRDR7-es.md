@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Puños y dobladillo del mismo tejido
-- Corte clásico
 - Interior del cuello en contraste
-- Tejido suave y ligero
 - Cuello alzado y cierre de cremallera hasta el pecho
+- Puños y dobladillo del mismo tejido
+- Tejido suave y ligero
 - Punto doble 100% poliéster reciclado
+- Corte clásico
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CQRPRDR7{{</world>}}

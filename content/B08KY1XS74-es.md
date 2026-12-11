@@ -28,16 +28,16 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- 4 modos de funcionamiento: confort, económico, anti hielo, standby
 - Programación diaria y semanal
 - Incluye ruedas y soporte de pared
-- 6 elementos
-- Display LCD
 - Bloqueo del selector
 - Temperatura ajustable de 5 a 35°C
-- Sin fluidos: tecnología seca
 - Interruptor marcha/paro
+- 6 elementos
+- 4 modos de funcionamiento: confort, económico, anti hielo, standby
+- Display LCD
 - Emisor térmico con 1200W de potencia
+- Sin fluidos: tecnología seca
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08KY1XS74{{</world>}}

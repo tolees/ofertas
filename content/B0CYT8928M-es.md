@@ -28,14 +28,14 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Horma clásica
 - Suela Adiwear
-- Drop: 9 mm (talón: 33 mm / antepié: 24 mm)
 - Forro textil y sintético
+- Drop: 9 mm (talón: 33 mm / antepié: 24 mm)
 - Empeine de malla sintética y textil
-- Peso: 291 g (talla 42 2/3)
 - Cierre de cordones
 - Amortiguación LIGHTMOTION
+- Peso: 291 g (talla 42 2/3)
+- Horma clásica
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CYT8928M{{</world>}}

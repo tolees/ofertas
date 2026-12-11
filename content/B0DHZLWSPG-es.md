@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Contiene al menos un 20% de material reciclado
-- Forro textil
 - Horma clásica
 - Empeine textil y de malla sintética
+- Forro textil
+- Contiene al menos un 20% de material reciclado
 - Suela y mediasuela Cloudfoam
 - Sin cordones
 

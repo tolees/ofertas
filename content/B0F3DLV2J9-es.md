@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - 100% poliéster (reciclado)
-- Visera curvada de tamaño medio
 - Talla única
+- Visera curvada de tamaño medio
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F3DLV2J9{{</world>}}

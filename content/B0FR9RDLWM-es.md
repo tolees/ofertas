@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Colgate Max White Sérum Morado Blanqueador Dental 40ml | Sérum blanqueador dental Doble acción para dientes blancos al instante Minerales micropulidores Uso diario Sabor menta'
-date: 2026-12-10 06:50:54
+date: 2026-12-11 08:58:04
 image: 'https://m.media-amazon.com/images/I/41S0VHwMT+L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FR9RDLWM/?tag=tolees-21'
 descuento: '52.53'
-average: '10.444033613445338'
+average: '10.428264462809878'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

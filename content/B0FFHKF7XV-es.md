@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- TEJIDO TÉCNICO: Tejido de nylon 84 % / elastano 16 % para soporte compresivo y movimientos rápidos
 - ESTILO DE RENDIMIENTO: Silueta limpia y técnica para un look definido y listo para el entrenamiento
 - CAPA DE RENDIMIENTO COMPRESIVA: Diseñada para velocidad, soporte y comodidad ajustada
-- TEJIDO TÉCNICO: Tejido de nylon 84 % / elastano 16 % para soporte compresivo y movimientos rápidos
 - AJUSTE: Corte ceñido para sensación de segunda piel
 - IDEAL PARA: Entrenamientos de alta intensidad y sesiones de rendimiento
 

@@ -1,8 +1,8 @@
 ---
 layout: post
 title: 'New Balance 370 Sneaker'
-date: 2026-11-29 23:05:11
-image: 'https://m.media-amazon.com/images/I/31C+kpHuldL._SL500_._SL400_.jpg'
+date: 2026-12-11 06:03:52
+image: 'https://m.media-amazon.com/images/I/31c9Tp6jC6L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'

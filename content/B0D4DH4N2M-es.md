@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tenis iluminados con correa y suela técnica
 - Cierre adaptable
+- Tenis iluminados con correa y suela técnica
 - Luces con botón de encendido/apagado
 
 [🛒 Visítala!!!]({{< param buyurl >}})

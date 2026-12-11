@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bolsillos frontales
 - Corte clásico
 - 70% algodón / 30% poliéster (reciclado)
+- Bolsillos frontales
 - Capucha
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

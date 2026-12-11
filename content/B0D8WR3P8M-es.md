@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Medio puño, acanalado
-- Cuello alzado
 - Cremallera corta
-- Bolsillo estilo canguro incorporado con entradas ribeteadas
 - Cintura acanalada
+- Cuello alzado
+- Bolsillo estilo canguro incorporado con entradas ribeteadas
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D8WR3P8M{{</world>}}

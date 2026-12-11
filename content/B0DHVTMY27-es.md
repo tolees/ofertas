@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Mediasuela Cloudfoam
-- Logotipo del equipo de Fórmula 1 Mercedes - AMG Petronas
-- Suela de goma
 - Contiene al menos un 20% de material reciclado
-- Empeine de malla
+- Logotipo del equipo de Fórmula 1 Mercedes - AMG Petronas
 - Horma clásica
+- Mediasuela Cloudfoam
+- Empeine de malla
+- Suela de goma
 - Refuerzo y estabilizador del talón de TPU
 
 [🛒 Visítala!!!]({{< param buyurl >}})

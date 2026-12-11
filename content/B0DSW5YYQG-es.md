@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cómodo de llevar
 - Ajuste cómodo
+- Cómodo de llevar
 - Un aspecto original
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

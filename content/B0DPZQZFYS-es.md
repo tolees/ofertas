@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'STEM MATCH Bloques Magnéticos Juguete de Viaje Caja de Hierro Portátil Bloques Magnéticos 35 PCS Juguete Magnético de Construcción Regalo para Niños 3+ Años'
-date: 2026-12-06 00:33:25
+date: 2026-12-10 23:08:53
 image: 'https://m.media-amazon.com/images/I/51HZX0DcrhL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

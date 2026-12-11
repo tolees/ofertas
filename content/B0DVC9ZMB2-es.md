@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Colección AW25
-- Detalles en glitter
+- Detalles bordados
 - Cuello: Redondo
+- Detalles en glitter
 - Manga: Larga
 - Desigual
-- Detalles bordados
+- Colección AW25
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DVC9ZMB2{{</world>}}

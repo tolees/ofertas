@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- plantilla acolchada
 - zapato de salón destalonado
+- plantilla acolchada
 - tacón kitten
 - cierres regulables
 

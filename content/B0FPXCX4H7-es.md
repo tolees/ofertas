@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Botanicals Lirio de la Paz 11504 | Set para adultos planta de interior artificial con maceta decoración del salón regalo de cumpleaños 474 piezas'
-date: 2026-12-08 18:16:41
+date: 2026-12-10 12:51:37
 image: 'https://m.media-amazon.com/images/I/415t33B38JL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0FPXCX4H7-es LEGO Botanicals Lirio de la Paz 11504 | Set para adultos...'
 sku: 'B0FPXCX4H7-es'
 tags: [ '🇪🇸', ]
-actualPrice: 33.94 EUR
+actualPrice: 31.58 EUR
 currency: EUR
-price: 33.94
+price: 31.58
 comparePrice: 59.99 EUR
 prodname: 'LEGO Botanicals Lirio de la Paz 11504 | Set para adultos planta de interior artificial con maceta decoración del salón regalo de cumpleaños 474 piezas'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FPXCX4H7/?tag=tolees-21'
-descuento: '43.42'
-average: '43.950869565217481'
+descuento: '47.36'
+average: '43.435416666666754'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

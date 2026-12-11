@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuello y logotipo impresos en agua
 - Tejido entrelazado
+- Cuello y logotipo impresos en agua
 - Cuello frontal insert and piping detail
 
 [🛒 Comprar!!!]({{< param buyurl >}})

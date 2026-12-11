@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Material exterior: Cuero
+- Material de la suela: Sintético
 - Revestimiento: Sintético
 - Tipo de tacón: Plano
+- Material exterior: Cuero
 - Cierre: Cordones
-- Material de la suela: Sintético
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00CIPLXD8{{</world>}}

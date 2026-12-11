@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Textura “blandita y brillante” que ofrece un contraste visual y sensorial que enamora.
 - Formato ideal para compartir, decorar candy bars, eventos o para venta al por mayor.
+- Sin gluten y sin grasa — aptas para celiacos y consumidores preocupados por ingredientes.
 - Marca Vidal Golosinas: tradición, calidad superior y diseño atractivo que destaca en estanterías.
 - Bolsa de 1 kg (~645 mini moritas brillo) con sabor intenso a mora silvestre.
-- Sin gluten y sin grasa — aptas para celiacos y consumidores preocupados por ingredientes.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00XAP3AGS{{</world>}}

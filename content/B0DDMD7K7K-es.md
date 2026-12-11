@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Officially licensed Tetris title
 - 10 bonus games
 - 1.8” full color screen
 - Includes Pixel Pocket, keychain and user guide
+- Officially licensed Tetris title
 - Powered by 3 AAA batteries (not included)
 
 [🛒 Visítala!!!]({{< param buyurl >}})

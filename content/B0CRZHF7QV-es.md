@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cuello de pico
-- Manga corta
-- Proporciona comodidad
 - Una mirada original
+- Manga corta
+- Cuello de pico
+- Proporciona comodidad
 - Elástico cómodo
 
 [🛒 Visítala!!!]({{< param buyurl >}})

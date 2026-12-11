@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Vestido sin mangas de la colección mujer
+- Colección primavera-verano
+- 93 % poliéster, 7 % elastano
 - Hecho en: Marruecos
 - Color: Verde
-- 93 % poliéster, 7 % elastano
-- Colección primavera-verano
-- Vestido sin mangas de la colección mujer
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FGK3CZW3{{</world>}}

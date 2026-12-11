@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Corte regular
 - Cuello redondo
+- Corte regular
 - Pepe Jeans Logotipo destacado
 
 [🛒 Visítala!!!]({{< param buyurl >}})

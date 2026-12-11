@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Chaqueta Softshell para hombre
 - Capucha ajustable, bolsillos con cremallera en el pecho y para las manos, puños ajustables, dobladillo ajustable con cordón, capucha forrada en tafetán
+- Chaqueta Softshell para hombre
 - Aislante para una mayor calidez
 - Ajuste óptimo gracias a su tejido elástico
 

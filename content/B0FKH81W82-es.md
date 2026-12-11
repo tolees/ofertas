@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Operation Night Strikers Assault Edition NS'
-date: 2026-12-08 16:47:25
+date: 2026-12-10 21:04:19
 image: 'https://m.media-amazon.com/images/I/41q+MnU8z8L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FKH81W82/?tag=tolees-21'
 descuento: '44.39'
-average: '35.842727272727203'
+average: '35.172499999999936'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

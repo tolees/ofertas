@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Línea de color por encima del zorro, suela de goma personalizada y logotipo clásico en el lateral
 - Tenis Taylor Match M vulcanizados de corte bajo fabricados en algodón fino con diseño monocolor en la parte superior
+- Línea de color por encima del zorro, suela de goma personalizada y logotipo clásico en el lateral
 - Algodón fino sostenible, cuello acolchado, talón y puntera de goma reforzados, ojales de metal
 
 [🛒 Visítala!!!]({{< param buyurl >}})

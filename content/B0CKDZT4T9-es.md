@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre: Hebilla
 - Material exterior: Textil
+- Cierre: Hebilla
 - Material de la suela: Caucho
 
 [🛒 Comprar!!!]({{< param buyurl >}})

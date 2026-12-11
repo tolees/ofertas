@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cintura con goma elástica
-- Acabado metalizado
 - Color: Liso
-- Con capucha
+- Cintura con goma elástica
 - Desigual
+- Acabado metalizado
 - Manga: Larga
+- Con capucha
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DVCBQV28{{</world>}}

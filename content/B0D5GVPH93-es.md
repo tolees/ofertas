@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Parte superior de malla
 - Amortiguación con tecnología EVA
+- Parte superior de malla
 - Al menos el 20% del material superior principal está hecho de poliéster reciclado.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

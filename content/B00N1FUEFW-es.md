@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Camiseta de algodón lisa de alta calidad para la mayor comodidad.
 - Parte delantera con imagen y las palabras «Fuck It».
 - Una camiseta con este estampado completa cualquier look urbano e informal.
+- Camiseta de algodón lisa de alta calidad para la mayor comodidad.
 - Camiseta lisa informal con una declaración clara.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

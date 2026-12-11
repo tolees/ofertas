@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Altura: 6.5 cm Ancho: 21.5 cm
 - Peso: 50g
-- Fondo: 7 cm
 - ¡Cremallera para no perder los bolis
+- Fondo: 7 cm
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B003PPCZMI{{</world>}}

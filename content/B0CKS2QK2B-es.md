@@ -28,16 +28,16 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre de cordones
-- Peso: 275 g (talla 38 1/2)
-- Drop de la mediasuela: 10 mm (talón: 34 mm, antepié: 24 mm)
+- Empeine de malla
+- Corte clásico
 - Plantilla OrthoLite
 - Forro textil
 - Mediasuela con amortiguación Bounce 2.0 y Cloudfoam
-- Corte clásico
-- Empeine de malla
+- Peso: 275 g (talla 38 1/2)
+- Drop de la mediasuela: 10 mm (talón: 34 mm, antepié: 24 mm)
 - Drop: 10 mm (talón: 34 mm / antepié: 24 mm)
 - Suela Adiwear
+- Cierre de cordones
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CKS2QK2B{{</world>}}

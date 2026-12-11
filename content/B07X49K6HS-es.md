@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Etiqueta principal tejida en la parte posterior del cuello
-- 52% algodón, 45% poliéster, 3% elastano
-- Cuello y puños de canalé de punto
 - Nueva costura de hombro curvada
+- Cuello y puños de canalé de punto
+- 52% algodón, 45% poliéster, 3% elastano
 - Ajuste y apariencia contemporáneos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

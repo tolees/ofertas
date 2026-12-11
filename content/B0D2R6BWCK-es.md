@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tiene detalles distintivos de la marca, la misma es Puma
 - Para uso diario
+- Tiene detalles distintivos de la marca, la misma es Puma
 - Prenda deportiva de vestir
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

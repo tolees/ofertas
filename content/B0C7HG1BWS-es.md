@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Escote: capucha
 - Tipo de producto: sudadera con capucha
+- Escote: capucha
 - Composición del material: 61% poliéster, 39% algodón
 - Manga: manga larga
 

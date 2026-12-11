@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Cierre de cordones
 - Empeine de malla con acabado que repele el agua y detalles reflectantes
 - Forro textil
 - Horma clásica
 - Banda de refuerzo
-- Cierre de cordones
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FCHMHP8C{{</world>}}

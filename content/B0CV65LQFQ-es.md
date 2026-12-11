@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ajuste: recto regular
 - Pantalón Largo
-- Composición: 96 por ciento algodón 4 por ciento elastano
+- Ajuste: recto regular
 - Instrucciones de cuidado: apto para lavadora
+- Composición: 96 por ciento algodón 4 por ciento elastano
 - Tipo de estiramiento: baja elasticidad
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

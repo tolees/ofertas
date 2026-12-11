@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Colgante de Pac-Man
-- Organización interna
-- Compartimento principal con cremallera
 - Repelente al agua
+- Colgante de Pac-Man
+- Compartimento principal con cremallera
+- Organización interna
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B083YD68DY{{</world>}}

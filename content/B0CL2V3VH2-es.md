@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- El diseño favorito de tu padre ahora es el tuyo Esta zapatilla presenta una silueta cómoda y contundente La parte de piel suave luce detalles perforados, refuerzos puestos y las clásicas 3 bandas Cuenta con una mediasuela gruesa esculpida y una suela deagarre
 - Horma clásica
+- El diseño favorito de tu padre ahora es el tuyo Esta zapatilla presenta una silueta cómoda y contundente La parte de piel suave luce detalles perforados, refuerzos puestos y las clásicas 3 bandas Cuenta con una mediasuela gruesa esculpida y una suela deagarre
 - Cierre de cordones
 - Parte de piel lisa
 

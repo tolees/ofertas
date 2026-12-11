@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte casual
+- Camiseta clásica con diseño gráfico
+- Lavable a máquina
+- Cuello redondo
 - 100% algodón
 - Con nuestro diseño vintage Batwing
-- Lavable a máquina
-- Camiseta clásica con diseño gráfico
-- Cuello redondo
+- Corte casual
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D8JR61WM{{</world>}}

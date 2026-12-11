@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Anchura: estándar
 - Material de la suela: goma
-- Cierre: encaje
-- Material del forro: textil
 - Material de la entresuela: espuma EVA
+- Material del forro: textil
+- Cierre: encaje
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D5BQ6ZT8{{</world>}}

@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- SILUETA ICÓNICA HERITAGE DE RUNNING: Diseño retro atemporal.
 - PARTE SUPERIOR DE ANTE Y MALLA: Refuerzos de ante con base de malla transpirable.
+- SILUETA ICÓNICA HERITAGE DE RUNNING: Diseño retro atemporal.
 - IDEAL PARA USO DIARIO: Cómodo y versátil para el día a día.
 - AJUSTE REGULAR: Talla real con ajuste regular para comodidad durante todo el día.
 

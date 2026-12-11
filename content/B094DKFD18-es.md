@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - __Tejido:__ Tejido de algodón [200 g / m2]
-- __ Cuello:__ cuello redondo
 - __ Corte:__ corte normal, clásico, cómodo
+- __ Cuello:__ cuello redondo
 - Estampado en el pecho
 
 [🛒 Aquí!!!]({{< param buyurl >}})

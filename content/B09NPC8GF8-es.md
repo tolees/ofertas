@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Para bebés desde el nacimiento y en adelante
-- Cuenta con 3 juguetes colgantes de animales que son de dos caras: coloridos en uno y de alto contraste en el otro, para ayudar a fomentar el seguimiento de los ojos
 - El koala súper lindo es extraíble para un juego divertido para llevar
 - ​Móvil 3 en 1 con temática de koala para uso en cunas, cochecitos o como un juguete para llevar
+- Para bebés desde el nacimiento y en adelante
+- Cuenta con 3 juguetes colgantes de animales que son de dos caras: coloridos en uno y de alto contraste en el otro, para ayudar a fomentar el seguimiento de los ojos
 - Úsalo como un móvil de cuna o colócalo en un toldo de cochecito
 
 [🛒 Aquí!!!]({{< param buyurl >}})

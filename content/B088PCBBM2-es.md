@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Set compuesto por molde y prensador
 - Prensador de acero inoxidable con pomo ergonómico
 - Molde alto para diferentes tipos de grosor
+- Set compuesto por molde y prensador
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B088PCBBM2{{</world>}}

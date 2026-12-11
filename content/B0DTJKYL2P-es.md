@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Bolsillos con botones en la parte trasera
-- Pantalón chino ajustado de algodón en estructura de sarga
 - Tinte para prendas con lavado reactivo
+- Pantalón chino ajustado de algodón en estructura de sarga
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DTJKYL2P{{</world>}}

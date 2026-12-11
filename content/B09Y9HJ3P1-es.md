@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bajo recto con cordón en el interior
 - Manga corta con borde con vuelta
+- Bajo recto con cordón en el interior
 - Largo acortado
-- Cuello de camisa
 - Bolsillos oblicuos con cremallera en el pecho
+- Cuello de camisa
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09Y9HJ3P1{{</world>}}

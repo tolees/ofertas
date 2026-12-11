@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Lavable a máquina a 60 °C
-- Algodón de 57 hilos/m2
 - Gorro de 30 cm
 - Sábana bajera TPR de algodón 57 hilos 2x70x190 cm UNI verde agua
+- Algodón de 57 hilos/m2
+- Lavable a máquina a 60 °C
 - liso
 
 [🛒 Visítala!!!]({{< param buyurl >}})

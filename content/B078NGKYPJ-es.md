@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - CTAS LIFT CLEAN OX
-- Baja
-- Femenino
-- 561681C
 - Para todo el año
+- Femenino
+- Baja
+- 561681C
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B078NGKYPJ{{</world>}}
