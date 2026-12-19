@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - ¡Cremallera para no perder los bolis
+- Peso: 50g
 - Fondo: 7 cm
 - Altura: 6.5 cm Ancho: 21.5 cm
-- Peso: 50g
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B003PPCZMI{{</world>}}

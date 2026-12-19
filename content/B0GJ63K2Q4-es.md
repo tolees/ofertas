@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Acabado con un gráfico llamativo
-- ETIQUETA ROJA LEVIS: Existen diferentes variaciones de nuestra conocida etiqueta roja. Algunas dicen LEVIS, otras dicen Levis, algunas no muestran la marca en absoluto. Para ediciones especiales, a veces incluso cambiamos el color.
+- La modelo mide 185 cm, Cintura 31", Lleva una talla M
 - MATERIAL: 100% ALGODÓN
 - DISEÑO CLÁSICO LEVIS: Un clásico atemporal que puedes combinar con todo
-- La modelo mide 185 cm, Cintura 31", Lleva una talla M
+- ETIQUETA ROJA LEVIS: Existen diferentes variaciones de nuestra conocida etiqueta roja. Algunas dicen LEVIS, otras dicen Levis, algunas no muestran la marca en absoluto. Para ediciones especiales, a veces incluso cambiamos el color.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0GJ63K2Q4{{</world>}}

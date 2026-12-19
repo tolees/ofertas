@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Superior de cuero
 - Banda de rodadura de goma
+- Superior de cuero
 - Entresuela de espuma
 
 [🛒 Visítala!!!]({{< param buyurl >}})

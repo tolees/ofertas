@@ -28,14 +28,14 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- no es resistente al agua
-- Material: Synthetic
-- No Strap
 - material de suela: Caucho
-- Cordones cierre
-- tipo_ocasión Boda
+- Material: Synthetic
 - Casual
+- No Strap
+- no es resistente al agua
+- tipo_ocasión Boda
 - Plano tipo de tacón
+- Cordones cierre
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D69RKZV1{{</world>}}

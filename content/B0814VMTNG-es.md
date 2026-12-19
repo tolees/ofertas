@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Con logotipo de Champion en la pierna
 - Longitud más corta, generalmente llega a la mitad del muslo
 - Bolsillos laterales
+- Con logotipo de Champion en la pierna
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0814VMTNG{{</world>}}

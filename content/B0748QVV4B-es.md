@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Especial: Cámara
-- Se adapta a esos pequeños aparatos que hacen la vida diaria mas cómoda
-- Pilas de litio de larga duración
 - mandos a distancia
+- Pilas de litio de larga duración
+- Se adapta a esos pequeños aparatos que hacen la vida diaria mas cómoda
+- Especial: Cámara
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0748QVV4B{{</world>}}

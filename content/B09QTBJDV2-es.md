@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Viene con un top bordado de algas con aletas rosas y una cola turquesa con un dibujo pintado de forma natural
-- Esta muñeca sirena de BABY Born es la compañera ideal para los juegos de tu bebé. Su suavidad hace que sea perfecta para muchos mimos
 - Adecuada desde el nacimiento
+- Esta muñeca sirena de BABY Born es la compañera ideal para los juegos de tu bebé. Su suavidad hace que sea perfecta para muchos mimos
 - Muñeca súper suave de 30 cm
 - El tamaño perfecto para las manitas más pequeñas
 

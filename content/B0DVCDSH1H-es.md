@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Estructura ligera y flexible
 - Comodidad y estilo
+- Estructura ligera y flexible
 - Material resistente
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

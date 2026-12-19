@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Material: 100 % algodón
-- Longitud: normal
-- Escote: cuello redondo
-- Ajuste: normal
 - Patrón: liso
+- Escote: cuello redondo
+- Longitud: normal
+- Ajuste: normal
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09LSCH2NH{{</world>}}

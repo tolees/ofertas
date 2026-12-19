@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Marca: Nike
 - Lavar a mano
+- Marca: Nike
 - Manga corta
 - 100% Compuesto
 

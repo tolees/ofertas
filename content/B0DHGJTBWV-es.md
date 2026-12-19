@@ -32,8 +32,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - Parte superior de piel revestida
 - Horma clásica
 - Cierre de cordones
-- Forro textil
 - Mediasuela con amortiguación
+- Forro textil
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DHGJTBWV{{</world>}}

@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Cuello : De cuello vuelto
-- Artículo : Jersey de punto
 - Corte : Corte relaxed
 - Manga : Manga larga
+- Artículo : Jersey de punto
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DZHY3SMP{{</world>}}

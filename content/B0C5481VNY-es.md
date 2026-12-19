@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte entallado
+- Cierre de cremallera y capucha
 - Bolsillo con cremallera en el pecho
 - Detalles reflectantes
-- Ripstop 1% poliéster reciclado
+- Corte entallado
 - WIND.RDY
-- Cierre de cremallera y capucha
+- Ripstop 1% poliéster reciclado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0C5481VNY{{</world>}}

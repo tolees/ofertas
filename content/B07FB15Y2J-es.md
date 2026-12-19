@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Sudaderas
-- Winner royal-marino
 - Resto textil
+- Winner royal-marino
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07FB15Y2J{{</world>}}

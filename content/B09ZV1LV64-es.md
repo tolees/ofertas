@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Corte corto
 - Logotipo impreso en la parte delantera
 - Basic ML Cropped Tank Top Wmn
-- Corte corto
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09ZV1LV64{{</world>}}

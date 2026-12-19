@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Alta calidad
 - Flexibles
 - Clarks Collection Sandals, Nerisa West, Black Nubuck, 6,5 (Women)
-- Alta calidad
 - Aspecto y tacto clásicos
 - Cojín suave
 

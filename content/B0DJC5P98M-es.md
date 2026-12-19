@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Suela de goma
 - Superposiciones de gamuza
-- Entresuela sintética
 - Ajuste regular;Parte superior de nailon
+- Suela de goma
+- Entresuela sintética
 - Cierre de cordones
 
 [🛒 Aquí!!!]({{< param buyurl >}})

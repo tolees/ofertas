@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Cierre: sintético
 - Forma del tacón: tacón de bloque
-- Parte superior: cuero
 - Material interior: sintético
+- Parte superior: cuero
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08377DHPK{{</world>}}

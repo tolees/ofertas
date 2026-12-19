@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tela: tela anfibia
 - Construcción: gorra de 6 paneles
 - Visera/ala: ala curvada
+- Tela: tela anfibia
 - __Marca: __ Logotipo de soldadura sónico abovedado en la parte central delantera
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Parte sintética suave
 - Horma clásica
 - Suela de goma que no deja marcas
-- Parte sintética suave
 - Forro textil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

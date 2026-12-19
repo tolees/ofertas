@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Instrucciones de cuidado: lavable a máquina
 - Camisa tejida
-- Tipo de estiramiento: baja elasticidad
 - Composición: 100% algodón
+- Tipo de estiramiento: baja elasticidad
 - Ajuste: regular
+- Instrucciones de cuidado: lavable a máquina
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D6RQ9GGN{{</world>}}

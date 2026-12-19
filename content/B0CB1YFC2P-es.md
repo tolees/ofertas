@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Estampado de G-STAR en el pecho
 - Cuello e inserción acanalados
 - Etiqueta de G-STAR tejida en la costura lateral inferior
+- Estampado de G-STAR en el pecho
 - Proporciona comodidad
 - Aberturas laterales
 

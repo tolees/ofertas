@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material de alta calidad
 - Te mantiene fresco y cómodo
+- Material de alta calidad
 - Duradera
 
 [🛒 Comprar!!!]({{< param buyurl >}})

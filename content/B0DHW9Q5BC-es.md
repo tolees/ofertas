@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Forro textil
 - La parte superior contiene al menos un 50% de material reciclado
 - Parte superior de piel sintética
 - Suela de goma que no deja marcas
+- Forro textil
 - Horma clásica
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

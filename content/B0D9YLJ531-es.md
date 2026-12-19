@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Protectores
-- Planta inTech antibacterias
 - Horma Fisiológica
+- Planta inTech antibacterias
+- Protectores
 - Cordones y cremallera
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

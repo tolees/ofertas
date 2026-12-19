@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Diámetro de la caja: 32 mm / Grosor de la caja de 9,90 mm
 - Correa de silicona verde con diseño petit piqué
+- 5 ATM de resistencia al agua Se puede utilizar en la ducha o para nadar, pero no para bucear en aguas profundas.
 - Esfera verde
 - Movimiento de cuarzo de tres manecillas con gran tamaño para una lectura fácil
-- 5 ATM de resistencia al agua Se puede utilizar en la ducha o para nadar, pero no para bucear en aguas profundas.
-- Diámetro de la caja: 32 mm / Grosor de la caja de 9,90 mm
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B073XCV6MQ{{</world>}}

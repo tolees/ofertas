@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cuello redondo
-- Puños y bajo acanalados
 - Estampado de nido de abeja con textura
+- Puños y bajo acanalados
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F4X9B5VS{{</world>}}

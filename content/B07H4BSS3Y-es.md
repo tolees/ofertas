@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Muy conveniente
-- Training
 - Camiseta Tiempo libre y sportwear Hombre
+- Muy conveniente
 - Ropa deportiva Nike
+- Training
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07H4BSS3Y{{</world>}}

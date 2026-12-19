@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - BOBS from Skechers logo detail
+- 1/2-inch flatform midsole
 - Canvas upper with decorative laces
 - Flexible traction outsole
-- 1/2-inch flatform midsole
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0B3MHR43F{{</world>}}

@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - La ventilación avanzada de la puntera mantiene los pies frescos y ayuda a drenar el agua y los escombros
+- Corre a lo grande. Reduzca la talla si está entre tallas.
 - Las suelas de espuma Croslite duraderas brindan soporte y comodidad confiables
 - Personalizable con charms Jibbitz
-- Corre a lo grande. Reduzca la talla si está entre tallas.
 - Iconic Crocs Comfort: Ligero. Flexible. Comodidad de 360 grados.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

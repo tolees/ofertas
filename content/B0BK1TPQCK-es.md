@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Plantilla suave FEEL ME para mayor comodidad
 - Sandalias cómodas
+- Plantilla suave FEEL ME para mayor comodidad
 - Combinable de muchas maneras, se adapta a cualquier estilo, ideal para negocios y ocio
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

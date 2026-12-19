@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tus jeans favoritos en forma de falda
 - Acabado con un diseño de mezclilla deconstruido
+- Tus jeans favoritos en forma de falda
 - Con un talle alto fácil
 
 [🛒 Visítala!!!]({{< param buyurl >}})

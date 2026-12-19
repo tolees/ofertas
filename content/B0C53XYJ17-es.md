@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Forro textil
 - Parte de ante
+- Forro textil
 - Mediasuela con amortiguación
 - Horma clásica
 

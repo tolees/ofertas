@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Entresuela acolchada de aire visible Skech-Air
-- Parte superior sintética Durabuck
 - Suela de tracción flexible
 - Plantilla cómoda de espuma viscoelástica refrigerada por aire
+- Entresuela acolchada de aire visible Skech-Air
+- Parte superior sintética Durabuck
 - Suela de tracción de goma flexible
 
 [🛒 Visítala!!!]({{< param buyurl >}})

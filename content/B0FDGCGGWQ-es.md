@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tiene detalles distintivos de la marca
 - Accesorio básico y versátil
+- Tiene detalles distintivos de la marca
 - Gorra con visera
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- La siguiente información se aplica a cada unidad del paquete
-- Péptidos nutritivos e hidratantes
-- Textura brillante con una ligera pigmentación
 - Nos oponemos a los experimentos con animales; cosnova aparece internacionalmente con essence y CATRICE tanto en PETA Alemania como en PETA
-- Dar volumen, brillante
 - Acabado ultrabrillante
+- Dar volumen, brillante
+- Péptidos nutritivos e hidratantes
+- La siguiente información se aplica a cada unidad del paquete
+- Textura brillante con una ligera pigmentación
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F6YWHMK3{{</world>}}

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Corte : Ajuste regular con cintura media, muslo regular y parte baja regular
-- Cintura : Talle medio
-- Cierre : Bragueta con cremallera
 - Artículo : Shorts de ajuste regular
 - Klavado/acabado : Rasgaduras abiertas
+- Cintura : Talle medio
+- Cierre : Bragueta con cremallera
+- Corte : Ajuste regular con cintura media, muslo regular y parte baja regular
 - Bolsillos : Bolsillos traseros, Bolsillo relojero, Bolsillos delanteros
 
 [🛒 Comprar!!!]({{< param buyurl >}})

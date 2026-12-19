@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Recolección: Se recogen las hojas desde Junio a Agosto
+- Anual; altura 70 cm; utilización: Se emplean las hojas y las semillas para perfumar los platos
+- Siembra: Directa desde Abril a Mayo
 - Tiene un sabor entre el hinojo y la menta, también se utiliza para condimentar conservas y vinagres
 - La siguiente información se aplica a cada unidad del paquete
-- Anual; altura 70 cm; utilización: Se emplean las hojas y las semillas para perfumar los platos
-- Recolección: Se recogen las hojas desde Junio a Agosto
-- Siembra: Directa desde Abril a Mayo
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0G53NY48D{{</world>}}

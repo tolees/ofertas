@@ -28,14 +28,14 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Wrinkle-free stretch cotton blend fabric
-- Refined chino pants with no wrinkle technology
 - Welt pockets
-- Straight fit
-- Signature Khaki Straight
-- Flexible Comfort Waistband
+- Refined chino pants with no wrinkle technology
 - Dockers Herren SIGNATURE KHAKI STRAIGHT FIT PANTS PANTS
+- Flexible Comfort Waistband
+- Signature Khaki Straight
+- Wrinkle-free stretch cotton blend fabric
 - Zip fly
+- Straight fit
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DN1SRGCW{{</world>}}

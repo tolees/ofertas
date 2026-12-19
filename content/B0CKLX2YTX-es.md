@@ -28,13 +28,13 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Suela de goma vulcanizada
-- Contiene al menos un 20% de material reciclado
 - Mediasuela con amortiguación
+- Suela de goma vulcanizada
 - Empeine de ante
 - Forro textil
 - Cierre de cordones
 - Suela de goma vulcanizada
+- Contiene al menos un 20% de material reciclado
 - Horma clásica
 
 [🛒 Visítala!!!]({{< param buyurl >}})

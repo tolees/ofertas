@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'RENPHO Masajeador de pies 2026 nuevo masajeador con control de presión | Masajeador de pies Shiatsu multizona control remoto RF calor de 2 niveles 45-55 °C regalo mujer hombre hasta la talla 47'
-date: 2026-12-12 21:09:22
+date: 2026-12-18 08:32:03
 image: 'https://m.media-amazon.com/images/I/419wj1UHzGL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

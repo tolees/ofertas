@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Corte de pierna ancha
+- Composición del material: 80% algodón, 20% poliéster
 - Tiro medio con elástico
 - Cierre de botón y cremallera
-- Composición del material: 80% algodón, 20% poliéster
 - Jeans holgados
-- Corte de pierna ancha
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BNGV1CPG{{</world>}}

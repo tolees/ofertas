@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Material: caucho
-- Color: negro y gris
-- Talla: 66
 - Color de lente: Gris polarizado
+- Material: caucho
 - Forma rectangular
+- Talla: 66
+- Color: negro y gris
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B09V28HXGC{{</world>}}

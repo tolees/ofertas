@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Infusionado con Aceites Esenciales Naturales.
 - Spray Automático Active Fresh: nuestra nueva y mejor teconologia sin aerosol.
 - Hasta 70 días de frescor.
 - Libre de ftalatos, propulsores y colorantes.
-- Infusionado con Aceites Esenciales Naturales.
 - El packaging puede variar
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

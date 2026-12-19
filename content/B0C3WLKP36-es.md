@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Parte superior de ripstop con refuerzos sintéticos
-- Suela Traxion
 - Compra 1 talla más grande
 - Forro textil
+- Parte superior de ripstop con refuerzos sintéticos
+- Suela Traxion
 - La parte superior contiene al menos un 50% de material reciclado
 - Mediasuela de EVA ligera
 

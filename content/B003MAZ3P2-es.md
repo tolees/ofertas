@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tinta lavable
+- Punta de 0,7mm
 - Calidad Alemana
 - Tapón ventilado
-- Punta de 0,7mm
+- Tinta lavable
 - Zona de sujeción triangular ergonómica
 
 [🛒 Visítala!!!]({{< param buyurl >}})

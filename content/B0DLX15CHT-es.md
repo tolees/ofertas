@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cuello abotonado
+- Botones más grandes a partir de la talla 4 XL
 - Ajuste moderno
 - Mezcla de lino fresco
-- Botones más grandes a partir de la talla 4 XL
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DLX15CHT{{</world>}}

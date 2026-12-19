@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Tiene detalles distintivos de la marca "KAPPA"
-- Pantalón largo
 - Para uso diario
+- Pantalón largo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DN1RBX1Z{{</world>}}

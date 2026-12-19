@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Cuello de camisa
+- Costura diagonal en la parte trasera de la manga
 - Panel en los hombros
 - Bolsillos con solapa en el pecho con cierre de botón
-- Costura diagonal en la parte trasera de la manga
 - Cierre de botones
 
 [🛒 Visítala!!!]({{< param buyurl >}})

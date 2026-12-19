@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Puntera reforzada
+- Forro textil
 - Empeine de piel
 - Cierre de cordones
 - Horma clásica
-- Forro textil
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CKXY2LHP{{</world>}}

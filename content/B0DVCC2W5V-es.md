@@ -29,11 +29,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Estampado Arty
-- Fit: Skater
-- Cuello: Redondo
-- Largo: Corto
 - Desigual
 - Manga: Larga
+- Largo: Corto
+- Fit: Skater
+- Cuello: Redondo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DVCC2W5V{{</world>}}

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cordones
 - Suela de goma
-- Plantilla textil
 - Empeine textil y sintético
+- Plantilla textil
+- Cordones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FT39P1RG{{</world>}}

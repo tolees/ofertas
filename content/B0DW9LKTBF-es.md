@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Botas para mujer
-- Plantilla extraíble
 - Forro de Microfibra
-- Softlight
+- Botas para mujer
 - Suelas flexibles y mayor comodidad
+- Softlight
+- Plantilla extraíble
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DW9LKTBF{{</world>}}

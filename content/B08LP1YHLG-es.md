@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Gorro Sea Gear
 - Logotipo de equipo de mar
 - Un gorro de inspiración retro
+- Gorro Sea Gear
 - tejido gofrado
 - Artículos entregados: 1x Helly Hansen Unisex Sea Gear Beanie - Beanies OFFWHITE STD
 

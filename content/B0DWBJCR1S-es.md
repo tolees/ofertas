@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Manga: Larga
-- Desigual
-- Color: Liso
-- Fit: Regular
-- Cuello: Redondo
 - Tejido ligero
+- Fit: Regular
+- Manga: Larga
+- Color: Liso
+- Desigual
+- Cuello: Redondo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DWBJCR1S{{</world>}}

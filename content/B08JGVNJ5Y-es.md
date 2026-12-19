@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 2 sistemas de cierre y ajuste
-- Plantilla de cuero
 - Peso: 180 g (#38)
+- Plantilla de cuero
+- 2 sistemas de cierre y ajuste
 - Parte superior de licra con correa de poliéster
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

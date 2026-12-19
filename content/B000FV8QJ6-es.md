@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Invicta Pro Diver Reloj Automático para Hombre de acero inoxidable - 47mm'
-date: 2026-11-16 07:50:51
+date: 2026-12-18 18:06:52
 image: 'https://m.media-amazon.com/images/I/41FaFZ3blyL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B000FV8QJ6/?tag=tolees-21'
 descuento: '42.77'
-average: '96.922857142857'
+average: '95.60444444444434'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

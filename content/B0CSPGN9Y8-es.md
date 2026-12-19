@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Estilo básico de tenis vulcanizado de corte bajo
 - Zapatos/zapatillas deportivas
+- Estilo básico de tenis vulcanizado de corte bajo
 - Cuello y talón de color de contraste
 
 [🛒 Aquí!!!]({{< param buyurl >}})

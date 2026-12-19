@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tela de algodón
 - Visor:__ Flat bill
-- Cierre de Snap Back
 - Marca: __ Embroidery logo
+- Tela de algodón
+- Cierre de Snap Back
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FCMVBL6K{{</world>}}

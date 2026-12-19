@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Cuello de polo con cierre de botón
 - 65% poliéster (reciclado) / 35% algodón
 - Corte clásico
-- Cuello de polo con cierre de botón
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DJ7SP2FZ{{</world>}}

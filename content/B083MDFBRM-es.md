@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Concebido para sesiones de intensidad alta o altas temperaturas
-- Visera extraíble y juego extra de almohadillas anti-insectos; carcasa cerrada disponible por separado
-- Casco de ciclismo muy compacto y de excelente ventilación
 - Estructura supercage que permite una mayor entrada frontal de aire
+- Casco de ciclismo muy compacto y de excelente ventilación
+- Visera extraíble y juego extra de almohadillas anti-insectos; carcasa cerrada disponible por separado
 - Tecnología conehead de doble densidad de espuma que mejora la absorción de impactos
 
 [🛒 Aquí!!!]({{< param buyurl >}})

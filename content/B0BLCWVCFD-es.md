@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ojales de doble capa
 - Perforaciones en la puntera
 - Material de aspecto de cuero envejecido en la parte superior
+- Ojales de doble capa
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BLCWVCFD{{</world>}}

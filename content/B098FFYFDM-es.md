@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Suela: Caucho
-- Forma del talón: plano
-- Material interior: textil
 - Material exterior: lona
 - Cierre: cordones
+- Forma del talón: plano
+- Material interior: textil
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B098FFYFDM{{</world>}}

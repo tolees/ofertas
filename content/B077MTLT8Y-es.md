@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Composición: LEDer
 - Material exterior: cuero
-- Material de la suela: goma
+- Estilo más adecuado para: female
+- Composición: LEDer
 - Revestimiento: sintético
 - Cierre: cordones
-- Estilo más adecuado para: female
+- Material de la suela: goma
 - Tipo de tacón: plano
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cordones
-- Empeine de material sintético
-- Horma clásica
 - Forro textil
+- Horma clásica
+- Empeine de material sintético
+- Cordones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DHZSCW16{{</world>}}

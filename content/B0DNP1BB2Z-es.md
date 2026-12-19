@@ -28,16 +28,16 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Pierna recta
-- Con cintura media y pierna recta
 - Cremallera
-- Ajuste holgado en cadera y muslo
-- Altura media: 26 cm
+- Con cintura media y pierna recta
 - Dobladillo informal y suelto
-- Un ajuste al estilo de nuestra generación de padres
-- 85% algodón, 15% lino
-- Ajuste ancho y desenfadado en caderas y muslos
 - Lavado a máquina
+- Pierna recta
+- Ajuste ancho y desenfadado en caderas y muslos
+- 85% algodón, 15% lino
+- Altura media: 26 cm
+- Un ajuste al estilo de nuestra generación de padres
+- Ajuste holgado en cadera y muslo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DNP1BB2Z{{</world>}}

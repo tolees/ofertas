@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - 84% poliéster reciclado / 11% algodón / 5% elastán
-- Largo hasta la rodilla
 - Tejido transpirable AEROREADY
+- Largo hasta la rodilla
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0B42FYMNH{{</world>}}

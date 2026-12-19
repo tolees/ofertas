@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Back flap button pockets
+- Cargo-inspired front pockets
 - Adjustable hem
 - Provides comfort
-- Cargo-inspired front pockets
 - Zip fly
 
 [🛒 Visítala!!!]({{< param buyurl >}})

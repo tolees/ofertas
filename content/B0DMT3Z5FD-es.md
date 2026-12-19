@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Diseño ligero y flexible
 - Ofrecen una comodidad óptima
+- Diseño ligero y flexible
 - Detalles distintivos de la marca
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

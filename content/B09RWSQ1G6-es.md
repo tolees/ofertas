@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - El material agradable y el buen acabado garantizan una excelente comodidad
-- Corte grande
 - De algodón orgánico con etiquetas orgánicas
+- Corte grande
 - Vestido informal para mujer con hombros descubiertos
 - Cuello acanalado
 

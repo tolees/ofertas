@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Cierre de cordones
-- Cómodos
 - Punta redonda
+- Cómodos
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CB1SY2CY{{</world>}}

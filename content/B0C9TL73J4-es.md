@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tecnología Dri-Fit
-- Camisa de manga larga
 - corte ajustado
+- Camisa de manga larga
+- Tecnología Dri-Fit
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0C9TL73J4{{</world>}}

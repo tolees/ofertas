@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- fácil de lavar
 - Accesorio para mascotas
 - Ayuda a mantener la comida o el agua de tu mascota en perfecto estado
-- fácil de lavar
 - Para la alimentación de perros y gatos
 - Materiales resistentes
 

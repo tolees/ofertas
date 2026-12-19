@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Prenda para varones adultos
-- Camiseta de uso diario
 - Tiene detalles distintivos de la marca
+- Camiseta de uso diario
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0B696GM4Z{{</world>}}

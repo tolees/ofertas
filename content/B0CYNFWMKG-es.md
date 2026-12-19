@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Empeine sintético con textura Strikeprint
 - Lengüeta perforada
+- Empeine sintético con textura Strikeprint
 - Forro textil
-- Suela para césped natural seco/multisuperficie
-- Horma clásica
 - Cierre de cordones
+- Horma clásica
+- Suela para césped natural seco/multisuperficie
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CYNFWMKG{{</world>}}

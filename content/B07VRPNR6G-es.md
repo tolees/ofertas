@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Educa - Sistema Solar | Puzzle Adultos de 500 Piezas | Incluye Pegamento Fix Puzzle | A Partir de 11 años 18449'
-date: 2026-12-14 10:35:28
+date: 2026-12-18 12:21:05
 image: 'https://m.media-amazon.com/images/I/51mOcUr3b8L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07VRPNR6G/?tag=tolees-21'
 descuento: '40.95'
-average: '7.2566666666666659'
+average: '7.1471428571428568'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

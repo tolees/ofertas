@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Suela de EVA
 - Plantilla Cloudfoam suave
 - Diseño sin cordones
-- Suela de EVA
 - Horma clásica
 - Banda de EVA moldeada de una sola pieza
 

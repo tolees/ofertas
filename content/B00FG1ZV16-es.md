@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bolsillos laterales
 - Cremallera completa
 - Logos bordados
 - Fabricados en 100% nylon con revestimiento y forro interior
+- Bolsillos laterales
 - Capucha extraíble retráctil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

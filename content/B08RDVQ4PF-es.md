@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - 51% Poliamida, 49% Poliamida
-- ONLY Debbie Lace Detail Cami Singlet Top
 - Regular
+- ONLY Debbie Lace Detail Cami Singlet Top
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08RDVQ4PF{{</world>}}

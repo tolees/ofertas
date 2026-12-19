@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Herrajes dorados brillantes
 - 3 ranuras CC/1 cremallera interior
 - 9 x 2 x 9 pulgadas
+- Herrajes dorados brillantes
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FTTJZBV4{{</world>}}

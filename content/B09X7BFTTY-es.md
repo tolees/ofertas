@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Sin crueldad
 - Dermatológicamente Comprobado
+- Sin crueldad
 - Hecho en Australia
 
 [🛒 Visítala!!!]({{< param buyurl >}})

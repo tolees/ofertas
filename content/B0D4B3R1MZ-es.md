@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Contents: 1x Columbia Mens Peakfreak Roam Sandal, Colour: Green
-- Bold style perfect for outdoor exploration and relaxed settings, Dynamic design features for diverse occasions
 - Lightweight yet tough and made of breathable fabrics, Customisable fit and flexible heel for comfort
+- Contents: 1x Columbia Mens Peakfreak Roam Sandal, Colour: Green
 - With Omni-Grip LT innovation for traction and comfort, with featherlight ground contact EVA and an adaptable dual strap hook and loop
+- Bold style perfect for outdoor exploration and relaxed settings, Dynamic design features for diverse occasions
 - Columbia mens Peakfreak Roam sandal ideal for campsite relaxation or urban adventures
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

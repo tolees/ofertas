@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- De la marca Vans
 - Diseno funcional
+- De la marca Vans
 - Materiales resistentes
 - De alta calidad
 

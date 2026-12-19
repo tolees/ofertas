@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - - Color de la caja: Negro
 - - Material de la Carcasa: Metal (rodinizado) & nilón
-- - Forma de la Carcasa: Redondo
 - - Cristal: Cristal Mineral
 - Carcasa
+- - Forma de la Carcasa: Redondo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CQXVBZ2B{{</world>}}

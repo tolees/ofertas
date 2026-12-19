@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Manga : Manga corta
 - Corte : Corte regular
-- Cuello : Polo
 - Cierre : Cierre de botones
-- Artículo : Polo
 - Detalles : Detalles de bordado
+- Manga : Manga corta
+- Artículo : Polo
+- Cuello : Polo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F441STZH{{</world>}}

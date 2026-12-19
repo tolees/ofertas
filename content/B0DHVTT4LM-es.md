@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Horma clásica
-- Cierre de cordones
-- Suela non-marking rubber outsole
-- Diseño flexible y adaptable
 - La parte superior contiene al menos un 50% de material reciclado
-- Suela de goma que no deja marcas
+- Cierre de cordones
+- Horma clásica
 - Mediasuela Bounce
 - Empeine de malla
+- Diseño flexible y adaptable
+- Suela de goma que no deja marcas
+- Suela non-marking rubber outsole
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DHVTT4LM{{</world>}}

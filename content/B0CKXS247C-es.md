@@ -28,16 +28,16 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre de cordones
-- Forro textil
-- Peso: 306 g (talla 42 1/2)
-- Corte clásico
-- Drop de la mediasuela: 5 mm (talón: 29 mm, antepié: 24 mm)
-- Plantilla Cloudfoam Plus
-- Mediasuela Bounce 2.0
-- Empeine de malla
 - Suela de goma
+- Drop de la mediasuela: 5 mm (talón: 29 mm, antepié: 24 mm)
+- Empeine de malla
+- Mediasuela Bounce 2.0
+- Cierre de cordones
+- Peso: 306 g (talla 42 1/2)
+- Plantilla Cloudfoam Plus
 - Drop: 5 mm (talón: 29 mm / antepié: 24 mm)
+- Corte clásico
+- Forro textil
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CKXS247C{{</world>}}

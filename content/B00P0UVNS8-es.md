@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'IBILI - Mini termo 150 ml - caja expositora Acero Inoxidable Doble pared'
-date: 2026-12-05 21:21:53
+date: 2026-12-18 16:35:09
 image: 'https://m.media-amazon.com/images/I/31hDiAdGfVL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

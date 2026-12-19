@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Con cremallera
 - Dobladillo ajustable con ceñidor
 - Bolsillos para manos con cremallera
+- Con cremallera
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B008CDT4NG{{</world>}}

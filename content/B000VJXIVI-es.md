@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Neutrogena Fórmula Noruega Bálsamo Labial Protector SPF 20 4 8 | Para Labios Agrietados Protección UVA/UVB Repara Hidrata y Alivia Con Manteca de Cacao Aplicación Incolora en Barra'
-date: 2026-12-06 19:47:10
+date: 2026-12-18 18:07:09
 image: 'https://m.media-amazon.com/images/I/31nFaM4YQlL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B000VJXIVI/?tag=tolees-21'
 descuento: '39.50'
-average: '3.3606976744186135'
+average: '3.3661363636363721'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

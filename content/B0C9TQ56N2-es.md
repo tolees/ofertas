@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Composición: 100% algodón
-- Camiseta casual
 - Corte: regular
-- Cuidado: lavable a máquina
 - Color: negro
+- Cuidado: lavable a máquina
+- Camiseta casual
+- Composición: 100% algodón
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0C9TQ56N2{{</world>}}

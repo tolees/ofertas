@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte clásico
-- CLIMACOOL
 - 100% poliéster (reciclado)
+- CLIMACOOL
 - Cuello redondo
+- Corte clásico
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZRYGTRY{{</world>}}

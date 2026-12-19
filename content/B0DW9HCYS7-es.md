@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Manga: Larga
-- Fit: Straight
-- Bolsillos delanteros
-- Desigual
-- Cuello: de Camisa
 - Color: Liso
+- Cuello: de Camisa
+- Fit: Straight
+- Desigual
+- Manga: Larga
+- Bolsillos delanteros
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DW9HCYS7{{</world>}}

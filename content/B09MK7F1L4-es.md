@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tiro alto que se ajusta a la cintura
 - Para esos días en los que un jean ceñido no funciona
-- Este producto es original Levis
 - Acabado con pierna acampanada
+- Tiro alto que se ajusta a la cintura
+- Este producto es original Levis
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09MK7F1L4{{</world>}}

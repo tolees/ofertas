@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 100% protección UV: protege tu visión contra los dañinos rayos UVA y UVB
 - Vista de máscara amplia: para un campo de visión superior
+- 100% protección UV: protege tu visión contra los dañinos rayos UVA y UVB
+- Ajuste máximo cómodo: nuestro ajuste de gafas más cómodo
 - Antivaho: para una visión clara
 - Sin PVC
-- Ajuste máximo cómodo: nuestro ajuste de gafas más cómodo
 - Sin látex
 - Fácil ajuste de botón: permite un ajuste rápido y fácil
 

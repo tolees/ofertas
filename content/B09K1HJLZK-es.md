@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Ring Cámara Plus con luces y enchufe Spotlight Cam Plus | Cámara de vigilancia exterior wifi con vídeo HD 1080p comunicación bidireccional visión nocturna y focos LED | 30 días gratis de Ring Home'
-date: 2026-09-30 02:07:00
+date: 2026-12-18 08:54:35
 image: 'https://m.media-amazon.com/images/I/41q+0-sCjKL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09K1HJLZK/?tag=tolees-21'
 descuento: '53.34'
-average: '116.24'
+average: '111.10111111111111'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

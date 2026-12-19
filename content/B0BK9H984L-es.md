@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Plantilla Softfoam Plus
 - Parte superior sintética
-- Entresuela de goma
+- Plantilla Softfoam Plus
 - Botas medias
+- Entresuela de goma
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BK9H984L{{</world>}}

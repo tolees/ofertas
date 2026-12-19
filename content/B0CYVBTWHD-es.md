@@ -28,16 +28,16 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Drop: 7 mm (talón: 23 mm / antepié: 16 mm)
+- Forro textil
 - Cierre de cordones
 - Membrana GORE-TEX
+- Peso: 373 g (talla 42 2/3)
+- Horma clásica
+- Empeine textil con refuerzos sintéticos
+- Contiene al menos un 20% de material reciclado
 - Mediasuela de EVA
 - Suela Traxion con tacos
-- Forro textil
-- Horma clásica
-- Peso: 373 g (talla 42 2/3)
-- Contiene al menos un 20% de material reciclado
-- Empeine textil con refuerzos sintéticos
-- Drop: 7 mm (talón: 23 mm / antepié: 16 mm)
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CYVBTWHD{{</world>}}

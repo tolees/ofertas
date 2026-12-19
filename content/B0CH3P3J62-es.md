@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Movimiento QUARTZ CHRONOGRAPH, Calibre VD53 TIME MODULE
-- Caja de ACERO, Diámetro 42MM, forma RUND
 - VIDRIO MINERAL
+- Caja de ACERO, Diámetro 42MM, forma RUND
+- Movimiento QUARTZ CHRONOGRAPH, Calibre VD53 TIME MODULE
 - No aplica
 
 [🛒 Visítala!!!]({{< param buyurl >}})

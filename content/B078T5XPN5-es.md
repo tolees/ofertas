@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Malla de punto para mejor transpirabilidad
 - Bolsillo de ojal en contraste
+- Malla de punto para mejor transpirabilidad
+- Holgado
 - Felino PUMA
 - de punto en el frontal del calcetín
-- Holgado
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B078T5XPN5{{</world>}}

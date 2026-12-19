@@ -30,10 +30,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Manga: Larga
 - Detalles en glitter
-- Detalles bordados
 - Colección AW25
-- Desigual
 - Cuello: Redondo
+- Detalles bordados
+- Desigual
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DVCF113H{{</world>}}

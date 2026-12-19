@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Etiqueta G-Star RAW en la parte posterior, de tejido de papel de cuero
-- Bolsillos en el pecho con solapa y botón de caña, bolsillos ribeteados en la cintura
 - Botones en los puños
+- Etiqueta G-Star RAW en la parte posterior, de tejido de papel de cuero
 - Cierre de botón de vástago
 - Cuello plano
+- Bolsillos en el pecho con solapa y botón de caña, bolsillos ribeteados en la cintura
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DSW7CRGL{{</world>}}

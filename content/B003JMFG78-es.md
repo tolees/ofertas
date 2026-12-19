@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre: Velcro
-- Revestimiento: Malla
 - Material exterior: Cuero
-- Material de la suela: Goma
 - Altura del tacón: 2 centímetros
+- Material de la suela: Goma
+- Revestimiento: Malla
+- Cierre: Velcro
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B003JMFG78{{</world>}}

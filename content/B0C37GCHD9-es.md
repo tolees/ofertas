@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cómodas de llevar
 - Material de calidad
+- Cómodas de llevar
 - Mallas cortas unisex para running
 
 [🛒 Comprar!!!]({{< param buyurl >}})

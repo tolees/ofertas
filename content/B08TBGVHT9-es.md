@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Marca: JACK&JONES
 - Modelo: 12143859 JJEPAULOS POLO SS NOOS PS
+- Marca: JACK&JONES
 - Polo de manga corta de color blanco. Cierre con botones. Detalle bordado.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

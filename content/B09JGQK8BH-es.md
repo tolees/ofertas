@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Etiqueta de la marca en el lateral
-- __Tejido:__ Tejido de algodón [160 g / m2]
 - __Cuello:__ cuello redondo
+- Etiqueta de la marca en el lateral
 - Etiqueta gráfica en el bolsillo del pecho
 - __Corte:__ corte normal, clásico, cómodo
+- __Tejido:__ Tejido de algodón [160 g / m2]
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B09JGQK8BH{{</world>}}

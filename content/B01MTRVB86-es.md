@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Capacidad de 100 gramos
 - Ambientador en lata tipo gel
 - Aroma frutas
-- Capacidad de 100 gramos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B01MTRVB86{{</world>}}

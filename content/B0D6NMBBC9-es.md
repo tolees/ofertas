@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Composición: 98 por ciento de algodón y 2 por ciento de elastano
-- Tipo de estiramiento: Medium Stretch
-- Jeans Pantalones Largos
 - Instrucciones de cuidado: apto para lavadora
+- Tipo de estiramiento: Medium Stretch
+- Composición: 98 por ciento de algodón y 2 por ciento de elastano
+- Jeans Pantalones Largos
 - Ajuste: Slim Straight
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Composición: 99 por ciento algodón 1 por ciento elastano
+- Ajuste: Slim Fit
+- Jeans Pantalones Largos
 - Instrucciones de cuidado: lavable a máquina
 - Cierre: cremallera y botón
-- Ajuste: Slim Fit
-- Composición: 99 por ciento algodón 1 por ciento elastano
-- Jeans Pantalones Largos
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CSDMRHRJ{{</world>}}

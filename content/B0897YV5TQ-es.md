@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Alisa el vientre y moldea las curvas
 - Eleva el trasero y alarga las piernas
 - Este producto es original Levis
+- Alisa el vientre y moldea las curvas
 - Diseño de cinco bolsillos
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

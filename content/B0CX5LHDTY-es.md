@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ligero y duradero gracias a su material de acetato y resina vegetal, alternativa menos contaminante respecto a los plásticos estándar
-- Forma rectangular modificada unisex que proporciona un aspecto elegante.
-- El contraste de color en las patillas crea un efecto de fantasía.
-- Accesorio universal y tallas S disponibles.
 - Lentes Eastman Tritan Renew, un material que utiliza un 50% de poliéster reciclado derivado de residuos plásticos en el proceso de fabricación.
+- El contraste de color en las patillas crea un efecto de fantasía.
+- Ligero y duradero gracias a su material de acetato y resina vegetal, alternativa menos contaminante respecto a los plásticos estándar
+- Accesorio universal y tallas S disponibles.
+- Forma rectangular modificada unisex que proporciona un aspecto elegante.
 - La montura RXable se puede utilizar con lentes graduadas
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

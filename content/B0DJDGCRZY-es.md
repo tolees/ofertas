@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Diseño flexible y detalles reflectantes
 - Cordón en la cintura elástica
+- Diseño flexible y detalles reflectantes
 - Ajuste regular y relación calidad-precio
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

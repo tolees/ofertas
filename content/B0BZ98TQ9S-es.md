@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Skechers Detalle del logotipo
 - Parte superior de malla transpirable
+- Skechers Detalle del logotipo
 - Ligeras
 
 [🛒 Comprar!!!]({{< param buyurl >}})

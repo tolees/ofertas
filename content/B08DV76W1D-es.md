@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Spade Pocket
 - Delgado y resistente
+- Spade Pocket
 - Denim Stretch
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

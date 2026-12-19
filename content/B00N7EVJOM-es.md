@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Con vástago de 3 caras
 - Extremadamente robusto y duradero resistente a la perforación
+- Con vástago de 3 caras
 - Broca para piedra Extreme
 
 [🛒 Visítala!!!]({{< param buyurl >}})

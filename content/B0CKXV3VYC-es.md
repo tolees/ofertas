@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Mediasuela Cloudfoam
-- Horma clásica
-- Suela de goma
-- Cordones elásticos con correa superior autoadherente
-- Forro textil
 - Contiene al menos un 20% de material reciclado
 - Empeine textil
+- Suela de goma
+- Forro textil
+- Cordones elásticos con correa superior autoadherente
+- Mediasuela Cloudfoam
+- Horma clásica
 - Suela de goma
 - Forro textil
 

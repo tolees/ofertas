@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- FIRST
-- Carrera First
-- Para grandes y pequeños
 - Diversión única en las carreras en casa
 - Para los niños
+- Para grandes y pequeños
+- Carrera First
+- FIRST
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BTLX4LMB{{</world>}}

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Incluye de filtro extraíble y lavable, tapa de fácil extracción, boquilla para un vertido perfecto y asa ergonómica de tacto suave
 - Dispone de indicador de temperatura, indicador del nivel de agua e interruptor luminoso de encendido y apagado
+- Incluye de filtro extraíble y lavable, tapa de fácil extracción, boquilla para un vertido perfecto y asa ergonómica de tacto suave
 - Zona de ebullición rápida con indicador de 1/2/3 tazas, hierve una taza en 55 segundos y ahorra hasta un 66 % de electricidad
 - Capacidad de 1,7 litros con una base de 360º, 2400 vatios de potencia
 - Hervidor de acero inoxidable con impresionantes adornos retro

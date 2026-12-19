@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ligeras y flexibles
 - Comodidad de 360 grados
+- Ligeras y flexibles
 - Fáciles de limpiar
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -29,12 +29,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Horma clásica
-- Plantilla textil
-- Empeine de piel y material sintético
-- Cordones
 - Suela de goma
-- Plantilla CLOUDFOAM PLUS
 - 3 bandas con volantes
+- Plantilla CLOUDFOAM PLUS
+- Empeine de piel y material sintético
+- Plantilla textil
+- Cordones
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F2FBMWGW{{</world>}}

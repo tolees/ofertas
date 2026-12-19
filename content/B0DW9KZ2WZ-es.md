@@ -30,10 +30,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Largo: Midi
 - Desigual
-- Estampado geomñetrico
-- Cuello: Redondo
 - Sin mangas
+- Estampado geomñetrico
 - Fit: Regular
+- Cuello: Redondo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DW9KZ2WZ{{</world>}}

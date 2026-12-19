@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Punto redondo
 - Cierre con tirador
+- Punto redondo
 - Sin tacon
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Descubre nuestra edición limitada Costa Mediterránea
+- Pueden añadirse a todas las coladas, con todo tipo de tejidos
 - Perlas de perfume con refrescantes aromas de Brisa Marina y Jazmín
 - Personaliza la intensidad de la fragancia con la cantidad de perlas de perfume que desees utilizar
-- Pueden añadirse a todas las coladas, con todo tipo de tejidos
 - Tu colada siempre fresca hasta 12 semanas después de haberla guardado
 - La siguiente información se aplica a cada unidad del paquete
 

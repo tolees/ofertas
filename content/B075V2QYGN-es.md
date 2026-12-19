@@ -31,8 +31,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 - Más de 1000 metros de escritura
 - Punta de fibra que no se deforma
 - Aptos para casi todas las superficies punta cónica media de 1mm de trazo
-- Color verde
 - Marcador industrial con cuerpo de aluminio
+- Color verde
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B075V2QYGN{{</world>}}

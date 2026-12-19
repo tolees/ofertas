@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Lexibook Stitch Consola My Best-E JLMB10D | Compañero interactivo 8 categorías de juegos pantalla a color'
-date: 2026-12-17 11:04:34
+date: 2026-12-18 13:11:53
 image: 'https://m.media-amazon.com/images/I/412WTpbR67L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DWXG97P3/?tag=tolees-21'
 descuento: '61.30'
-average: '17.686875'
+average: '16.796111111111109'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

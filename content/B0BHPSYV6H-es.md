@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Vestido camisero elegante de algodón 100%
+- Estampado de moda y mangas cortas para un toque trendy
 - Escote redondo y elegante para un look clásico
 - Corte cómodo y regular para un ajuste perfecto
-- Estampado de moda y mangas cortas para un toque trendy
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BHPSYV6H{{</world>}}

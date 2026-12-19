@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Forro sintético
 - Horma clásica
-- Suela de goma cosida
 - Cierre de cordones
+- Suela de goma cosida
+- Forro sintético
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09VT25FC4{{</world>}}

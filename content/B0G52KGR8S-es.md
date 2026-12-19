@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'EZVIZ EP4 Mirilla Digital WiFi 4K para Puerta Pantalla Táctil a Color de 5 5" Videotimbre Inalámbrico Reconocimiento Facial IA 7100 mAh Detección PIR Audio Bidireccional Privacidad Protegida Dorada'
-date: 2026-12-16 11:55:48
+date: 2026-12-18 05:58:30
 image: 'https://m.media-amazon.com/images/I/410mCEOPbLL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0G52KGR8S/?tag=tolees-21'
 descuento: '36.00'
-average: '187.63181818181698'
+average: '185.32833333333221'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

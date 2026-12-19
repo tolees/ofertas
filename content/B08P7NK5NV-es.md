@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Manga : Manga corta
-- Estampado : Estampado de goma para un tacto suave
 - Artículo : Camiseta
+- Estampado : Estampado de goma para un tacto suave
 - Corte : Corte standard
 - Cuello : Cuello redondo
 

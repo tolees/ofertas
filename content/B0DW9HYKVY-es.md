@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Largo: Corto
+- Cuello: de Camisa
+- Color: Liso
 - Manga: Larga
 - Fit: Regular
-- Cuello: de Camisa
-- Largo: Corto
-- Color: Liso
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DW9HYKVY{{</world>}}

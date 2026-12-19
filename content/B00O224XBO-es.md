@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Pata Negra Crianza Vino Tinto D.O Valdepeñas Volumen de Alcohol 12.5% - Pack de 6 Botellas x 75 cl'
-date: 2026-12-12 00:33:42
+date: 2026-12-18 17:34:42
 image: 'https://m.media-amazon.com/images/I/51KLdIQb-1L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B00O224XBO/?tag=tolees-21'
 descuento: '38.10'
-average: '14.685000000000018'
+average: '14.554250000000017'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

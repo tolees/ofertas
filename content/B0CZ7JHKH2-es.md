@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'adidas Hombre Squadra 25 Training Performance Sweatshirt Black/White M'
-date: 2026-12-07 12:03:07
+date: 2026-12-18 21:32:42
 image: 'https://m.media-amazon.com/images/I/31ZATByVqPL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CZ7JHKH2/?tag=tolees-21'
 descuento: '50.00'
-average: '23.709999999999997'
+average: '23.4075'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

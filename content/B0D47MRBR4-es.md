@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Forro textil
-- Mediasuela Cloudfoam
 - Horma clásica
+- Mediasuela Cloudfoam
 - Empeine de malla con refuerzos de piel sintética
+- Forro textil
 - Suela de goma
 - Cierre de cordones
 

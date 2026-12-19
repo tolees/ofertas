@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Forro sintético
 - Horma clásica
 - Cierre de cordones
-- Forro sintético
 - Suela de goma
 
 [🛒 Comprar!!!]({{< param buyurl >}})

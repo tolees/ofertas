@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Cordones elásticos y cierre autoadherente
 - Forro textil
-- Empeine de piel
 - Horma clásica
+- Empeine de piel
 - Puntera de ante
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

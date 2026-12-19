@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Empeine textil y de piel
-- Cordones
 - Horma clásica
+- Cordones
 - Forro textil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

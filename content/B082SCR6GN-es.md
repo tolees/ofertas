@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- 🌹 Notas envolventes de jazmín y rosa con fondo empolvado
 - 🌸 Fragancia floral y dulce con elegancia femenina
 - 👗 Ideal para un toque sofisticado a cualquier hora del día
 - 🧴 Aroma delicado que evoca un jardín en flor
 - 💫 Bruma fresca y ligera para perfumar suavemente la piel
-- 🌹 Notas envolventes de jazmín y rosa con fondo empolvado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B082SCR6GN{{</world>}}

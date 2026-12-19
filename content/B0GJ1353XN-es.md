@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Manga corta
-- Estampado gráfico Hurley en el pecho
 - Hecho de jersey aireado de calidad
+- Estampado gráfico Hurley en el pecho
+- Manga corta
 - Cuello redondo suave
 
 [🛒 Aquí!!!]({{< param buyurl >}})

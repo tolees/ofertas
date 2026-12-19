@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Puntera y cuello acolchados
 - Una raya lateral cosida decorativa resalta nuestro identificador único de marca
+- Puntera y cuello acolchados
 - A través de detalles de diseño únicos, este zapato no sacrifica la comodidad o el estilo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

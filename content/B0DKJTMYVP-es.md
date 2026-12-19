@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Dobladillo y puños acanalados
 - Detalles distintivos de la marca
+- Dobladillo y puños acanalados
 - Ofrece una comodidad óptima
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

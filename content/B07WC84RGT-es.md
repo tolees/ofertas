@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Modelo: BV6706
+- Tela seca
 - Ropa deportiva
 - Ajuste regular
-- Tela seca
-- Modelo: BV6706
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07WC84RGT{{</world>}}

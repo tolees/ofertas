@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Nestlé Turrón Chocolate Leche Almendrado 230g | turrón de chocolate con leche'
-date: 2026-12-16 12:36:05
+date: 2026-12-18 13:22:50
 image: 'https://m.media-amazon.com/images/I/41aBVD06h2L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CB8GWMPM/?tag=tolees-21'
 descuento: '40.09'
-average: '2.9945454545454449'
+average: '2.9476923076922996'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

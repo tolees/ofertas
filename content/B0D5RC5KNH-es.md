@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Sabor: Eucalipto
-- Caramelo balsámico con aceite esencial de eucalipto y mentol
-- Producto apto para veganos. Sin lactosa ni soja. Contiene Vitamina C. Halal
 - Caja de 12 bolsas de 135g
+- Producto apto para veganos. Sin lactosa ni soja. Contiene Vitamina C. Halal
+- Caramelo balsámico con aceite esencial de eucalipto y mentol
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D5RC5KNH{{</world>}}

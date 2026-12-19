@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Zapato de salón serpiente
+- punta afilada
 - Altura tacón: 3 cm
 - planta acolchada
-- punta afilada
+- Zapato de salón serpiente
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DTYXYC6T{{</world>}}

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Recipiente de vidrio
 - Válido para usar en frigorífico y congelador
-- Tapa de plástico
 - Fabricado en vidrio borosilicato
+- Recipiente de vidrio
+- Tapa de plástico
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0007VGT9I{{</world>}}

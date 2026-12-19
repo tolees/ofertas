@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Puños y dobladillo inferior acanalados
 - Buena calidad y rendimiento
+- Puños y dobladillo inferior acanalados
 - Bolsillos abiertos para las manos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

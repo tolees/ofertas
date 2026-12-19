@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Contiene al menos un 20% de material reciclado
+- Empeine de ante
 - Cierre de cordones
 - Horma clásica
 - Forro textil
-- Empeine de ante
 - Suela de goma cosida
-- Contiene al menos un 20% de material reciclado
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DK4YBHB7{{</world>}}

@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Diseño retro inspirado en el modelo original de 1972.
 - Suela con patrón de espiga para mayor tracción y durabilidad.
+- Diseño retro inspirado en el modelo original de 1972.
 - Entresuela suave para una comodidad duradera.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -31,8 +31,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 - Hazte pasar por humano e infíltrate en su frágil democracia
 - Vive el lado oscuro de una invasión alienígena estilo años 50
 - Disfruta de armas como la pistola de sondas anales
-- Reconstruido desde cero en todo su galáctico esplendor
 - (Re)descubre por qué este juego es uno de los más divertidos de la historia
+- Reconstruido desde cero en todo su galáctico esplendor
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07T14YQYZ{{</world>}}

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Lightweight responsive ULTRA LIGHT midsole cushioning
 - Skechers Air-Cooled Goga Mat breathable insole with high-rebound cushioning
 - Skechers Max Cushioning design for exceptional comfort and support
-- Lightweight responsive ULTRA LIGHT midsole cushioning
 - Ultra-lightweight Skechers Soft Stride cushioning foam for added comfort
 
 [🛒 Comprar!!!]({{< param buyurl >}})

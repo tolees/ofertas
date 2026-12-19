@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- ELÁSTICO - Puños
-- Solapa con botones/solapa antitormenta: parte delantera interior
 - Artículos entregados: 1x Helly Hansen Hombre Sirdal Softshell Jacket - Softshell Jacket Navy XL
-- ILUSTRACIONES - BORDADO Logotipo de Helly Hansen (HH)
+- Solapa con botones/solapa antitormenta: parte delantera interior
 - POCKET - Bolsillos para las manos con cremallera
+- ELÁSTICO - Puños
+- ILUSTRACIONES - BORDADO Logotipo de Helly Hansen (HH)
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0B9NZQQFV{{</world>}}

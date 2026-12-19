@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Suela de goma inyectada
-- Parte superior de lona
 - Plantilla de lona
+- Parte superior de lona
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07SCB259M{{</world>}}

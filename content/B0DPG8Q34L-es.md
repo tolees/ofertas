@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ajuste: __ Ajuste normal
-- Colección Mainline
-- Cuello: con capucha
 - Conscious by Nature:__ GRS Reciclated Cotton
+- Colección Mainline
+- Ajuste: __ Ajuste normal
+- Cuello: con capucha
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DPG8Q34L{{</world>}}

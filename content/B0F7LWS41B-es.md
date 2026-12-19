@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 2 USB PARA LA REPRODUCCIÓN MULTIMEDIA
-- 3 ENTRADAS HDMI
 - SINTONIZADOR HD DVB-T/T2/C/S/S2 (MPEG4 + HEVC/H.265 (10 bits))
+- 3 ENTRADAS HDMI
 - TAMAÑO DE LA PANTALLA 60 cm (24”)
+- 2 USB PARA LA REPRODUCCIÓN MULTIMEDIA
 - TV CON CAPACIDAD HD
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

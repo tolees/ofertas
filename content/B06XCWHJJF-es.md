@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cintura elástica ajustable con cordón
-- Pantalón pitillo con bolsillos
-- Logos serigrafiados en laterales
 - Aberturas laterales en el bajo con cremalleras
+- Logos serigrafiados en laterales
+- Pantalón pitillo con bolsillos
+- Cintura elástica ajustable con cordón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B06XCWHJJF{{</world>}}

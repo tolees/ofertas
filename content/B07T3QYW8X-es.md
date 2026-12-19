@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Tela suave
+- Logotipo de Nike en la parte delantera
 - Mantiene la piel fresca y seca en todo momento
 - Ajuste regular
-- Logotipo de Nike en la parte delantera
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07T3QYW8X{{</world>}}

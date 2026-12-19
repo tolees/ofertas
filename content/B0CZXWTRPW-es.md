@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Logotipo de las 3 bandas en el pecho
-- 100% algodón
-- Cuello redondo
 - Corte clásico
+- Cuello redondo
+- 100% algodón
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZXWTRPW{{</world>}}

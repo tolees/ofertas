@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Material: plástico
-- Ve a la lava
-- vajilla.
 - Dimensiones (cada una): 7,5 x 7,5 x 6,1 cm
+- Material: plástico
 - La siguiente información se aplica a cada unidad del paquete
+- vajilla.
+- Ve a la lava
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0G5FSFF7C{{</world>}}

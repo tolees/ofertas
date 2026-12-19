@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Ajuste : Corte Botas
 - Leggings || Longitud: Normal || altura de la cintura: normal
-- Descubre todas las marcas de EMP!
 - Leggins con las siguientes características:
 - Básicos, Ropa de Calle, Sostenibilidad
-- Ajuste : Corte Botas
+- Descubre todas las marcas de EMP!
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0B6JQ63PW{{</world>}}

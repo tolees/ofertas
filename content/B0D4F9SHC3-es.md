@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Contenido: 1x Columbia Gorra Unisex Silver Ridge IV, Color: Ancient Fossil (Marrón), Talla: Talla única
 - Omni-Sombra: UPF 50: protege contra los daños cutáneos gracias a la construcción ajustada del tejido y a las fibras modificadas para bloquear los rayos UVA/UVB, para que permanezcas protegido bajo el sol.
-- Talla única, confeccionada con un 96% de nailon y un 4% de elastano.
 - La gorra de béisbol Silver Ridge IV te mantendrá fresco y protegido gracias a su protección solar UPF 50, su avanzado tejido que absorbe el sudor y su repelente a las manchas.
+- Talla única, confeccionada con un 96% de nailon y un 4% de elastano.
+- Contenido: 1x Columbia Gorra Unisex Silver Ridge IV, Color: Ancient Fossil (Marrón), Talla: Talla única
 - Ventilación cortada con láser para el flujo de aire, cierre trasero ajustable que asegura el ajuste con velcro, tejido Omni Wick
 
 [🛒 Aquí!!!]({{< param buyurl >}})

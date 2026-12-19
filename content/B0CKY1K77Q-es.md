@@ -28,13 +28,13 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Horma clásica
 - Cierre de cordones con detalles textiles
-- Forro textil
-- Amortiguación LIGHTMOTION
-- Empeine de malla con mezcla de materiales
 - Refuerzo de goma en el talón
 - Suela Adiwear
+- Forro textil
+- Empeine de malla con mezcla de materiales
+- Amortiguación LIGHTMOTION
+- Horma clásica
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CKY1K77Q{{</world>}}

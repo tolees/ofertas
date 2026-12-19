@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre de clip
 - Bandolera con cadena
+- Cierre de clip
 - Bolsa de hombro
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cambio de cuchillas fácil sin herramientas para mayor rapidez y comodidad
-- Corta todo tipo de materiales: ramas, madera, PVC, aluminio, acero,...
 - Compatible con cuchillas de sierra sable estándar
+- Cambio de cuchillas fácil sin herramientas para mayor rapidez y comodidad
 - Ideal para utilizar tanto en tareas de jardín como para el hogar
+- Corta todo tipo de materiales: ramas, madera, PVC, aluminio, acero,...
 - Plataforma Powershare. Batería extraíble e intercambiable con todas las herramientas eléctricas y de jardín de la gama 20V y 40V (2x20V) de Worx
 
 [🛒 Visítala!!!]({{< param buyurl >}})

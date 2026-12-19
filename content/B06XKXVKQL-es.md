@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Fabricado en aluminio anodizado mate.
+- Dispone de 2 brazos de 440mm de largo que pueden pivotar 90°.
 - Extensible: guía fabricada en aluminio
 - Fácil instalación (tornillos de montaje incluidos).
-- Dispone de 2 brazos de 440mm de largo que pueden pivotar 90°.
 - Puede fijarse tanto en el lateral del mueble como debajo de la encimera
-- Fabricado en aluminio anodizado mate.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B06XKXVKQL{{</world>}}

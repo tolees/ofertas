@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Cómodo
 - Corte normal
 - Camiseta Para hombre
-- Cómodo
 - Clásico
 - Cuello redondo y serigrafía en parte delantera
 

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Papel de color blanco natural de 370 g/m²
 - Muy bien encolado, de grano ligero
-- Idóneo para acuarela escolar, témpera y gouache
 - Su elevado gramaje lo convierte en un papel todoterreno de resistencia a cualquier técnica húmeda
 - El auténtico papel de pintura
+- Idóneo para acuarela escolar, témpera y gouache
+- Papel de color blanco natural de 370 g/m²
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00JMCYEHC{{</world>}}

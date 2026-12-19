@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Double Wall Insulation: Keeps beverages hot or cold for hours
 - Cupholder Friendly: Tapered shape with handle makes it the ideal cup -- Take Us With You wherever you go
-- Leak Resistant: Comes with straw lid to prevent spills
-- Limited Lifetime Warranty & Patent Pending
 - Durable: Made of premium 18/8 stainless steel
+- Limited Lifetime Warranty & Patent Pending
+- Leak Resistant: Comes with straw lid to prevent spills
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BHBP1X1B{{</world>}}

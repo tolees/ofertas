@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Logotipo de la marca
-- Paquete de 2, cuello redondo, manga corta
-- Corte regular
 - Mezcla de algodón de alta calidad
 - Liso, básico
+- Corte regular
+- Paquete de 2, cuello redondo, manga corta
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BZPFM51M{{</world>}}

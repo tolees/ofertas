@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Tejido técnico 100% poliéster reciclado
 - Bolsillos frontales con cremallera
-- Corte clásico
 - Puños elásticos
+- Corte clásico
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BQWM8JPW{{</world>}}

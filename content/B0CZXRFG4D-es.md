@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Corte clásico
 - Perneras ajustadas
-- 55% algodón / 36% poliéster (reciclado) / 9% viscosa
 - Contiene al menos un 70% de material reciclado y renovable
 - Puños de canalé
+- Corte clásico
+- 55% algodón / 36% poliéster (reciclado) / 9% viscosa
 - Cierre de cordón
 
 [🛒 Comprar!!!]({{< param buyurl >}})

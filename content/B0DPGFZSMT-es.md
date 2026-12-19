@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- __Ajuste: __ Ajuste regular
 - Bragueta: cremallera
+- __Ajuste: __ Ajuste regular
 - __Conscious by Nature: __ Algodón reciclado GRS
 - __Colección:__ Colección Mainline
 

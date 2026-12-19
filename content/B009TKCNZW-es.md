@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suave banda para cuello
 - Cuello redondo
-- Transpirable y suave
 - Camiseta con estampado de logotipo
+- Transpirable y suave
+- Suave banda para cuello
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B009TKCNZW{{</world>}}

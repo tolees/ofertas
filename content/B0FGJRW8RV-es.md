@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Hecho en: China
-- Sudadera de la colección mujer
 - Colección primavera-verano
-- Color: Gris oscuro
+- Sudadera de la colección mujer
 - 100 % algodón
+- Color: Gris oscuro
+- Hecho en: China
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FGJRW8RV{{</world>}}

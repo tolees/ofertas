@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tipo de talón: plano
 - Ancho: estándar
-- Cierre: Sin cordones
-- Perforaciones en la plantilla que aportan mayor ventilación
 - Tipo de puntera: abierta
+- Cierre: Sin cordones
+- Tipo de talón: plano
+- Perforaciones en la plantilla que aportan mayor ventilación
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F633SZVC{{</world>}}

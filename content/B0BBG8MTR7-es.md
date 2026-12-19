@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'HOTO Mini Amoladora 3.6V con 35 Accesorios Kit Rotativa | Velocidad 5000-25000 RPM Luz LED Pulir Grabar Cortar Taladrar y DIY'
-date: 2026-12-14 00:44:46
+date: 2026-12-18 16:37:56
 image: 'https://m.media-amazon.com/images/I/41RuH7+fDFL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BBG8MTR7/?tag=tolees-21'
 descuento: '50.01'
-average: '75.58101449275361'
+average: '74.437605633802804'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

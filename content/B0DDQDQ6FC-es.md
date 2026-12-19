@@ -1,8 +1,8 @@
 ---
 layout: post
 title: 'Chilly Gel Intimo Mujer - 250 ml Paquete de 2'
-date: 2026-10-30 14:04:22
-image: 'https://m.media-amazon.com/images/I/412UDwkey0L._SL500_._SL400_.jpg'
+date: 2026-12-18 11:02:19
+image: 'https://m.media-amazon.com/images/I/41KAqdPBPZL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'

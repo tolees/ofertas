@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Entresuela de espuma para una amortiguación duradera
 - Resistente y ligero
+- Entresuela de espuma para una amortiguación duradera
 - calzado deportivo nike
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

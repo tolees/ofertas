@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Materiales transpirables
 - La parte superior de malla protege y agrega flexibilidad para una sensación suave y sin costuras.
+- Materiales transpirables
 - Estos zapatos tienen una suela muy resistente.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

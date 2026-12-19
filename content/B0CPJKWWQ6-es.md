@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Ajuste estándar para comodidad relajada e informal.
-- 100% poliéster
 - Nike Dri Fit
+- 100% poliéster
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CPJKWWQ6{{</world>}}

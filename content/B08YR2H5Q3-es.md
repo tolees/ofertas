@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- 8 tornillos incluidos
+- Baterías: 2xaa (no incluidas)
 - Cesta no incluida
 - En pausa para el café desafía a tus colegas con magia shot, la canasta sonora de lazos! arruga el papel, prepárate para el lanzamiento, tira y cesta! cada canasta se reproducirá el efecto sonoro de una multitud que aclama
-- Baterías: 2xaa (no incluidas)
-- 8 tornillos incluidos
 - Enganche el juego a casi cesta con borde plano
 
 [🛒 Aquí!!!]({{< param buyurl >}})

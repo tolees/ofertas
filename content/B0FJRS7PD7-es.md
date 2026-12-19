@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Bajo recto
-- Un ajuste cómodo
 - Cierre de botones
 - Cuello de polo
 - Sutil detalle estampado
+- Bajo recto
+- Un ajuste cómodo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FJRS7PD7{{</world>}}

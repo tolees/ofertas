@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Calidad garantizada: Chocolate con leche elaborado sin conservantes y con la tradición chocolatera de la marca.
-- Contenido variado: 6 figuras 3D huecas de chocolate con leche (9 g cada una), 2 sombrillas de chocolate (15 g cada una) y 2 chocolatinas Hello Winter.
-- Presentación coleccionable: La lata decorativa puede reutilizarse como elemento de almacenamiento o adorno.
 - Ideal para regalar: Perfecta para sorprender en Navidad o como detalle especial para familiares y amigos.
+- Presentación coleccionable: La lata decorativa puede reutilizarse como elemento de almacenamiento o adorno.
+- Contenido variado: 6 figuras 3D huecas de chocolate con leche (9 g cada una), 2 sombrillas de chocolate (15 g cada una) y 2 chocolatinas Hello Winter.
+- Calidad garantizada: Chocolate con leche elaborado sin conservantes y con la tradición chocolatera de la marca.
 - Colección Hello Winter: Lata metálica decorada con motivos navideños e ilustraciones invernales.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Amortiguación AMPLIFOAM ligera y estable
-- Parte superior de malla transpirable y duradera.
 - Suela resistente para el juego diario
+- Parte superior de malla transpirable y duradera.
+- Amortiguación AMPLIFOAM ligera y estable
 - Gel en el talón para protección articular
 - Cierre de velcro para mayor comodidad.
 

@@ -28,15 +28,15 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Drop: 5 mm (talón: 29 mm / antepié: 24 mm)
-- Horma clásica
 - Suela de goma
 - Contiene al menos un 20% de material reciclado
-- Peso: 306 g (talla 42 2/3)
-- Mediasuela Bounce 2.0
-- Empeine de malla
+- Drop: 5 mm (talón: 29 mm / antepié: 24 mm)
+- Horma clásica
 - Forro textil
+- Mediasuela Bounce 2.0
+- Peso: 306 g (talla 42 2/3)
 - Plantilla Cloudfoam Plus
+- Empeine de malla
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CYT9CY9N{{</world>}}

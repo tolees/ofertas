@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Mono robot Kipling
-- 1 bolsillo interior (con cremallera)
+- Dos bolsillos frontales (1 abierto y 1 con cremallera)
 - Un compartimento principal con cremallera
 - Correa de hombro
-- Dos bolsillos frontales (1 abierto y 1 con cremallera)
+- 1 bolsillo interior (con cremallera)
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DB8Q4WLQ{{</world>}}

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ajuste regular
 - Cuello redondo
+- Ajuste regular
 - 40% poliéster
 - Manga corta
 

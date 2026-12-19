@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Color azul con cierre de gomas
-- Con etiquetas para los visores: abecedario, meses y personalizable
-- Carpeta separadora de polipropileno con rayado vertical
-- Tamaño folio con 13 posiciones
 - Con tarjetero interior y tarjeta
+- Tamaño folio con 13 posiciones
+- Carpeta separadora de polipropileno con rayado vertical
+- Con etiquetas para los visores: abecedario, meses y personalizable
+- Color azul con cierre de gomas
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07CNPF9JS{{</world>}}

@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Desigual
-- Manga: Larga
 - Bolsillos delanteros
-- Cuello: Mao
-- Fit: Regular
 - Color: Liso
+- Fit: Regular
+- Manga: Larga
+- Cuello: Mao
+- Desigual
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DW9GJZT8{{</world>}}

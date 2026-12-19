@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Quiksilver embroidery
 - Collar de autofabric
+- Quiksilver embroidery
 - Placket frontal de botón
 - Material: algodón
 

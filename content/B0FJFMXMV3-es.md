@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Un ajuste cómodo
 - Tiro medio
 - Cierre de botones
-- Tiras anchas
 - Una mirada original
-- Un ajuste cómodo
+- Tiras anchas
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FJFMXMV3{{</world>}}

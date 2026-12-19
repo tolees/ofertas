@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- 100% poliéster (reciclado)
 - Visera curvada de tamaño medio
+- 100% poliéster (reciclado)
 - Talla única
 
 [🛒 Visítala!!!]({{< param buyurl >}})

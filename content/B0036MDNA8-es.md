@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Modelo 53012
 - Figuras para jugar y coleccionar y descubrir el mundo
-- Replicas de animales reales que desarrollan la imaginación de los niños
 - Pintadas a mano
+- Replicas de animales reales que desarrollan la imaginación de los niños
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0036MDNA8{{</world>}}

@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Con capucha
+- Manga: Larga
+- Acabado metalizado
+- Color: Liso
 - Cintura con goma ajustable
 - Desigual
-- Acabado metalizado
-- Manga: Larga
-- Con capucha
-- Color: Liso
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DVCBB5ZP{{</world>}}

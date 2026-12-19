@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Niebla fresca, de rápida absorción con acabado seco e invisible
+- Hipoalergénico, libre de parabeno y resistente al agua
 - Fragancia agradable y ligera para el cuidado contra el sol
 - Adecuado para la piel sensible al sol o intolerante
 - Testado bajo control dermatológico y oftalmológico
-- Hipoalergénico, libre de parabeno y resistente al agua
-- Niebla fresca, de rápida absorción con acabado seco e invisible
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B01N7H0PYQ{{</world>}}

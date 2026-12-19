@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'PORTENTUM Gomas Elásticas Musculación – Set de 5 Bandas Elásticas de Látex con 5 Niveles de Resistencia y Bolsa de Almacenamiento para Fitness Yoga Pilates y Fisioterapia'
-date: 2026-12-13 20:49:33
+date: 2026-12-18 22:36:18
 image: 'https://m.media-amazon.com/images/I/51ZvD9MjGWL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CPYH9DTB/?tag=tolees-21'
 descuento: '43.83'
-average: '5.3906666666666681'
+average: '5.3505882352941194'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

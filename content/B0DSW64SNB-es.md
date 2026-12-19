@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- ¡Imaginado e ilustrado por la legendaria Takaya Imamura!
-- ¡Cultiva tu propio bonsái espacial con frutas que potencian habilidades!
 - ¡Banda sonora a cargo de la veterana de la industria Shinobu Amayake!
+- ¡Cultiva tu propio bonsái espacial con frutas que potencian habilidades!
+- ¡Imaginado e ilustrado por la legendaria Takaya Imamura!
 - ¡El sistema de combate mezcla piedra, papel y tijeras con cartas!
 
 [🛒 Comprar!!!]({{< param buyurl >}})

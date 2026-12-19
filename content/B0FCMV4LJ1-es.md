@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Lavar a máquina
-- Cierre a presión
 - Camisa A Rayas
 - Mangas largas
-- Camisa Oxford
+- Lavar a máquina
 - 100% algodón
+- Camisa Oxford
+- Cierre a presión
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FCMV4LJ1{{</world>}}

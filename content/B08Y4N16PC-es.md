@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Proporciona una limpieza óptima
-- Producto de cuidado personal
-- Apto para todo tipo de piel
 - Marca: Erborian
+- Proporciona una limpieza óptima
+- Apto para todo tipo de piel
+- Producto de cuidado personal
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B08Y4N16PC{{</world>}}

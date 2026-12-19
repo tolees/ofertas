@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Cierre de cordones
 - Suela de goma
-- Horma clásica
 - Forro textil
 - Empeine de piel sintética y ante
+- Horma clásica
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F2FT75YW{{</world>}}

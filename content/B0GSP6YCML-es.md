@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tracción gracias a la goma por zonas
 - Detalles de la marca PUMA
 - Plantilla SoftFoam+
+- Tracción gracias a la goma por zonas
 - Armazón de TPU fino moldeado
 - Nivel de amortiguación: Bajo
 

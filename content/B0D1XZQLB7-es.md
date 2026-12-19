@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Falso cuello vuelto acanalado
-- Bordado de G-Star RAW en el pecho
 - Estructura de punto encima de los puños y de la cintura
 - Puños y cintura acanalados
+- Bordado de G-Star RAW en el pecho
+- Falso cuello vuelto acanalado
 - Etiqueta informativa en la parte inferior delantera, quita las puntadas para retirarla
 
 [🛒 Visítala!!!]({{< param buyurl >}})

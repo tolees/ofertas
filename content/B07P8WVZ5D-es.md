@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Mattel Games UNO FLIP! Juego de cartas en lata 7+ 2-10 jugadores | Con cartas de doble cara para dar la vuelta a la baraja y cambiar el juego en la noche de juegos en familia GDG37'
-date: 2026-12-13 19:04:36
+date: 2026-12-18 18:30:09
 image: 'https://m.media-amazon.com/images/I/51BXFQ9aCWL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07P8WVZ5D/?tag=tolees-21'
 descuento: '38.69'
-average: '9.8524999999999974'
+average: '9.7788888888888863'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

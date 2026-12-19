@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Corte ajustado
-- 78% poliamida (reciclada) / 22% elastano
 - Tejido Infinitex
+- 78% poliamida (reciclada) / 22% elastano
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CZ4D3DBP{{</world>}}

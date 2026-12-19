@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tecnología FLYTEFOAM
 - Tecnología SPEEDTRUSS
+- Tecnología FLYTEFOAM
 - AHARPLUS Caucho
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

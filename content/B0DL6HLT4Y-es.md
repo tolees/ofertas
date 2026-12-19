@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Empeine de material sintético
-- Horma clásica
 - Forro textil
+- Horma clásica
 - Cierre de cordones
+- Empeine de material sintético
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DL6HLT4Y{{</world>}}

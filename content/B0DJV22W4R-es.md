@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Comodidad y rendimiento durante todo el día.
 - parte superior de malla transpirable
+- Comodidad y rendimiento durante todo el día.
 - Entresuela Fresh Foam acolchada suave
 
 [🛒 Comprar!!!]({{< param buyurl >}})

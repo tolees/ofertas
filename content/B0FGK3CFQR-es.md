@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Color: Negro
 - Vestido sin mangas de la colección mujer
-- Colección primavera-verano
+- Color: Negro
 - 97 % poliéster, 3 % elastano
+- Colección primavera-verano
 - Hecho en: Marruecos
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'MONSGA Aspiradora Sin Cable 50 000 Pa / 50 Min Luz LED Verde | Autoportante Cepillo Antienredos Pantalla LED Depósito 1 2L Escoba Aspiradora sin Cable'
-date: 2026-12-15 01:50:39
+date: 2026-12-18 02:23:24
 image: 'https://m.media-amazon.com/images/I/41Qb+z34ITL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

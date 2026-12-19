@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- __Tejido:__ Tejido de algodón [160 g / m2]
-- __Cuello:__ cuello redondo
-- Etiqueta gráfica en el bolsillo del pecho
 - Etiqueta de la marca en el lateral
+- Etiqueta gráfica en el bolsillo del pecho
+- __Cuello:__ cuello redondo
+- __Tejido:__ Tejido de algodón [160 g / m2]
 - __Corte:__ corte normal, clásico, cómodo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Ideal para compartir
+- Cacahuetes seleccionados de alta calidad
 - Con delicioso chocolate con leche
 - Mantener en un lugar fresco y seco
-- Cacahuetes seleccionados de alta calidad
 - Cubiertas con una cáscara crujiente
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

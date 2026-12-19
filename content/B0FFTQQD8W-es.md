@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- TEJIDO LIGERO: Construcción tejida sin forro de poliéster 100 % para comodidad transpirable en entrenamientos intensos
 - PANTALONES DE ENTRENAMIENTO TEJIDOS LIGEROS: Diseñados para máxima movilidad con un acabado técnico limpio
-- ESTILO VERSÁTIL: Color negro clásico con silueta estilizada para un look deportivo del gimnasio a la calle
+- TEJIDO LIGERO: Construcción tejida sin forro de poliéster 100 % para comodidad transpirable en entrenamientos intensos
 - AJUSTE: Regular
+- ESTILO VERSÁTIL: Color negro clásico con silueta estilizada para un look deportivo del gimnasio a la calle
 - IDEAL PARA: Sesiones de entrenamiento y uso deportivo diario
 
 [🛒 Aquí!!!]({{< param buyurl >}})

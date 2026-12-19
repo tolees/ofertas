@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Básicos, Ropa casual, Ropa de Calle
-- Descubre todas las marcas de EMP!
-- Ajuste : Normal
 - Leggings || Longitud: Normal || altura de la cintura: Talla Mediana
 - Leggins con las siguientes características:
+- Básicos, Ropa casual, Ropa de Calle
+- Ajuste : Normal
+- Descubre todas las marcas de EMP!
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B01N0JFG3G{{</world>}}

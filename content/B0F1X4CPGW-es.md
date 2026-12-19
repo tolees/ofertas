@@ -29,13 +29,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Horma clásica
-- Diseño transpirable
-- Contiene al menos un 20% de material reciclado
-- Mediasuela con amortiguación
-- Puntera Adituff
 - Suela de goma
-- Cierre de cordones
+- Diseño transpirable
+- Mediasuela con amortiguación
+- Contiene al menos un 20% de material reciclado
+- Puntera Adituff
 - Empeine de piel sintética y malla
+- Cierre de cordones
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F1X4CPGW{{</world>}}

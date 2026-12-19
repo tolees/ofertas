@@ -30,10 +30,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Cuello : cuello redondo
 - Mangas : hombros caídos
-- Puños : puños acanalados
-- Manga : manga larga
 - Corte : corte regular
 - Artículo : jersey de punto
+- Manga : manga larga
+- Puños : puños acanalados
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DR2WJ5CT{{</world>}}

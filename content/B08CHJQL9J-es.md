@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Perfilador de labios en forma de lápiz
-- Hasta 8 h de color
 - No transfiere
+- Hasta 8 h de color
 - Textura deslizante
+- Perfilador de labios en forma de lápiz
 - Fácil encontrar tu tono y que haga match con tu labial
 
 [🛒 Comprar!!!]({{< param buyurl >}})

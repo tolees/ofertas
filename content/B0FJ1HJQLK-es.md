@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tirantes ajustables
 - Sensualidad y comodidad
+- Tirantes ajustables
 - Sujetador acolchado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

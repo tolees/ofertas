@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Disfruta de una experiencia de elegancia con cada aplicación.
-- nan Korres Black Sugar Edt 50 Ml – Other Beauty auténtico y reconocido.
 - nan colonia original con toque elegante.
+- nan Korres Black Sugar Edt 50 Ml – Other Beauty auténtico y reconocido.
 - Ideal para uso diario, aporta confianza inmediata.
 - Presentación práctica de alta calidad, fácil de usar y llevar contigo.
 

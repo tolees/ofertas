@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cuenta con detalle de colgador a contraste en lateral.
-- Disponible en 3 colores.
 - Mide 1.72 cm de largo.
+- Disponible en 3 colores.
 - Toalla unisex de rayas confeccionada en algodón combinada con dos colores.
+- Cuenta con detalle de colgador a contraste en lateral.
 - Perfecta para la piscina o la playa.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

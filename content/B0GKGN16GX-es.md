@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'The Disney Afternoon Collection - Switch'
-date: 2026-12-16 08:32:15
+date: 2026-12-18 11:00:31
 image: 'https://m.media-amazon.com/images/I/51BbQGy-1NL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GKGN16GX/?tag=tolees-21'
 descuento: '45.98'
-average: '26.287659574468034'
+average: '25.986122448979543'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

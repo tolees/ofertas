@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Mandarina Duck Cuero bolso bandolera Mellow Leather Hunting Bag Dress Blue azul marino'
-date: 2026-12-17 16:01:24
+date: 2026-12-18 16:47:20
 image: 'https://m.media-amazon.com/images/I/41ocuDj9rDL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

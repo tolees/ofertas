@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Mellerware -Parrilla Eléctrica Hotty Sand 1500W Revestimiento Antiadherente Obertura 180º Doble Placa Fácil Limpieza Acero Inoxidable Color Beige'
-date: 2026-12-15 12:37:25
+date: 2026-12-18 11:54:46
 image: 'https://m.media-amazon.com/images/I/31Hgw16ruyL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

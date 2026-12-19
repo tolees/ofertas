@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Horma clásica
-- Forro textil
 - Amortiguación LIGHTMOTION
-- Cierre de cordones con detalles textiles
+- Forro textil
 - Empeine de malla con mezcla de materiales
+- Cierre de cordones con detalles textiles
+- Horma clásica
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CYTCJ36K{{</world>}}

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Proporciona hidratación instantánea a los ojos que se sienten cansados
-- Siga siempre las recomendaciones de uso y reemplazo proporcionadas por su profesional de la visión
 - Lubricante ocular y para la humectación y rehumectación de lentes de contacto blandas y rígidas sin necesidad de quitárselas
+- Proporciona hidratación instantánea a los ojos que se sienten cansados
 - Ácido hialurónico (sal sódica de ácido hialurónico) al 0,2 % No contiene conservantes
+- Siga siempre las recomendaciones de uso y reemplazo proporcionadas por su profesional de la visión
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00ULDNHYC{{</world>}}

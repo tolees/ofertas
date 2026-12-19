@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Bolsillo con cremallera para el móvil en la parte trasera
-- Cintura elástica con cordón
-- Material Externo: 100% Poliéster(100% Reciclado) / Ropa Interior: 100% Poliéster(100% Reciclado)
 - Slip interior de malla
 - Corte clásico
+- Cintura elástica con cordón
+- Material Externo: 100% Poliéster(100% Reciclado) / Ropa Interior: 100% Poliéster(100% Reciclado)
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F4XGPQ44{{</world>}}

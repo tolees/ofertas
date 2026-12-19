@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Cintura Elástica
-- Algodón
 - Leggings básicos para estilos cómodos y cotidianos
+- Algodón
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07T81WT2Z{{</world>}}

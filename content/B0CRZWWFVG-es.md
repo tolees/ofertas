@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cierre de cremallera
+- Panel trasero largo
 - Bolsillo y trabilla en el interior
 - Cuello alzado
-- Panel trasero largo
-- Cierre de cremallera
 - Bolsillo con cremallera en el pecho, bolsillos laterales con botón a presión oculto
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

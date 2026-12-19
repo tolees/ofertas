@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Skechers Plantilla acolchada de espuma viscoelástica refrigerada por aire
 - Diseño deportivo con cordones
 - Suela de tracción de goma súper flexible
+- Skechers Plantilla acolchada de espuma viscoelástica refrigerada por aire
 - Parte superior de malla atlética suave
 - Entresuela Flex Lite que absorbe los golpes
 

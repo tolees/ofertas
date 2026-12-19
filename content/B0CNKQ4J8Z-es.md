@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Circuito de protección contra sobrecargas y cortocircuitos
-- Optimización de la carga para proteger la batería
 - 2 puertas USB-A
+- Circuito de protección contra sobrecargas y cortocircuitos
 - Total output: 24W
 - Los dos puertos USB-A suministran 12 vatios cada uno, incluso cuando se utilizan simultáneamente
+- Optimización de la carga para proteger la batería
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CNKQ4J8Z{{</world>}}

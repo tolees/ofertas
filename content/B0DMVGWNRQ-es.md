@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Horma clásica
 - Cordones elásticos y cierre autoadherente
-- Empeine de ante y material sintético
 - Lengüeta acolchada
+- Empeine de ante y material sintético
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DMVGWNRQ{{</world>}}

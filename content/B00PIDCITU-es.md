@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Soporte con rotación de 360 grados. Mecanismo de bloqueo con engranaje.
-- Panel blanco/negro reversible; Panel plateado/dorado reversible.
 - Plateado para el contraste deseado, dorado para tono cariñoso, blanco para rellenar la sombra y ajustar el ratio de luz y el negro para bloquear luz aislada o para servirse como fondo.
 - Posición horizontal o vertical.
+- Soporte con rotación de 360 grados. Mecanismo de bloqueo con engranaje.
+- Panel blanco/negro reversible; Panel plateado/dorado reversible.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00PIDCITU{{</world>}}

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte regular
-- Hecho de algodón puro
 - Camiseta deportiva Lonsdale
+- Hecho de algodón puro
+- Corte regular
 - Cuello redondo
 - Impresión llamativa en el pecho y las mangas
 

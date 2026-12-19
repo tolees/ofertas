@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Camiseta
 - Composición del material: 100% algodón
+- Camiseta
 - Corte entallado
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuentan con un estilo informal
 - Plantilla cómoda que proporciona una suave amortiguación
+- Cuentan con un estilo informal
 - Textura gruesa en la media suela
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Manga corta
 - Marca: Nike
-- 100% Compuesto
 - Lavar a mano
+- Manga corta
+- 100% Compuesto
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0B59PYV16{{</world>}}

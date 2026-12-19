@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Disponible en varios tamaños para un ajuste perfecto.
 - Contrafuerte del talón reforzado.
 - Suela acanalada.
+- Disponible en varios tamaños para un ajuste perfecto.
 - Ligero y transpirable, ideal para el uso diario.
 - Punta suave y redondeada.
 

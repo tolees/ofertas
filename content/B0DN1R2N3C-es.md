@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Flexible Comfort Waistband
-- Zip fly
 - Welt pockets
+- Flexible Comfort Waistband
 - Signature Khaki Straight
-- Straight fit
 - Refined chino pants with no wrinkle technology
+- Zip fly
 - Wrinkle-free stretch cotton blend fabric
+- Straight fit
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DN1R2N3C{{</world>}}

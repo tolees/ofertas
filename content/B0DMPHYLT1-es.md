@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Empeine de ante y nailon
+- Cierre de cordones
 - Horma clásica
 - Clásica puntera con forma de T
-- Cierre de cordones
+- Empeine de ante y nailon
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DMPHYLT1{{</world>}}

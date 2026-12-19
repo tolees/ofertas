@@ -29,11 +29,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Artículo : Camisa
-- Corte : Corte slim
+- Manga : Manga larga
 - Cuello : Cuello de camisa
 - Modo de vida : Tradicional
-- Manga : Manga larga
 - Cierre : Cierre de botones
+- Corte : Corte slim
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0B696JJD7{{</world>}}

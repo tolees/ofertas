@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Suela de goma para una excelente tracción.
 - Ideal para su uso en carreteras y superficies asfaltadas.
 - Amortiguación con gel para una comodidad superior.
+- Suela de goma para una excelente tracción.
 - Parte superior de material sintético ligero y transpirable.
 - Diseño ergonómico para una sujeción óptima del pie.
 

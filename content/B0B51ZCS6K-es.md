@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Talón deconstruido para una entrada sin cordones
 - Altura de la suela: aproximadamente 3 mm
 - Plantillas híbridas OrthoLite Eco LT fabricadas con un 26 % de contenido ecológico (15 % de espuma residual, 5 % de contenido reciclado y 6 % de bioaceites)
 - Diseño inspirado en alpargata, parte superior textil, forro y plantilla de lona o sarga
+- Talón deconstruido para una entrada sin cordones
 - Entresuela de yute de aproximadamente 23 mm
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

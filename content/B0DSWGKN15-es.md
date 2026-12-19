@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Un ajuste cómodo
-- Un aspecto original
 - G-Star RAW bordado en el pecho
+- Un aspecto original
+- Un ajuste cómodo
 - Proporciona comodidad
 - Cuello con borde acanalado
 

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Corte relajado
 - Proporciona comodidad
-- Largo regular
 - Manga corta
+- Largo regular
+- Corte relajado
 - Bajo curvado
 
 [🛒 Aquí!!!]({{< param buyurl >}})

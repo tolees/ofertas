@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Desigual
 - Manga: Larga
 - Color: Multicolor
-- Cierre: de Botón
 - Fit: Regular
+- Desigual
+- Cierre: de Botón
 - Cuello: de Camisa
 
 [🛒 Comprar!!!]({{< param buyurl >}})

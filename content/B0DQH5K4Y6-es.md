@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Lavable a máquina
 - Espuma viscoelástica refrigerada por aire
-- Glide-Step
 - Vegano
+- Glide-Step
 - Slip-Ins integrados
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

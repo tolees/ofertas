@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Confeccionado con materiales sostenibles
+- Con Capucha
 - Manga: Larga
 - Efecto superposición
-- Con Capucha
 - Fit: Regular
+- Confeccionado con materiales sostenibles
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DTVF2D3W{{</world>}}

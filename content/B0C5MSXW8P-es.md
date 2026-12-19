@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Composición del material: 50% poliéster, 50% poliéster reciclado
-- Chaqueta acolchada con mangas largas
 - Solapa de botón a presión
 - Cuello redondo
+- Chaqueta acolchada con mangas largas
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C5MSXW8P{{</world>}}

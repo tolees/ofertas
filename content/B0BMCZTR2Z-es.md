@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Escote: cuello redondo
-- Fantástico jersey para mujer con diseño de rayas
-- Hombros bajos
 - Corte holgado hasta la cadera
+- Hombros bajos
 - Tacto suave
+- Fantástico jersey para mujer con diseño de rayas
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BMCZTR2Z{{</world>}}

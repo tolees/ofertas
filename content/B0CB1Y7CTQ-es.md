@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Faux uni design pattern
-- G-Star Originals label at the chest
 - Shirt collar
+- G-Star Originals label at the chest
 - Button closure
+- Faux uni design pattern
 - Long sleeves
 
 [🛒 Visítala!!!]({{< param buyurl >}})

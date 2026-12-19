@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ajuste normal
-- Con cordones
-- Empeine de ante
-- Formstrip de PUMA en el lado exterior
 - Suela de goma
+- Empeine de ante
+- Ajuste normal
+- Formstrip de PUMA en el lado exterior
+- Con cordones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F63C1J1L{{</world>}}

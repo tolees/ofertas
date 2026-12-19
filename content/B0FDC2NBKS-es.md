@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Espuma viscoelástica refrigerada por aire
 - Slip-Ins integrados
+- Espuma viscoelástica refrigerada por aire
 - Almohada para el talón
 
 [🛒 Visítala!!!]({{< param buyurl >}})

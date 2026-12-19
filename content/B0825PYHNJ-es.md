@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte normal, clásico, cómodo
-- Diseño sin mangas
-- Cuello redondo y panel bordado en canesú de la parte frontal
 - Tejido ligero mezcla de viscosa poliéster
+- Diseño sin mangas
+- Corte normal, clásico, cómodo
+- Cuello redondo y panel bordado en canesú de la parte frontal
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0825PYHNJ{{</world>}}

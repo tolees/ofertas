@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Bolsa de transporte
-- VALENTINO ALEXIA BIANCO/CUOIO WOMAN
 - WOMAN
+- VALENTINO ALEXIA BIANCO/CUOIO WOMAN
 - BIANCO/CUOIO
 - SHOPPING
 

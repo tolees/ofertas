@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Oral-B iO 9 Cepillo de Dientes Eléctrico con 1 Cabezal Negro | Cepillo Dental con 7 Modos de Cepillado Sensor de Presión Estuche Cargador de Viaje Y Funda Magnética Diseñado por Braun'
-date: 2026-12-15 15:52:56
+date: 2026-12-18 09:11:27
 image: 'https://m.media-amazon.com/images/I/51Pyoebqp1L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0B5FH5PP1/?tag=tolees-21'
 descuento: '39.69'
-average: '233.60851851851945'
+average: '231.22103448275948'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

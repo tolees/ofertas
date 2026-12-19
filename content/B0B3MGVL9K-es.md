@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Skechers Plantilla acolchada de espuma viscoelástica refrigerada por aire
+- Tacón de 1 1/4 pulgadas
 - Suela de tracción flexible
 - Parte superior de punto diseñada con cordones decorativos
-- Tacón de 1 1/4 pulgadas
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0B3MGVL9K{{</world>}}

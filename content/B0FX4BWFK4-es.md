@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Surfola Cámara WiFi Interior 1080P Audio Bidireccional y Visión Nocturna | WiFi de 2 4 GHz Audio bidireccional detección de Movimiento y Sonido Giro Manual microSD no incluida Nube Opcional'
-date: 2026-12-17 09:58:14
+date: 2026-12-18 12:37:31
 image: 'https://m.media-amazon.com/images/I/41hJdoXd+DL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FX4BWFK4/?tag=tolees-21'
 descuento: '42.25'
-average: '10.63'
+average: '10.608181818181819'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

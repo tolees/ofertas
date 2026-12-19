@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Suela exterior de goma
-- Entresuela FuelFoam
 - Parte superior de malla especialmente diseñada con superposiciones de TPU
+- Entresuela FuelFoam
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D5D6N6LK{{</world>}}

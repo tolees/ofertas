@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'POCO F9 Pro Smartphone 12+512 Blanco batería de 6330mAh carga de 100 W | Snapdragon® 8 Elite Gen 5 Serie V VisionBoost D8 AMOLED 6 59" cámara AI OIS de 200 MP'
-date: 2026-12-13 16:33:16
+date: 2026-12-18 15:20:59
 image: 'https://m.media-amazon.com/images/I/41eJ1Y8OELL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H6XGHLZV/?tag=tolees-21'
 descuento: '38.00'
-average: '748.99090909090899'
+average: '738.23333333333324'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela: goma
 - Material exterior: poliéster
+- Suela: goma
 - Material interior: sintético
 - Sin cordones
 

@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Capucha ajustable, bolsillos con cremallera en el pecho y para las manos, puños ajustables, dobladillo ajustable con cordón, capucha forrada en tafetán
 - Aislante para una mayor calidez
-- Ajuste óptimo gracias a su tejido elástico
 - Chaqueta Softshell para hombre
+- Ajuste óptimo gracias a su tejido elástico
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0B3KXYH56{{</world>}}

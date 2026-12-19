@@ -28,15 +28,15 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- material de suela: Etilvinilacetato
+- Sandalias de pata de gallo
+- Elástico cierre
+- Material interno: sintético
+- Material exterior: Etilvinilacetato (EVA)
+- Etilvinilacetato de goma
+- Plano tipo de tacón
 - no es resistente al agua
 - Patrón Pata de gallo
-- Material interno: sintético
-- Etilvinilacetato de goma
-- Elástico cierre
-- Sandalias de pata de gallo
-- Material exterior: Etilvinilacetato (EVA)
-- Plano tipo de tacón
+- material de suela: Etilvinilacetato
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D69XVZY9{{</world>}}

@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuello: Redondo
-- Desigual
-- Confeccionado con materiales sostenibles
-- Estampado Arty
-- Detalle 3D con cordón bordado
 - Sin mangas
+- Cuello: Redondo
+- Estampado Arty
+- Desigual
+- Detalle 3D con cordón bordado
+- Confeccionado con materiales sostenibles
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DW9HYKMY{{</world>}}

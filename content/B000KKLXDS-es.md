@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'EASTPAK THE ONE Bolso Bandolera 2.5 L - Black Negro'
-date: 2026-12-16 18:16:59
+date: 2026-12-18 18:12:28
 image: 'https://m.media-amazon.com/images/I/31JS6Ep9sEL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B000KKLXDS-es EASTPAK THE ONE Bolso Bandolera 2.5 L - Black Negro'
 sku: 'B000KKLXDS-es'
 tags: [ '🇪🇸', ]
-actualPrice: 14.0 EUR
+actualPrice: 15.0 EUR
 currency: EUR
-price: 14.0
+price: 15.0
 comparePrice: 30.0 EUR
 prodname: 'EASTPAK THE ONE Bolso Bandolera 2.5 L - Black Negro'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B000KKLXDS/?tag=tolees-21'
-descuento: '53.33'
-average: '18.794659090909086'
+descuento: '50.00'
+average: '18.710333333333328'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

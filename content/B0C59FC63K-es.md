@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'adidas Mujer Vl Court 3.0 Shoes Ftwr White/Core Black/Grey One 40 EU'
-date: 2026-12-03 06:33:15
+date: 2026-12-18 06:53:39
 image: 'https://m.media-amazon.com/images/I/31t4oXN2S9L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0C59FC63K/?tag=tolees-21'
 descuento: '38.00'
-average: '43.765384615384676'
+average: '43.739285714285771'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

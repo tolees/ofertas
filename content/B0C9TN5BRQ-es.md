@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cinturón
-- Composición: 100% cuero
-- Ajuste: ajuste múltiple
 - Color: Cobre
+- Cinturón
+- Ajuste: ajuste múltiple
+- Composición: 100% cuero
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0C9TN5BRQ{{</world>}}

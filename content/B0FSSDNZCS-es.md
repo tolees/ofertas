@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Vaseline Loción Aloe Soothe 400ml'
-date: 2026-11-20 21:09:05
+date: 2026-12-18 19:02:22
 image: 'https://m.media-amazon.com/images/I/31T2phI9IGL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FSSDNZCS/?tag=tolees-21'
 descuento: '37.34'
-average: '2.7'
+average: '2.6333333333333333'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

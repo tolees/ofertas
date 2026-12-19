@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Suela de goma
-- Plantilla SOFTFOAM+
-- Punta redonda
 - Utilizado como casual
+- Punta redonda
+- Plantilla SOFTFOAM+
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DJC71THX{{</world>}}

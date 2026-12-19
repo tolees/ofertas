@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Material exterior: lona
+- Suela: Caucho
 - Forma del talón: plano
 - Cierre: cordones
-- Suela: Caucho
-- Material exterior: lona
 - Material interior: textil
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

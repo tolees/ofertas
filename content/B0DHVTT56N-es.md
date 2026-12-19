@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela de goma
-- Refuerzo y estabilizador del talón de TPU
-- Contiene al menos un 20% de material reciclado
 - Mediasuela Cloudfoam
-- Horma clásica
 - Empeine de malla
 - Logotipo del equipo de Fórmula 1 Mercedes - AMG Petronas
+- Refuerzo y estabilizador del talón de TPU
+- Horma clásica
+- Contiene al menos un 20% de material reciclado
+- Suela de goma
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DHVTT56N{{</world>}}

@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Blanco
+- Rollos Más que Dobles
 - 24 Rollos equivalentes a 60 rollos estándar
 - Papel higiénico
-- Rollos Más que Dobles
 - Formato XXL
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Interior NUDE azul: un interior más limpio y depurado para poder planificar y organizar el curs
-- Sujeción espiral: apertura 180º para más comodidad y facilidad para escribir
-- Compatible con Scribzee para sincronizar tus citas y deberes con tu teléfono
-- Agenda con Pizarra Blanca en el interior de las 2 tapas: ideal para cálculos, esquemas, dictados,… ¡Escribe, borra y vuelve a escribir!.
 - Distribución: Día página
+- Agenda con Pizarra Blanca en el interior de las 2 tapas: ideal para cálculos, esquemas, dictados,… ¡Escribe, borra y vuelve a escribir!.
+- Compatible con Scribzee para sincronizar tus citas y deberes con tu teléfono
+- Sujeción espiral: apertura 180º para más comodidad y facilidad para escribir
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0GXZFK41J{{</world>}}

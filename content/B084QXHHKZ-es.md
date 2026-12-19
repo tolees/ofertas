@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'ghd Helios - Secador de Pelo Profesional Ligero Secado Rápido - Negro | Máximo control del peinado - Para todo tipo de cabello - Enchufe Europeo'
-date: 2026-12-12 17:50:33
+date: 2026-12-18 09:19:41
 image: 'https://m.media-amazon.com/images/I/41zpkPlV7NL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B084QXHHKZ/?tag=tolees-21'
 descuento: '38.87'
-average: '146.5095652173913'
+average: '146.23791666666665'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Reebok Redgrave Bóxers para Hombre | Pack de 3 bóxers Deportivos'
-date: 2026-12-12 08:25:29
+date: 2026-12-18 07:00:19
 image: 'https://m.media-amazon.com/images/I/41KQoFL3wNL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B086W3TQD3/?tag=tolees-21'
 descuento: '44.16'
-average: '16.03'
+average: '15.940000000000001'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

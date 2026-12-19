@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Forro: 100% poliéster reciclado
 - Suela: 100% caucho
-- Material exterior: 90% poliéster reciclado - 10% sintético (80% TPU - 20% PU)
 - Color: negro
+- Forro: 100% poliéster reciclado
+- Material exterior: 90% poliéster reciclado - 10% sintético (80% TPU - 20% PU)
 - Better Linings,Recicled Synthetics
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

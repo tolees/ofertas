@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Patillas ajustables con bisagra de 5 cilindros para mayor estabilidad de la montura
-- Tamaño grande y ajuste global
-- El material de acetato garantiza ligereza, comodidad y durabilidad
 - Elegante y glamurosa forma de mariposa
+- Patillas ajustables con bisagra de 5 cilindros para mayor estabilidad de la montura
+- El material de acetato garantiza ligereza, comodidad y durabilidad
+- Tamaño grande y ajuste global
 - La montura RXable permite el uso de lentes graduadas
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- 78% viscosa, 22% poliamidas
 - Ajustado y acampanado
 - Cuello alto
-- Paseo
 - Lavado a 30 °C, ACT MUY REDUCIDO
+- Paseo
 - Mango largo
-- 78% viscosa, 22% poliamidas
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09JWMVW4Q{{</world>}}

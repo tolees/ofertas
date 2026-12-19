@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Polyester lining for a comfortable feel
-- Detachable Hood
+- Puffer jacket
 - materialFabricComposition: Outer: 100% Polyester; Lining: 100% Polyester; Padding: 100% Polyester
 - Care Label:
-- Puffer jacket
+- Polyester lining for a comfortable feel
+- Detachable Hood
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CMQNG5S1{{</world>}}

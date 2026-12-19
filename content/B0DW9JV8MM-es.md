@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Grandes bolsillos en las perneras
-- Color: Liso
-- Fit: Cargo
-- Bolsillos laterales
 - Desigual
+- Fit: Cargo
+- Color: Liso
+- Grandes bolsillos en las perneras
+- Bolsillos laterales
 - Cierre: de cremallera y botón
 
 [🛒 Aquí!!!]({{< param buyurl >}})

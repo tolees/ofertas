@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Los pantalones chinos REGULAR TWILL CHINOS de Gant
 - Fácil de combinar con diferentes atuendos
 - Modelo de corte regular con cintura media y pierna recta
-- Los pantalones chinos REGULAR TWILL CHINOS de Gant
 - Hecho de sarga de algodón con elástico cómodo
 - Etiqueta tejida sobre el bolsillo ribeteado en la nalga
 

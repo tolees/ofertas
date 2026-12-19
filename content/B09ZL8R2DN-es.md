@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'eneloop Pro - Pilas Recargables AA Paquete de 4 - 2500 mAh NiMH | Compatibles con Cargadores Estándar – hasta 500 Ciclos – 85% de Carga Tras 1 Año – Precargadas con Energía Solar'
-date: 2026-12-17 07:06:42
+date: 2026-12-18 15:23:23
 image: 'https://m.media-amazon.com/images/I/41TxQzU1bdL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09ZL8R2DN/?tag=tolees-21'
 descuento: '37.38'
-average: '16.634285714285657'
+average: '16.353749999999948'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

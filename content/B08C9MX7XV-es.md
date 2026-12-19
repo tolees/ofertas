@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tejido:Tejido resistente al agua fabricado con hilo reciclado
 - Resistente al cloro
+- Tejido:Tejido resistente al agua fabricado con hilo reciclado
 - Absorbe la humedad
 - Corte: corte muy ceñido
 - Protección solar: Protección solar UPF 50

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela de goma
-- Horma clásica
-- Forro textil
-- Puntera reforzada
 - Empeine textil
+- Suela de goma
+- Forro textil
+- Horma clásica
+- Puntera reforzada
 - Forro textil
 - Cierre de cordones
 

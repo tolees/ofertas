@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cintura elástica
 - Corte normal
+- Cintura elástica
 - Hecho de algodón orgánico
 - Interior rugoso
 

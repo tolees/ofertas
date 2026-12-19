@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bolsillos : Bolsillo canguro
-- Corte : Corte relaxed
 - Manga : Manga larga
 - Mangas : Hombros caídos
-- Cuello : Capucha
 - Artículo : Sudadera con capucha
+- Bolsillos : Bolsillo canguro
+- Cuello : Capucha
+- Corte : Corte relaxed
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B09JSK95RR{{</world>}}

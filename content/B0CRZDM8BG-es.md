@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Remaches en los puntos de tensión
-- Costura con doble pespunte
 - Cierre de cremallera y botón
 - Construcción con cinco bolsillos
+- Costura con doble pespunte
+- Remaches en los puntos de tensión
 - Bolsillos traseros reforzados
 
 [🛒 Aquí!!!]({{< param buyurl >}})

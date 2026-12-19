@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'TOSY Picture Cube Playful Santa: Puzzle magnético 6 en 1 80 Bloques 480 Caras ilustradas 1 6 cm B003 Arte UV de Calidad Marco Expositor Regalo niños/Adultos'
-date: 2026-12-17 07:53:22
+date: 2026-12-18 15:34:02
 image: 'https://m.media-amazon.com/images/I/51Gv0InxqyL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

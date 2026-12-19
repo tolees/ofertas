@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Exclusiva fragancia
-- Buen olor
-- De máxima duración
 - Con aroma muy agradable
+- Buen olor
 - Excelente calidad
+- De máxima duración
+- Exclusiva fragancia
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07W94CTVF{{</world>}}

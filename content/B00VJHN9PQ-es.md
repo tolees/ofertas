@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Composición del material: 100% algodón
 - Jersey de punto
+- Composición del material: 100% algodón
 - Cuello redondo
 - Manga larga
 

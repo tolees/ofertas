@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Levi s Sudadera Con Capucha Batwing Azul Niño'
-date: 2026-12-17 11:33:24
+date: 2026-12-18 12:35:10
 image: 'https://m.media-amazon.com/images/I/31Lr5ZE42-L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Sanex Dermo+ Extra Control Desodorante Antitranspirante Roll-On 6x50ml | Roll-on antitranspirante 72h 0% Alcohol Fórmula anti-irritación Testado dermatológicamente'
-date: 2026-12-12 12:41:05
+date: 2026-12-18 17:20:35
 image: 'https://m.media-amazon.com/images/I/41x0VclK-TL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F9YH3Q7C/?tag=tolees-21'
 descuento: '38.09'
-average: '10.329705882352933'
+average: '10.283999999999992'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

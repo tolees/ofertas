@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- materialFabricComposition: 61% Polyester, 39% Cotton
-- Relaxed Fit
-- Care Label:
-- Long Sleeves
 - Zip Hoodie
+- Relaxed Fit
+- Long Sleeves
+- materialFabricComposition: 61% Polyester, 39% Cotton
+- Care Label:
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0C7HCLCHD{{</world>}}

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- 95 % algodón, 5 % elastano
-- Color: Blanco
-- Hecho en: India
 - Colección primavera-verano
+- Hecho en: India
+- Color: Blanco
+- 95 % algodón, 5 % elastano
 - Camiseta manga corta de la colección mujer
 
 [🛒 Aquí!!!]({{< param buyurl >}})

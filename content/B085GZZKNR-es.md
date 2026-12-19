@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Slim Fit
+- Chino trousers
 - materialFabricComposition: 98% Cotton, 2% Elastane
 - Normal rise
-- Chino trousers
-- Slim Fit
 - Care Label:
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

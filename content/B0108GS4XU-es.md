@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Potencia máxima: 3000 W
-- Amperios/Voltaje: 13A / 230V
-- Protección de sobrecarga de rearme
+- Cable HO5VV - F 3G 1.5 mm de 50 metros de largo
+- Apto para uso en bricolaje y jardinería
 - Color negro-rojo
 - Enrollacables Brico de 4 tomas Schuko con asa para transporte
+- Amperios/Voltaje: 13A / 230V
+- Protección de sobrecarga de rearme
 - Sistema de protección infantil
-- Apto para uso en bricolaje y jardinería
-- Cable HO5VV - F 3G 1.5 mm de 50 metros de largo
+- Potencia máxima: 3000 W
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0108GS4XU{{</world>}}

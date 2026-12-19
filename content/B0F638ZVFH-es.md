@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Materiales transpirables
 - Suela: goma de longitud completa; entresuela: EVA de alto rendimiento; parte superior: talón y ojal moldeados; cierre: cordones; puntera redondeada
+- Materiales transpirables
 - Ligeros y acolchados
 
 [🛒 Aquí!!!]({{< param buyurl >}})

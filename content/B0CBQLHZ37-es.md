@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cuello con punta de punto plano
 - Solapa de botones
+- Cuello con punta de punto plano
 - Ventilación lateral
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Para cabello normal; no cambia de forma repentina porque reduce progresivamente con cada lavado
-- Tecnología triple patentada; sin amoníaco ni peróxido
-- Champú reductor de canas Control GX de Just For Men para hombre; reduce gradualmente las canas con cada uso para un resultado sutil y natural
 - Úsalo en lugar de tu champú habitual sobre el cabello húmedo con suaves masajes; tras 1 minuto, aclara con abundante agua
+- Champú reductor de canas Control GX de Just For Men para hombre; reduce gradualmente las canas con cada uso para un resultado sutil y natural
+- Tecnología triple patentada; sin amoníaco ni peróxido
 - Aporta aspecto de volumen y grosor 1% natural; uso diario para alcanzar el resultado deseado
 
 [🛒 Aquí!!!]({{< param buyurl >}})

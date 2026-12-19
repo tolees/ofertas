@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Arma de plástico
 - Ocasiones: Halloween, fiesta de terror, fiesta medieval, fiestas temáticas, espectáculos, actuaciones, dr, rpg, larp, cosplay
 - Axe
+- Arma de plástico
 - 45 cm aprox
 
 [🛒 Aquí!!!]({{< param buyurl >}})

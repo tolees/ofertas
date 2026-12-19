@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tirantes ajustables con el logo de la marca bordado
-- Copas con ligero relleno y aros moldeadores
 - Sedosa microfibra para suavidad sobre la piel
 - Cierre de corchete ajustable
+- Copas con ligero relleno y aros moldeadores
+- Tirantes ajustables con el logo de la marca bordado
 - Laterales dobles suaves y sin costuras, invisibles debajo de la ropa
 
 [🛒 Comprar!!!]({{< param buyurl >}})

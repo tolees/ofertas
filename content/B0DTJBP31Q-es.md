@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Nuestro corte de arranque clásico de cintura baja con una silueta delgada que se abre sobre un abogeo sutil
-- 98% algodón, 2% elastano
 - Denim elástico negro limpio
+- 98% algodón, 2% elastano
+- Nuestro corte de arranque clásico de cintura baja con una silueta delgada que se abre sobre un abogeo sutil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DTJBP31Q{{</world>}}

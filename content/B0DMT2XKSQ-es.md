@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Use limpiador de cuero o jabón suave
 - Secar al aire únicamente
+- Use limpiador de cuero o jabón suave
 - Limpie puntualmente con jabón suave y agua
 
 [🛒 Visítala!!!]({{< param buyurl >}})

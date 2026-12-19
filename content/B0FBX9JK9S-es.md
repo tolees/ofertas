@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Parte superior: sintética
 - Cierre: cordones
 - Suela: goma
-- Parte superior: sintética
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FBX9JK9S{{</world>}}

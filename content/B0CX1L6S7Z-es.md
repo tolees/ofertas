@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'L Oréal Paris Elvive Glycolic Gloss Sérum Iluminador Sin Aclarado 150ml | Para Pelo Poroso y Sin Brillo Sérum Iluminador Con Ácido Glicólico Pelo Radiante y Saludable Brillo Intenso y Duradero'
-date: 2026-12-13 18:04:46
+date: 2026-12-18 08:12:43
 image: 'https://m.media-amazon.com/images/I/31Akbvk8zOL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

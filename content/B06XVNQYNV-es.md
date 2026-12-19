@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tacón: Plano
 - Tipo de cierre: Velcro
+- Tacón: Plano
 - Material exterior: Sintético
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

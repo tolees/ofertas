@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- 41cl
 - Facil de limpiar
+- 41cl
 - No microondas
 - Fabricado en francia
 - Apto frigorífico

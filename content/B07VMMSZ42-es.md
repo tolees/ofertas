@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Aberturas laterales
 - Proporciona comodidad
-- Una mirada original
 - Manga corta
+- Una mirada original
 - Cuello redondo
 
 [🛒 Visítala!!!]({{< param buyurl >}})

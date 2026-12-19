@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Largo: Largo
-- Cuello camisero
 - Fit: Oversize
 - Punto jacquard con diseño de rayas de cebra
+- Cuello camisero
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0B8F7TKRH{{</world>}}

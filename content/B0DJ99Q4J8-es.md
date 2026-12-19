@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- PUMA Cat branding
 - Upper made with at least 30% recycled materials
+- PUMA Cat branding
 - Lightweight
 
 [🛒 Aquí!!!]({{< param buyurl >}})

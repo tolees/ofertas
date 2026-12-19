@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Empeine textil y sintético
+- Cordones
 - Suela sintética
+- Empeine textil y sintético
 - Horma clásica
 - Plantilla textil
-- Cordones
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F33ZQ5H9{{</world>}}

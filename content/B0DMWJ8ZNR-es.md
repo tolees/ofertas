@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Mattel Disney y Pixar Cars Pista de Rescate | Playset con Rayo Mcqueen y Chick Hicks 2 Pitty Crew 2 Modos de Carrera JFL57'
-date: 2026-12-15 17:50:31
+date: 2026-12-18 10:59:43
 image: 'https://m.media-amazon.com/images/I/518tPUYCmlL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DMWJ8ZNR/?tag=tolees-21'
 descuento: '41.50'
-average: '36.385555555555605'
+average: '35.964000000000041'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Artículo : Zapatillas
 - Suela : Suela de goma
 - Cierre : Con cordones
-- Artículo : Zapatillas
 - Puntera : Punta redonda
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'M Ledme - Panel de Superficie Serie Slim 20W 2000lm Luz fría 6000k . Lámpara de techo de interiores IP20. Ideal para Baño Cocina Dormitorio. Fácil de instalar LM5243.'
-date: 2026-12-17 10:49:39
+date: 2026-12-18 16:49:31
 image: 'https://m.media-amazon.com/images/I/11jZUxFKQxL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CXK3GJZT/?tag=tolees-21'
 descuento: '36.95'
-average: '6.1825000000000028'
+average: '6.1676923076923105'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

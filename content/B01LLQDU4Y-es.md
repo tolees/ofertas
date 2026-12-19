@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Sin PFOA.
-- Fácil limpieza.
 - Acero carbonatado con antiadherente gris: 2 capas interior, 1 capa exterior.
+- Fácil limpieza.
+- Sin PFOA.
 - Aptas para lavavajillas.
 - Válidas para horno e inducción.
 

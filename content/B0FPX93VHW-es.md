@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Maybelline New York Lash Sensational SkyHigh Máscara Pestañas Body Mascara | Cepillo Flexible Longitud sin Límites Volumen Redefinido Pestañas Definidas Uso Diario Lash Sensational Sky High'
-date: 2026-12-13 07:18:35
+date: 2026-12-19 00:15:20
 image: 'https://m.media-amazon.com/images/I/31H4rKUGH1L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FPX93VHW/?tag=tolees-21'
 descuento: '50.75'
-average: '8.542666666666662'
+average: '8.4393749999999947'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

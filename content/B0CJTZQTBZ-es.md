@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Suela de goma
 - Forro textil
-- Horma clásica
 - La parte superior contiene al menos un 50% de material reciclado
 - Parte superior sintética suave
+- Horma clásica
 - Suela de goma cosida
-- Suela de goma
 - Cordones
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

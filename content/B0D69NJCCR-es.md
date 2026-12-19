@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Suela de goma muy resistente a la abrasión Forro textil
-- Parte superior de piel
 - Entresuela de EVA
 - Cierre con cordón
+- Parte superior de piel
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D69NJCCR{{</world>}}

@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Horma clásica
-- Forro textil
-- Contiene al menos un 20% de material reciclado
 - Suela de goma para campos de moqueta
+- Contiene al menos un 20% de material reciclado
+- Forro textil
 - Empeine sintético
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Resistente al agua: 100m
-- Diámetro caja: 42.5mm
-- Movimiento Cuarzo
 - Caja Acero inoxidable, esfera Gris
+- Movimiento Cuarzo
+- Diámetro caja: 42.5mm
 - Brazalete Gris Silicona
 
 [🛒 Comprar!!!]({{< param buyurl >}})

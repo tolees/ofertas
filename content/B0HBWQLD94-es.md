@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Grupo Erik Archivador 4 Anillas Toy Story A4 - Carpeta Anillas A4 | con Separadores de Tapa Dura Banda Elastica Carpetas Archivadoras para Niños y Niñas Regalo Disney'
-date: 2026-12-06 13:14:09
+date: 2026-12-18 14:13:21
 image: 'https://m.media-amazon.com/images/I/41SY3G5bH5L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

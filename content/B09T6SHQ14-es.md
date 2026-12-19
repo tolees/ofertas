@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- 100% poliéster (reciclado)
-- Puños y dobladillo elásticos
 - Bolsillos frontales de ojal
 - Corte entallado
-- Tecnología transpirable AEROREADY
+- 100% poliéster (reciclado)
 - Puños y dobladillo elásticos
+- Puños y dobladillo elásticos
+- Tecnología transpirable AEROREADY
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09T6SHQ14{{</world>}}

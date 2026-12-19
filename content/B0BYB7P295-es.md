@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Detalle del logotipo de Skechers
 - Suela de tracción flexible
+- Detalle del logotipo de Skechers
 - Parte superior de cuero
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

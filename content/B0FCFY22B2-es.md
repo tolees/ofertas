@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- __Talla:__ Small [10.7 x 7.5 cm]
 - Ranuras interiores para tarjetas
-- Etiqueta tejida
 - Bolsillos: __ bolsillo para monedas con cremallera exterior
+- Etiqueta tejida
+- __Talla:__ Small [10.7 x 7.5 cm]
 - Tejido: poliéster reciclado [600D], pana y lona de algodón
 
 [🛒 Visítala!!!]({{< param buyurl >}})

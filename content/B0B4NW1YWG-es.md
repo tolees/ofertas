@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Material exterior: poliéster
+- Slip On
 - Material interior: sintético
 - Suela: goma
-- Slip On
-- Material exterior: poliéster
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0B4NW1YWG{{</world>}}

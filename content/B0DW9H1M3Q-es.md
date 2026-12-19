@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cuello: Redondo
-- Fit: Regular
-- Desigual
-- Largo: Midi
 - Color: Liso
 - Manga: Larga
+- Desigual
+- Largo: Midi
+- Cuello: Redondo
+- Fit: Regular
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DW9H1M3Q{{</world>}}

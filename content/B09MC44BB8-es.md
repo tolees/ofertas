@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Inhibe la degradación del Ácido Hialurónico presente en la piel
 - Preserva el equilibrio del microbioma cutáneo
+- Inhibe la degradación del Ácido Hialurónico presente en la piel
 - Combina el tratamiento en gotas con la crema que se adapte a tus necesidades: Haz la prueba y crea un tratamiento Attivi Puri a tu medida
 - Aplicar en el rostro y en el cuello con ligeras presiones, por la mañana y por la noche; continuar con la crema Attivi Puri más adecuada para las necesidades de tu piel
 - Hidrata en profundidad, alisa y minimiza las arrugas

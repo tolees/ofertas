@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - La última bomba Asetek de 8a generación con motor trifásico ofrece un rendimiento de refrigeración óptimo, mayor caudal y menor impedancia
+- Pantalla LCD de 3.5" que muestra al instante la frecuencia del reloj, el voltaje, la temperatura, la velocidad del ventilador, el caudal de agua o una animación GIF personalizada por el usuario
+- Nuevas funciones de software: control de las velocidades de la bomba y del ventilador integrado, y una copia gratuita de AIDA 64
 - Ventilador integrado mejorado en la carcasa de la bomba para refrigerar el VRM de la placa base
 - Los ventiladores ARGB personalizables se encajan rápidamente mediante imanes especiales para ahorrar tiempo de instalación
-- Nuevas funciones de software: control de las velocidades de la bomba y del ventilador integrado, y una copia gratuita de AIDA 64
-- Pantalla LCD de 3.5" que muestra al instante la frecuencia del reloj, el voltaje, la temperatura, la velocidad del ventilador, el caudal de agua o una animación GIF personalizada por el usuario
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B08M9K5GMX{{</world>}}

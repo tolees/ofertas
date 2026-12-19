@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Alta calidad
 - Corrector polvo-crema 02 sand sante
-- Ingredientes seleccionados
 - Brand: Sante
+- Ingredientes seleccionados
+- Alta calidad
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B086TKV2YP{{</world>}}

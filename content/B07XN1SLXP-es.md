@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Casa Blanca es perfecta para constructores de 12 años en adelante
 - Tamaño: 770 unidades. (26,9 cm x 17,5 cm x 10,4 cm)
+- Casa Blanca es perfecta para constructores de 12 años en adelante
 - Conjunto de Bloques de Construcción de la Casa Blanca
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

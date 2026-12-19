@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Cuello : Cuello alto
 - Manga : Manga larga
 - Corte : Corte relaxed
-- Cuello : Cuello alto
 - Mangas : Sisa en disminución
 - Artículo : Sudadera
 

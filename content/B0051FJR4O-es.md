@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- cierra con tira de botones oculta
-- 2 bolsillos para las manos, 4 grandes bolsillos cargo de la pierna, 2 bolsillos traseros con solapas de botones a presión
 - Cordón de cierre en cintura y camal ajustable
+- 2 bolsillos para las manos, 4 grandes bolsillos cargo de la pierna, 2 bolsillos traseros con solapas de botones a presión
+- cierra con tira de botones oculta
 - resistente al desgaste Tela en aspecto - usado (100% Algodón)
 - robusto y muy cómodo pantalón cargo para tiempo libre y exterior
 

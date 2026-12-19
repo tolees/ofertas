@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Pantalón short con un tejido ligero
-- Tiene detalles distintivos de la marca
 - Cómodos de llevar
+- Tiene detalles distintivos de la marca
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BTDVVL17{{</world>}}

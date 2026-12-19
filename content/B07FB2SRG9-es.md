@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Con puños de canalé para un óptimo ajuste
 - Sudadera con cremallera y canesú en contraste
-- Presenta el logotipo bordado
+- Con puños de canalé para un óptimo ajuste
 - Tiene mangas largas
+- Presenta el logotipo bordado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07FB2SRG9{{</world>}}

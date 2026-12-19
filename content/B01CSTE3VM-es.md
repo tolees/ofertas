@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Material ligero y suave en la piel
+- Composición de 100 percent poliéster
 - Cuenta con tecnología DRY MIX para controlar la humedad corporal
 - Camiseta diseñada en cuello redondo
-- Composición de 100 percent poliéster
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B01CSTE3VM{{</world>}}

@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Ligero y cómodo
-- No inflamable
 - ALTA RESISTENCIA
+- No inflamable
 - Lograr el cumplimiento
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

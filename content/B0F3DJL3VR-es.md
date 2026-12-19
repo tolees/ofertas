@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Talla única
-- Cierre ajustable en la nuca
-- Estructura de cinco paneles
-- Cinta transpirable para el sudor de la frente
-- Visera curvada
-- 100% poliéster (reciclado)
 - CLIMACOOL
+- Talla única
+- Estructura de cinco paneles
+- Visera curvada
+- Cinta transpirable para el sudor de la frente
+- Cierre ajustable en la nuca
+- 100% poliéster (reciclado)
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F3DJL3VR{{</world>}}

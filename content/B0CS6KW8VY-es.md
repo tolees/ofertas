@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Reebok Malden Riñonera Grande Negro 19x12 5x7 5 cms Poliéster by Joumma Bags'
-date: 2026-12-11 23:46:07
+date: 2026-12-18 13:50:30
 image: 'https://m.media-amazon.com/images/I/31n7ns2vrrL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CS6KW8VY/?tag=tolees-21'
 descuento: '38.49'
-average: '8.24'
+average: '8.19'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

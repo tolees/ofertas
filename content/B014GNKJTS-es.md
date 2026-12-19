@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ligero; tacón integrado de 1 1/4 pulgadas.
-- Suela flexible
 - País de origen: China, peso leggero
+- Suela flexible
 - Estilo: Dlites Fresh Start Wide
+- Ligero; tacón integrado de 1 1/4 pulgadas.
 - Material exterior: plantilla acolchada de espuma viscoelástica refrigerada por aire
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Empeine sintético
 - Cierre de cordones
 - Horma clásica
-- Empeine sintético
 - Plantilla de EVA
 - Forro textil
 

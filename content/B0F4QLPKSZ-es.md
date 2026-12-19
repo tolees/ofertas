@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Corte delgado para líneas ajustadas
-- Algodón suave
 - Escote en V
+- Algodón suave
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F4QLPKSZ{{</world>}}

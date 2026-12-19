@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Descubre todas las marcas de EMP!
 - Cazadora invierno || Ajuste normal || Color intenso || Material duradero
 - Chaqueta de Invierno con las siguientes características:
-- Básicos
 - Ajuste : Normal
+- Básicos
+- Descubre todas las marcas de EMP!
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07JW69ZSB{{</world>}}

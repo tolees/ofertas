@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Este producto es original Levis
 - Modelo casual
-- Con tacto suave de forro polar
 - Tiene estampado la marca Levis
+- Con tacto suave de forro polar
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00VLN6QCG{{</world>}}

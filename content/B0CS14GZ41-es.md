@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello de camisa
-- Puños ajustables con botones
-- Paneles laterales
 - Cierre de botones
+- Cuello de camisa
 - Bordado de G-STAR en el pecho
+- Paneles laterales
+- Puños ajustables con botones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CS14GZ41{{</world>}}

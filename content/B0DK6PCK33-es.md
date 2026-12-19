@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Horma clásica
 - Empeine de piel sintética y ante
 - Cierre de cordones
-- Horma clásica
 - Suela de goma
 - Forro textil
 

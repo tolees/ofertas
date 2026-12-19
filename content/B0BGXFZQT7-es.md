@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Largo por el tobillo
+- Refuerzo en el arco plantar
 - Tres pares por paquete
 - Amortiguación en el talón y la puntera
-- Refuerzo en el arco plantar
 - Costuras anatómicas en la puntera
 
 [🛒 Visítala!!!]({{< param buyurl >}})

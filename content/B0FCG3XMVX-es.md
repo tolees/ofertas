@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Cinta de lona de algodón con lavado y bordes deshilachados
 - Entresuela de doble densidad para mayor comodidad y apoyo
 - Puente de doble capa
-- Cinta de lona de algodón con lavado y bordes deshilachados
 - Apoyo anatómicamente correcto del arco del pie
 - Correas forradas de poliéster suave
 

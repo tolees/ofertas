@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'JBL Quantum 100M2 cascos circumaurales para gaming JBL QuantumSOUND Signature cable de audio de 3.5 mm compatibles con múltiples plataformas micrófono desmontable función de silencio negro'
-date: 2026-12-16 11:35:14
+date: 2026-12-18 12:22:13
 image: 'https://m.media-amazon.com/images/I/311JeWNt4lL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0D6NLHV8N/?tag=tolees-21'
 descuento: '37.73'
-average: '28.183333333333263'
+average: '28.051999999999932'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

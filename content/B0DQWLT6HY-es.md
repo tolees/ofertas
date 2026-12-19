@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Braun Recortadora Todo en Uno Series 5 AIO5545 Gris | Kit de Styling 9en1 para Barba Pelo Orejas Nariz Y Cuerpo 120 Min Cortapelos Hombre con Lámina Ultra Afilada'
-date: 2026-12-15 13:45:49
+date: 2026-12-18 21:54:26
 image: 'https://m.media-amazon.com/images/I/41hCRXVY4-L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DQWLT6HY/?tag=tolees-21'
 descuento: '49.68'
-average: '48.067894736842042'
+average: '47.425499999999943'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

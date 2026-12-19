@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Este producto es original Levis
 - Un básico veraniego
-- Ofrecen una comodidad óptima
 - Pierna recta
+- Este producto es original Levis
+- Ofrecen una comodidad óptima
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07SDPBFTP{{</world>}}

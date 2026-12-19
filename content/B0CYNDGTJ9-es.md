@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre de cordones
 - Horma clásica
-- Suela Controlplate para césped natural seco/multisuperficie
 - Empeine Hybridfeel con inserciones Strikescale
+- Cierre de cordones
+- Suela Controlplate para césped natural seco/multisuperficie
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CYNDGTJ9{{</world>}}

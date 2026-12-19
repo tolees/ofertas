@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Con cordones
-- Material exterior: sintético
 - Suela: goma
+- Material exterior: sintético
+- Con cordones
 - Material interior: sintético
 
 [🛒 Comprar!!!]({{< param buyurl >}})

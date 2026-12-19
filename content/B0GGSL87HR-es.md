@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Marvel Los 4 Fantásticos: H.E.R.B.I.E. 76339 | Juguetes para niños de 10+ años figura de robot con accesorios decoración de superhéroes regalo de cumpleaños 747 piezas'
-date: 2026-12-17 08:43:27
+date: 2026-12-18 10:00:02
 image: 'https://m.media-amazon.com/images/I/41LbWzVGCQL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GGSL87HR/?tag=tolees-21'
 descuento: '38.18'
-average: '56.762'
+average: '54.513333333333335'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Material de calidad
+- Gorra clásica con cierre
 - Ofrece comodidad y libertad de movimiento
 - Detalles distintivos de la marca
-- Gorra clásica con cierre
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07SB1ZNRX{{</world>}}

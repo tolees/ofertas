@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Corte ajustado
-- AEROREADY
-- Espacio para personalización
-- Cuello redondo de canalé
 - 100% poliéster (reciclado)
+- Cuello redondo de canalé
+- AEROREADY
+- Corte ajustado
+- Espacio para personalización
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CZ9J32J8{{</world>}}

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Composición: 100 % algodón
 - Detalles estampados
+- Composición: 100 % algodón
 - Cuello redondo
 
 [🛒 Aquí!!!]({{< param buyurl >}})

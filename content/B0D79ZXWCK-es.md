@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ligeras
 - Tenis Gore & Strap con perforaciones Qtr
-- Lavable a máquina
+- Ligeras
 - Plantilla de espuma viscoelástica refrigerada por aire
 - Cierre adaptable
+- Lavable a máquina
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D79ZXWCK{{</world>}}

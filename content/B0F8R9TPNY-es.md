@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Tacón bajo para uso diario.
-- Parte superior de cuero con acabado suave.
 - Forro interior sintético
+- Parte superior de cuero con acabado suave.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F8R9TPNY{{</world>}}

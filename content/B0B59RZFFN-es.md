@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Lavar a mano
 - 100% Compuesto
-- Cuello redondo
 - Manga corta
+- Cuello redondo
+- Lavar a mano
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0B59RZFFN{{</world>}}

@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Diseño cómodo y ligero
 - Con un estilo casual
+- Diseño cómodo y ligero
 - Detalles distintivos de la marca
 
 [🛒 Visítala!!!]({{< param buyurl >}})

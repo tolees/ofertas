@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bajos elásticos
-- Pantalón de chandal
-- 40% poliéster
 - 60% algodón
-- Dos bolsillos
+- Pantalón de chandal
+- Bajos elásticos
 - Cintura elástico con cordones de ajuste
+- Dos bolsillos
+- 40% poliéster
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07SHYZ9RL{{</world>}}

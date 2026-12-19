@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Disfruta de una experiencia de elegancia con cada aplicación.
-- Ideal para viajes, aporta beneficio inmediata.
-- Presentación práctica de alta calidad, fácil de usar y llevar contigo.
-- nan AfterSun Soothing Cooling Lotion 200 Ml – Other Beauty auténtico y reconocido.
 - La siguiente información se aplica a cada unidad del paquete
+- nan AfterSun Soothing Cooling Lotion 200 Ml – Other Beauty auténtico y reconocido.
+- Ideal para viajes, aporta beneficio inmediata.
+- Disfruta de una experiencia de elegancia con cada aplicación.
+- Presentación práctica de alta calidad, fácil de usar y llevar contigo.
 - nan fragancia premium con toque elegante.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

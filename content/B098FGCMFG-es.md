@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Material interior: textil
 - Cierre: cordones
 - Suela: Caucho
-- Material interior: textil
 - Material exterior: lona
 
 [🛒 Aquí!!!]({{< param buyurl >}})

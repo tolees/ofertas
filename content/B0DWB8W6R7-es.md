@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Estampado diseñado por Monsieur Christian Lacroix.
-- Color liso
 - Confeccionado con materiales sostenibles
-- Cuello: Tortuga
-- Desigual
 - Manga: Larga
+- Desigual
+- Color liso
+- Estampado diseñado por Monsieur Christian Lacroix.
+- Cuello: Tortuga
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DWB8W6R7{{</world>}}

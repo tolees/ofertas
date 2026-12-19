@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cada porción está envasada por separado para mantener la frescura y el aroma completo.
 - Naturalmente con cafeína gracias al mate, ideal como alternativa ligera al café.
+- Cada porción está envasada por separado para mantener la frescura y el aroma completo.
+- Apoya el metabolismo y puede ayudar en un estilo de vida activo.
 - Producto de calidad de SELEN con ingredientes naturales y equilibrados.
 - Té de hierbas refrescante con mate y manzana: estimulante y con un sabor afrutado.
-- Apoya el metabolismo y puede ayudar en un estilo de vida activo.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FYQVGBC6{{</world>}}

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Proporciona comodidad
-- Cuello alzado, trabilla en el interior
-- Manga larga con ribetes
 - Bolsillos en la cintura
+- Manga larga con ribetes
+- Cuello alzado, trabilla en el interior
 - Bajo recto con ribete elástico
+- Proporciona comodidad
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CB1TPLQM{{</world>}}

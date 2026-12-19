@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'New Era League Essential 9Forty Cap York Yankees'
-date: 2026-12-13 02:50:39
+date: 2026-12-19 02:50:36
 image: 'https://m.media-amazon.com/images/I/31Sx1jUd1YL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07BK6XGLS/?tag=tolees-21'
 descuento: '38.50'
-average: '15.905'
+average: '15.921999999999999'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

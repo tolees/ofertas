@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Chaqueta entre-tiempo con las siguientes características:
-- Descubre todas las marcas de EMP!
 - Chaqueta Mujer || Ajuste normal || Cuello Redondo || Puños de canalé
 - Ajuste : Normal
 - Básicos, Ropa casual, Ropa de Calle
+- Chaqueta entre-tiempo con las siguientes características:
+- Descubre todas las marcas de EMP!
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B01BD3BDWG{{</world>}}

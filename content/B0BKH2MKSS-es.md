@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Hecho de la mejor sarga
-- Pantalón casual
 - 5 bolsillos
+- Pantalón casual
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BKH2MKSS{{</world>}}

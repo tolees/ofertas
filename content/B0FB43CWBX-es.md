@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Suave y ligera
-- Realza los looks informales de la temporada cálida
 - Deportiva cómoda y amortiguada
+- Realza los looks informales de la temporada cálida
+- Suave y ligera
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FB43CWBX{{</world>}}

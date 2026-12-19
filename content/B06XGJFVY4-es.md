@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Pantalón pitillo con bolsillos y aberturas laterales en el bajo con cremalleras
 - Cintura elástica ajustable con cordón
 - Logos serigrafiados en laterales
-- Pantalón pitillo con bolsillos y aberturas laterales en el bajo con cremalleras
 - Ofrece comodidad y libertad de movimiento
 
 [🛒 Comprar!!!]({{< param buyurl >}})

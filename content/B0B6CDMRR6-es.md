@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Prenda para varones adultos
 - Tiene detalles distintivos de la marca
+- Prenda para varones adultos
 - Traje de baño
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

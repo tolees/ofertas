@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Empeine de material sintético
 - Suela sintética
-- Forro de material sintético
 - Horma clásica
+- Empeine de material sintético
+- Forro de material sintético
 - Sin cordones
 
 [🛒 Aquí!!!]({{< param buyurl >}})

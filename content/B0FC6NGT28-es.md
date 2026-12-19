@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Juega en solitario o con amigos
 - Un nuevo modo de juego golfantástico
+- Juega en solitario o con amigos
 - La jugabilidad clásica que todos adoran
 
 [🛒 Aquí!!!]({{< param buyurl >}})

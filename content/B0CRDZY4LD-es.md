@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- El efecto 2D aporta relieve a las ilustraciones.
 - A partir de 7 años
 - 1 Pixelo mecánico, 6 illlustraciones, 5 cartuchos de gel fosforescente, 1 prospecto
+- El efecto 2D aporta relieve a las ilustraciones.
 - Las ilustraciones brillan en la oscuridad gracias al gel fosforescente.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

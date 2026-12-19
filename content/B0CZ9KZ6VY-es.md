@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- AEROREADY
-- 100% poliéster (reciclado)
-- Cuello redondo de canalé
 - Corte clásico
+- AEROREADY
+- Cuello redondo de canalé
+- 100% poliéster (reciclado)
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZ9KZ6VY{{</world>}}

@@ -29,12 +29,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Correa T
-- Punta cerrada
-- Cordón
 - Lona
-- Caucho
-- Zapatillas de bajo nivel
+- Cordón
+- Punta cerrada
 - Plataforma de
+- Zapatillas de bajo nivel
+- Caucho
 - Textil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

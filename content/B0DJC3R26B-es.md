@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - PUMA Tira en los laterales
-- PUMA Logotipo en la lengüeta
 - Puntera en T y talón de gamuza
+- PUMA Logotipo en la lengüeta
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DJC3R26B{{</world>}}

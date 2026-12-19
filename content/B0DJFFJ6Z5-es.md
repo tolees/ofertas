@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 86% poliéster (reciclado) / 14% elastán
-- Detalles reflectantes
-- Logotipo de las 3 bandas
 - Detalles reflectantes
 - AEROREADY
 - Fiel a la talla
+- Detalles reflectantes
+- Logotipo de las 3 bandas
+- 86% poliéster (reciclado) / 14% elastán
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DJFFJ6Z5{{</world>}}

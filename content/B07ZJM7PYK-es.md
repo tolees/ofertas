@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Slim Fit
-- Care Label:
-- materialFabricComposition: 68% Polyester, 29% Viscose, 3% Elastane
-- Normal rise
 - Chino trousers
+- Normal rise
+- Slim Fit
+- materialFabricComposition: 68% Polyester, 29% Viscose, 3% Elastane
+- Care Label:
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07ZJM7PYK{{</world>}}

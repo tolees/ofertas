@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Corte: estándar
 - Manga larga
 - Cuello: cuello alto
 - Material principal: felpa francesa
 - Cierre: cremallera
+- Corte: estándar
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F6YNWWR7{{</world>}}

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Material principal: Felpa francesa
-- Corte: estándar
 - Cierre: Con cremallera
 - Largo: estándar
 - Manga larga
+- Material principal: Felpa francesa
+- Corte: estándar
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F83YSMQ8{{</world>}}

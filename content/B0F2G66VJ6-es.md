@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cordones
+- Empeine de material sintético
 - Horma clásica
 - Mediasuela CLOUDFOAM
-- Empeine de material sintético
-- Cordones
 - Plantilla textil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

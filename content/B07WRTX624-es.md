@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Chaqueta de traje
-- Corto
-- Cierre: semental
 - Chaqueta informal
+- Corto
+- Chaqueta de traje
 - Elástica
 - Material: 55% poliéster, 40% poliéster, 5% elastano
+- Cierre: semental
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07WRTX624{{</world>}}

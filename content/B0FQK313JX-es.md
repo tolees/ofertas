@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - La estructura cuadrada está fabricada con resina vegetal.
-- Las patillas están realzadas con colores sombreados y pintados que dejan ver el alambre metálico del núcleo.
-- Algunas referencias se caracterizan por sus colores sombreados.
 - Este modelo es una L.
+- Algunas referencias se caracterizan por sus colores sombreados.
+- Las patillas están realzadas con colores sombreados y pintados que dejan ver el alambre metálico del núcleo.
 - La montura RXable permite la aplicación de lentes oftálmicas.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Borde con vuelta
 - Diseño clásico
 - Talla única
-- Borde con vuelta
 - Punto 53% poliéster reciclado / 47% acrílico
 - Tacto suave
 

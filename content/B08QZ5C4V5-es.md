@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tejido transpirable
-- Tiene detalles distintivos de la marca
 - Tela suave
+- Tiene detalles distintivos de la marca
+- Tejido transpirable
 - Ajuste regular
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

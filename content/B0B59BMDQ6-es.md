@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Apropiado para jugar al futbol
 - Diseñado para infantes
 - De la marca Nike
-- Apropiado para jugar al futbol
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0B59BMDQ6{{</world>}}

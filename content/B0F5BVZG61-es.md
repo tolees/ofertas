@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Al menos el 20% del material superior principal está hecho de poliéster reciclado.
 - Amortiguación con tecnología EVA
+- Al menos el 20% del material superior principal está hecho de poliéster reciclado.
 - Parte superior de malla
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

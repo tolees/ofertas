@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Con muelle
-- Cascanueces forjado en acero inoxidable
-- 17 cm
-- También se puede usar como rompe mariscos
 - Para partir frutos secos
+- Cascanueces forjado en acero inoxidable
+- También se puede usar como rompe mariscos
+- 17 cm
+- Con muelle
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B00L7VG2JE{{</world>}}

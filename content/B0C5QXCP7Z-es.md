@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Ring Cámara exterior con batería Stick Up Cam | comunicación bidireccional Cámara wifi sin cables con vídeo HD Prueba gratuita de 30 días de suscripción Ring'
-date: 2026-12-15 19:34:03
+date: 2026-12-18 20:57:02
 image: 'https://m.media-amazon.com/images/I/11mype3qwaL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0C5QXCP7Z/?tag=tolees-21'
 descuento: '56.26'
-average: '44.632857142857141'
+average: '43.99'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material de calidad
 - Ofrece comodidad y libertad de movimiento
 - Detalles distintivos de la marca
+- Material de calidad
 - Tejido ligero
 
 [🛒 Comprar!!!]({{< param buyurl >}})

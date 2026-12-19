@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cremallera bidireccional, panel cortavientos y cierre de botones a presión oculto
-- Bolsillos con solapa en el pecho y en la cintura, botones a presión ocultos
-- Cintura ajustable con cordón en el interior
-- Capucha con visera, alzada por delante y con cordón ajustable por dentro
 - Bolsillo y trabilla en el interior
+- Capucha con visera, alzada por delante y con cordón ajustable por dentro
+- Cintura ajustable con cordón en el interior
+- Bolsillos con solapa en el pecho y en la cintura, botones a presión ocultos
+- Cremallera bidireccional, panel cortavientos y cierre de botones a presión oculto
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CS16S2LP{{</world>}}

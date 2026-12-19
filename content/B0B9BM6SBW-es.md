@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Suela de tracción flexible
-- Parte superior de malla cerrada con detalles de superposición termofusible
 - Altura del tacón: 1 3/4 pulgadas
+- Parte superior de malla cerrada con detalles de superposición termofusible
 - Moda deportiva con cordones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

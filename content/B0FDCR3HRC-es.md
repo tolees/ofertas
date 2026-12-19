@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ultra Go
 - Espuma viscoelástica refrigerada por aire
-- Almohadilla para talón
 - Flex
+- Ultra Go
+- Almohadilla para talón
 - Lavable a
 
 [🛒 Aquí!!!]({{< param buyurl >}})

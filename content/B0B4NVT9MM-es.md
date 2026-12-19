@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material interior: sintético
-- No impermeable
-- Material exterior: poliéster
 - Suela: goma
+- No impermeable
+- Material interior: sintético
+- Material exterior: poliéster
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0B4NVT9MM{{</world>}}

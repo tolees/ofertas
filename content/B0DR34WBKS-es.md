@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- La montura RXable permite la adaptación de lentes graduadas.
 - Este modelo es M
 - La sofisticada forma cat-eye proporciona un look femenino y distintivo
+- La montura RXable permite la adaptación de lentes graduadas.
 - Las lentes combinan con los colores de la montura.
 - Diseñado con acetato sensible a los rayos UV, el color cambia cuando se expone a la luz ultravioleta.
 

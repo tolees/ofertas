@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Pliegue de movimiento en la espalda para mayor comodidad
-- Protección fiable contra la radiación solar intensa
 - Bolsillo en el pecho con botón
+- Protección fiable contra la radiación solar intensa
 - Tratada con HeiQ Fresh: tecnología natural que reduce los malos olores
+- Pliegue de movimiento en la espalda para mayor comodidad
 - Ligera y de secado rápido
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

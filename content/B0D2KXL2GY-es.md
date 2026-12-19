@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Zapatos gordos.
 - Zapatillas maxi con líneas de diseño debossed.
 - Suela exterior de doble densidad.
+- Zapatos gordos.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D2KXL2GY{{</world>}}

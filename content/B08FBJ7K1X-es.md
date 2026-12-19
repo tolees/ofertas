@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Forro de tela suave
 - Material: cuero nubuck
+- Forro de tela suave
 - Suela flexible
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

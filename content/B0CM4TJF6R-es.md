@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Made with our world-famous and bestselling Smart 36 Flex
-- Smart 36 Flex stretches vertically and horizontally for maximum flexibility and movement
+- Features Hidden Security Pockets with a concealed zipper and coin compartment
 - Zip fly
 - Skinny Fit
+- Smart 36 Flex stretches vertically and horizontally for maximum flexibility and movement
 - Smart 36 Flex California Khaki Skinny
-- Features Hidden Security Pockets with a concealed zipper and coin compartment
+- Made with our world-famous and bestselling Smart 36 Flex
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CM4TJF6R{{</world>}}

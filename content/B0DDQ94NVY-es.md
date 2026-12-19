@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tecnología Goga Mat
 - Lavable a máquina
 - Plantilla Goga Mat contorneada
+- Tecnología Goga Mat
 - Ultra Go
 
 [🛒 Comprar!!!]({{< param buyurl >}})

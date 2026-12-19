@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- La siguiente información se aplica a cada unidad del paquete
-- Lavables de tejidos y superficies no porosas
 - Ceras redondas y envueltas individualmente con papel protector
+- La siguiente información se aplica a cada unidad del paquete
 - Fórmula lavable de manos y de la mayor parte de tejidos y superficies no porosas
 - Colores vivos y cubrientes
 - 12 tonalidades
+- Lavables de tejidos y superficies no porosas
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0G4XVHRL5{{</world>}}

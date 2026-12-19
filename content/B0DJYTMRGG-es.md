@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Ribete elástico en el cuello
 - Bolsillos con cremallera
 - Ribete elástico en puños y dobladillo.
-- Ribete elástico en el cuello
 - Fabricado con contenido reciclado
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

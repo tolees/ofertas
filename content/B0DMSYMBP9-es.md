@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre de cordones
-- Suela de goma resistente a la abrasión y forro textil
 - Empeine de piel
 - Entresuela de EVA
+- Suela de goma resistente a la abrasión y forro textil
+- Cierre de cordones
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DMSYMBP9{{</world>}}

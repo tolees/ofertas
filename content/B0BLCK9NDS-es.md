@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- PUMA Marca en el talón
-- Perforaciones en la puntera
 - PUMA Tira de forma en los lados medial y lateral
+- Perforaciones en la puntera
+- PUMA Marca en el talón
 - Plantilla Step-in
 
 [🛒 Comprar!!!]({{< param buyurl >}})

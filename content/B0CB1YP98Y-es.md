@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Proporciona comodidad
+- Bolsillos traseros con ribete
 - Bordado gráfico de G-Star RAW encima del bolsillo trasero
 - Bragueta de cremallera
-- Bolsillos traseros con ribete
 - Bolsillos insertados, bolsillo oculto por dentro de la cintura, bolsillo para monedas desplazado hacia delante
 
 [🛒 Aquí!!!]({{< param buyurl >}})

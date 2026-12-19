@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - POLÍMEROS ELÁSTICOS: Rodean las fibras capilares para estabilizar y dar volumen durante el secado con secador.
 - APORTA VOLUMEN: Para un cabello con más cuerpo, brillo y ligereza.
-- CHAMPÚ: Champú que aporta volumen y brillo al cabello
 - CUIDADO CAPILAR: Champú capilar con grandes resultados. El regalo perfecto para el cuidado del cabello.
+- CHAMPÚ: Champú que aporta volumen y brillo al cabello
 - FÓRMULA ENERGIZANTE: Con extracto de algodón, pantenol y provitamina B5 para un cabello profundamente cuidado.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

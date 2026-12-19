@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Parte superior de malla y sintética con cordones elásticos
 - Skechers Espuma viscoelástica refrigerada por aire
+- Parte superior de malla y sintética con cordones elásticos
 - Skechers Detalle del logotipo
 
 [🛒 Visítala!!!]({{< param buyurl >}})

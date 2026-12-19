@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Eso significa que si uno establece un objetivo, ayudaremos a aplastarlo
-- Buena calidad y rendimiento
 - Under Armour La misión de la camiseta es simple: hacer que una sea mejor
+- Buena calidad y rendimiento
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BGVRQSDN{{</world>}}

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ideal para preparación de alimentos, no transmite sabores ni olores.
-- Fácil de limpiar. No es apto para lavavajillas.
-- Dimensiones: 20 cm / 7,5 cm(h).
-- Bol cónico GARINOX fabricado en acero inoxidable de alta calidad con acabado brillante.
 - Capacidad: 1,4 L.
+- Fácil de limpiar. No es apto para lavavajillas.
+- Bol cónico GARINOX fabricado en acero inoxidable de alta calidad con acabado brillante.
+- Dimensiones: 20 cm / 7,5 cm(h).
+- Ideal para preparación de alimentos, no transmite sabores ni olores.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B000SLZ18C{{</world>}}

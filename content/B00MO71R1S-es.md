@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- El regalo perfecto para el día de San Valentín
-- Calcetines hasta Rodilla con las siguientes características:
 - Básicos, Nu Goth, Ocasiones Especiales, Pastel Goth, Ropa de Calle, Steampunk
+- Calcetines hasta Rodilla con las siguientes características:
+- El regalo perfecto para el día de San Valentín
 - Calcetines largos || Longitud: || altura de la cintura: normal
 - Ajuste : Regular
 

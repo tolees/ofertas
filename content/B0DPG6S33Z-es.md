@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Neck:__ Mock Necck
 - Ajuste: __ Relax Fit
-- Sleeves: __ Sleeves largas
 - Colección Mainline
+- Sleeves: __ Sleeves largas
+- Neck:__ Mock Necck
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DPG6S33Z{{</world>}}

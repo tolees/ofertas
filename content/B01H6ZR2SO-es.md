@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre: Sin cordones
-- Composición: Sintético
 - Material exterior: Espuma
-- Material de la suela: EVA
 - Tipo de tacón: Plano
+- Composición: Sintético
+- Cierre: Sin cordones
+- Material de la suela: EVA
 - Revestimiento: Sin forro
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Correas Matlite suaves y flexibles
-- Base ligera Croslite
 - Perfil de plantilla elevado
+- Base ligera Croslite
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DNN3NW4Y{{</world>}}

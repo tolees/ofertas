@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Provides comfort
 - Lightweight fabric
 - Shirt collar
-- Long sleeves
 - Button fly
-- Provides comfort
+- Long sleeves
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D8WMRSGN{{</world>}}

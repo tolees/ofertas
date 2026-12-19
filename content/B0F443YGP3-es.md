@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Estampado : Estampa en la parte delantera del producto, Estampado con pigmentos para un acabado delicado en los tejidos más ligeros
 - Manga : Manga larga
 - Corte : Corte relaxed
-- Artículo : Sudadera
+- Estampado : Estampa en la parte delantera del producto, Estampado con pigmentos para un acabado delicado en los tejidos más ligeros
 - Cuello : Cuello redondo
+- Artículo : Sudadera
 - Mangas : Sisa en disminución
 
 [🛒 Aquí!!!]({{< param buyurl >}})

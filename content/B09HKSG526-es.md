@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Perneras ajustadas
 - 70% algodón / 30% poliéster (reciclado)
 - Puños de canalé
-- Bolsillos en las costuras laterales
-- Perneras ajustadas
 - Puños de canalé
+- Bolsillos en las costuras laterales
 - Corte clásico con cintura de talle medio
 - Apoya a Better Cotton Initiative
 

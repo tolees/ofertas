@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Parte de malla
+- Mediasuela Cloudfoam
 - Horma clásica
 - Forro textil
-- Mediasuela Cloudfoam
 - Cierre de cordones
 
 [🛒 Visítala!!!]({{< param buyurl >}})

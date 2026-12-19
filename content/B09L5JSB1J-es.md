@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Parte superior de cuero con empeine perforado
-- Entresuela y suela de goma
-- Líneas verticales más anchas en el talón.
-- Franja característica de PUMA en los lados medial y lateral
 - Logotipo de PUMA Cat en el talón
+- Líneas verticales más anchas en el talón.
+- Entresuela y suela de goma
+- Franja característica de PUMA en los lados medial y lateral
+- Parte superior de cuero con empeine perforado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09L5JSB1J{{</world>}}

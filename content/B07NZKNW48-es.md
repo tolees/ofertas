@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Entresuela ligera y flexible que absorbe los golpes
-- Suela de tracción de goma flexible
 - Diseño deportivo con cordones
+- Suela de tracción de goma flexible
+- Entresuela ligera y flexible que absorbe los golpes
 - Malla mono suave y transpirable y parte superior de cuero
 
 [🛒 Aquí!!!]({{< param buyurl >}})

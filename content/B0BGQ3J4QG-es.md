@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Cómodo jersey de algodón y poliéster
 - Sudadera con capucha
 - Logotipo ROXY en lámina en la parte delantera
 - Bolsillos tipo canguro en la parte delantera
-- Cómodo jersey de algodón y poliéster
 - RIB en las mangas y en la parte inferior
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Envasado en atmósfera protectora para mantener su frescura.
-- Envase Resellable
-- Información sobre Reciclaje (ver Reverso del Envase)
 - Cacahuetes, Almendras, Avellanas, Anacardos y Nueces Pecanas Tostados y Salados
+- Envase Resellable
+- Envasado en atmósfera protectora para mantener su frescura.
 - Perfecto para picar
+- Información sobre Reciclaje (ver Reverso del Envase)
 - Alto en Fibra y Fuente de Proteína
 - Apto para dietas vegetarianas y veganas.
 

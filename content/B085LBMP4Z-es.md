@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'RENPHO Bascula WiFi y Bluetooth con App 13 Mediciones Composición Corporal | Pesos Fitness con Peso Grasa Corporal IMC Masa Muscular Alta Precisión Múltiples Usuarios Uso Doméstico Elis Aspire'
-date: 2026-12-13 22:26:27
+date: 2026-12-18 10:31:51
 image: 'https://m.media-amazon.com/images/I/41K7qP50f6L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B085LBMP4Z/?tag=tolees-21'
 descuento: '35.16'
-average: '32.140714285714289'
+average: '31.364375000000003'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

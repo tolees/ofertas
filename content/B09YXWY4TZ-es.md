@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Entresuela de goma
 - Cierre de gancho y bucle
-- Franja característica de PUMA en los lados medial y lateral
 - Parte superior de cuero sintético
+- Franja característica de PUMA en los lados medial y lateral
 - Suela de goma
 
 [🛒 Comprar!!!]({{< param buyurl >}})

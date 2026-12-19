@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Tristar Sandwichera Grill 2 Sándwiches Placas Antiadherentes 750 W | Bloqueo de seguridad Apta para camping Almacenamiento vertical Compartimento para cable SA-3050'
-date: 2026-12-16 22:56:26
+date: 2026-12-18 06:08:18
 image: 'https://m.media-amazon.com/images/I/31qksx+m4hL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B00GSLVV7G/?tag=tolees-21'
 descuento: '44.83'
-average: '13.5843373493977'
+average: '13.537176470588342'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

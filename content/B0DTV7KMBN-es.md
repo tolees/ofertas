@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Desigual
-- Estampado a rayas
-- Fit: Regular
 - Combinación de colores
-- Cuello: Redondo
+- Desigual
 - Manga: Larga
+- Fit: Regular
+- Estampado a rayas
+- Cuello: Redondo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DTV7KMBN{{</world>}}

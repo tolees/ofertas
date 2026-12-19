@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Decoración del hogar
-- Juegos de velas, Juegos
-- Velas balón y bota de fútbol para decoración
 - Country of origin:spain
-- Velas con base de metal, Accesorios para velas
+- Decoración del hogar
 - Marca:dekora
+- Velas balón y bota de fútbol para decoración
+- Juegos de velas, Juegos
+- Velas con base de metal, Accesorios para velas
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07GY1HLYR{{</world>}}

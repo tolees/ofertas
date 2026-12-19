@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello acolchado y cosido
-- Cierre de cordones para un ajuste cómodo
 - Diseño de ojal actualizado
-- Logotipo de PUMA N° 1 en la lengüeta
+- Cierre de cordones para un ajuste cómodo
 - Superior de cuero
+- Logotipo de PUMA N° 1 en la lengüeta
+- Cuello acolchado y cosido
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09YY6S66R{{</world>}}

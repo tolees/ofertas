@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Cárdigan con las siguientes características:
+- Cardigan chica || Mangas Normales || Color intenso || Material duradero
+- Ajuste : Regular
 - Descubre todas las marcas de EMP!
 - Básicos, Ropa casual, Ropa de Calle
-- Ajuste : Regular
-- Cardigan chica || Mangas Normales || Color intenso || Material duradero
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07W6TZR4D{{</world>}}

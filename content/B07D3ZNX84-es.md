@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Victoria Cerveza - Paquete de 24 x 330 ml - Total: 7920 ml el packaging puede variar'
-date: 2026-12-16 18:21:38
+date: 2026-12-18 10:42:32
 image: 'https://m.media-amazon.com/images/I/41xAUAMld2L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07D3ZNX84/?tag=tolees-21'
 descuento: '39.29'
-average: '12.837162162162151'
+average: '12.821409395973145'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

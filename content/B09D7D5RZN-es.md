@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cierre de metal de alta
-- La mejor piel de vacuno
-- Longitud hasta 170 cm
 - Ancho: aprox. 4 cm
+- La mejor piel de vacuno
+- Cierre de metal de alta
+- Longitud hasta 170 cm
 - Se puede acortar tú mismo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

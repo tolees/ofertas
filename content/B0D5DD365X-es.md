@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Extras: por defecto
-- Forro: por defecto
-- Marca: Hummel
-- Género: Pelota
 - Equipo: default
+- Género: Pelota
+- Extras: por defecto
+- Marca: Hummel
+- Forro: por defecto
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D5DD365X{{</world>}}

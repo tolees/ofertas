@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- 21 tonos diferentes
-- Labial líquido con acabado mate
-- Formula duradera, no mancha ni transfiere el color
 - Color intenso y de larga duración
+- Formula duradera, no mancha ni transfiere el color
+- 21 tonos diferentes
 - Aplicador único fino y preciso adecuado para perfilar
+- Labial líquido con acabado mate
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08FND7VDD{{</world>}}

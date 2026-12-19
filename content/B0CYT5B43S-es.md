@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Parte superior de malla transpirable
 - AMPLIFOAM para una amortiguación estable
 - Ideal para principiantes y para correr.
-- Parte superior de malla transpirable
 - Suela duradera con buena tracción
 - GEL en el talón para una comodidad que dura todo el día
 

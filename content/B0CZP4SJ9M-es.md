@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre de cremallera
 - correa de hombro extraíble
+- Cierre de cremallera
 - Logotipo frontal
 
 [🛒 Comprar!!!]({{< param buyurl >}})

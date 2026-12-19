@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Logo de archivo y logotipo enmarcado
 - Plantilla moldeada para confort
 - Parte encima de piel suave
+- Logo de archivo y logotipo enmarcado
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B01N0L7DSR{{</world>}}

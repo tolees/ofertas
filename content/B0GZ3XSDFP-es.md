@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Star Wars Galactic Racer Deluxe XSRX'
-date: 2026-12-17 15:10:02
+date: 2026-12-18 20:45:37
 image: 'https://m.media-amazon.com/images/I/41tcD8GuUQL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

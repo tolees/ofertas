@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Producto nuevo y auténtico. Somos un vendedor autorizado de Levis.
 - Ver descripción del producto más abajo para más información.
+- Producto nuevo y auténtico. Somos un vendedor autorizado de Levis.
 - Levis Blue 501 - Pantalones vaqueros
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- ---
 - Elástico en 2 direcciones
-- Suave
-- Transpirable
 - Salewas pantalones softshell Durastretch para hombre, ligeros, de secado rápido y resistentes a la abrasión, para speed hiking. Los pantalones están disponibles en modelo largo, regular y corto
+- ---
+- Transpirable
 - Repele el agua
+- Suave
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CGLR2PYX{{</world>}}

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ajuste regular
-- Etiqueta roja clásico de Levis
-- Óptimoes de Levis
-- Tejido material suave y cómodo
 - Lote de 3 camisetas
+- Óptimoes de Levis
+- Etiqueta roja clásico de Levis
+- Tejido material suave y cómodo
+- Ajuste regular
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07J6H29JJ{{</world>}}

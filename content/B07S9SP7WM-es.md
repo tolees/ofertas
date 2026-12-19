@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Suela de goma que no deja marcas para mayor agarre
 - PUMA Marca en la lengüeta
+- Suela de goma que no deja marcas para mayor agarre
 - Parte superior textil a base de malla
 - Entresuela de EVA para mayor comodidad
 

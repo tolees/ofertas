@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tenis monocromáticos con cordones y detalle de cremallera de un cuarto
 - Lavable a máquina
 - Plantilla de espuma viscoelástica refrigerada por aire
+- Tenis monocromáticos con cordones y detalle de cremallera de un cuarto
 - Cremallera lateral
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

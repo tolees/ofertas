@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Perfecto para el trabajo y el tiempo libre
 - Tejido de algodón puro
-- Cierre de botón
 - Fácil de combinar
+- Cierre de botón
 - Polo clásico de Gant
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

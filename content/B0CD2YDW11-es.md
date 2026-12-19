@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - COLECCIÓNALOS TODOS: Hay seis peluches Eggzania Mini Mania y seis Yolkies a juego para coleccionar.
-- ACCESORIOS PARA LLEVAR: ¡Descubre tu pulsera Eggzania dentro de tu huevo Yolkie!
-- DIEZ SORPRESAS POR DESCUBRIR: ¡Rainbocorns Eggzania contiene más de diez sorpresas insuperables!
-- YOLKIES: Nuevos en Rainboville, estos divertidos Rainbocorns de tamaño pequeño son los amigos de bolsillo perfectos.
 - DESPEGA Y DESCUBRE: Despega el corazón de tu Rainbocorn para descubrir lo que ama.
+- ACCESORIOS PARA LLEVAR: ¡Descubre tu pulsera Eggzania dentro de tu huevo Yolkie!
+- YOLKIES: Nuevos en Rainboville, estos divertidos Rainbocorns de tamaño pequeño son los amigos de bolsillo perfectos.
+- DIEZ SORPRESAS POR DESCUBRIR: ¡Rainbocorns Eggzania contiene más de diez sorpresas insuperables!
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CD2YDW11{{</world>}}

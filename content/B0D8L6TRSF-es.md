@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- 1 correa bandolera ajustable y extraíble 1 correa de hombro
 - 184 נ127 נ178 cm (largo נancho נalto)
 - Material interior: poliuretano
 - Detalle del interior: 1 bolsillo deslizante
-- 1 correa bandolera ajustable y extraíble 1 correa de hombro
 - Bandolera cubo pequeña de piel
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

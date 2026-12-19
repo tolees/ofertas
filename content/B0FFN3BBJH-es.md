@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Marca "New Balance" en el cuello del talón
-- Etiqueta tejida en la lengüeta
 - punta perforada
+- Etiqueta tejida en la lengüeta
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FFN3BBJH{{</world>}}

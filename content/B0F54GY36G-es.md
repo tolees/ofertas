@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Corte clásico
 - Talle medio
-- 100% algodón
-- Cintura elástica con cordón
 - Mínima cantidad de costuras
+- Cintura elástica con cordón
+- 100% algodón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F54GY36G{{</world>}}

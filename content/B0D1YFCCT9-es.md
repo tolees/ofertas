@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Cierre con cordones
 - Diseño bajo
 - Suela de goma
-- Cierre con cordones
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D1YFCCT9{{</world>}}

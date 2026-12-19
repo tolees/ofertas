@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Streamlined design with multi-zone traction
-- High-performance shoe
-- Breathable mesh
 - QuickDry mesh
+- Breathable mesh
+- High-performance shoe
 - Flexible rubber outsole
 
 [🛒 Visítala!!!]({{< param buyurl >}})

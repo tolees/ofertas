@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Solgar Vitamina B12 1000 mcg Cianocobalamina | 250 Comprimidos | Sublinguales sabor cereza · Reduce el cansancio · Favorece el sistema nervioso'
-date: 2026-12-11 23:16:29
+date: 2026-12-18 22:03:38
 image: 'https://m.media-amazon.com/images/I/41vwOr82ExL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B00020IAPA/?tag=tolees-21'
 descuento: '42.89'
-average: '23.001860465116238'
+average: '22.789777777777736'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

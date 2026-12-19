@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Mallas de fitness hechas de una tela suave sin consturas
-- El logo bordado y los detalles deportivos hacen de estos pantalones deportivos un verdadero clásico
-- Hummel es sinónimo de ropa deportiva escandinava de alta calidad caracterizada por su diseño deportivo y sencillo con aspecto elegante disponible en colores modernos.
 - Los leggings están hechos de un tejido suave y a la vez resistente
+- El logo bordado y los detalles deportivos hacen de estos pantalones deportivos un verdadero clásico
+- Mallas de fitness hechas de una tela suave sin consturas
+- Hummel es sinónimo de ropa deportiva escandinava de alta calidad caracterizada por su diseño deportivo y sencillo con aspecto elegante disponible en colores modernos.
 - Diseño y logotipo con aspecto deportivo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

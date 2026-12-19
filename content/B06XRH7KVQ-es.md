@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Protege suelos de cerámica y parquet de las ralladuras provocadas por el movimiento de sillasy muebles
 - Deslizadores de fieltro en rollos. Espesor: 2,5 - 3 mm
+- Protege suelos de cerámica y parquet de las ralladuras provocadas por el movimiento de sillasy muebles
 - Adhesivo: Transfer acrílico de alta adherencia
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Sintético
 - Goma
+- Sintético
 - Sin cierre
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

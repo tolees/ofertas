@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cremallera trasera
 - Aberturas en la parte inferior en ambos lados
+- Cremallera trasera
 - Impresión completa
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

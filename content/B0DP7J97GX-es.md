@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Tenis de malla Gore And Strap
 - Skech-Lite
 - Cierre adaptable
-- Tenis de malla Gore And Strap
 - Lavable a máquina
 
 [🛒 Visítala!!!]({{< param buyurl >}})

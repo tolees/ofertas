@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- La tecnología de absorción de la humedad te mantiene seco y fresco
-- Cuello oculto plano
 - Algodón suave y transpirable
+- La tecnología de absorción de la humedad te mantiene seco y fresco
 - Costuras resistentes
 - Sin etiquetas para evitar la irritación
+- Cuello oculto plano
 - Longitud clásica para ajustarla fácilmente por dentro de los pantalones
 
 [🛒 Comprar!!!]({{< param buyurl >}})

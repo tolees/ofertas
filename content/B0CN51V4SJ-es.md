@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre de rosca con boquilla retráctil
 - Capacidad: 0,5 l
+- Cierre de rosca con boquilla retráctil
 - Dimensiones: 23,5 cm x 7 cm
 - 100% polietileno
 

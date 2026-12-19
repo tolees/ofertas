@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tipo de tacón: Plano
-- Revestimiento: Tela
-- Material exterior: Cuero
 - Precio mínimo ofrecido por este vendedor en los 30 días anteriores a la oferta: 53.9€
+- Revestimiento: Tela
+- Tipo de tacón: Plano
+- Material exterior: Cuero
 - Material de la suela: Goma
 - Cierre: Cordones
 

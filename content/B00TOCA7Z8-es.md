@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Hidratante y reafirmante
 - Nutritiva
+- Hidratante y reafirmante
 - Para piel madura
 
 [🛒 Aquí!!!]({{< param buyurl >}})

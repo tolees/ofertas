@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Polo de manga larga con doble botón en piqué con tinte para prendas
 - Cuello y puños en tejido de concha
 - Marca bordada en el pecho en contraste
-- Polo de manga larga con doble botón en piqué con tinte para prendas
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DS6H16JG{{</world>}}

@@ -32,8 +32,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 - Color: Liso
 - Manga: Larga
 - Desigual
-- Bolsillos delanteros
 - Cuello: Mao
+- Bolsillos delanteros
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DW9GC9MG{{</world>}}

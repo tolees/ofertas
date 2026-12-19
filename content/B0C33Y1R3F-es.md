@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Ligeras
-- Puma Marca:
 - Plantilla Softfoam
+- Puma Marca:
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C33Y1R3F{{</world>}}

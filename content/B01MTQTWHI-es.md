@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Union del cacao con dulce regaliz, jenjibre picante
 - Mezcla de especias chai tradicional con cascara de cacao
+- Union del cacao con dulce regaliz, jenjibre picante
 - Cascara cacao, canela, regaliz, algarroba, cebada malteada cacao magro, cardamomo, jengibre, clavo, pimienta negra, ext. Vainilla
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

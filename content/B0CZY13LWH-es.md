@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre con botón y cremallera
 - Pantalón vaquero corto
+- Cierre con botón y cremallera
 - Trabillas para cinturón
 
 [🛒 Aquí!!!]({{< param buyurl >}})

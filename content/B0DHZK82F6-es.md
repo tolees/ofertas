@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Horma clásica
+- Forro textil
 - Cierre de cordones con correa superior autoadherente
-- Suela Adiwear
 - Empeine de malla
 - Refuerzo de goma en el talón
-- Forro textil
+- Horma clásica
+- Suela Adiwear
 - Amortiguación LIGHTMOTION
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

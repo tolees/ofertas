@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Philips cabezales de afeitado originales - Alto rendimiento autoafilables | Compatibles con las afeitadoras Philips Serie i9000 9000 y 8000. Sustituyen a SH91/50 y al pack triple SH93/50'
-date: 2026-12-16 11:20:39
+date: 2026-12-18 15:51:02
 image: 'https://m.media-amazon.com/images/I/51ybMZkQZ8L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

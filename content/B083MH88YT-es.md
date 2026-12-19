@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cinturilla de canalé elástica con cierre de cordón
 - Bolsillos laterales con cremallera
+- Cinturilla de canalé elástica con cierre de cordón
 - Extremo de la pierna con cremallera
 - Ajuste que se estrecha
 - Material funcional ligero

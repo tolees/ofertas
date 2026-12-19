@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cuello de solapa y cuello en V
 - Bolsillos laterales
 - Tira de botones
+- Cuello de solapa y cuello en V
 - Material de fácil cuidado y forrado
 
 [🛒 Aquí!!!]({{< param buyurl >}})

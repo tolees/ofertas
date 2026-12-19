@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- ✓ Botones multifunción para reproducción y controles de llamada.
 - ✓ Toma auxiliar con cable mini Jack incluido.
 - El Altavoz portátil Wifi y Bluetooth BSL-miniPRO. Sistema Altavoz 2.1. de 10W de potencia. Dos altavoces activos y un radiador pasivo para proporcionar un sonido espectacular.
 - ✓ Manos libres con micrófono integrado, compatible con gran variedad de dispositivos como smartphones.
-- ✓ Botones multifunción para reproducción y controles de llamada.
 - ✓ Batería de larga duración alimentada por cable mini USB incluido.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

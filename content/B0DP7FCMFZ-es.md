@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Lavable a máquina
 - Fabricado con materiales 100 % veganos
-- Malla diseñada con cordones
 - Espuma viscoelástica refrigerada por aire
+- Malla diseñada con cordones
 - Ajuste ancho
 
 [🛒 Visítala!!!]({{< param buyurl >}})

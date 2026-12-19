@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Manga : Manga larga
+- Corte : Corte regular
 - Artículo : Jersey de punto
 - Cuello : Cuello redondo
-- Corte : Corte regular
+- Manga : Manga larga
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07C2CF6TT{{</world>}}

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Lengua de espuma visible
 - Puntera de goma asimétrica
+- Lengua de espuma visible
 - Texto "New Balance" en ángulo en la lengüeta del talón
-- Entresuela de EVA
 - Suela ancha con relieve y logotipo con texto.
+- Entresuela de EVA
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B099T8ZPBL{{</world>}}

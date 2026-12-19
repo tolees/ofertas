@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'DKNY Hombres Camiseta de Manga Larga Negro/Blanco/Gris Paquete de 3 Grande'
-date: 2026-12-15 12:36:21
+date: 2026-12-18 16:36:19
 image: 'https://m.media-amazon.com/images/I/31TJshx5BAL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CL71JWGC/?tag=tolees-21'
 descuento: '55.95'
-average: '33.745'
+average: '33.014285714285713'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

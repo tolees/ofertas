@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Bajo en curva y mangas enrollables
-- Punto canalé en el cuello
 - Punto jersey de algodón ligero
+- Punto canalé en el cuello
 - Cuello con escote redondo abierto
 - Corte normal, clásico, cómodo
 

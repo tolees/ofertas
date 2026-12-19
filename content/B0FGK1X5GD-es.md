@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Vestido sin mangas de la colección mujer
 - Colección primavera-verano
-- 92 % poliéster, 8 % elastano
 - Color: Azul
 - Hecho en: Marruecos
+- 92 % poliéster, 8 % elastano
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FGK1X5GD{{</world>}}

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Empeine textil
 - Cordones
-- Mediasuela DREAMSTRIKE
+- Empeine textil
 - Horma clásica
+- Mediasuela DREAMSTRIKE
 - Plantilla textil
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Proporciona comodidad
 - Cierre de botones
 - Un ajuste cómodo
+- Proporciona comodidad
 - Cuello de polo
 - Una mirada original
 

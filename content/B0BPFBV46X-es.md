@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Consejo con protección con forma
-- Zapato de tenis
 - Rebote pro intersuola
+- Zapato de tenis
+- Consejo con protección con forma
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BPFBV46X{{</world>}}

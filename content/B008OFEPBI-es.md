@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Conector tipo A Macho y Micro USB tipo B Macho
-- Longitud del cable 0.8 m
 - Cable USB 2.0 adecuado para móviles y cámaras digitales
+- Longitud del cable 0.8 m
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B008OFEPBI{{</world>}}

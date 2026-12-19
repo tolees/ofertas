@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Serie de animación japonesa
 - Acción
-- Shonen
-- Dragon Ball
 - Aventuras
+- Dragon Ball
+- Shonen
+- Serie de animación japonesa
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08PX93Z3C{{</world>}}

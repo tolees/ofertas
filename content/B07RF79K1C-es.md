@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Pintar y dormir la misma noche.
-- Pintura ecológica.
 - Acabado mate muy lavable
 - Interior
+- Pintar y dormir la misma noche.
+- Pintura ecológica.
 - Gran rendimiento más de 10 metros cuadrados por litro y mano.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

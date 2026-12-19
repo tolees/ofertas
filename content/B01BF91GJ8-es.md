@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Abanderado Camiseta de manga larga cuello redondo Térmico Termaltech x1 | Genera y retiene calor tejido fino ligero ideal para deportes de exterior máxima comodidad para hombre'
-date: 2026-11-29 15:35:09
+date: 2026-12-18 13:32:27
 image: 'https://m.media-amazon.com/images/I/311kSfYQekL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B01BF91GJ8/?tag=tolees-21'
 descuento: '68.03'
-average: '12.690000000000001'
+average: '11.923333333333334'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

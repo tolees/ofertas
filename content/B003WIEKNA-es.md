@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Tiene un aroma cremoso con toques de mantequilla, y un sabor dulce afrutado
 - Color oro profundo e intenso
 - Sabor a frutas dulces y especias delicadas
-- Tiene un aroma cremoso con toques de mantequilla, y un sabor dulce afrutado
 - Adecuado como regalo
 - Se puede servir solo o como base para cócteles
 

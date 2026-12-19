@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Forro textil
 - Horma clásica
 - Empeine textil
-- Forro textil
 - Suela de goma
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

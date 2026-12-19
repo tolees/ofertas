@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Fiel a la talla
 - Forro textil
+- Fiel a la talla
 - La parte superior contiene al menos un 50% de material reciclado
 - Parte superior de piel sintética
 - Suela de goma cosida

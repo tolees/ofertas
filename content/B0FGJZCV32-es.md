@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Colección primavera-verano
-- Hecho en: Rumania
-- Color: Naranja
-- 88 % viscosa, 12 % poliamida
 - Vestido sin mangas de la colección mujer
+- Colección primavera-verano
+- Color: Naranja
+- Hecho en: Rumania
+- 88 % viscosa, 12 % poliamida
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FGJZCV32{{</world>}}

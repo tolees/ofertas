@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Mina protegida contra la rotura por el proceso de encolado SV
-- Graduación HB
 - Forma triangular ergonómica
-- Barniz ecológico a base de agua
+- Graduación HB
 - Zona de agarre suave a base de puntos de realce antideslizantes
+- Barniz ecológico a base de agua
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0017HEUFG{{</world>}}

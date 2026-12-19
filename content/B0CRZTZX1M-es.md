@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ribete elástico con el logotipo en el bajo
-- Proporciona comodidad
-- Una mirada original
-- Tirantes y escote ribeteados
 - Espalda de nadador
+- Ribete elástico con el logotipo en el bajo
+- Una mirada original
+- Proporciona comodidad
+- Tirantes y escote ribeteados
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CRZTZX1M{{</world>}}

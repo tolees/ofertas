@@ -1,19 +1,19 @@
 ---
 layout: post
-title: 'Blink Soporte cableado con focos y dos cámaras Mini 2K+ última gen. – seguridad inteligente cableada 3000 lúmenes vídeo 2K cobertura de 180°. 2 cámaras + 1 soporte negro'
-date: 2026-09-30 04:50:42
+title: 'Blink Cámara con foco cableada Arc 2K+ con 2 cámaras Mini 2K+ y soporte | Cámara de seguridad inteligente audio bidireccional visión nocturna detección de movimiento compatible con Alexa'
+date: 2026-12-19 03:20:32
 image: 'https://m.media-amazon.com/images/I/21C3L4iPwkL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B0GSH67WFW-es Blink Soporte cableado con focos y dos cámaras Mini 2K+...'
+slug: 'B0GSH67WFW-es Blink Cámara con foco cableada Arc 2K+ con 2 cámaras Mini...'
 sku: 'B0GSH67WFW-es'
 tags: [ '🇪🇸', ]
 actualPrice: 59.99 EUR
 currency: EUR
 price: 59.99
 comparePrice: 149.99 EUR
-prodname: 'Blink Soporte cableado con focos y dos cámaras Mini 2K+ última gen. – seguridad inteligente cableada 3000 lúmenes vídeo 2K cobertura de 180°. 2 cámaras + 1 soporte negro'
+prodname: 'Blink Cámara con foco cableada Arc 2K+ con 2 cámaras Mini 2K+ y soporte | Cámara de seguridad inteligente audio bidireccional visión nocturna detección de movimiento compatible con Alexa'
 country: 'es'
 flag: '🇪🇸'
 brand: ''

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Pequeña marca en la manga; ajuste regular
 - Marca en el interior de la solapa central
+- Pequeña marca en la manga; ajuste regular
 - Polo de piqué liso, cuello y puños acanalados con detalle de contraste
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Este producto es original Levis
-- Diseño de cinco bolsillos
 - Corte ajustado en los muslos
+- Este producto es original Levis
 - Con apertura de pierna pitillo
+- Diseño de cinco bolsillos
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07RYMQ19Y{{</world>}}

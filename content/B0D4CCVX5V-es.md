@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tenis de malla elástica y correa con pintura en la entresuela con bolsa de aire en el talón
 - Cierre adaptable
+- Tenis de malla elástica y correa con pintura en la entresuela con bolsa de aire en el talón
 - Skech-Air
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

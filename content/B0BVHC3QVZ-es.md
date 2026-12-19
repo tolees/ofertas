@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Garantía internacional de 2 años
-- GOLD/DARK BLUE SHADED
 - NO
+- GOLD/DARK BLUE SHADED
+- Garantía internacional de 2 años
 - Talla 63/12/145
 
 [🛒 Aquí!!!]({{< param buyurl >}})

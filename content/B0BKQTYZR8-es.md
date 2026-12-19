@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ropa de abrigo
 - En talle mediano
+- Ropa de abrigo
 - En color azul
 
 [🛒 Aquí!!!]({{< param buyurl >}})

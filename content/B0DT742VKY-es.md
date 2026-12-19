@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Logotipo icónico de Nike.
-- Ajuste regular para facilitar el movimiento.
-- Ideal para uso casual o actividades ligeras.
-- Tejido de material suave para mayor comodidad.
 - Diseño clásico de cuello redondo
+- Ajuste regular para facilitar el movimiento.
+- Tejido de material suave para mayor comodidad.
+- Ideal para uso casual o actividades ligeras.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DT742VKY{{</world>}}

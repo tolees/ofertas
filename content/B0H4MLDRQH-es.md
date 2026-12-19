@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Adecuado para sesiones de entrenamiento diarias y competiciones.
 - Diseño ligero para una carrera más eficiente.
 - Sistema de ventilación optimizado para mantener los pies frescos.
+- Adecuado para sesiones de entrenamiento diarias y competiciones.
 - Entresuela de EVA para una amortiguación óptima.
 - Suela exterior de goma resistente que proporciona una excelente tracción en diversas superficies.
 

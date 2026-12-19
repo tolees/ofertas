@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Forro textil
 - Un zapato resistente con velcro y materiales reciclados
+- Forro textil
 - Corte regular
 - Material exterior de malla de celda cerrada
 

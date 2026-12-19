@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Código de vestimenta: informal
 - Cómodo y práctico
-- Patrón: el diseño de la marca es visible
 - Temporada: Todas las estaciones
+- Patrón: el diseño de la marca es visible
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BG38SFCQ{{</world>}}

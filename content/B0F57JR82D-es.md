@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Logotipo impreso en la parte delantera
-- Camiseta delgada de manga corta
 - 95% algodón, 5% elastano
+- Camiseta delgada de manga corta
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F57JR82D{{</world>}}

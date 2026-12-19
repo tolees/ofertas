@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Proporciona comodidad
-- Cuello redondo acanalado
 - Manga larga y puños acanalados
+- Cuello redondo acanalado
 - Estampado gráfico de G-Star RAW en la parte delantera
 - Bajo recto
 

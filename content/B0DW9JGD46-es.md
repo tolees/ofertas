@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Fit: Regular
 - Desigual
+- Detalle de lazo en la cintura
 - Cuello: Redondo
 - Estampado floral
-- Detalle de lazo en la cintura
-- Fit: Regular
 - Sin mangas
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

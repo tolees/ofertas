@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'adidas Hombre Squadra 25 Jersey Shirt Team Navy Blue 2/Team Power Red 2 L'
-date: 2026-12-17 09:17:06
+date: 2026-12-18 09:30:58
 image: 'https://m.media-amazon.com/images/I/317LNpsnKgL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

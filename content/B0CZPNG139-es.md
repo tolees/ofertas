@@ -29,11 +29,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Cierre de cremallera y cuello alzado
-- Chaqueta y pantalón: Puños y dobladillo de canalé
-- Corte clásico con talle medio
-- Pantalón: Cintura elástica con cordón
 - Chaqueta y pantalón: Bolsillos frontales
+- Corte clásico con talle medio
 - 100% poliéster (reciclado)
+- Pantalón: Cintura elástica con cordón
+- Chaqueta y pantalón: Puños y dobladillo de canalé
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZPNG139{{</world>}}

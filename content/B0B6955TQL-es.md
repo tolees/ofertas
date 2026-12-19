@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tiene detalles distintivos de la marca
 - Prenda para varones adultos
+- Tiene detalles distintivos de la marca
 - Camiseta de uso diario
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Aberturas laterales
 - Manga corta
-- Cuello redondo
 - Una mirada original
+- Aberturas laterales
+- Cuello redondo
 - Proporciona comodidad
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'adidas Hombre Squadra 25 Training Pants Black/White M'
-date: 2026-12-17 09:04:57
+date: 2026-12-18 09:25:21
 image: 'https://m.media-amazon.com/images/I/21rgTds2LgL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

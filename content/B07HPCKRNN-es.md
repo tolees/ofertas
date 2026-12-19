@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Forro: sintético
 - Material de la suela: caucho
 - Altura del tacón: 10 milímetros
-- Forro: sintético
 - Composición del material: sintético
 - Material exterior: sintético
 - Cierre: encaje

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Sintético
-- Caucho
 - Adjuntar
+- Caucho
 - Plano
+- Sintético
 - Medio
 
 [🛒 Visítala!!!]({{< param buyurl >}})

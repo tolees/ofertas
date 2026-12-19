@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Cuello de camisa
 - Cierre de botones a presión
-- Panel en los hombros, costura con forma en vertical
 - Bolsillos con cierre de botón a presión en el pecho
+- Panel en los hombros, costura con forma en vertical
 - Puño alto, botones a presión
 
 [🛒 Visítala!!!]({{< param buyurl >}})

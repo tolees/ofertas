@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Composición: 92 por ciento de algodón 6 por ciento elastomultiéster 2 por ciento de elastano
-- Jeans Pantalones Largos
-- Ajuste: Slim Straight
 - Instrucciones de cuidado: lavable a máquina
+- Ajuste: Slim Straight
 - Cierre: cremallera y botón
+- Jeans Pantalones Largos
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CLMBXSM4{{</world>}}

@@ -32,10 +32,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 - Corte clásico
 - Protección contra los rayos UV
 - Tecnología de control de olores Polygiene (ingrediente activo: cloruro de plata)
-- 100% poliéster (71% reciclado)
-- CLIMACOOL
-- Contiene al menos un 70% de material reciclado y renovable
 - Tejido Twistknit elástico
+- 100% poliéster (71% reciclado)
+- Contiene al menos un 70% de material reciclado y renovable
+- CLIMACOOL
 - Costuras de los hombros desplazadas hacia atrás
 - Cuello redondo
 

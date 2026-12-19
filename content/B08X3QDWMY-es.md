@@ -29,11 +29,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Bolsillos : Bolsillo en la pechera
-- Manga : Manga larga
 - Cierre : Cierre de botones
+- Artículo : Camisa informal
 - Cuello : Cuello abotonado
 - Corte : Corte regular
-- Artículo : Camisa informal
+- Manga : Manga larga
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08X3QDWMY{{</world>}}

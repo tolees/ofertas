@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello: Redondo
 - Ligeramente largo
-- Color: Liso
-- Fit: Regular
 - Manga: Larga
+- Fit: Regular
+- Color: Liso
+- Cuello: Redondo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DWB5VTVJ{{</world>}}

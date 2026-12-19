@@ -29,11 +29,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Modo de vida : Tradicional
-- Corte : Corte slim
 - Cierre : Cierre de botones
 - Artículo : Camisa
 - Manga : Manga larga
 - Cuello : Cuello de camisa
+- Corte : Corte slim
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0B6BWDLNH{{</world>}}

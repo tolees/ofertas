@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Aberturas laterales
-- Cierre de cremallera
 - Cuello acanalado
-- Costuras en diagonal en la parte delantera
 - Los remaches fijan la manga enrollada
+- Costuras en diagonal en la parte delantera
+- Cierre de cremallera
+- Aberturas laterales
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DK5F4Q6S{{</world>}}

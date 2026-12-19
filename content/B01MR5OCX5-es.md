@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 3. Recommended temperature: 180-210 ℃;
-- 2. No impurities, no clogging
-- 5. Environmental-friendly, Made from starch raw materials derived from renewable plant resources
 - 1. 1kg spool 1.75mm filament PLA in vacuum packing
+- 2. No impurities, no clogging
+- 3. Recommended temperature: 180-210 ℃;
+- 5. Environmental-friendly, Made from starch raw materials derived from renewable plant resources
 - 4. Diameter tolerance +/- 0.02mm
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

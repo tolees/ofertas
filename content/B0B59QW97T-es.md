@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Lavar a mano
 - Marca: Nike
 - Manga corta
-- Lavar a mano
 - Cuello redondo
 
 [🛒 Visítala!!!]({{< param buyurl >}})

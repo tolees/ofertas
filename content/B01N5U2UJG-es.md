@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - ✔️ Frecuencia: 13.56 MHz.
-- ✔️ 5 chips RFID por juego - ideal para las normas de control de acceso corporativo.
 - ✔️ Color: Azul.
+- ✔️ 5 chips RFID por juego - ideal para las normas de control de acceso corporativo.
 - ✔️ Este producto incluye un E-Book que proporciona información útil sobre cómo comenzar su proyecto, ayuda con una configuración rápida y ahorra tiempo en el proceso de configuración. Proporcionamos una serie de ejemplos de aplicación, guías de instalación completas y bibliotecas.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

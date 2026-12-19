@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tienen un diseño elegante
-- Se deslizan cómodamente sobre el papel
+- Con tinta negra y azul
 - Set de dos bolis de colores alegres
 - Ideal como regalo
-- Con tinta negra y azul
+- Se deslizan cómodamente sobre el papel
+- Tienen un diseño elegante
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B074MK18DP{{</world>}}

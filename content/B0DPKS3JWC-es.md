@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Reebok World 70'
-date: 2026-11-10 23:10:32
+date: 2026-12-18 11:53:40
 image: 'https://m.media-amazon.com/images/I/31+ms8inxbL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Hecho con cuerda de sisal y marco de peluche
-- Le ayudará a afilar sus uñas en un entorno controlado
-- Medida: 55 x 35 cm
-- De tacto suave
 - Alfombra-rascador para evitar que nuestro gato rasque los muebles
+- De tacto suave
+- Medida: 55 x 35 cm
+- Le ayudará a afilar sus uñas en un entorno controlado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B01AV9PCKC{{</world>}}

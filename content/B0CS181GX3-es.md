@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Puño con acabado interior elástico
-- Capucha ampliada con parte delantera alzada y cordones ajustables
-- Cierre de cremallera con cortavientos debajo
 - Bolsillos con cremallera detrás de los bolsillos de la cintura con botones a presión
 - Ancho ajustable, cordón elástico en el interior
+- Puño con acabado interior elástico
+- Cierre de cremallera con cortavientos debajo
+- Capucha ampliada con parte delantera alzada y cordones ajustables
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CS181GX3{{</world>}}

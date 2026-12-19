@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Empeine de material sintético
-- Horma clásica
-- Cordones
-- Mediasuela CLOUDFOAM
 - Plantilla textil
+- Cordones
+- Horma clásica
+- Empeine de material sintético
+- Mediasuela CLOUDFOAM
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F2B8L12G{{</world>}}

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- flexible y ligero
 - Material : piel
-- a la moda
 - bailarina plana con perfodados y tachas
+- a la moda
+- flexible y ligero
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DTYSMGQC{{</world>}}

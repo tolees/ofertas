@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Mate
-- 0,5L
+- No Apto Microondas
 - Apto lavavajillas , Para un uso duradero recomendado lavado y secado a mano
 - Libre de bpa , Térmico frío calor 12 horas , Doble pared
-- No Apto Microondas
+- 0,5L
+- Mate
 - tapón antifugas , diseño moderno y atemporal
 
 [🛒 Aquí!!!]({{< param buyurl >}})

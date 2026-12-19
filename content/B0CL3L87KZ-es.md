@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Talle alto
-- Cierre de cremallera y cuello alzado
-- 53% algodón / 47% poliéster (reciclado)
 - Chaqueta de corte entallado y pantalón de corte clásico
+- Cierre de cremallera y cuello alzado
 - Chaqueta con puños de canalé y dobladillo elástico
+- 53% algodón / 47% poliéster (reciclado)
+- Talle alto
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CL3L87KZ{{</world>}}

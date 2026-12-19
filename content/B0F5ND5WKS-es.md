@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Suela reforzada para mayor durabilidad.
 - DNA LOFT v3 actualizado para una mayor ligereza
 - Ideal para entrenamientos largos y recuperación.
 - Acolchado extra grueso para una comodidad superior
-- Suela reforzada para mayor durabilidad.
 - Parte superior de malla de ingeniería renovada con soporte específico
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

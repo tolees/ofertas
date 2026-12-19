@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Parte superior de piel sintética con superposiciones inspiradas en los años 90
 - Hidden CloudTec para una comodidad acolchada
+- Parte superior de piel sintética con superposiciones inspiradas en los años 90
 - La casa club ROGER
 
 [🛒 Visítala!!!]({{< param buyurl >}})

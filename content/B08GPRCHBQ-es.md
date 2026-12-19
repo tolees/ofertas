@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Sole: goma
 - Material exterior: lona
 - Cordones
-- Sole: goma
 - Material interior: sintético
 
 [🛒 Aquí!!!]({{< param buyurl >}})

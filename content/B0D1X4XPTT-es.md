@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Parte superior Durabuck con ribete de gamuza en el talón
 - Diseño clásico de tenis de moda con cordones
-- Skechers Plantilla cómoda de espuma viscoelástica refrigerada por aire
+- Parte superior Durabuck con ribete de gamuza en el talón
 - Suela de tracción flexible
+- Skechers Plantilla cómoda de espuma viscoelástica refrigerada por aire
 - Entresuela de airbag visible Skech-Air
 
 [🛒 Comprar!!!]({{< param buyurl >}})

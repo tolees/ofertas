@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Lavable a máquina
+- Flex
 - Ultra Go
+- Lavable a máquina
 - Espuma viscoelástica refrigerada por aire
 - Almohada para el talón
-- Flex
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FDCLG512{{</world>}}

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Pecho delantero de Art Roxy
-- Confortable
 - 100% algodón
 - estilo surfista y cotidiano
+- Pecho delantero de Art Roxy
+- Confortable
 - Camiseta de manga corta y cuello redondo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

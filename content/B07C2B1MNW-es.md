@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Dos bolsillos delanteros para chaqueta
 - Cierres abotonados
 - Una camisa vaquera ligera
+- Dos bolsillos delanteros para chaqueta
 - Ajuste regular cómodo
 - Mangas con puños
 

@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Hummel
-- Cierre: Cordones
-- Caña baja
+- Tipo de tacón: Plano
 - Tipo de talla: talla estándar
 - hombre
-- Tipo de tacón: Plano
+- Caña baja
+- Hummel
+- Cierre: Cordones
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00FLR30LS{{</world>}}

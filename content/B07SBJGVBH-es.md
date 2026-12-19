@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Con algodón suave y sostenible
+- Manga larga con cuello en V
 - Logotipo bordado en la parte delantera
 - Jersey de punto básico con paneles acanalados en contraste
 - Ajuste: Regular Fit
-- Manga larga con cuello en V
-- Con algodón suave y sostenible
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07SBJGVBH{{</world>}}

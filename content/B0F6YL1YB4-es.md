@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Corte: holgado
-- Cuello: cuello redondo
+- Material principal: piqué
 - Largo: estándar
 - Manga corta
-- Material principal: piqué
+- Cuello: cuello redondo
+- Corte: holgado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F6YL1YB4{{</world>}}

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ancho del zapato: medio
-- Material interior: textil
 - Forma del talón: plano
-- Material exterior: lona
 - Cierre: goma
+- Material exterior: lona
+- Material interior: textil
+- Ancho del zapato: medio
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B098FDC1Z6{{</world>}}

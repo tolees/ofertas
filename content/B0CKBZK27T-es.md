@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Proporciona comodidad
 - Bolsillos insertados
 - Bolsillos con un ribete en la parte trasera
-- Proporciona comodidad
 - Costuras verticales en la parte delantera de la pernera
 - Cintura elástica por detrás
 

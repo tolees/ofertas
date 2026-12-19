@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Ultimate Ears Boom 4 Altavoz Bluetooth portátil Resistente al Agua | Altavoz Flotante Sonido 360 Grados inmersivo batería de 15 h Radio de acción de 45 m - Negro'
-date: 2026-12-17 07:42:42
+date: 2026-12-18 13:44:23
 image: 'https://m.media-amazon.com/images/I/41GZkElnF+L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0D3WLCJSJ/?tag=tolees-21'
 descuento: '36.20'
-average: '91.12833333333333'
+average: '89.045714285714283'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

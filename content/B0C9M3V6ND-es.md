@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Peso ligero
 - Skechers Detalle del logotipo
+- Peso ligero
 - Parte superior de malla transpirable
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

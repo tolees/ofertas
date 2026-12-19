@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Material principal: felpa francesa
-- Cuello: cuello alto
 - Cierre: cremallera
+- Cuello: cuello alto
 - Corte: estándar
 - Manga larga
 

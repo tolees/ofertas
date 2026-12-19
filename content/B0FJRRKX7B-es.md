@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Un ajuste cómodo
-- Largo regular
-- Cuello de polo
 - Una mirada original
+- Cuello de polo
+- Largo regular
 - Cierre de botones
 
 [🛒 Visítala!!!]({{< param buyurl >}})

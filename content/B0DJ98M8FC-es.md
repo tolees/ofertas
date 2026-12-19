@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ancho: estándar
+- Empeine de malla ligera
 - Tipo de talón: plano
 - Tipo de puntera: redondeada
 - Cierre: de cordones
-- Empeine de malla ligera
+- Ancho: estándar
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DJ98M8FC{{</world>}}

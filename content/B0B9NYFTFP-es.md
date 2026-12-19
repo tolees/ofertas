@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bolsillo: bolsillos para las manos
+- Artículos entregados: 1 x Helly Hansen Brono Softshell Shorts - Short Pebble XL
 - Características: trabillas para cinturón
+- Bolsillo: bolsillos para las manos
 - Tela: elástica, softshell en 4 direcciones
 - Obra de arte - Logotipo de impresión HH
-- Artículos entregados: 1 x Helly Hansen Brono Softshell Shorts - Short Pebble XL
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0B9NYFTFP{{</world>}}

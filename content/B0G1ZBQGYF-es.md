@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Marvel Cosmic Invasion - Switch 2'
-date: 2026-12-16 18:34:14
+date: 2026-12-18 08:35:03
 image: 'https://m.media-amazon.com/images/I/51uXqlUN3OL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0G1ZBQGYF/?tag=tolees-21'
 descuento: '40.19'
-average: '36.148749999999993'
+average: '35.454444444444441'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

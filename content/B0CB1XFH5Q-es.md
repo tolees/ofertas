@@ -31,8 +31,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - Bolsillos estilo Oeste en el pecho con botones sin ojales
 - Cierre de botón sin ojales
 - Etiqueta trasera de G-STAR hecha de tejido de papel imitando al cuero
-- Bolsillos con ribete en la cintura
 - Cuello plano, trabilla en el interior
+- Bolsillos con ribete en la cintura
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CB1XFH5Q{{</world>}}

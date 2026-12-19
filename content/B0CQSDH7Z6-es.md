@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Suela exterior de goma duradera y resistente al desgaste
 - Empeine de piel suave para un apoyo cómodo
-- Diseño de corte bajo para movilidad y libertad de movimiento
 - Reebok Club C 85 - Zapatillas de tenis unisex
+- Diseño de corte bajo para movilidad y libertad de movimiento
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CQSDH7Z6{{</world>}}

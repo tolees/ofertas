@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Exclusivo color Antracita
-- Cable giratorio de 360 grados
 - Rango de temperatura de 120 a 200 grados
+- Exclusivo color Antracita
 - Elemento de calentamiento rápido PTC
+- Cable giratorio de 360 grados
 - Potencia 25W y temperatura ajustable
 
 [🛒 Comprar!!!]({{< param buyurl >}})

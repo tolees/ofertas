@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Fabricado en Vietnam
 - 3 voies
+- Fabricado en Vietnam
 - Diámetro: 130
 - 3 voies
 

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Con delicioso chocolate con leche
-- Mantener en un lugar fresco y seco
-- Ideal para compartir
-- Cubiertas con una cáscara crujiente
 - La siguiente información se aplica a cada unidad del paquete
+- Con delicioso chocolate con leche
+- Ideal para compartir
+- Mantener en un lugar fresco y seco
+- Cubiertas con una cáscara crujiente
 - Cacahuetes seleccionados de alta calidad
 
 [🛒 Comprar!!!]({{< param buyurl >}})

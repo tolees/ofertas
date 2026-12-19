@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Maleta
-- Equipaje
 - Tela repelente al agua
+- Equipaje
+- Maleta
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CP5N9X5F{{</world>}}

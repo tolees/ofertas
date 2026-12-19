@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ajuste regular
 - Material muy cómodo, ligero, de secado rápido y duradero
+- Ajuste regular
 - Bolsillo canguro y manga larga
 
 [🛒 Aquí!!!]({{< param buyurl >}})

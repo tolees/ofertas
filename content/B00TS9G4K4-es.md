@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Para cámaras con sensor Full Frame como APS-C
-- Con revestimiento UMC anti-reflectante
-- Incluye parasol extraíble
 - Enfoque manual
 - Compatible con filtros de 72mm
+- Con revestimiento UMC anti-reflectante
+- Incluye parasol extraíble
 - Montura para Fuji X
+- Para cámaras con sensor Full Frame como APS-C
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00TS9G4K4{{</world>}}

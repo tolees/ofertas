@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Cómodo
 - Cuello redondo y serigrafía estampada en el pecho
-- Corte normal
 - Clásico
+- Corte normal
 - Camiseta Para hombre
 
 [🛒 Visítala!!!]({{< param buyurl >}})

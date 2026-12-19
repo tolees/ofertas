@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Permite a tu GoPro funcionar a temperaturas bajo cero, hasta -10 °C
 - Avanzada batería de iones de litio de 1900 mAh que puede usarse como batería de repuesto o adicional a la que se incluye con la HERO13 Black
-- Qué incluye: Batería Enduro
 - Compatibilidad: HERO13 Black
+- Qué incluye: Batería Enduro
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DCXF7WHT{{</world>}}

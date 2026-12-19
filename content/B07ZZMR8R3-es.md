@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Puntera : Punta redonda
-- Artículo : Zapatillas
 - Suela : Suela de goma
 - Cierre : Con cordones
+- Artículo : Zapatillas
+- Puntera : Punta redonda
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07ZZMR8R3{{</world>}}

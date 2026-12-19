@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Adornado con un cristal
-- Cierre: mariposa
-- Detalle "Hilfiger" grabado en ambos pendientes
-- Material: Acero inoxidable con chapado iónico oro amarillo
 - Pendientes de pasador de Tommy Hilfiger
+- Cierre: mariposa
+- Material: Acero inoxidable con chapado iónico oro amarillo
+- Detalle "Hilfiger" grabado en ambos pendientes
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B012G6BN0Q{{</world>}}

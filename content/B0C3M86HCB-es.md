@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Fuente de alimentación
 - Puertos frontales de fácil acceso
+- Fuente de alimentación
 - Incluye accesorios de montaje
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

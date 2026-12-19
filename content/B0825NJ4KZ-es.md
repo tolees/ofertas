@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Cómodo
-- Camiseta Para hombre
-- Clásico
-- Corte normal
 - Cuello redondo y serigrafía en parte delantera
+- Corte normal
+- Clásico
+- Camiseta Para hombre
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0825NJ4KZ{{</world>}}

@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Intenso sabor a regaliz
 - Conservar en lugar fresco y seco
 - Deliciosas piezas de regaliz negro enrolladas en forma de disco
+- Intenso sabor a regaliz
 - Geles dulces
 
 [🛒 Aquí!!!]({{< param buyurl >}})

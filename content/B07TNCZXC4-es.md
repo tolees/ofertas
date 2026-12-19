@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tumbona de baño
+- Libre en sus movimientos
 - Dos ventosas aseguran el Babycoon al fondo de la bañera
 - Formas redondeadas
-- Libre en sus movimientos
+- Tumbona de baño
 - Desde el nacimiento hasta los 8 meses
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Invicta Pro Diver Reloj Cuarzo para Hombre de acero inoxidable - 43mm'
-date: 2026-11-14 22:47:37
+date: 2026-12-18 11:18:46
 image: 'https://m.media-amazon.com/images/I/312YGDTJicL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B005FN12BS/?tag=tolees-21'
 descuento: '46.18'
-average: '72.372083333333407'
+average: '71.317307692307765'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

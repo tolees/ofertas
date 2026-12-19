@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Skechers Espuma viscoelástica refrigerada por aire
-- Entresuela estilo jogger que absorbe los golpes
 - Detalles del logotipo de Skechers
+- Entresuela estilo jogger que absorbe los golpes
 - Suela de tracción de goma flexible
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

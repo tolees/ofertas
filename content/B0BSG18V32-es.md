@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Una funda especial
 - 3 postales
-- La edición incluye:
+- Una funda especial
 - Una carta del mono Wu
+- La edición incluye:
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BSG18V32{{</world>}}

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Material de la suela: Goma
-- Tipo de tacón: Plano
-- Cierre: Cordones
-- Material exterior: Cuero
 - Revestimiento: Tela
+- Material exterior: Cuero
+- Cierre: Cordones
+- Tipo de tacón: Plano
+- Material de la suela: Goma
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07BN1WRT6{{</world>}}

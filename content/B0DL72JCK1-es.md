@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Lengüeta de malla
-- Sin cordones
-- Horma clásica
-- Empeine sintético
-- Suela de goma
-- Mediasuela de EVA más gruesa en la mitad posterior
 - Forro textil
+- Lengüeta de malla
+- Mediasuela de EVA más gruesa en la mitad posterior
+- Horma clásica
+- Sin cordones
+- Suela de goma
+- Empeine sintético
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DL72JCK1{{</world>}}

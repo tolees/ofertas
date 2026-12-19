@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Diseño superior casi sin costuras
 - Tejido de malla de punto texturizado suave de casi una pieza superior
 - Detalle metálico en el logotipo y ribete de la entresuela
-- Diseño superior casi sin costuras
 - Diseño de tenis de entrenamiento atlético con parte delantera elástica
 - Logotipo lateral S
 - Sutil malla con diseño de leopardo texturizado tono sobre tono para un aspecto elegante

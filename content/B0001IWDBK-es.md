@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Marca: Stanley
 - Cuerpo en material sintético
-- Suministrado con una hoja 1992 y un protector de hoja
 - Rasca vidrios de plástico
+- Marca: Stanley
+- Suministrado con una hoja 1992 y un protector de hoja
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0001IWDBK{{</world>}}

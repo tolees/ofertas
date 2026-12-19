@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Ajuste : Regular
 - Jersey de punto con las siguientes características:
 - Jersey de Punto || Ajuste normal || Color intenso || Material duradero
-- Ajuste : Regular
 - Descubre todas las marcas de EMP!
 - Básicos
 

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Camiseta clásica y sencilla
 - Ajuste: corte normal
+- Camiseta clásica y sencilla
 - Cuello: redondo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

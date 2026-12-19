@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Envuelve a diario tu cuerpo con esta crema; Deja la piel suave, flexible y con una elegante fragancia
 - Para todos los tipos de piel
 - Volumen: 8 ml
 - Limpia, acondiciona y suaviza
+- Envuelve a diario tu cuerpo con esta crema; Deja la piel suave, flexible y con una elegante fragancia
 - Marca británica para el cuidado de la piel y spa, con terapias y productos clínicamente testados para la cara y el cuerpo
 
 [🛒 Visítala!!!]({{< param buyurl >}})

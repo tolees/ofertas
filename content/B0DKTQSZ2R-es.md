@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tejidos ultraelásticos ErgodryFresh para optimizar la comodidad y la aerodinámica, y con tratamiento hidro-repelente.
 - Las costuras son planas para minimizar molestias y rozamientos. Los paneles en contacto con el sillín son de alta resistencia a la fricción.
-- Tritraje de hombre para distancia Sprint u Olímpica.
 - La espalda cuenta con cremallera y bolsillos con capacidad para varios geles y barritas.
+- Tritraje de hombre para distancia Sprint u Olímpica.
+- Tejidos ultraelásticos ErgodryFresh para optimizar la comodidad y la aerodinámica, y con tratamiento hidro-repelente.
 - Badana Spiuk ultraligera y perforada que absorbe poca agua y se seca rápidamente.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

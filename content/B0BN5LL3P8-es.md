@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Patrón todo over
 - Bolsillo tipo canguro
+- Cuello alto
 - Dobladillo recto
 - Cierre de cremallera
-- Cuello alto
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BN5LL3P8{{</world>}}

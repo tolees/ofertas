@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Jeans cónicos con cintura alta
-- 99 % algodón, 1 % elastano
 - Mezclilla cómoda lavada con enzimas azul medio
+- 99 % algodón, 1 % elastano
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FGJSL4G3{{</world>}}

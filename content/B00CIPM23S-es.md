@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre: Cordones
+- Material exterior: Cuero
 - Tipo de tacón: Plano
 - Revestimiento: Sintético
-- Material exterior: Cuero
+- Cierre: Cordones
 - Material de la suela: Sintético
 
 [🛒 Aquí!!!]({{< param buyurl >}})

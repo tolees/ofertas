@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Cierre: de cordones
-- Piel GripControl Pro que ofrece un control decisivo sobre el balón
-- Ancho: estándar
 - Tipo de talón: plano
+- Ancho: estándar
+- Piel GripControl Pro que ofrece un control decisivo sobre el balón
 - Tipo de puntera: redondeada
 
 [🛒 Aquí!!!]({{< param buyurl >}})

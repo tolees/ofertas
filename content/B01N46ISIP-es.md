@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Material: 100% poliéster
-- Colores diversos
 - Tamaños diversos
+- Colores diversos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B01N46ISIP{{</world>}}

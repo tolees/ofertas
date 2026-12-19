@@ -29,11 +29,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Largo: Largo
-- Detalle de logo en purpurina
-- Fit: Flare
 - Color: Liso
-- Desigual
+- Fit: Flare
+- Detalle de logo en purpurina
 - Cintura con goma
+- Desigual
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DVCBT4LR{{</world>}}

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bolsillo de ojal en contraste
-- Calcetines de fútbol
-- Malla de punto para mejor transpirabilidad
 - Puntera y talón de algodón para comodidad
+- Malla de punto para mejor transpirabilidad
+- Calcetines de fútbol
+- Bolsillo de ojal en contraste
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B078T6L5FL{{</world>}}

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Class 10 (Velocidad mínima garantizada de transferencia : 10 MB/s)
 - Tarjeta MicroSD con una tasa de transferencia de hasta 25 MB/s
 - Adecuado para tabletas y smartphones
+- Class 10 (Velocidad mínima garantizada de transferencia : 10 MB/s)
 - Tarjetas disponible en capacdades de 4GB, 8GB, 16GB, 32GB, 64GB y 128 GB
 - Contenido: Intenso MicroSD Card Class 10 con SD Adaptador
 

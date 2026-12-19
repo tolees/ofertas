@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Realizada en policarbonato de alta calidad.
-- Polarizadas con protección Ultravioleta Total UV-400 Cat 3.
-- Modelo Unisex.
-- Protección 100% ultravioleta.
 - Ultraligera y flexible para una mayor comodidad.
+- Realizada en policarbonato de alta calidad.
+- Modelo Unisex.
+- Polarizadas con protección Ultravioleta Total UV-400 Cat 3.
+- Protección 100% ultravioleta.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BZ5VJMQR{{</world>}}

@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Suela flexible
 - Plantilla de espuma viscoelástica.
+- Suela flexible
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07P8WPGH2{{</world>}}

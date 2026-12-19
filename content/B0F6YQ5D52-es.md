@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Material principal: Felpa francesa
-- Corte: estándar
 - Manga larga
 - Largo: estándar
+- Corte: estándar
 - Cierre: Con cremallera
 
 [🛒 Visítala!!!]({{< param buyurl >}})

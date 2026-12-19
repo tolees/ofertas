@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Material interior: textil
 - Ancho del zapato: medio
 - Material exterior: lona
-- Material interior: textil
 - Forma del talón: plano
 - Cierre: goma
 

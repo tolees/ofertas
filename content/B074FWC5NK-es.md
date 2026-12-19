@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte y plantilla en piel y forro de tejido
 - Cuña interna de 4 cm
+- Corte y plantilla en piel y forro de tejido
 - Botines de piel color taupe estilo australiano con pelo interior
 - Comodísimos e ideales para el invierno
 

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Manga : Manga corta
-- Corte : Corte regular
 - Artículo : Camiseta
+- Corte : Corte regular
 - Cuello : Cuello redondo
 - Estampado : Estampado de goma para un tacto suave
+- Manga : Manga corta
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZS4F4X4{{</world>}}

@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Elástico cómodo
-- Proporciona comodidad
-- Una mirada original
-- Manga corta
 - Cuello de pico
+- Una mirada original
+- Proporciona comodidad
+- Manga corta
+- Elástico cómodo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CRZHF7QV{{</world>}}

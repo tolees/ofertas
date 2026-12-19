@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tipo de puntera: redondeada
-- Ajuste: estándar
 - Pronación: neutra
+- Ajuste: estándar
 - Cierre: cordones elásticos
+- Tipo de puntera: redondeada
 - Tipo de talón: plano
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

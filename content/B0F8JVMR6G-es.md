@@ -29,11 +29,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Corte : Corte regular
-- Artículo : Polo
-- Detalles : Insignia
+- Cuello : Polo
 - Modo de vida : Tradicional
 - Manga : Manga corta
-- Cuello : Polo
+- Artículo : Polo
+- Detalles : Insignia
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F8JVMR6G{{</world>}}

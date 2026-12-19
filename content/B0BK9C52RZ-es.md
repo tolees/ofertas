@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Plantilla Softfoam Plus
+- Botas medias
 - Entresuela de goma
 - Parte superior sintética
-- Botas medias
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BK9C52RZ{{</world>}}

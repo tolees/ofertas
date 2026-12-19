@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Logitech G G413 TKL SE Teclado Mecánico Gaming | Teclado Compacto Retroiluminado Interruptores Mecánicos Táctiles Anti-Ghosting Windows macOS QWERTY Español - Negro'
-date: 2026-12-15 09:08:45
+date: 2026-12-18 08:02:53
 image: 'https://m.media-amazon.com/images/I/31P2UYfjn1L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07W7KMK4W/?tag=tolees-21'
 descuento: '46.98'
-average: '52.218227848101179'
+average: '52.029374999999916'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

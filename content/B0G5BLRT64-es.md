@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Diámetro 16 cm
 - Garantía : 2 años
+- Diámetro 16 cm
+- Acero inoxidable
 - La siguiente información se aplica a cada unidad del paquete
 - Bol inox 16 cms.
-- Acero inoxidable
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0G5BLRT64{{</world>}}

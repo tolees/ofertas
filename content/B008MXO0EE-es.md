@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Armani Exchange Relojes de hombre Movimiento de cuarzo multifunción y caja de 44 mm con correa de acero inoxidable Tono dorado y negro azabache'
-date: 2026-12-15 09:02:32
+date: 2026-12-18 00:16:09
 image: 'https://m.media-amazon.com/images/I/51yUnPWOWVL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B008MXO0EE/?tag=tolees-21'
 descuento: '40.48'
-average: '105.34769230769216'
+average: '104.15714285714272'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

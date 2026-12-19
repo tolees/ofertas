@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Un ajuste cómodo
-- Diseño con capucha
-- Botón a presión y cierre con cremallera
-- Diseño sin relleno
 - Manga larga
+- Botón a presión y cierre con cremallera
+- Diseño con capucha
+- Un ajuste cómodo
+- Diseño sin relleno
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FJ8VS346{{</world>}}

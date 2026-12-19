@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Plantilla textil
-- Cordones
-- Corte clásico
-- Suela sintética
 - Empeine de material sintético
+- Cordones
+- Suela sintética
+- Corte clásico
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F34TFN67{{</world>}}

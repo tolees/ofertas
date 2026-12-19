@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Color magenta
+- 15.000 lados
+- Dispositivos compatibles: TA3252CI
 - Producto de alta calidad marca Kyocera
 - Número de páginas impresas: 15
-- Dispositivos compatibles: TA3252CI
-- 15.000 lados
+- Color magenta
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B01M8HZXSX{{</world>}}

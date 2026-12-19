@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Adecuados para el verano
 - Con trabillas para el cinturón
 - Detalles distintivos de la marca
+- Adecuados para el verano
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C5YNTXJ8{{</world>}}

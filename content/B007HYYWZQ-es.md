@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Tapa incorporada con apertura, pulsando solo un botón
-- El elemento calentador no forma parte integrante del hervidor, por lo que no está en contacto con el agua
-- Indicador de nivel de agua
 - Botón ON/OFF además de sensor automático para su apagado
+- Indicador de nivel de agua
+- El elemento calentador no forma parte integrante del hervidor, por lo que no está en contacto con el agua
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B007HYYWZQ{{</world>}}

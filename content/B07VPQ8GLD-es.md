@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Manga corta
-- Cuello redondo
-- Una mirada original
-- Aberturas laterales
 - Proporciona comodidad
+- Una mirada original
+- Cuello redondo
+- Aberturas laterales
+- Manga corta
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07VPQ8GLD{{</world>}}

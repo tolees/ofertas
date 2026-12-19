@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Descubre todas las marcas de EMP!
-- Ajuste : Normal
 - Cortavientos || Ajuste normal || Color intenso || Material duradero
+- Ajuste : Normal
 - Cortavientos con las siguientes características:
+- Descubre todas las marcas de EMP!
 - Básicos
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Alta comodidad para uso prolongado
 - Amplio campo de visión
-- Respiración natural nariz y boca
 - Tubo de snorkel con sistema dry
+- Respiración natural nariz y boca
 - Limitación del fenómeno de nebulización
 
 [🛒 Aquí!!!]({{< param buyurl >}})

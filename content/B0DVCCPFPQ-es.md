@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Desigual
 - Detalles bordados
 - Colección AW25
-- Detalles en glitter
-- Desigual
-- Cuello: Redondo
 - Manga: Larga
+- Detalles en glitter
+- Cuello: Redondo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DVCCPFPQ{{</world>}}

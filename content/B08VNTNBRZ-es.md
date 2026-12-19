@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Estilo clásico de polo
 - Composición: 100% algodón
-- Con tejido de piqué clásico
+- Estilo clásico de polo
 - Polo de corte entallado
+- Con tejido de piqué clásico
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08VNTNBRZ{{</world>}}

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Empeine de nobuk sintético
 - Tirador de tela en el talón
-- Horma clásica
 - Cierre de cordones
+- Empeine de nobuk sintético
+- Horma clásica
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F3351BHY{{</world>}}

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ajuste: estándar
-- Recomendado para: pisada neutra
-- Tipo de talón: plano
-- Cierre: de cordones
 - Tipo de puntera: redondeada
+- Cierre: de cordones
+- Recomendado para: pisada neutra
+- Ajuste: estándar
+- Tipo de talón: plano
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DJ9B1NC9{{</world>}}

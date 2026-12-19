@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Medición del tiempo
 - Reloj de uso diario
+- Medición del tiempo
 - Ejecución precisa
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

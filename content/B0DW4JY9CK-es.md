@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Fácil de poner y quitar
-- Bota de lluvia impermeable
 - Ligero y divertido de llevar
+- Bota de lluvia impermeable
+- Fácil de poner y quitar
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DW4JY9CK{{</world>}}

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Entresuela acolchada de aire visible Skech-Air.
-- Suela de tracción de goma flexible.
 - Zapatillas con plantilla de espuma viscoelástica transpirable y cómoda.
+- Suela de tracción de goma flexible.
 - Empeine perforado de piel sintética suave “durabuck”.
+- Entresuela acolchada de aire visible Skech-Air.
 - Ajuste de cuña con tacón oculto de 2,5 cm.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- New weapons, vehicles and activities
 - Denser traffic
 - enhanced damage and weather effects and much more
-- New weapons, vehicles and activities
 - additional wildlife
 - new foliage system
 

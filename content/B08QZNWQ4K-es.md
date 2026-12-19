@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ajuste clásico
 - MF refrigerado por aire
 - Goga Mat Arch
+- Ajuste clásico
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08QZNWQ4K{{</world>}}

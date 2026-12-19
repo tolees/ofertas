@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Polo
-- Lavar a máquina
-- Cuello polo
-- Material: 100% algodón
-- Cierre a presión
 - Polo de piqué
+- Cuello polo
+- Polo
+- Cierre a presión
+- Material: 100% algodón
+- Lavar a máquina
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FCSMTGJ4{{</world>}}

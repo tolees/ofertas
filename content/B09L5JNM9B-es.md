@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Classic Fit
-- Padded Insole
 - Padded Collar
 - Puma Branding
+- Classic Fit
+- Padded Insole
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09L5JNM9B{{</world>}}

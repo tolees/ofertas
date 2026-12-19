@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Color de la ballena: blanca y negra con ojos azules
-- Ballena hinchable INTEX con forma de ballena. Medidas ballena hinchada: 193x119 cm
-- La colchoneta está diseñada para que sea utilizada por niños a partir de 3 años de edad
 - Kit de parches para reparar pequeños poros o pinchazos
+- La colchoneta está diseñada para que sea utilizada por niños a partir de 3 años de edad
+- Ballena hinchable INTEX con forma de ballena. Medidas ballena hinchada: 193x119 cm
 - Lleva incorporadas 2 resistentes asas para una mayor sujeción y estabilidad en el agua.
+- Color de la ballena: blanca y negra con ojos azules
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B000PGRXG8{{</world>}}

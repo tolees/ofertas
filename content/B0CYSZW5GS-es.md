@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Dimensiones: 20 cm x 45,5 cm x 23 cm
-- Capacidad: 24 l
-- Primegreen
-- Tejido de doble capa 100% poliéster reciclado
 - Compartimento interior forrado y bolsillo colgante en el interior
-- Compartimento principal con cremallera
 - Compartimento interior forrado y bolsillo colgante en el interior
 - Correa ajustable y extraíble
+- Capacidad: 24 l
+- Primegreen
+- Dimensiones: 20 cm x 45,5 cm x 23 cm
+- Compartimento principal con cremallera
+- Tejido de doble capa 100% poliéster reciclado
 - Base revestida
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

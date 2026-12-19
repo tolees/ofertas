@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- UA Tech es nuestro equipo de entrenamiento original: suelto, ligero y te mantiene fresco
-- Nuevo ajuste entallado y bajo contorneado
 - Tejido UA Tech de secado rápido, ultrasuave y de tacto más natural
+- Nuevo ajuste entallado y bajo contorneado
+- UA Tech es nuestro equipo de entrenamiento original: suelto, ligero y te mantiene fresco
 - Material que capilariza el sudor y se seca rápidamente
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

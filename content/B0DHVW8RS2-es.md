@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Mediasuela de EVA
-- Empeine textil y sintético con refuerzos de gran resistencia al desgaste
-- Sistema de lazada rápida
 - Membrana GORE-TEX
+- Empeine textil y sintético con refuerzos de gran resistencia al desgaste
+- Mediasuela de EVA
+- Sistema de lazada rápida
 - Horma clásica
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Para esos días en los que un jean ceñido no funciona
-- Tiro alto que se ajusta a la cintura
 - Acabado con pierna acampanada
 - Prenda confeccionada con TENCEL Lyocell, una fibra suave que se obtiene de madera de origen sostenible
 - Este producto es original Levis
+- Para esos días en los que un jean ceñido no funciona
+- Tiro alto que se ajusta a la cintura
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0B2B5XVDY{{</world>}}

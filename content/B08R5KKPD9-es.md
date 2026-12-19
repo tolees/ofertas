@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela: goma
 - Material exterior: piel sintética
-- Material interior: sintético
 - Cierre: cremallera
+- Suela: goma
+- Material interior: sintético
 - Forma del tacón: plana
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Mediasuela de aspecto vulcanizado
-- Cierre de cordones
 - Forro textil
+- Cierre de cordones
 - Horma clásica
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

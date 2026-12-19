@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Libre de BPA
 - Tapa de regalo para beber tu café
+- Libre de BPA
 - Lavado en parte superior de lavavajillas solamente
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

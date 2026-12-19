@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- No deja residuos
 - Sin disolventes
+- No deja residuos
 - Lavable
 
 [🛒 Visítala!!!]({{< param buyurl >}})

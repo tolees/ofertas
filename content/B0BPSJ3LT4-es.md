@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Su uso regular, deja la piel con un aspecto radiante y unos poros visiblemente afinados
-- Para pieles grasas, con imperfecciones y mixta
 - Aplicar mañana y noche
+- Para pieles grasas, con imperfecciones y mixta
+- Su uso regular, deja la piel con un aspecto radiante y unos poros visiblemente afinados
 - Limpiador facial de grano fino a base de enzimas con un ligero efecto exfoliante
 
 [🛒 Comprar!!!]({{< param buyurl >}})

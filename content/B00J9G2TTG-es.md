@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Enriquecido con vitaminas A y E y aceites esenciales de Lavanda, Romero, Camomila y Caléndula.
 - Tratamiento de prevención de estrías, regeneradora de la piel, antimanchas, antiedad.
-- No lleva conservantes, parabenos ni ftalatos. Ninguno de sus ingredientes ha sido testado en animales.
 - Indicado para la prevención de estrías durante el embarazo
+- No lleva conservantes, parabenos ni ftalatos. Ninguno de sus ingredientes ha sido testado en animales.
+- Enriquecido con vitaminas A y E y aceites esenciales de Lavanda, Romero, Camomila y Caléndula.
 - Para pieles con problemas, piel sensible, piel seca, piel normal, piel mixta, piel grasa. Uso en rostro y cuerpo.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Helly Hansen Hombres Parka pura Negro XL'
-date: 2026-12-13 23:02:35
+date: 2026-12-18 20:39:17
 image: 'https://m.media-amazon.com/images/I/31xSCm6uY6L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08LZ1HT13/?tag=tolees-21'
 descuento: '50.63'
-average: '170.84375'
+average: '169.41555555555556'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

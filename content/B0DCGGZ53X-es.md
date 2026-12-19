@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Horma clásica
-- Forro textil
-- Suela de goma cosida
-- Contiene al menos un 20% de material reciclado
 - Cierre de cordones
+- Contiene al menos un 20% de material reciclado
+- Forro textil
+- Horma clásica
+- Suela de goma cosida
 - Empeine de ante
 
 [🛒 Aquí!!!]({{< param buyurl >}})

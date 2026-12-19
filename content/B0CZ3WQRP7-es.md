@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'La Roche-Posay Cicaplast Baume B5+ SPF50 Bálsamo protector 40 ml | Bálsamo protector calmante ultrarreparador para pieles irritadas o fragilizadas expuestas diariamente a los rayos UV.'
-date: 2026-12-07 09:06:18
+date: 2026-12-18 03:50:52
 image: 'https://m.media-amazon.com/images/I/310RP4aMrgL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Goldcrown
 - Skech-Air
+- Collab
 - MF refrigerado por aire
 - Ajuste de cuña
-- Collab
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DDTGL73T{{</world>}}

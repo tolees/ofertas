@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Altura del tacón: 3,00 cm
 - Panama Jack Botas Chelsea para mujer, color negro y negro
 - Principal Material: napa impermeable, material de revestimiento: natural Fur/Real Fur Sole. Material: caucho natural interior de la sola. Insert: sí
 - Fabricado en España
+- Altura del tacón: 3,00 cm
 - Resistente al agua
 
 [🛒 Aquí!!!]({{< param buyurl >}})

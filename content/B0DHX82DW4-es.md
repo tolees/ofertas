@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Empeine de malla
-- Peso: 256 g (talla 38 2/3)
-- Fiel a la talla
-- Forro textil
-- Mediasuela Bounce 2.0
-- Suela de goma
-- Contiene al menos un 20% de material reciclado
 - Drop: 6 mm (talón: 28 mm / antepié: 22 mm)
+- Mediasuela Bounce 2.0
+- Fiel a la talla
+- Contiene al menos un 20% de material reciclado
+- Suela de goma
+- Empeine de malla
+- Forro textil
+- Peso: 256 g (talla 38 2/3)
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DHX82DW4{{</world>}}

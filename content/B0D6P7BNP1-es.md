@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Zapato de cancha
-- Zapatillas clásicas adecuadas para pickleball
 - Suela de agarre duradero Goodyear
+- Zapatillas clásicas adecuadas para pickleball
+- Zapato de cancha
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D6P7BNP1{{</world>}}

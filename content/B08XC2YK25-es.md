@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Hecho de vinilo
 - Producto con licencia oficial
 - Figura coleccionable
 - Pop! Vinyl
+- Hecho de vinilo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B08XC2YK25{{</world>}}

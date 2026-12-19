@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'ELEMIS Exfoliante Pro-Collagen Glow Boost exfoliante facial físico suave que suaviza y pule para una piel suave brillante e hidratada 100 ml - Perlas de celulosa ecológicas'
-date: 2026-01-30 12:48:55
+title: 'Exfoliante facial suave que pule alisa y suaviza la piel para dejarla luminosa e hidratada'
+date: 2026-12-18 16:03:00
 image: 'https://m.media-amazon.com/images/I/31au11dc8XL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B0C34XVJBY-es ELEMIS Exfoliante Pro-Collagen Glow Boost exfoliante...'
+slug: 'B0C34XVJBY-es Exfoliante facial suave que pule alisa y suaviza la piel...'
 sku: 'B0C34XVJBY-es'
-tags: [ 'Belleza','Belleza Premium','ELEMIS','Exfoliantes faciales','Marcas','Productos para el cuidado de la cara','Productos para el cuidado de la piel','elemis','🇪🇸', ]
-actualPrice: 36.9 EUR
+tags: [ '🇪🇸', ]
+actualPrice: 40.37 EUR
 currency: EUR
-price: 36.9
-comparePrice: 70.0 EUR
-prodname: 'ELEMIS Exfoliante Pro-Collagen Glow Boost exfoliante facial físico suave que suaviza y pule para una piel suave brillante e hidratada 100 ml - Perlas de celulosa ecológicas'
+price: 40.37
+comparePrice: 74.0 EUR
+prodname: 'Exfoliante facial suave que pule alisa y suaviza la piel para dejarla luminosa e hidratada'
 country: 'es'
 flag: '🇪🇸'
-brand: 'ELEMIS'
+brand: ''
 buyurl: 'https://www.amazon.es/dp/B0C34XVJBY/?tag=tolees-21'
-descuento: '47.29'
-average: '36.9'
+descuento: '45.45'
+average: '39.213333333333331'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
@@ -28,9 +28,6 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Sencillo de aplicar
-- Material de calidad
-- Producto de belleza
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0C34XVJBY{{</world>}}

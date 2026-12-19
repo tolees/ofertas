@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ligeros y acolchados
-- Materiales transpirables
 - FUTURE 8 PLAY IT Jr
+- Materiales transpirables
+- Ligeros y acolchados
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DJ91DGSZ{{</world>}}

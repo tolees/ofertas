@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Artículo : Camisa
-- Cierre : Cierre de botones
-- Manga : Manga larga
+- Corte : Corte slim
 - Modo de vida : Tradicional
 - Cuello : Cuello de camisa
-- Corte : Corte slim
+- Cierre : Cierre de botones
+- Manga : Manga larga
+- Artículo : Camisa
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C4PH418C{{</world>}}

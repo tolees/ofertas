@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Desigual
+- Cuello: Redondo
 - Fit: Regular
 - Manga: Larga
-- Cierre: de Botón
-- Cuello: Redondo
 - Estampado Arty
+- Cierre: de Botón
+- Desigual
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DW9J3D78{{</world>}}

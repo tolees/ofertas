@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Plantilla desmontable
 - Adecuadas para correr y jugar
+- Plantilla desmontable
 - Suela flexible y amortiguada
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

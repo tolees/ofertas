@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Manga : Manga corta
-- Cuello : Cuello cubano
 - Corte : Corte relaxed
+- Cuello : Cuello cubano
 - Modo de vida : Playa, Fiesta
 - Artículo : Camisa
+- Manga : Manga corta
 - Cierre : Cierre de botones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

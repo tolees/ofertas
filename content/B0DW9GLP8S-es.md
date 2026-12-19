@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cuello: de Camisa
 - Fit: Regular
+- Cuello: de Camisa
+- Cierre: de Botón
 - Manga: Larga
 - Desigual
-- Cierre: de Botón
 - Bolsillos delanteros
 
 [🛒 Aquí!!!]({{< param buyurl >}})

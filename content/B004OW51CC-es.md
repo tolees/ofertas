@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Táctil
 - Sistema luminoso
+- Táctil
 - Molinillo de pimienta
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

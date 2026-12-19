@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Parte superior de material sintético y tela
 - Material de la suela: Goma
-- Mediasuela de EVA ligera
 - Material: Sintético
 - Tipo de tacón: Plano
-- Parte superior de material sintético y tela
+- Mediasuela de EVA ligera
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BGC5CB33{{</world>}}

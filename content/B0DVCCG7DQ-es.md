@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Confeccionado con materiales sostenibles
 - Desigual
+- Cuello: Redondo
+- Confeccionado con materiales sostenibles
+- Estampado Arty
 - Maga: Corta
 - Combinación de colores
-- Cuello: Redondo
-- Estampado Arty
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DVCCG7DQ{{</world>}}

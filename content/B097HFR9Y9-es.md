@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Camiseta para hombre de la marca danesa JACK & JONES
-- Calidad elástica y suave
 - Durabilidad con material sostenible
 - Fabricado con algodón orgánico
 - Manga larga
+- Camiseta para hombre de la marca danesa JACK & JONES
+- Calidad elástica y suave
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B097HFR9Y9{{</world>}}

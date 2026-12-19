@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Sombrero de vestimento
-- En color blanco
 - Para mujeres
+- En color blanco
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B06WVF7J7F{{</world>}}

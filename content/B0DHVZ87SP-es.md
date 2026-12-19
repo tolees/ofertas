@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Empeine sintético
 - Forro textil
+- Forro textil
 - Suela de goma
 - Horma clásica
-- Forro textil
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DHVZ87SP{{</world>}}

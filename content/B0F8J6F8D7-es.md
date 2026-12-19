@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Modo de vida : Tradicional
-- Cierre : Cierre de botones
 - Artículo : Camisa
-- Estampado : Estampado que se repite en toda la superficie del artículo
+- Cierre : Cierre de botones
 - Corte : Corte regular
 - Manga : Manga corta
+- Estampado : Estampado que se repite en toda la superficie del artículo
+- Modo de vida : Tradicional
 - Cuello : Cuello de camisa
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre: cordones
 - Forro: sintético
+- Cierre: cordones
 - Material exterior: poliuretano
 
 [🛒 Visítala!!!]({{< param buyurl >}})

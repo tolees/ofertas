@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Material: algodón, poliéster, 280 g/m2
 - Ajuste normal: Ajuste normal
 - Rib at Collar
-- Material: algodón, poliéster, 280 g/m2
 - Cuffs
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

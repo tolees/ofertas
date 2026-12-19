@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Tipo de capucha: con capucha
-- Bolsillos: 2 bolsillos
-- Longitud: Longitud de la cadera
 - Resistente a la intemperie: resistente al agua
+- Longitud: Longitud de la cadera
+- Bolsillos: 2 bolsillos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09DC1SMRB{{</world>}}

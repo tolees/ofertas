@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - A comfortable fit
+- Provides comfort
 - An original look
 - Button fly
-- Provides comfort
 - Inset pockets, including coin pocket
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Estuche portatodo con 3 amplios compartimentos que permiten repartir el contenido.
-- Color verde. Composición tejido: poliéster.
 - Medidas: 22 x 11 x 6,5 cm.
 - La serie Lava está inspirada en las erupciones volcánicas y en el movimiento de la roca fundida.
+- Estuche portatodo con 3 amplios compartimentos que permiten repartir el contenido.
+- Color verde. Composición tejido: poliéster.
 - Los colores evocan los distintos tonos de este fenómeno geológico y se combinan con dorados que generan un efecto visual sofisticado.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

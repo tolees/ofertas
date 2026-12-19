@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Zapatilla alta de lona con plataforma
-- Plantilla SmartFOAM para comodidad y soporte duraderos
 - Plataforma de proyectiles liviana que aumenta la altura
+- Plantilla SmartFOAM para comodidad y soporte duraderos
+- Zapatilla alta de lona con plataforma
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0B6JFH11D{{</world>}}

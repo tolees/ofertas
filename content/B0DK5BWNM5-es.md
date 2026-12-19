@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Un aspecto original
-- Cómodo de llevar
 - Ajuste cómodo
 - G-Star Estampado crudo en el pecho
+- Un aspecto original
+- Cómodo de llevar
 - Cuello acanalado
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

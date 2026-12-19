@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Detalles bordados a contraste
 - Suela de goma reciclada
+- Detalles bordados a contraste
 - Colección SS25
 - Diseñado en Barcelona
 

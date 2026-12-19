@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tolerancia de posiciones inclinadas
-- Modo inteligente de ahorro energético cuando alcanza la temperatura deseada
 - Nevera termoeléctrica 20 litros, 12/24 230V A++
+- Modo inteligente de ahorro energético cuando alcanza la temperatura deseada
+- Tolerancia de posiciones inclinadas
 - Temperatura hasta 30⁰C por debajo temperatura ambiente y función calor hasta 65⁰C
 - Ventilación interior dinámica
 

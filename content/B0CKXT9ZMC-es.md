@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Forro textil
 - Cierre con correas autoadherentes
+- Forro textil
 - Forro textil
 - Empeine sintético
 - Horma clásica

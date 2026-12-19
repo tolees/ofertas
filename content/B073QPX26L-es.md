@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Es adecuado también para un uso exterior.
 - Listo para su uso
 - Acción larga duración, gracias a su fórmula micro-encapsulée.
 - Para todo tipo de insectos.
+- Es adecuado también para un uso exterior.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B073QPX26L{{</world>}}

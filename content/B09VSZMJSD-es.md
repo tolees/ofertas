@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela de goma cosida
-- Cierre de cordones
 - Horma clásica
+- Cierre de cordones
+- Suela de goma cosida
 - Forro sintético
 
 [🛒 Comprar!!!]({{< param buyurl >}})

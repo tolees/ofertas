@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bolsillos laterales con cremallera
 - 100% poliéster (reciclado)
-- Compra 1 talla más pequeña
+- Bolsillos laterales con cremallera
 - AEROREADY
+- Compra 1 talla más pequeña
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BJ9JV2P9{{</world>}}

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Respirable
-- Color: Marina Multicolor
-- Tipo de producto: SHOES
 - Marca: Geox
 - TAMAÑO: 28 UE
+- Tipo de producto: SHOES
+- Color: Marina Multicolor
+- Respirable
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CPMBVRVW{{</world>}}

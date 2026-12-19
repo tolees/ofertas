@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Artículo : Camiseta
 - Cuello : Cuello redondo
-- Estampado : Estampado de goma para un tacto suave
 - Corte : Corte regular
+- Estampado : Estampado de goma para un tacto suave
 - Manga : Manga corta
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

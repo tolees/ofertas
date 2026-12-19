@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Fácil de poner y quitar
 - Diseñado para mejorar la transpirabilidad
+- Fácil de poner y quitar
 - Zapato cómodo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

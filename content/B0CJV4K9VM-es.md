@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Banda superior sintética
-- Plantilla moldeada de PU
-- Suela de EVA
-- Horma clásica
-- Forro textil
 - Plataforma de EVA
+- Banda superior sintética
+- Suela de EVA
+- Plantilla moldeada de PU
+- Forro textil
+- Horma clásica
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CJV4K9VM{{</world>}}

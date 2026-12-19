@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Corte clásico
 - Hombros con las costuras caídas
+- Corte clásico
 - 100% algodón
 - Cuello redondo de canalé
 

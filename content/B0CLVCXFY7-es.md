@@ -28,15 +28,15 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Placa de acero inoxidable
-- Accesorios: cepillo y vaso medidor
-- Planchado en seco y vapor
-- Capacidad: 360 cc.
-- Listo en 40 segundos, tiempo de funcionamiento 18 minutos
-- Volumen de vapor: 20 g/min
-- Dimensiones: 160 x 275 x 130 mm
 - Función de apagado automático
+- Planchado en seco y vapor
+- Listo en 40 segundos, tiempo de funcionamiento 18 minutos
+- Accesorios: cepillo y vaso medidor
+- Volumen de vapor: 20 g/min
+- Capacidad: 360 cc.
 - Potencia: 1700 W
+- Placa de acero inoxidable
+- Dimensiones: 160 x 275 x 130 mm
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CLVCXFY7{{</world>}}

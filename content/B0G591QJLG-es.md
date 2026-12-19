@@ -29,11 +29,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Pelapatatas "Y" Confort
-- Material : Plástico y hoja de acero inoxidable
-- Garantía : 2 años
-- Longitud : 15 cm.
-- La siguiente información se aplica a cada unidad del paquete
 - Anchura : 7 cm
+- Garantía : 2 años
+- La siguiente información se aplica a cada unidad del paquete
+- Longitud : 15 cm.
+- Material : Plástico y hoja de acero inoxidable
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0G591QJLG{{</world>}}

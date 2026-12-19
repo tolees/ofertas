@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Efecto jaspeado
-- Puertos de ventilación
 - Correas de talón giratorias
+- Puertos de ventilación
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DSL3ZKNY{{</world>}}

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Bolsillo de pala
 - Tejido vaquero elástico
+- Bolsillo de pala
 - Delgado y recto
 
 [🛒 Aquí!!!]({{< param buyurl >}})

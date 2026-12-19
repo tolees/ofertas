@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cremallera y cuello mao
 - Cintura elástica
-- Contiene al menos un 70% de material reciclado y renovable
 - Corte holgado
 - 55% algodón / 36% poliéster (reciclado) / 9% viscosa
+- Contiene al menos un 70% de material reciclado y renovable
+- Cremallera y cuello mao
 - Mangas con puños
 - Bolsillos frontales
 

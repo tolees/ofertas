@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Sistema de amortiguación de última generación
 - Diseño híbrido de carreteras y senderos
+- Sistema de amortiguación de última generación
 - Estética retro
 
 [🛒 Comprar!!!]({{< param buyurl >}})

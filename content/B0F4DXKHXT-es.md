@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela exterior: __ perfil protegido por DC "Pill Pattern"
 - Lengüeta y caña acolchadas con espuma para mayor comodidad
 - Eje de malla
+- Suela exterior: __ perfil protegido por DC "Pill Pattern"
 - Perforaciones centrales para mayor transpirabilidad
 - __Tela:__ Parte superior de cuero, nobuck o gamuza
 

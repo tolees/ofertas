@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Combinación de colores
 - Logotipo lateral
+- Combinación de colores
 - Inserciones de gamuza
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ofrece comodidad
 - Detalles de la marca Puma
+- Ofrece comodidad
 - Amortiguación óptima para correr
 
 [🛒 Comprar!!!]({{< param buyurl >}})

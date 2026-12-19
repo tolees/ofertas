@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Archivador de Palanca en colores pastel, fabricado con cartón laminado recubierto de papel laminado para mayor durabilidad.
+- Pack surtido de colores pastel: rosa pastel, azul pastel y verde pastel.
 - Tamaño A4, ideal para archivar informes o guardar documentos.
 - Etiqueta en el lomo para consultar el contenido de forma rápida y sencilla.
-- Pack surtido de colores pastel: rosa pastel, azul pastel y verde pastel.
-- Archivador de Palanca en colores pastel, fabricado con cartón laminado recubierto de papel laminado para mayor durabilidad.
 - Lomo de 70 mm con una capacidad de 56 mm: puede contener hasta 560 hojas.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

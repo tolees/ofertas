@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Manga: Larga
+- Cierre: de Botón
 - Estampado Arty
 - Fit: Regular
-- Desigual
+- Manga: Larga
 - Cuello: de Camisa
-- Cierre: de Botón
+- Desigual
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DW9HD6QT{{</world>}}

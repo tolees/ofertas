@@ -31,8 +31,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 - Puños con cierre de botón sin ojales
 - Proporciona comodidad
 - Cuello de camisa con trabilla en el interior
-- Una mirada original
 - Proporciona comodidad
+- Una mirada original
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CB1VQCP4{{</world>}}

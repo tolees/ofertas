@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Manga: Larga
 - Tejido ligero
 - Desigual
-- Cuello: Redondo
-- Manga: Larga
-- Fit: Regular
 - Color: Liso
+- Fit: Regular
+- Cuello: Redondo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DWB2KZML{{</world>}}

@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Camiseta clásica con gráficos
 - Con nuestro diseño vintage de Batwing
 - Corte holgado
-- 100% algodón
+- Camiseta clásica con gráficos
 - Lavado a máquina
 - Cuello redondo
+- 100% algodón
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D8JNPVCM{{</world>}}

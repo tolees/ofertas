@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - ¡Vidas infinitas y numerosos puntos de control para un desafío con garantías!
 - ¡Al fin ha vuelto Yumetaro, el pequeño yokai verde!
-- Estrella mágica de Yumetaro: ¡arma y utensilio a la vez!
 - ¡Banda sonora magistral del legendario David Wise!
+- Estrella mágica de Yumetaro: ¡arma y utensilio a la vez!
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DPR4HWTS{{</world>}}

@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tela transpirable con tecnología Dri-FIT
-- Chaqueta deportiva de fútbol
 - Fabricada en material de poliéster
+- Chaqueta deportiva de fútbol
+- Tela transpirable con tecnología Dri-FIT
 - Con cierre de cremallera y bolsillos delanteros
 
 [🛒 Aquí!!!]({{< param buyurl >}})

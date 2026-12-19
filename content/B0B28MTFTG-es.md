@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Artículo : Camiseta
+- Corte : Corte standard
 - Manga : Manga corta
+- Artículo : Camiseta
 - Estampado : Estampado de goma para un tacto suave
 - Cuello : Cuello redondo
-- Corte : Corte standard
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0B28MTFTG{{</world>}}

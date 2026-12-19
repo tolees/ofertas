@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Clarks Sandals, Arwell Glide, Blue Combi, 3 (Women)
 - Alta calidad
+- Clarks Sandals, Arwell Glide, Blue Combi, 3 (Women)
 - Aspecto y tacto clásicos
 - Cojín suave
 - Flexibles

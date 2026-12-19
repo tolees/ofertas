@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- V-26
 - MUJER
-- ANCHO
-- CELESTE
 - SANDALIAS PLANAS
+- ANCHO
+- V-26
+- CELESTE
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FNYLDJ16{{</world>}}

@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Caña baja
-- Detalles distintivos de la marca
 - Silueta sencilla
+- Detalles distintivos de la marca
+- Caña baja
 - Logotipo en el talón en bajo relieve
 - Un modelo imprescindible para diario
 

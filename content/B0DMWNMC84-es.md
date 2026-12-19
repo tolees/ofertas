@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ligeras y cómodas
 - Detalles distintivos de la marca
+- Ligeras y cómodas
 - Con una amortiguación óptima
 
 [🛒 Comprar!!!]({{< param buyurl >}})

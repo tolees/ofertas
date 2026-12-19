@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Horma clásica
 - Forro textil
+- Horma clásica
 - Mediasuela de aspecto vulcanizado
 - Parte de nobuk sintético
 

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Parte superior sintética para un control superior del balón.
 - Suela de goma que no deja marcas, ideal para superficies interiores.
+- Parte superior sintética para un control superior del balón.
 - Diseño ligero para mayor velocidad y agilidad.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

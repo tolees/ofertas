@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Long Sleeves
-- Care Label:
-- materialFabricComposition: 98% Cotton, 2% Elastane
-- Jacket
 - Hood with String Regulation
+- Care Label:
+- Jacket
+- materialFabricComposition: 98% Cotton, 2% Elastane
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BTYWHFYV{{</world>}}

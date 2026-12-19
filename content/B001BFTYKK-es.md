@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- El tubo extrablando con boquilla de precisión permite decorar de forma limpia y precisa, y es ideal para las manos pequeñas.
+- Sin disolventes.
 - Lavable a 30º.Dermatologicamente testado.
 - Brillantina creativa para numerosos materiales. Para crear fotos, tarjetas de felicitación, papel de envolver, marcos de fotos y mucho más con brillantes efectos centelleantes.
-- Sin disolventes.
+- El tubo extrablando con boquilla de precisión permite decorar de forma limpia y precisa, y es ideal para las manos pequeñas.
 - No gotea ni deja hilos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

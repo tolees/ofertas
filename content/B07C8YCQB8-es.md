@@ -28,14 +28,14 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Altura del tacón: 3 centímetros
-- Composición: Textile
 - Cierre: Cordones
-- Material de la suela: Goma
-- Anchura del zapato: Normal
-- Revestimiento: Tela
-- Material exterior: Lona
 - Tipo de tacón: Tacón ancho
+- Anchura del zapato: Normal
+- Material exterior: Lona
+- Altura del tacón: 3 centímetros
+- Revestimiento: Tela
+- Composición: Textile
+- Material de la suela: Goma
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07C8YCQB8{{</world>}}

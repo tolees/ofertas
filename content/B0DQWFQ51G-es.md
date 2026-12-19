@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Braun Recortadora Todo en Uno Series 7 AIO7585 Gris | Kit de Styling 18en1 para Barba Pelo Orejas Nariz Y Cuerpo 120 Min de Uso Cortapelos Hombre con Lámina Ultra Afilada'
-date: 2026-12-10 10:29:33
+date: 2026-12-18 20:21:40
 image: 'https://m.media-amazon.com/images/I/41Jo8W6jYWL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DQWFQ51G/?tag=tolees-21'
 descuento: '46.16'
-average: '81.143846153846155'
+average: '80.347142857142856'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

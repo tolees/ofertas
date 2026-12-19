@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Construcción elástica en 4 direcciones que se mueve mejor en todas las direcciones
+- La tela HeatGear es ultrasuave y suave para una comodidad extrema con muy poco peso
+- Tipo de tejido: tejido
 - Tipo de deporte: ejercicio y fitness
 - Paneles de malla estratégicos para mayor ventilación donde la necesites
-- Tipo de tejido: tejido
-- La tela HeatGear es ultrasuave y suave para una comodidad extrema con muy poco peso
 - La tecnología antiolor evita el crecimiento de microbios que causan olores
+- Construcción elástica en 4 direcciones que se mueve mejor en todas las direcciones
 - El material absorbe el sudor y se seca muy rápido
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

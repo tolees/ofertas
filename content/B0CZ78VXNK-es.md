@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'adidas Mujer 3 Stripes V-Back Bikini Swimwear Black/White 30'
-date: 2026-11-06 09:30:52
+date: 2026-12-18 13:35:28
 image: 'https://m.media-amazon.com/images/I/31rDORCHuSL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0CZ78VXNK-es adidas Mujer 3 Stripes V-Back Bikini Swimwear Black/White 30'
 sku: 'B0CZ78VXNK-es'
 tags: [ '🇪🇸', ]
-actualPrice: 17.95 EUR
+actualPrice: 10.13 EUR
 currency: EUR
-price: 17.95
+price: 10.13
 comparePrice: 45.0 EUR
 prodname: 'adidas Mujer 3 Stripes V-Back Bikini Swimwear Black/White 30'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CZ78VXNK/?tag=tolees-21'
-descuento: '60.11'
-average: '17.95'
+descuento: '77.49'
+average: '14.040000000000001'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

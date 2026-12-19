@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Material: aluminio prensado.
-- Capacidad: 4,3 litros.
-- 5 funciones en 1: hornear, freír, asar, saltear y estofar.
 - Sartén freidora con tapa de 24x24x9,5 cm.
+- 5 funciones en 1: hornear, freír, asar, saltear y estofar.
 - Revestimiento interior de marmol antiadherente.
+- Capacidad: 4,3 litros.
+- Material: aluminio prensado.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CCJQMMNY{{</world>}}

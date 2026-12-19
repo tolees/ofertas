@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Dobladillo acampanado
-- Top de manga corta con escote en v
 - Corte debajo del busto
+- Top de manga corta con escote en v
+- Dobladillo acampanado
 - Camiseta con cuello en v
 
 [🛒 Comprar!!!]({{< param buyurl >}})

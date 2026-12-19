@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'ghd Max - Plancha de Pelo Profesional - Placas más anchas 42mm | Tecnología Dual-Zone Ideal para cabello largo grueso o rizado con un peinado más rápido - Enchufe Europeo'
-date: 2026-12-17 09:19:26
+date: 2026-12-18 17:13:21
 image: 'https://m.media-amazon.com/images/I/412R4D3MRAL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CCYQDKK4/?tag=tolees-21'
 descuento: '41.26'
-average: '187.4920512820519'
+average: '186.05439024390304'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

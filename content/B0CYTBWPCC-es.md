@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Parte superior de piel revestida
-- Forro textil
 - Horma clásica
 - Cierre de cordones
+- Forro textil
+- Parte superior de piel revestida
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CYTBWPCC{{</world>}}

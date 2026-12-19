@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'NZXT F120 RGB - Ventilador PC RGB PWM 120mm - Blanco | Ventilador RGB PWM de 120mm con personalización avanzada de iluminación y refrigeración ultrasilenciosa. Compatible con CAM.'
-date: 2026-12-02 07:42:27
+date: 2026-12-18 11:35:13
 image: 'https://m.media-amazon.com/images/I/31CC1xKQZ-L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0B3QJ2KMN/?tag=tolees-21'
 descuento: '64.63'
-average: '12.045000000000002'
+average: '11.616000000000001'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

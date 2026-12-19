@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Programa Core
-- Tira de botones
 - Corte recto
 - Mid Rise
 - Diseño de 5 bolsillos
+- Programa Core
+- Tira de botones
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D4VRHY7G{{</world>}}

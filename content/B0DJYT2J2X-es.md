@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Fabricado con ingredientes reciclados
-- Ribete elástico en puños y dobladillo.
-- Bolsillos con cremallera
 - Ribete elástico en el cuello
+- Ribete elástico en puños y dobladillo.
+- Fabricado con ingredientes reciclados
+- Bolsillos con cremallera
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DJYT2J2X{{</world>}}

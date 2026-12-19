@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Corte ajustado
+- Largo ciclista
+- Punto 93% algodón / 7% elastán
 - Cintura elástica
 - Cintura de talle medio
-- Corte ajustado
-- Punto 93% algodón / 7% elastán
-- Largo ciclista
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BP2XKS8Q{{</world>}}

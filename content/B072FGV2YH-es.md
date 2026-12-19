@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Arcos Juego de 6 Cuchillos Mondadores Acero Inoxidable 100 mm | Set de cuchillos de cocina para pelar con mango de polipropileno apto para lavavajillas. Serie Nova. Color negro.'
-date: 2026-12-11 13:02:00
+date: 2026-12-18 00:25:05
 image: 'https://m.media-amazon.com/images/I/41Rgv6b7iML._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B072FGV2YH/?tag=tolees-21'
 descuento: '44.47'
-average: '12.118252427184254'
+average: '12.094095238095029'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte : Corte standard
-- Manga : Manga larga
-- Estampado : Estampado de goma para un tacto suave
-- Mangas : Sisa en disminución
 - Cuello : Capucha
+- Mangas : Sisa en disminución
+- Manga : Manga larga
+- Corte : Corte standard
+- Estampado : Estampado de goma para un tacto suave
 - Artículo : Sudadera con capucha
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

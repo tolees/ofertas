@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Low rise
 - Slim Fit
-- materialFabricComposition: 78% Cotton, 20% Recycled Cotton, 2% Elastane
 - Care Label:
+- Low rise
+- materialFabricComposition: 78% Cotton, 20% Recycled Cotton, 2% Elastane
 - Chino trousers
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

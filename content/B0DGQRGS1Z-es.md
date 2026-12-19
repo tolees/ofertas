@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Esta taquilla vertical universal puede almacenar hasta 10 juegos o películas en Blu-ray, y colgar hasta 4 mandos en el lateral
-- Incluye un soporte seguro en la parte superior para auriculares, ayudando a ahorrar espacio
 - Mantén tu espacio ordenado con compartimentos adicionales para todos tus accesorios: guarda cables, mandos a distancia y más en el cajón inferior
+- Incluye un soporte seguro en la parte superior para auriculares, ayudando a ahorrar espacio
+- Esta taquilla vertical universal puede almacenar hasta 10 juegos o películas en Blu-ray, y colgar hasta 4 mandos en el lateral
 - Rinde homenaje al icónico Creeper con esta taquilla de almacenamiento de Minecraft, la solución perfecta para gamers
 - Merchandising oficial de Minecraft, diseñado y desarrollado por Numskull Designs
 

@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Mangas : Sisa en disminución
-- Manga : Manga corta
-- Modo de vida : Tradicional
-- Cuello : Cuello redondo
-- Corte : Corte relaxed
 - Estampado : Estampado con pigmentos para un acabado delicado en los tejidos más ligeros
+- Corte : Corte relaxed
+- Manga : Manga corta
+- Cuello : Cuello redondo
 - Artículo : Camiseta
+- Mangas : Sisa en disminución
+- Modo de vida : Tradicional
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BHY6RC6Y{{</world>}}

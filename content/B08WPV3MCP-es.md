@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Marca con logo DC Star
-- Parte superior de construcción textil especializada
-- Sistema de cordones Ghillie
 - Tecnología IMPACT-I Inflexion vulc de DC
+- Sistema de cordones Ghillie
+- Parte superior de construcción textil especializada
 - Plantilla EVA que aporta amortiguación
 
 [🛒 Aquí!!!]({{< param buyurl >}})

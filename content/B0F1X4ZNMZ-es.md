@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela de goma
 - Plantilla textil
+- Suela de goma
 - Corte clásico
 - Empeine de piel sintética
 

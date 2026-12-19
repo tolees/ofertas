@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Jersey de punto
 - Ajuste cómodo
+- Jersey de punto
 - Diseño moderno
 - Hecho de material duradero y ligero
 

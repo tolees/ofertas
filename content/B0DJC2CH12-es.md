@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Entresuela y suela de goma
 - Puma Tira de forma en los lados lateral y medial
+- Entresuela y suela de goma
 - Parte superior de piel sintética
 
 [🛒 Visítala!!!]({{< param buyurl >}})

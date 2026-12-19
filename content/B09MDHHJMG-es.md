@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cintura elástica
-- Transpirable
 - Diseño danés infantil y juvenil unisex de la marca NAME IT
-- Material: mezcla de algodón y elastano para una máxima comodidad y durabilidad
 - Tejido suave y ligero
+- Transpirable
+- Material: mezcla de algodón y elastano para una máxima comodidad y durabilidad
+- Cintura elástica
 - 2 unidades
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,14 +28,14 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- CLIMACOOL
-- Costuras de los hombros desplazadas hacia atrás
-- 100% poliéster (reciclado)
 - Refuerzos bajo las sisas
-- Tejido transpirable
-- Cuello redondo
-- Corte clásico
 - Diseño de secado rápido
+- Corte clásico
+- Cuello redondo
+- 100% poliéster (reciclado)
+- CLIMACOOL
+- Tejido transpirable
+- Costuras de los hombros desplazadas hacia atrás
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZ9MR366{{</world>}}

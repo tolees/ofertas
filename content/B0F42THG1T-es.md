@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Elija su vehículo en el selector para comprobar su compatibilidad con el producto.
 - OSRAM Lámpara de mano
+- Elija su vehículo en el selector para comprobar su compatibilidad con el producto.
 - Lámpara De Taller, Linterna De Inspección, Linterna De Taller, Linterna De Mecánico, Lámpara Portátil Para Taller Mecánico, Lámpara De Inspección, Lámpara Para Taller Mecánico:
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

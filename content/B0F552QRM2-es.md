@@ -28,13 +28,13 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Primegreen
-- Interior cepillado
 - Capucha con cordón ajustable
-- Corte clásico
 - 70% algodón / 30% poliéster (reciclado)
+- Primegreen
 - Contiene al menos un 70% de materiales reciclados y renovables
 - Bolsillo canguro
+- Corte clásico
+- Interior cepillado
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F552QRM2{{</world>}}

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Diámetro del orificio de drenaje: 45 mm
-- Orificio de desbordamiento: no
-- Profundidad del fregadero: 90 mm
 - Método de montaje: independiente
 - Orificio del grifo: no
+- Profundidad del fregadero: 90 mm
+- Orificio de desbordamiento: no
+- Diámetro del orificio de drenaje: 45 mm
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C3RHZFNW{{</world>}}

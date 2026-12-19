@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Bajo ligeramente redondeado
+- Panel en los hombros
 - Bordado de G-Star RAW en el pecho
 - Cuello de camisa
 - Puños ajustables con cierre de botón
-- Panel en los hombros
-- Bajo ligeramente redondeado
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B07Z5CRFYJ{{</world>}}

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Juega con o sin cordones
 - Ajuste regular a ancho
 - Líneas de malla elevadas
+- Juega con o sin cordones
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DJ9774CS{{</world>}}

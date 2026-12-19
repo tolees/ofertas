@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Velocidad de HDD soportada: 4200 rpm/ 5400 rpm / 7200 rpm
-- Carcasa de aluminio de alta calidad y resistente
 - Caja externa de aluminio para discos duros SATA de 2.5"
-- Conexión USB 3.0
+- Velocidad de HDD soportada: 4200 rpm/ 5400 rpm / 7200 rpm
 - Velocidad de transferencia de hasta 5.0 Gbps
+- Conexión USB 3.0
+- Carcasa de aluminio de alta calidad y resistente
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00MYN9US4{{</world>}}

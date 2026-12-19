@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Básicos, Festival
+- Ajuste : Normal
 - Chaleco con las siguientes características:
 - Descubre todas las marcas de EMP!
-- Ajuste : Normal
-- Básicos, Festival
 - Chaleco || Ajuste normal || Color intenso || Material duradero
 
 [🛒 Comprar!!!]({{< param buyurl >}})

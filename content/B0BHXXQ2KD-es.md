@@ -28,13 +28,13 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cuello : Cuello redondo
-- Modo de vida : Tradicional
-- Estampado : Estampado con pigmentos para un acabado delicado en los tejidos más ligeros
 - Artículo : Camiseta
+- Cuello : Cuello redondo
 - Manga : Manga corta
-- Corte : Corte relaxed
 - Mangas : Sisa en disminución
+- Estampado : Estampado con pigmentos para un acabado delicado en los tejidos más ligeros
+- Modo de vida : Tradicional
+- Corte : Corte relaxed
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BHXXQ2KD{{</world>}}

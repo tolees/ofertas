@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tecnología
 - Palma: 100% poliéster y estampado de leopardo falso
+- Tecnología
 - Warmth: __ WarmFlight x1 tecnología para ultra ligero y transpirable warmth, peso de 70 g
 - Material: 100% nailon
 

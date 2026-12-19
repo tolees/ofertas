@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuello alzado y cremallera hasta el pecho
 - Bolsillos frontales con cremallera
+- Puños elásticos
 - Corte entallado
 - Punto doble 100% poliéster reciclado
-- Puños elásticos
+- Cuello alzado y cremallera hasta el pecho
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08PPBPSJ4{{</world>}}

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cintura elástica con cordón
-- Corte ajustado
 - 78% poliamida (reciclada) / 22% elastano
+- Corte ajustado
+- Cintura elástica con cordón
 - Tejido Infinitex
 
 [🛒 Comprar!!!]({{< param buyurl >}})

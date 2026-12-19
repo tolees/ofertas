@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Enfréntate a la noche
 - Alzaos juntos
+- Enfréntate a la noche
 - Conviértete en héroe
 
 [🛒 Comprar!!!]({{< param buyurl >}})

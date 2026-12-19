@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Horma clásica
 - Logotipo del equipo de Fórmula 1 Mercedes - AMG Petronas
-- Plantilla moldeada
+- Horma clásica
 - Banda superior de goma
+- Plantilla moldeada
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DB3D2KM3{{</world>}}

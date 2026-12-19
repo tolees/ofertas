@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre: de cordones
-- Tipo de talón: plataforma
-- Ancho: estándar
 - Tipo de puntera: redondeada
 - Forro: textil
+- Tipo de talón: plataforma
+- Cierre: de cordones
+- Ancho: estándar
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F8422VDB{{</world>}}

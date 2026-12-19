@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Para snorkeling
 - Máscara Salina
 - Tubo Bora HD
+- Para snorkeling
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B004SO9IOI{{</world>}}

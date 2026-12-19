@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Básicos, Ropa de Calle, Vestidos de punto
-- Descubre todas las marcas de EMP!
 - Vestido || Ajuste normal || Cuello Redondo || Muy elástico
 - Ajuste : Normal
+- Básicos, Ropa de Calle, Vestidos de punto
+- Descubre todas las marcas de EMP!
 - Vestido Corto con las siguientes características:
 
 [🛒 Aquí!!!]({{< param buyurl >}})

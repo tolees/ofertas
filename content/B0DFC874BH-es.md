@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Jersey de largo clásico con capucha
 - Bordado en el frente
+- Jersey de largo clásico con capucha
 - Ajuste regular
 
 [🛒 Comprar!!!]({{< param buyurl >}})

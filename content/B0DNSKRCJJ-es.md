@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Parte superior de malla reforzada
 - Amortiguación FF BLAST TURBO
+- Parte superior de malla reforzada
 - Placa de carbono de longitud completa
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Puños elásticos
 - Bolsillos seguros para calentar las manos con cremallera
-- Acabado DWR sin PFC para una mayor repelencia al agua
 - Cremallera central expuesta en la parte delantera
+- Acabado DWR sin PFC para una mayor repelencia al agua
 - Logotipo de transferencia térmica en el lado izquierdo del pecho y en el hombro trasero derecho
 
 [🛒 Comprar!!!]({{< param buyurl >}})

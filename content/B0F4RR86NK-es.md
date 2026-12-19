@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ofrece comodidad
 - Adecuada para uso diario
+- Ofrece comodidad
 - Zapatilla deportiva
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

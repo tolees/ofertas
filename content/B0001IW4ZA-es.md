@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Ajuste manual de la profundidad y la distorsión del hierro
+- Para modeladores, manualidades y todos los trabajos ligeros
 - Base lacada de negro
 - Bloque de tope de aluminio lacado
-- Para modeladores, manualidades y todos los trabajos ligeros
-- Ajuste manual de la profundidad y la distorsión del hierro
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0001IW4ZA{{</world>}}

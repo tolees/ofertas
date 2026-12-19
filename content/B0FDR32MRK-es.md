@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Helly Hansen Herren Milford Jacket Marineblau M'
-date: 2026-12-17 15:46:40
+date: 2026-12-18 19:01:10
 image: 'https://m.media-amazon.com/images/I/31dU7FIncSL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FDR32MRK/?tag=tolees-21'
 descuento: '55.00'
-average: '69.853333333333325'
+average: '69.262499999999989'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

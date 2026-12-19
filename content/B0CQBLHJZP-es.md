@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Sudadera con capucha de Lonsdale
 - Hecho de tela mixta de alta calidad
 - Ajuste entallado
-- Bonito estampado en dos tonos en el pecho
 - Cómodo bolsillo tipo canguro
+- Bonito estampado en dos tonos en el pecho
+- Sudadera con capucha de Lonsdale
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CQBLHJZP{{</world>}}

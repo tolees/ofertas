@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello redondo
 - Composición: 90 % algodón
+- Cuello redondo
 - 10 % poliéster
 - Detalles estampados
 

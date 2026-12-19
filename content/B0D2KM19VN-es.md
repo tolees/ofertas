@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- PUMA Logotipo en la lengüeta
 - Ancho normal
 - PUMA Tira en los laterales
+- PUMA Logotipo en la lengüeta
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D2KM19VN{{</world>}}

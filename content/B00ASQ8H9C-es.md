@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Agradable sensación en la piel
 - Humectante de piel
+- Agradable sensación en la piel
 - Con fórmula exclusiva de Shiseido
 
 [🛒 Comprar!!!]({{< param buyurl >}})

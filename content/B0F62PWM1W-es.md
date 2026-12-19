@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Soporte para botellas de bebidas laterales
-- Tela repelente al agua
-- Tamaño de cabina para la mayoría de las principales aerolíneas
 - Funda acolchada para portátil para la mayoría de los dispositivos de 17 pulgadas
+- Tela repelente al agua
+- Soporte para botellas de bebidas laterales
+- Tamaño de cabina para la mayoría de las principales aerolíneas
 - EK30Y, 30 años
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

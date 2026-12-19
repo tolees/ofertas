@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Este producto es un producto continente. Los productos continentes son luminarias que pueden desmontarse para permitir la verificación independiente de las fuentes luminosas que contienen. Este producto contiene una fuente luminosa de rating E
-- Sin bombilla
+- Lámpara de pared para exterior sambesi, aluminio fundido robusto y de alta calidad inoxidable fundido a presión, acrílico transparente
 - Bombilla exclusiva. Bombilla recomendada 1 x e27 máx. 28 w
 - La lámpara dispone de un sensor crepuscular que enciende y apaga la lámpara automáticamente. A través de un interruptor directamente en la lámpara se puede ajustar también en funcionamiento continuo
-- Peso ligero y diseño compacto para un montaje fácil y rápido
 - Protección ip44 contra salpicaduras de agua para uso en exteriores
-- Lámpara de pared para exterior sambesi, aluminio fundido robusto y de alta calidad inoxidable fundido a presión, acrílico transparente
+- Este producto es un producto continente. Los productos continentes son luminarias que pueden desmontarse para permitir la verificación independiente de las fuentes luminosas que contienen. Este producto contiene una fuente luminosa de rating E
+- Sin bombilla
+- Peso ligero y diseño compacto para un montaje fácil y rápido
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07QY3M1HF{{</world>}}

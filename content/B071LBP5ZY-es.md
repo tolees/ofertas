@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Punta : fina
+- Punta : fina
 - Marca : staedtler
-- Punta : fina
-- Punta : fina
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B071LBP5ZY{{</world>}}

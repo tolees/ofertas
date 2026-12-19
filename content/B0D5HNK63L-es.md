@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'RSLOVE Medias autoadherentes para mujer sexys de encaje medias de liguero de nailon con silicona antideslizante Negro Talla única'
-date: 2026-12-09 18:29:34
+date: 2026-12-18 00:33:29
 image: 'https://m.media-amazon.com/images/I/31TyO9HJckL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0D5HNK63L-es RSLOVE Medias autoadherentes para mujer sexys de encaje...'
 sku: 'B0D5HNK63L-es'
 tags: [ '🇪🇸', ]
-actualPrice: 7.25 EUR
+actualPrice: 8.99 EUR
 currency: EUR
-price: 7.25
+price: 8.99
 comparePrice: 13.99 EUR
 prodname: 'RSLOVE Medias autoadherentes para mujer sexys de encaje medias de liguero de nailon con silicona antideslizante Negro Talla única'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0D5HNK63L/?tag=tolees-21'
-descuento: '48.18'
-average: '8.11'
+descuento: '35.74'
+average: '8.2566666666666659'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

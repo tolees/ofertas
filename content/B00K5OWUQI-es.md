@@ -29,13 +29,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cierre: Cordones
-- Tipo de talla: Talla estándar
-- Revestimiento: Tela
-- Material exterior: Lona
 - Material de la suela: Caucho
 - Anchura del zapato: Normal
-- Tipo de tacón: Plano
+- Tipo de talla: Talla estándar
+- Revestimiento: Tela
 - Composición: Textil
+- Material exterior: Lona
+- Tipo de tacón: Plano
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00K5OWUQI{{</world>}}

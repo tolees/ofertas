@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Forro en la entrepierna
-- 78% poliamida (reciclada) / 22% elastano
-- Tejido Infinitex
 - Corte ajustado
+- Tejido Infinitex
+- 78% poliamida (reciclada) / 22% elastano
+- Forro en la entrepierna
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DJ13SSLB{{</world>}}

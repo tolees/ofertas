@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- 100% algodón
+- Apoyo a la iniciativa Better Cotton Somos miembros orgullosos de la iniciativa Better Cotton Initiative
 - Al comprar nuestros productos de algodón, apoyan un cultivo más sostenible de algodón
 - Camiseta para niño de la marca danesa JACK JONES JUNIOR
-- El algodón proviene de un sistema de balance de masas
+- 100% algodón
 - Lavable a
-- Apoyo a la iniciativa Better Cotton Somos miembros orgullosos de la iniciativa Better Cotton Initiative
+- El algodón proviene de un sistema de balance de masas
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09BVXKXVH{{</world>}}

@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tamaño ideal para todas la ocasiones
-- Cristal de borosilicato
 - Apto para lavavajillas
+- Cristal de borosilicato
+- Tamaño ideal para todas la ocasiones
 - Presentación: caja individual/regalo de regalo
 
 [🛒 Aquí!!!]({{< param buyurl >}})

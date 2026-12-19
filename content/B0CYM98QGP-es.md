@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Forro textil
-- Forro textil
-- Horma clásica
-- Cordones elásticos con correa superior autoadherente
 - Empeine textil
+- Cordones elásticos con correa superior autoadherente
+- Horma clásica
+- Forro textil
+- Forro textil
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CYM98QGP{{</world>}}

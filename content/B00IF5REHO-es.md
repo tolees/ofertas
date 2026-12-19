@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Para un rendimiento óptimo, se recomienda genuino Zippo premium encendedor líquido, pedernal y mechas
-- Recargable para una vida de uso
 - Tiene un diseño a prueba de viento
 - El encendedor viene sin llenar
+- Recargable para una vida de uso
 - Con una construcción totalmente metálica
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

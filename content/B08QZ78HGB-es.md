@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Vitamina c 1000 20vial marnys
-- Ingredientes seleccionados
 - Alta calidad
+- Ingredientes seleccionados
+- Vitamina c 1000 20vial marnys
 - Brand: Marnys
 
 [🛒 Aquí!!!]({{< param buyurl >}})

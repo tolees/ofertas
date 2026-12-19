@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Parte sintética suave
+- Mediasuela Cloudfoam
 - Forro textil
 - Horma clásica
-- Mediasuela Cloudfoam
-- Parte sintética suave
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0C3WGQVV9{{</world>}}

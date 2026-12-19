@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Dos bolsillos
-- Tela de sudadera suave y confortable
-- Motivo de letras TRUE
 - Aberturas laterales para una mayor libertad de movimiento
+- Dos bolsillos
+- Motivo de letras TRUE
+- Tela de sudadera suave y confortable
 - Capucha con cordón
 
 [🛒 Comprar!!!]({{< param buyurl >}})

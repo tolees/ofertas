@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Hecho de polietileno
 - Adecuado para todo tipo de alimentos
+- Hecho de polietileno
 - Apta para lavavajillas a hasta 80° C
 - Es impermeable y no absorbe olores
 

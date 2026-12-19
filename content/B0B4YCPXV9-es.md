@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Exterior de lana merina 100 %
 - LIFA MERINO
-- Costuras planas para mayor comodidad y durabilidad
+- Exterior de lana merina 100 %
 - Confección en 2 capas
+- Costuras planas para mayor comodidad y durabilidad
 - Artículos entregados: 1x Helly Hansen Mens Lifa Merino Midweight Crew - LS Baselayer NAVY XL
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tipo de talón: plano
 - Tipo de puntera: redondeada
-- Ancho: estándar
-- Cierre: de cordones
 - Obermaterial: Leder, Textil; Futter: Textil; Einlegesohle: Textil; Laufsohle: Gummi
+- Ancho: estándar
+- Tipo de talón: plano
+- Cierre: de cordones
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F638YHJN{{</world>}}

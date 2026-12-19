@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Blusa con hombros descubiertos y mangas cortas
 - Extremo fruncido en mangas y dobladillo.
+- Blusa con hombros descubiertos y mangas cortas
 - Placa de metal en el dobladillo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material exterior: Piel sintética
 - Cierre: cordones
+- Material exterior: Piel sintética
 - Material de la suela: Caucho
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Revestimiento: Sintético
+- Tipo de tacón: Plano
 - Material exterior: Cuero
 - Cierre: Cordones
-- Revestimiento: Sintético
 - Material de la suela: Goma
-- Tipo de tacón: Plano
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00KWF4JHS{{</world>}}

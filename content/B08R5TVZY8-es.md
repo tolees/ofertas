@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Diseñados para bicicletas de montaña con barra plana
 - Frenos delantero/traseros
+- Diseñados para bicicletas de montaña con barra plana
 - Requiere montaje
 
 [🛒 Aquí!!!]({{< param buyurl >}})

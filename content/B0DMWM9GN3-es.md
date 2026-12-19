@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Detalles distintivos de la marca
 - Con una amortiguación óptima
+- Detalles distintivos de la marca
 - Ligeras y cómodas
 
 [🛒 Aquí!!!]({{< param buyurl >}})

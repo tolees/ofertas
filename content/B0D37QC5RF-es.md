@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'SOXCO 10 Pares Calcetines Tobilleros Hombre Trabajo Calcetines Cortos WORK Socks 43-46'
-date: 2026-11-19 00:34:03
+date: 2026-12-18 16:18:46
 image: 'https://m.media-amazon.com/images/I/51n9QI1jADL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0D37QC5RF-es SOXCO 10 Pares Calcetines Tobilleros Hombre Trabajo...'
 sku: 'B0D37QC5RF-es'
 tags: [ '🇪🇸', ]
-actualPrice: 11.02 EUR
+actualPrice: 10.47 EUR
 currency: EUR
-price: 11.02
+price: 10.47
 comparePrice: 17.99 EUR
 prodname: 'SOXCO 10 Pares Calcetines Tobilleros Hombre Trabajo Calcetines Cortos WORK Socks 43-46'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0D37QC5RF/?tag=tolees-21'
-descuento: '38.74'
-average: '13.2182758620689'
+descuento: '41.80'
+average: '12.747142857142801'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Color negro
-- No es necesario bombearlo
 - Punta de fibra cónica. Flujo de tinta constante gracias al sistema TPF
 - Rotulador para pizarra blanca. Realizado con materiales reciclados
+- No es necesario bombearlo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B00122ZFDC{{</world>}}

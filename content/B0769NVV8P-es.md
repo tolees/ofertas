@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Long Sleeves
-- Reverse
 - Faux leather jacket
-- materialFabricComposition: 100% Viscose
 - Care Label:
+- Long Sleeves
+- materialFabricComposition: 100% Viscose
+- Reverse
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0769NVV8P{{</world>}}

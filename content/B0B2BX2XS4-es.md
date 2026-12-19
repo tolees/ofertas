@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Un lienzo en blanco para la expresión propia
 - Con su emblemático corte recto y su característica bragueta con botones
-- Jeans azules originales desde 1873
 - Este producto es original Levis
+- Un lienzo en blanco para la expresión propia
+- Jeans azules originales desde 1873
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0B2BX2XS4{{</world>}}

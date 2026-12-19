@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Punto 100% algodón
 - Cuello redondo de canalé
+- Punto 100% algodón
 - Corte clásico
 
 [🛒 Comprar!!!]({{< param buyurl >}})

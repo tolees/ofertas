@@ -28,13 +28,13 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Cierre de cordones
+- Mediasuela de EVA ligera
 - Horma clásica
 - La parte superior contiene al menos un 50% de material reciclado
 - Suela Traxion
-- Mediasuela de EVA ligera
-- Forro textil
-- Cierre de cordones
 - Parte superior de malla perforada con refuerzos sintéticos
+- Forro textil
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0C2QQSQZP{{</world>}}

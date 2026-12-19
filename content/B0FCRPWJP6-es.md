@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- __Tejido: __ terry francés de algodón regular con algodón y poliéster reciclados
 - Gráfico abullonado en el pecho
+- __Tejido: __ terry francés de algodón regular con algodón y poliéster reciclados
 - __Corte: __ corte normal, clásico, cómodo
 - __Cuello: __ cuello redondo
 

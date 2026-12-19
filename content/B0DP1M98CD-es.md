@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Plantillas suaves y cómodas
 - ¡Ilumina!
+- Plantillas suaves y cómodas
 - Fabricado con materiales y construcción duraderos y de calidad
 
 [🛒 Aquí!!!]({{< param buyurl >}})

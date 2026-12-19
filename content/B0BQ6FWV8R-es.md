@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- logotipo de Nike
-- deportes casuales
 - Camiseta deportiva
+- deportes casuales
+- logotipo de Nike
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BQ6FWV8R{{</world>}}

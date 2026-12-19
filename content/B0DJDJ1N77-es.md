@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Talle: media
 - Material principal: punto plano
 - Corte: normal
+- Talle: media
 - Largo: normal
 
 [🛒 Visítala!!!]({{< param buyurl >}})

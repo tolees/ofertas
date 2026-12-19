@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Fit: Regular
 - Confeccionado con materiales sostenibles
+- Cuello: Barco
+- Fit: Regular
 - Manga: Larga
 - Combinación de tejidos
-- Cuello: Barco
 - Desigual
 
 [🛒 Comprar!!!]({{< param buyurl >}})

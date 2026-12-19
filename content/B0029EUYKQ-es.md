@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- para cuidado especial del subpelo
 - 2 cm de longitud de las púas
 - púas redondeadas, cuidado delicado del pelo
-- para cuidado especial del subpelo
 - asa plástico, agarre antideslizante de goma
 
 [🛒 Comprar!!!]({{< param buyurl >}})

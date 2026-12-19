@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Detalles reflectantes
+- Compra 1 talla más pequeña
+- Tejido transpirable
 - 100% poliéster (reciclado)
 - Bolsillos frontales para calentar las manos
-- Compra 1 talla más pequeña
-- Detalles reflectantes
-- AEROREADY
-- Tejido transpirable
 - Bolsillo con cremallera en la parte trasera de la cintura
+- AEROREADY
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CKTPLS56{{</world>}}

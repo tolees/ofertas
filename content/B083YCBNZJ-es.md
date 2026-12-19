@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Correas ajustables
-- Asa superior
 - Acabado repelente al agua
+- Asa superior
 - Mono de peluche de Kipling
 
 [🛒 Aquí!!!]({{< param buyurl >}})

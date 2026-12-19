@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Plantilla extraíble
-- Transpirable
 - Zapatos fáciles de poner
+- Transpirable
 - Zapato cómodo que aporta ligereza y bienestar
+- Plantilla extraíble
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CPMDXG79{{</world>}}

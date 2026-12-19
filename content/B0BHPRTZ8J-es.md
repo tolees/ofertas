@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Corte cómodo y regular para un ajuste perfecto
 - Vestido camisero elegante de algodón 100%
 - Escote redondo y elegante para un look clásico
-- Corte cómodo y regular para un ajuste perfecto
 - Estampado de moda y mangas cortas para un toque trendy
 
 [🛒 Aquí!!!]({{< param buyurl >}})

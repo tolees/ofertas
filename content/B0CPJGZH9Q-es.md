@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Parte superior perforada de material sintético liso "Durabuck"
 - Suela de goma flexible
 - Cuña con tacón oculto de 2,54 cm
-- Parte superior perforada de material sintético liso "Durabuck"
 - Tacón de 3,8 cm
 
 [🛒 Comprar!!!]({{< param buyurl >}})

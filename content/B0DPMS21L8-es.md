@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Gorros técnicos
 - Casco
+- Gorros técnicos
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DPMS21L8{{</world>}}

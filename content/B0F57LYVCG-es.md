@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- 85 % algodón, 15 % poliéster
 - Sudadera de manga larga con cuello redondeado
+- 85 % algodón, 15 % poliéster
 - Con ilustraciones de labios y logotipo de Pepe Jeans
 
 [🛒 Visítala!!!]({{< param buyurl >}})

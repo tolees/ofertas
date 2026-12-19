@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Hasta el tobillo
 - Corte ajustado
+- Hasta el tobillo
 - Trabillas para
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

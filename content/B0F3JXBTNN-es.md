@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- COBERTURA MODULABLE: Fórmula que permite aplicar varias capas sin apelmazar.
-- COLORETE LÍQUIDO: Fórmula líquida para un acabado fresco y jugoso en las mejillas.
-- ACABADO LUMINOSO: Glossy que aporta brillo y efecto jugoso natural.
 - HIDRATACIÓN PROLONGADA: Hasta 24h de hidratación para una piel flexible y cómoda.
+- ACABADO LUMINOSO: Glossy que aporta brillo y efecto jugoso natural.
 - COLOR INTENSO: Alta pigmentación que proporciona un rubor vibrante y duradero.
+- COLORETE LÍQUIDO: Fórmula líquida para un acabado fresco y jugoso en las mejillas.
+- COBERTURA MODULABLE: Fórmula que permite aplicar varias capas sin apelmazar.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F3JXBTNN{{</world>}}

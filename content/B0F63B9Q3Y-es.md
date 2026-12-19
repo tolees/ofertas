@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Diseño actualizado de eyestay
 - Parte superior sintética y de cuero
+- Diseño actualizado de eyestay
 - Cuello cosido y acolchado
 
 [🛒 Aquí!!!]({{< param buyurl >}})

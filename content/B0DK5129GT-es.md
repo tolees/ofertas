@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Empeine de malla técnica con refuerzos de ante
-- Cierre de cordones
-- Amortiguación LIGHTMOTION
-- Forro textil
 - Horma clásica
 - Suela de goma
+- Forro textil
+- Cierre de cordones
+- Empeine de malla técnica con refuerzos de ante
+- Amortiguación LIGHTMOTION
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DK5129GT{{</world>}}

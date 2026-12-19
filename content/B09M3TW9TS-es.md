@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Vaqueros acampanados
 - Ajuste regular en la cintura
 - Lavado a maquina
-- Vaqueros acampanados
 - Material sostenible
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Perfecto para el entretenimiento de los bebés
-- Juguete sensorial
 - Peluche sonajero
+- Juguete sensorial
 - Peluche ultra suave
 
 [🛒 Comprar!!!]({{< param buyurl >}})

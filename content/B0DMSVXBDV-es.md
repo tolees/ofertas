@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'TOSY Magnet Pyramid Stone - 1 Cubo mil Millones de Formas 12 Piezas 243 imanes diseño holográfico Puzzle magnético Creativo Juguete Stem/Steam'
-date: 2026-12-17 07:55:52
+date: 2026-12-18 18:40:36
 image: 'https://m.media-amazon.com/images/I/51O+nYEl49L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DMSVXBDV/?tag=tolees-21'
 descuento: '35.16'
-average: '25.039999999999996'
+average: '24.518571428571423'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

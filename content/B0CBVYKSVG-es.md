@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte regular
 - Cómodo de llevar y suave al tacto
+- Corte regular
 - Longitud estándar
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- A juego con los cuadernos y carpetas de la gama Live & Go
+- Tapas de plástico; extra ligeras y resistentes
 - 2 Hojas de pegatinas para poder personalizar la agenda
 - Distribución: Día página
-- Tapas de plástico; extra ligeras y resistentes
-- A juego con los cuadernos y carpetas de la gama Live & Go
 - Compatible con Scribzee para sincronizar tus citas y deberes con tu teléfono
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

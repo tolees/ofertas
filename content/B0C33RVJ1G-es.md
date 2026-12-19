@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tipo de tacón: plano
-- Tipo de cierre: cordones
 - Material único: goma
 - Material de la plantilla: goma
+- Tipo de cierre: cordones
 - Material exterior: sintético
+- Tipo de tacón: plano
 - Material interior: textil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

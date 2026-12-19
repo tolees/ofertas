@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Ron Flor de Caña 5 años 1 botella 70 cl'
-date: 2026-12-16 14:50:58
+date: 2026-12-18 05:40:36
 image: 'https://m.media-amazon.com/images/I/31D5ouuj8tL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B085FTQ1JR/?tag=tolees-21'
 descuento: '37.77'
-average: '11.979062500000053'
+average: '11.859705882352991'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

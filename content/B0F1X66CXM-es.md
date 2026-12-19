@@ -28,15 +28,15 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Horma clásica
-- Suela de goma y TPU para todo tipo de superficies
 - Empeine textil y sintético
+- Drop: 6,5 mm (talón: 34,9 mm / antepié: 28,4 mm)
 - Cierre de cordones
 - Peso: 270 g (talla 42 2/3)
 - Amortiguación Lightstrike
+- Horma clásica
 - Contiene al menos un 20% de material reciclado
 - Forro textil y sintético
-- Drop: 6,5 mm (talón: 34,9 mm / antepié: 28,4 mm)
+- Suela de goma y TPU para todo tipo de superficies
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F1X66CXM{{</world>}}

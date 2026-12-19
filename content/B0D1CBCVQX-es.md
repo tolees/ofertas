@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Baseball
 - Long Sleeves
+- Baseball
 - materialFabricComposition: 100% Polyester
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

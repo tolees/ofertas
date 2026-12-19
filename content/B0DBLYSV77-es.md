@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Sandalias para mujer
 - Cierre de hebilla
 - Tacón plano
-- Sandalias para mujer
 - Horma comfort
 
 [🛒 Visítala!!!]({{< param buyurl >}})

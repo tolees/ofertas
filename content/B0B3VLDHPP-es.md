@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Calzoncillos en punto elástico
 - Ofrece comodidad
 - Cintura elástica con logotipo
+- Calzoncillos en punto elástico
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0B3VLDHPP{{</world>}}

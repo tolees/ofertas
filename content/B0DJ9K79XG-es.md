@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- PUMA Logotipo en la lengüeta
 - Puntera en T y talón de gamuza
+- PUMA Logotipo en la lengüeta
 - PUMA Tira en los laterales
 
 [🛒 Comprar!!!]({{< param buyurl >}})

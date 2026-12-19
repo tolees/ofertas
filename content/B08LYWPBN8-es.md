@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Helly Hansen Niños Unisex Chaqueta K Shelter 2.0 Azul Marino 3'
-date: 2026-12-10 23:50:31
+date: 2026-12-18 07:09:27
 image: 'https://m.media-amazon.com/images/I/31wZFlde6pL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08LYWPBN8/?tag=tolees-21'
 descuento: '42.55'
-average: '60.912222222222276'
+average: '61.850000000000044'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

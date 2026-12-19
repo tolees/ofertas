@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Con tapeta de 2 botones
 - Logo de la marca en el pecho
 - Ribete en contraste en el cuello y los puños
-- Con tapeta de 2 botones
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D1RK9R19{{</world>}}

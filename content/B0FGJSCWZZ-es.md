@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Sudadera de la colección mujer
-- Hecho en: China
-- 100 % algodón
 - Color: Gris oscuro
+- 100 % algodón
+- Hecho en: China
+- Sudadera de la colección mujer
 - Colección primavera-verano
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

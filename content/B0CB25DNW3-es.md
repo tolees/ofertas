@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Tejido diseñado y parte superior sintética con cordones frontales
-- Altura del tacón: 1 1/4 pulgadas
 - Suela de tracción flexible
+- Altura del tacón: 1 1/4 pulgadas
 - Amortiguación de espuma de vapor ultraligera
 
 [🛒 Aquí!!!]({{< param buyurl >}})

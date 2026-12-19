@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Corte normal
 - Cuello alzado y cierre de cremallera completo
 - Bolsillos laterales
-- Corte normal
 - Ribetes en color de contraste en forma de V en el pecho
 - Puños elásticos
 

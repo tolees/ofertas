@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Low crown design
-- Adjustable snapback closure
 - 3D logo embroidery on front
 - Cotton fabric
+- Adjustable snapback closure
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0C8YXTPW9{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'briebe Radiador Convector Eléctrico Aire Caliente Regulador de Temperatura Termostato Para Bajo Consumo Silencioso Portátil Asas de Transporte 3 Niveles Potencia 750W 1250W 2000W Negro'
-date: 2026-12-13 22:56:09
+date: 2026-12-18 19:38:33
 image: 'https://m.media-amazon.com/images/I/41Fjhg13O1L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BRNJFS5S/?tag=tolees-21'
 descuento: '36.99'
-average: '35.082499999999996'
+average: '34.365999999999993'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

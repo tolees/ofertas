@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Paneles acolchados en la puntera y el talón
+- Refuerzo en el arco plantar
 - Costuras anatómicas en la puntera
 - Largo clásico
-- Refuerzo en el arco plantar
 - Tres pares por paquete
 
 [🛒 Visítala!!!]({{< param buyurl >}})

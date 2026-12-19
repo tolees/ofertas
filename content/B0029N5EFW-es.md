@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Marco de plástico de gran valor con el perfil rectangular
 - en muchos bellos colores y muchos formatos
+- Marco de plástico de gran valor con el perfil rectangular
 - adecuado para un paspartú
 - perfil ligeramente redondeado
 - con el soporte hasta el tamaño 20 x 25 cm

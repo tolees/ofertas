@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Composición del material: capa exterior: 60 % poliéster, 40 % nailon. Forro: 100 % poliéster. Relleno: 100 % poliéster
 - Chaqueta de plumón
+- Composición del material: capa exterior: 60 % poliéster, 40 % nailon. Forro: 100 % poliéster. Relleno: 100 % poliéster
 - Manga larga
 - Cuello alto
 

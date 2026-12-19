@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cuello en V
-- Tejer costilla
 - Manga larga
 - Corte ajustado
+- Cuello en V
+- Tejer costilla
 - Malla fina
 
 [🛒 Visítala!!!]({{< param buyurl >}})

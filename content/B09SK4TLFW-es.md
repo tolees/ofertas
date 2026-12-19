@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Perneras con cremallera
-- Bolsillos laterales con cremallera
-- Terry de poliéster
 - Cintura elástica de dos piezas con cordón de ajuste
+- Bolsillos laterales con cremallera
+- Perneras con cremallera
+- Terry de poliéster
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09SK4TLFW{{</world>}}

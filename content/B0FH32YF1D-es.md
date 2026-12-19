@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Mangas : Sisa en disminución
-- Artículo : Camiseta
-- Detalles : Detalles de bordado
-- Modo de vida : Tradicional
-- Manga : Manga corta
-- Corte : Corte relaxed
 - Cuello : Cuello redondo
+- Modo de vida : Tradicional
+- Corte : Corte relaxed
+- Mangas : Sisa en disminución
+- Detalles : Detalles de bordado
+- Artículo : Camiseta
+- Manga : Manga corta
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FH32YF1D{{</world>}}

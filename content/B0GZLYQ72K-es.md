@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Planta aromática, usada principalmente como condimento culinario
 - Cosecha cuando se observe la aparición de las primeras flores en junio a septiembre
-- Cultivo de asiento aclarando a 30 cm de distancia
 - Siembra en primavera
+- Planta aromática, usada principalmente como condimento culinario
+- Cultivo de asiento aclarando a 30 cm de distancia
 - La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Visítala!!!]({{< param buyurl >}})

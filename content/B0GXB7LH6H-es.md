@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Sanex Derma Therapy Aceite de Ducha Anti-Irritante Pack 6x425ml | Aceite de ducha piel atópica Reduce irritación en 3 días Hipoalergénico Hidratación 24 horas 90% Natural 0% Sulfatos'
-date: 2026-12-16 08:20:20
+date: 2026-12-19 00:50:46
 image: 'https://m.media-amazon.com/images/I/418amfNYZ7L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GXB7LH6H/?tag=tolees-21'
 descuento: '48.37'
-average: '16.717000000000041'
+average: '16.461818181818217'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

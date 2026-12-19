@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Composición: 60 por ciento de algodón 38 por ciento de poliéster y 2 por ciento de elastano
-- Pantalón largo
-- Ajuste: corte regular
 - Instrucciones de cuidado: lavable a máquina
+- Composición: 60 por ciento de algodón 38 por ciento de poliéster y 2 por ciento de elastano
+- Ajuste: corte regular
+- Pantalón largo
 - Cierre: cremallera y botón
 
 [🛒 Comprar!!!]({{< param buyurl >}})

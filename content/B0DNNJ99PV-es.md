@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cómodo de llevar
 - Dos bolsillos laterales
 - Logotipo en el pecho
+- Cómodo de llevar
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DNNJ99PV{{</world>}}

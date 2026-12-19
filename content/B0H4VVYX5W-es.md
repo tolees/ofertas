@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Sesame Street: Amigos y Risas - Switch'
-date: 2026-12-14 16:43:48
+date: 2026-12-18 21:07:33
 image: 'https://m.media-amazon.com/images/I/51J67f4sFLL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H4VVYX5W/?tag=tolees-21'
 descuento: '50.68'
-average: '22.345'
+average: '19.826666666666668'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

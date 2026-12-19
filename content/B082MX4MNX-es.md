@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Color intenso
-- Respeta la luminosidad del color
-- Aplicación de tacto de seda creando una película fina y cómoda
 - Espejo incorporado para retoques durante todo el día
 - Nueva fórmula Best in class: formulación altamente avanzada
+- Color intenso
+- Aplicación de tacto de seda creando una película fina y cómoda
+- Respeta la luminosidad del color
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B082MX4MNX{{</world>}}

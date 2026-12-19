@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Color único.
 - Cómodo de llevar.
-- Vero Moda Camiseta sin mangas para mujer.
 - Cuello redondo.
+- Vero Moda Camiseta sin mangas para mujer.
+- Color único.
 - Calidad probada Vero Moda.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

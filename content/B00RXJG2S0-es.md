@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Figura del Tío Gilito nadando en dinero Disney Traditions para coleccionar Enesco'
-date: 2026-12-14 15:08:18
+date: 2026-12-18 06:31:17
 image: 'https://m.media-amazon.com/images/I/51OukYuXyJL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B00RXJG2S0/?tag=tolees-21'
 descuento: '42.07'
-average: '36.541428571428561'
+average: '35.752222222222216'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

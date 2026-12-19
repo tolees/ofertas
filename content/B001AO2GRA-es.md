@@ -29,11 +29,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Se pueden eliminar de la ropa utilizando un ciclo normal de lavado a máquina de 40º
-- Tintas seguras de base de agua, de muy larga duración y lavables de la piel con agua y jabón
 - Colores surtidos
+- Bote de 96 unidades
 - Rotulador turbocolor
 - 12 colores por 8 unidades de cada color (repetidos)
-- Bote de 96 unidades
+- Tintas seguras de base de agua, de muy larga duración y lavables de la piel con agua y jabón
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B001AO2GRA{{</world>}}

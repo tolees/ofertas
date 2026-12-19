@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Forma del tacón: sin talón
 - Ancho del zapato: medio
+- Forma del tacón: sin talón
 - Nivel de resistencia al agua: no resistente al agua
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

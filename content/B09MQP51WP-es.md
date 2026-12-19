@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Correa pectoral de ajuste infinito
 - Elementos reflectantes
-- Cómoda espalda acolchada y suave
+- Correa pectoral de ajuste infinito
 - Etiqueta con el nombre en el interior
+- Cómoda espalda acolchada y suave
 - Bucle de material
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

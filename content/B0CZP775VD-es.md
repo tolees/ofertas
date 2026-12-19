@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte clásico
 - Puños y dobladillo de canalé
-- Hombros con la costura caída
-- Bolsillo canguro
 - Capucha con cordón ajustable
+- Corte clásico
+- Hombros con la costura caída
 - 70% algodón / 30% poliéster (reciclado)
+- Bolsillo canguro
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZP775VD{{</world>}}

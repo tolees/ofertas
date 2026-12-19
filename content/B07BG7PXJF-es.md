@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Negro
 - NANO CABLE
 - Cable usb nano cable usb3.0 a/m - a/h 3.0m negro
-- Negro
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07BG7PXJF{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'BULLIANT Cinturón Hombre Cinturón Cuero 35mm Tamaño Ajustable Azul Marino 110cm/30-36 Cintura ajuste'
-date: 2026-12-16 23:14:26
+date: 2026-12-18 00:57:57
 image: 'https://m.media-amazon.com/images/I/41ZpCkwrHCL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BPH3R1ZD/?tag=tolees-21'
 descuento: '49.16'
-average: '14.994285714285715'
+average: '14.824444444444444'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

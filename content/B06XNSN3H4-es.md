@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Detalles dorados
 - Cremallera
+- Detalles dorados
 - Mochila
 
 [🛒 Comprar!!!]({{< param buyurl >}})

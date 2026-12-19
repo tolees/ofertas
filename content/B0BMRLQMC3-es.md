@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Con su emblemático corte recto y su característica bragueta con botones
 - Este producto es original Levis
 - Jeans azules originales desde 1873
-- Con su emblemático corte recto y su característica bragueta con botones
 - Un lienzo en blanco para la expresión propia
 
 [🛒 Aquí!!!]({{< param buyurl >}})

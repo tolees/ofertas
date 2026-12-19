@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Descubre todas las marcas de EMP!
 - Jersey con Capucha Mujer || Ajuste normal || Capucha || Material duradero
-- Ajuste : Regular
 - Básicos
 - Sudadera con capucha con las siguientes características:
+- Ajuste : Regular
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07WG37SDB{{</world>}}

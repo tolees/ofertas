@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Acabado: pulido
 - Tipo de cierre: cierre de mosquetón
 - Color: plateado
-- Acabado: pulido
 - Material: acero inoxidable
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

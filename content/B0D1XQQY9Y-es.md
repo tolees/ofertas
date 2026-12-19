@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre de cremallera
-- Cuello alzado
 - Bolsillos delanteros con cremallera, cogidos en la costura
+- Cuello alzado
+- Cierre de cremallera
 - Aberturas laterales
 - Puños ajustables con botones a presión
 

@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Confort óptimo
 - Composición : 100% Algodón
 - Cinturón elástico: para un ajuste perfecto
+- Confort óptimo
 - Extensible: se adapta a tus movimientos
 - Suavidad: Tacto suave
 

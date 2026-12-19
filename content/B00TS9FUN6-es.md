@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Incluye parasol extraíble
-- Compatible con filtros de 77mm
-- Enfoque manual
 - Con revestimiento UMC anti-reflectante
 - Montura para Sony E
+- Enfoque manual
+- Compatible con filtros de 77mm
+- Incluye parasol extraíble
 - Para cámaras con sensor Full Frame
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

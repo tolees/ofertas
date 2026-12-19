@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tres pares por paquete
-- Puños de canalé
 - Refuerzo en el arco plantar
-- Largo hasta el tobillo
+- Puños de canalé
 - Amortiguación en la planta, el talón y la puntera
+- Largo hasta el tobillo
+- Tres pares por paquete
 - Costuras anatómicas en la puntera
 
 [🛒 Aquí!!!]({{< param buyurl >}})

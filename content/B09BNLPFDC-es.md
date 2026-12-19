@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Composición del material: 69% algodón orgánico, 29% poliéster, 2% elastano
+- 5 bolsillos
 - Cierre frontal
 - Vaqueros ajustados con cintura alta
-- 5 bolsillos
-- Composición del material: 69% algodón orgánico, 29% poliéster, 2% elastano
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09BNLPFDC{{</world>}}

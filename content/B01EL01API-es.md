@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Cumlaude Lab - CLX Gel Limpiador Higiene Íntima 500 ml | Clorhexidina Activo Vegetal pH Neutro Higienizante Refrescante Protector Hidratante Uso Diario Zona Íntima'
-date: 2026-12-09 02:50:45
+date: 2026-12-18 14:20:58
 image: 'https://m.media-amazon.com/images/I/313Fn6+9QPL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B01EL01API/?tag=tolees-21'
 descuento: '51.12'
-average: '11.816714285714223'
+average: '11.713472222222162'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

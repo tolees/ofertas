@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Mangas : Sisa en disminución
-- Bolsillos : Bolsillo canguro
 - Corte : Corte relaxed
-- Cuello : Capucha
 - Manga : Manga larga
+- Cuello : Capucha
+- Mangas : Sisa en disminución
 - Artículo : Sudadera con capucha
+- Bolsillos : Bolsillo canguro
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DQLH47R4{{</world>}}

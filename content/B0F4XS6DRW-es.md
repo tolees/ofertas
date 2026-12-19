@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Corte clásico
 - Material Principal: 94% Poliéster(100% Reciclado) / 6% Elastano / Inserto: 90% Poliéster(100% Reciclado) / 10% Elastano / Inserto: 90% Poliéster(100% Reciclado) / 10% Elastano / Inserto: 90% Poliéster(100% Reciclado) / 10% Elastano / Inserto: 90% Poliéster(100% Reciclado) / 10% Elastano
-- Cierre de cremallera
 - Bolsillos con cremallera
+- Cierre de cremallera
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F4XS6DRW{{</world>}}

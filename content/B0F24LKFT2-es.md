@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Parte superior en piel, tejido sintético y malla que garantiza durabilidad y un look deportivo.
 - Cierre de cordones ajustable para un ajuste personalizado
+- Parte superior en piel, tejido sintético y malla que garantiza durabilidad y un look deportivo.
 - Suela de goma para agarre y durabilidad.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

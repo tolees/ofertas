@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Relaxed Fit
 - Long Sleeves
+- Relaxed Fit
 - Zip Hoodie
 - materialFabricComposition: 61% Polyester, 39% Cotton
 

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello cálido
 - Encantador vestido de invierno
-- Tejido suave
 - Manga larga
 - Corte holgado
+- Tejido suave
+- Cuello cálido
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B076F1VXST{{</world>}}

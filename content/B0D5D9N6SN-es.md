@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Clip de talón de TPU
 - Reebok
-- Cuello y lengüeta acolchados
 - Logotipo en el talón y ventana de la marca
+- Cuello y lengüeta acolchados
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D5D9N6SN{{</world>}}

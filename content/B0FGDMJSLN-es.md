@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Corte recto
+- Punto acanalado
+- Botones decorativos en el hombro
+- Punto medio
 - Detalles con hilos metalizados
 - Jersey manga larga con botones
-- Punto medio
-- Punto acanalado
-- Manga larga
-- Botones decorativos en el hombro
 - Cuello alto
-- Corte recto
+- Manga larga
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FGDMJSLN{{</world>}}

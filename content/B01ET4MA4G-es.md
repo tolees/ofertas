@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Helly Hansen Hombres Chaqueta Dubliner Azul Marino 3XL'
-date: 2026-12-08 07:21:14
+date: 2026-12-18 17:51:33
 image: 'https://m.media-amazon.com/images/I/31muA7XEQgL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B01ET4MA4G/?tag=tolees-21'
 descuento: '60.61'
-average: '71.882500000000007'
+average: '68.14200000000001'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

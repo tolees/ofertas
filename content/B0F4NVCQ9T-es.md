@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Manga corta
 - Cuello redondo
+- Manga corta
 - Ajuste regular
 
 [🛒 Comprar!!!]({{< param buyurl >}})

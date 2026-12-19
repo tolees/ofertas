@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Fabricado con materiales de alta calidad.
 - Logotipo de New Balance en el lateral y la espalda.
 - Suela de goma
-- Fabricado con materiales de alta calidad.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D1LMD3Q3{{</world>}}

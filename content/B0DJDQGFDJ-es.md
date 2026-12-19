@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte regular
-- Manga corta
-- Longitud regular
-- Tejido de punto individual
 - Cuello redondo
+- Corte regular
+- Tejido de punto individual
+- Longitud regular
+- Manga corta
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DJDQGFDJ{{</world>}}

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Puños elásticos
-- Corte clásico
-- Tejido técnico 100% poliéster reciclado
 - Bolsillos frontales con cremallera
+- Puños elásticos
+- Tejido técnico 100% poliéster reciclado
+- Corte clásico
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BQWLD9YR{{</world>}}

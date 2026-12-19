@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Dominus Eco Ceramic'
-date: 2026-11-10 22:05:59
+date: 2026-12-18 16:03:29
 image: 'https://m.media-amazon.com/images/I/31Ti9hCn4nL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

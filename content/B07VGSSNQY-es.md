@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Puntera cerrada
-- No son resistentes al agua
 - Zapatillas bajas
+- No son resistentes al agua
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07VGSSNQY{{</world>}}

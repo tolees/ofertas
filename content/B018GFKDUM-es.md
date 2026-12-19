@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Smileat - Tarrito infantil de Pavo y Verduras - para Peques +6 Meses - Sin Azúcar ni Sal Añadido - Materia Prima de Calidad. Textura Suave y Fácil de Comer - 230g'
-date: 2026-12-15 19:13:07
+date: 2026-12-18 19:18:04
 image: 'https://m.media-amazon.com/images/I/41LmA97f8yL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B018GFKDUM/?tag=tolees-21'
 descuento: '43.12'
-average: '1.7871428571428569'
+average: '1.73'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

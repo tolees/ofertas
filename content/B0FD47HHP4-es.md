@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Visera: Ala curvada
 - Tela: tela de sarga de algodón
+- Visera: Ala curvada
 - Tamaño: 56 cm de diámetro
 - __Marca: __ Parche de cuero con logotipo.
 

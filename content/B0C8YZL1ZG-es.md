@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- De la marca Quiksilver
 - Varios colores disponibles
+- De la marca Quiksilver
 - Se anudan mediante un cordón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

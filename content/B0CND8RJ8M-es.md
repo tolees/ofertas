@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Flared Fit
 - Flared fit jeans
+- Flared Fit
 - materialFabricComposition: 92% Cotton, 6% Elastomultiester, 2% Elastane
 - Care Label:
 

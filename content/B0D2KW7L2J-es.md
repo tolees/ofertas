@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Con una plantilla cómoda
 - Logo de la marca en el talón
+- Con una plantilla cómoda
 - Perforaciones en la puntera
 
 [🛒 Visítala!!!]({{< param buyurl >}})

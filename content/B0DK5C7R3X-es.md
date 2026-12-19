@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre de clip
-- El modelo mide 187 cm y lleva una talla PC (contorno de pecho 99 cm, contorno de cintura 79 cm, contorno de cadera 100 cm)
 - Con textura en la parte delantera
 - Proporciona comodidad
+- Cierre de clip
+- El modelo mide 187 cm y lleva una talla PC (contorno de pecho 99 cm, contorno de cintura 79 cm, contorno de cadera 100 cm)
 - Malla trasera
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Tapeta con botones
-- Estilo informal
 - Polo de manga corta
+- Estilo informal
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D5HQJGVC{{</world>}}

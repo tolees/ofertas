@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Medidas: tamaño estándar
 - Estilo informal
 - Camiseta básico
 - Ajuste regular
-- Medidas: tamaño estándar
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07PJLC4YD{{</world>}}

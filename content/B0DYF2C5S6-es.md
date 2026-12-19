@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Botones decorativos en los puños
+- Corte recto
+- Punto acanalado
+- Manga larga
 - Punto aterciopelado
 - Escote en v
-- Manga larga
+- Botones decorativos en los puños
 - Jersey manga larga punto aterciopelado
-- Punto acanalado
-- Corte recto
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DYF2C5S6{{</world>}}

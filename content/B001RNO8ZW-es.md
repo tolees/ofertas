@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- CX 400 II Negro
 - Auriculares intrauditivos
+- CX 400 II Negro
 - SENNHEISER
 
 [🛒 Aquí!!!]({{< param buyurl >}})

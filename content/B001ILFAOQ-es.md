@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tensión de funcionamiento: 6 - 24 v | longitud: 125 mm
+- Con pinza de cocodrilo | sonda de prueba de acero inoxidable
 - Para proteger la sonda de prueba con una tapa enroscable
 - Para la localización de cortocircuitos e interrupciones
+- Tensión de funcionamiento: 6 - 24 v | longitud: 125 mm
 - Carcasa y tapa de lató
-- Con pinza de cocodrilo | sonda de prueba de acero inoxidable
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B001ILFAOQ{{</world>}}

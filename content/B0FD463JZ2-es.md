@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Visera/ala: visera curvada
 - OSFM = 56 cm
 - Tela: sarga de algodón reciclado
 - Roxy Logotipo bordado
-- Visera/ala: visera curvada
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FD463JZ2{{</world>}}

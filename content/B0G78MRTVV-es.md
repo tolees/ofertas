@@ -1,7 +1,7 @@
 ---
 layout: post
 title: '80 Piezas Tren Electrico Juguete Niños DIY Cube Track Regalo Niño Niña 3 4 5 6 7 8 Años Cubos 3D Tren Magnetico Eléctrico Juguetes Niño 3-8 Años'
-date: 2026-12-16 21:10:36
+date: 2026-12-18 11:06:56
 image: 'https://m.media-amazon.com/images/I/51vHLkIjJQL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0G78MRTVV/?tag=tolees-21'
 descuento: '52.84'
-average: '30.61333333333333'
+average: '29.207499999999996'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

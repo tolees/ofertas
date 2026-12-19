@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Borde precurvado
 - Cierre ajustable
 - 92 % poliéster (reciclado), 8 % elastano
-- Borde precurvado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DB2F3Z9Z{{</world>}}

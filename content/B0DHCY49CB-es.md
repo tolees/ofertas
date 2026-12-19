@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Prácticas para el día a día: un básico que siempre viene bien tener cerca
 - En planes rápidos o días largos, mantienen un estilo consistente y versátil
+- Prácticas para el día a día: un básico que siempre viene bien tener cerca
 - Enfocadas en el día a día, combinan estilo y funcionalidad en cada salida
 - Un guiño de color: Blue para destacar con discreción
 - Si quieres renovar tus gafas, NIKE (modelo NIKE ZEUS EDGE EV24030) es una opción cómoda y moderna

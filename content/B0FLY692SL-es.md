@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- EXPERIMENTA LA FRESCURA INVISIBLE CON UN 0% DE SALES DE ALUMINIO: como un ninja, la barra Old Spice te mantiene fresco todo el día sin dejar huella en ropa blanca o negra
 - ¡FRESCURA PARA EL CUERPO Y LAS AXILAS! Aplícalo por la mañana para mantener una frescura duradera; vuelve a aplicarlo según sea necesario para una mayor frescura durante todo el día
+- EXPERIMENTA LA FRESCURA INVISIBLE CON UN 0% DE SALES DE ALUMINIO: como un ninja, la barra Old Spice te mantiene fresco todo el día sin dejar huella en ropa blanca o negra
 - DI ADIÓS AL MAL OLOR Y DISFRUTA DE UNA FRESCURA DURADERA: Disfruta de un superfrescor y un aroma fantástico durante 24 horas con el desodorante en spray Old Spice (con uso diario)
 - PRUEBA EL EXCEPCIONAL AROMA DE OLD SPICE WOLFTHORN: Esta fragancia fresca de cítricos silvestres, frutas tropicales, mandarina jugosa y un toque de vainilla sacará a relucir tu carácter indomable
 - LIBERA LA FÓRMULA ACTIVE DEFENCE DE TRIPLE ACCIÓN: perfume duradero / protección contra el mal olor / combate el mal olor para que huelas de forma legendaria las 24 horas del día, todos los días (con uso diario)

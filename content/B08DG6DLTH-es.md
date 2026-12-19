@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Conexión con la aplicación: los valores medidos se pueden transferir fácilmente a la aplicación VitaDock+ vía Bluetooth y sincronizar con Apple Health, Samsung Health y Health Connect para poder documentar digitalmente los valores vitales
 - Apagado automático: El pulsioxímetro incluye una función de apagado automático que preserva las pilas. Si no se realiza la medición en los primeros 8 segundos, el oxímetro se apaga
-- 2 vistas: La saturación de oxígeno (SpO2) y la frecuencia del pulso se pueden mostrar en forma de barra o de onda
 - Pantalla OLED: Las lecturas (saturación de oxígeno en sangre y frecuencia del pulso) pueden mostrarse en la gran pantalla OLED en seis vistas diferentes y con 10 niveles de brillo
+- Conexión con la aplicación: los valores medidos se pueden transferir fácilmente a la aplicación VitaDock+ vía Bluetooth y sincronizar con Apple Health, Samsung Health y Health Connect para poder documentar digitalmente los valores vitales
+- 2 vistas: La saturación de oxígeno (SpO2) y la frecuencia del pulso se pueden mostrar en forma de barra o de onda
 - One-Touch: El pulsioxímetro es fácil y cómodo de usar gracias a la operación One-Touch, ideal para llevar, usar en casa y para actividades deportivas
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

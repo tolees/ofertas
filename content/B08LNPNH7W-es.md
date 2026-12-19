@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Manga : Manga larga
-- Detalles : Detalle de cremallera
 - Cuello : Cuello italiano
-- Artículo : Chaqueta bomber
 - Cierre : Cierre de cremallera
+- Artículo : Chaqueta bomber
+- Detalles : Detalle de cremallera
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08LNPNH7W{{</world>}}

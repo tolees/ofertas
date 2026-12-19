@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Cómodo
-- Corte normal
 - Camiseta Para hombre
-- Clásico
+- Corte normal
 - Cuello redondo y serigrafía estampada en el pecho
+- Clásico
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0825N7CKC{{</world>}}

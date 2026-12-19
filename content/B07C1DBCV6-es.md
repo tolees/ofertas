@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- productos de calidad
 - Pepeleria
 - Productos innovadores
+- productos de calidad
 - Diseño y funcionalidad
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

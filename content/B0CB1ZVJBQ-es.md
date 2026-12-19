@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Utilizado como casual
 - No es resistente al agua
+- Utilizado como casual
 - Corte regular
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

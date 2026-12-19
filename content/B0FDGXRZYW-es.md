@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Logo metálico
 - Cierre con cremallera
 - Bolso reporter con bandolera
-- Logo metálico
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FDGXRZYW{{</world>}}

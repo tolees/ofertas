@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'ARTDOT Diamond Painting Kit Completo Pegatinas Infantiles 38 Piezas Pintura Diamantes Stickers para Regalos de Juguetes de Arte y Manualidades para Niñas y Niños de 6 7 8 9 10 11 12 13 Años'
-date: 2026-12-11 12:14:12
+date: 2026-12-18 21:32:04
 image: 'https://m.media-amazon.com/images/I/51jkz5QnwzL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0C3HBB3MT/?tag=tolees-21'
 descuento: '40.04'
-average: '9.0899999999999981'
+average: '8.7799999999999976'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

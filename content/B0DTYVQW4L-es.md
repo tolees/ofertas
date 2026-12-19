@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- tacón kitten
 - zapato de salón destalonado
 - cierres regulables
-- tacón kitten
 - plantilla acolchada
 
 [🛒 Comprar!!!]({{< param buyurl >}})

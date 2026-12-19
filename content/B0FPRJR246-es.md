@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Gráficos completamente remasterizados en HD
-- Mejora sustancial del sistema de combate para suavizar la experiencia jugable
 - Modelados de fondos y personajes renovados
+- Mejora sustancial del sistema de combate para suavizar la experiencia jugable
+- Gráficos completamente remasterizados en HD
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FPRJR246{{</world>}}

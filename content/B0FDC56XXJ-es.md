@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Almohada para el talón
-- Flex
 - Lavable a máquina
-- Ultra Go
+- Almohada para el talón
 - Espuma viscoelástica refrigerada por aire
+- Flex
+- Ultra Go
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FDC56XXJ{{</world>}}

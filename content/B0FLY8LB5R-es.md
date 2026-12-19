@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Blink Outdoor 4 Cámara con Videotimbre HD Sync Module Core incluido'
-date: 2026-12-17 15:04:15
+date: 2026-12-18 23:50:35
 image: 'https://m.media-amazon.com/images/I/317DAT2ENhL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FLY8LB5R/?tag=tolees-21'
 descuento: '68.75'
-average: '29.323999999999998'
+average: '28.814117647058822'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Estilo elegante
-- Bolso de mujer
 - Logo metálico
+- Bolso de mujer
+- Estilo elegante
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DWV2TNBD{{</world>}}

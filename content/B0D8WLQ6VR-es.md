@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Bolsillos en las costuras laterales
-- Aberturas laterales
 - Cuello acanalado
 - Panel en los hombros
+- Aberturas laterales
 - Cierre de botón sin ojales
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

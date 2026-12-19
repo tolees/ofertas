@@ -31,8 +31,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - Cuello: cuello redondo
 - Material principal: punto simple
 - Largo: estándar
-- Corte: estándar
 - Manga corta
+- Corte: estándar
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F6YH6GTT{{</world>}}

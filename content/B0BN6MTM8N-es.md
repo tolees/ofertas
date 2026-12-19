@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Suela: Caucho
+- Material interior: sintético
 - Forma del talón: plano
 - Material exterior: sintético
-- Material interior: sintético
+- Suela: Caucho
 - Cierre: cordones
 
 [🛒 Aquí!!!]({{< param buyurl >}})

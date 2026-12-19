@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Puños acanalados, bajo redondeado
-- Paneles laterales y cintura acanalados
-- Bolsillo estilo canguro dividido
 - Capucha con cordón y parte delantera alzada
+- Bolsillo estilo canguro dividido
+- Paneles laterales y cintura acanalados
 - Cierre de cremallera
 
 [🛒 Visítala!!!]({{< param buyurl >}})

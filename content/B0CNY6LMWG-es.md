@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Marca: Skechers
-- Color: negro
 - Tipo de producto: ZAPATOS
-- Diseño liviano
+- Marca: Skechers
 - Talla: 31 EU
+- Diseño liviano
+- Color: negro
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CNY6LMWG{{</world>}}

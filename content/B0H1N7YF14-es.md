@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Control Ultimate Edition - SPA'
-date: 2026-12-04 10:09:56
+date: 2026-12-18 13:34:34
 image: 'https://m.media-amazon.com/images/I/51d5FGpHw4L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0H1N7YF14-es Control Ultimate Edition - SPA'
 sku: 'B0H1N7YF14-es'
 tags: [ '🇪🇸', ]
-actualPrice: 14.95 EUR
+actualPrice: 14.99 EUR
 currency: EUR
-price: 14.95
+price: 14.99
 comparePrice: 29.99 EUR
 prodname: 'Control Ultimate Edition - SPA'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H1N7YF14/?tag=tolees-21'
-descuento: '50.15'
-average: '20.926'
+descuento: '50.02'
+average: '21.033846153846156'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

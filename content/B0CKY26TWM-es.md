@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Panel alrededor del tobillo y forro de malla
-- Empeine de piel y ante sintéticos
 - Horma clásica
+- Panel alrededor del tobillo y forro de malla
 - Cierre de cordones
+- Empeine de piel y ante sintéticos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CKY26TWM{{</world>}}

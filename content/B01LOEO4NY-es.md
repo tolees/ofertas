@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Color del producto: Negro
 - Tamaño del producto: 56 x 40 x 36 cm aprox.
-- Material: tablero de densidad media.
 - Instrucciones de limpieza: limpiar con un paño seco.
+- Material: tablero de densidad media.
+- Color del producto: Negro
 - Marca del producto: Home Discount.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

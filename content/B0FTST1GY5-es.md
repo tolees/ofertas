@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Blink Outdoor 4 Cámara con Blink Mini 2K+ Cámara gratis Sync Module Core incluido'
-date: 2026-12-15 02:20:31
+date: 2026-12-18 15:50:52
 image: 'https://m.media-amazon.com/images/I/31SaL73GZuL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FTST1GY5/?tag=tolees-21'
 descuento: '64.01'
-average: '39.65600000000002'
+average: '39.988750000000024'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

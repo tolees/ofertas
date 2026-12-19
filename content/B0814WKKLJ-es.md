@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Con logotipo gráfico de Champion en la pierna
 - Fabricado con materiales duraderos y de calidad
+- Con logotipo gráfico de Champion en la pierna
 - Bolsillos laterales
 
 [🛒 Comprar!!!]({{< param buyurl >}})

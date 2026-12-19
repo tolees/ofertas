@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Bandolera ajustable para mayor comodidad
 - Compartimento principal acolchado para llevar la Tablet protegida.
 - Bolsillo frontal y bolsillo trasero, ambos con cierre de cremallera para objetos más pequeños.
-- Bandolera ajustable para mayor comodidad
 - Hecho con materiales resistentes al agua.
 - Bandolera de 23 cm x 27 cm x 7 cm fabricada en Poliéster.
 

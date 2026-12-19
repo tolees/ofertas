@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Manga corta
 - Estilo informal
+- Manga corta
 - Cierre frontal con botones
 
 [🛒 Visítala!!!]({{< param buyurl >}})

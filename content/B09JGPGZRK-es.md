@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- __Cuello:__ cuello redondo
 - Diseño con serigrafía en la parte frontal
+- __Corte:__ corte normal, clásico, cómodo
 - Etiqueta de la marca en el lateral
 - __Tejido:__ Tejido de algodón [160 g / m2]
-- __Cuello:__ cuello redondo
-- __Corte:__ corte normal, clásico, cómodo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09JGPGZRK{{</world>}}

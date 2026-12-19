@@ -28,18 +28,18 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tejido de algodón elástico sin arrugas con tecnología repelente al agua y a las manchas
-- Bragueta con cremallera
-- Refined chino pant with water- repellent, stain-proof, no-iron technology
-- Cintura elástica Flex Comfort Waistband para una mayor elasticidad
-- Pantalón chino de vestir sin planchar, repelente al agua y a las manchas
-- Flexible waistband for added stretch and extra comfort
-- Welt pockets
-- Slim fit
-- Slim fit
-- Bolsillo ribeteado
 - Signature Stain Defender Khaki Slim
+- Flexible waistband for added stretch and extra comfort
+- Bolsillo ribeteado
+- Cintura elástica Flex Comfort Waistband para una mayor elasticidad
 - Wrinkle-free stretch cotton fabric with water- and stain-repellent protection
+- Slim fit
+- Welt pockets
+- Refined chino pant with water- repellent, stain-proof, no-iron technology
+- Slim fit
+- Bragueta con cremallera
+- Tejido de algodón elástico sin arrugas con tecnología repelente al agua y a las manchas
+- Pantalón chino de vestir sin planchar, repelente al agua y a las manchas
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BL6HTCM9{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Philips 3000 Vaporizador de Mano Vertical 1000 W 20 g/min Verde | Plancha vertical lista en 30s depósito 100 ml extraíble bolsa de viaje Ligero y plegable STH3010/70'
-date: 2026-12-17 13:55:29
+date: 2026-12-18 20:48:24
 image: 'https://m.media-amazon.com/images/I/31AweAIUHbL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09D9HBKFJ/?tag=tolees-21'
 descuento: '46.66'
-average: '31.576086956521749'
+average: '31.098000000000006'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

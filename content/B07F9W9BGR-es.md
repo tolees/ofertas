@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Sudadera deportiva
-- Fabricada en material cómodo
 - Con cremallera en la parte delantera
+- Fabricada en material cómodo
+- Sudadera deportiva
 - Detalles distintivos de la marca
 
 [🛒 Comprar!!!]({{< param buyurl >}})

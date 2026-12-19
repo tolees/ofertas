@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Futter: default
 - Gattung: Mütze
 - Ausschnitt: default
-- Mannschaft: default
 - Extras: Schild gebogen
-- Futter: default
+- Mannschaft: default
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B09WD3CDGY{{</world>}}

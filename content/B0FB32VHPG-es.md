@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Compartimento principal con cremallera bidireccional
 - Dimensiones: 13,5 cm (alt.) x 22,5 cm (an.) x 10 cm (prof.)
-- Bolsillo interior con cremallera
-- Capacidad: 2 l
 - Correa para el hombro ajustable, asas de transporte con botón a presión
+- Capacidad: 2 l
+- Compartimento principal con cremallera bidireccional
+- Bolsillo interior con cremallera
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FB32VHPG{{</world>}}

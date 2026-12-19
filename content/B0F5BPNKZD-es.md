@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Gel en el talón para mayor protección
 - Suela con tacos para mayor agarre en terrenos mixtos.
 - Parte superior reforzada y resistente
-- Gel en el talón para mayor protección
 - Amortiguación ligera AMPLIFOAM
 - Ideal para niños y adolescentes en rutas mixtas
 

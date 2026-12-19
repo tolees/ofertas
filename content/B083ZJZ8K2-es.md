@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'ghd Curve Creative Curl - Rizador de Pelo Profesional - Ondas Surferas | Barril cónico 28-23mm 3x más rápidos Tecnología Curl Responsive sin encrespamiento 50% más de brillo Protege tu cabello'
-date: 2026-12-17 09:18:25
+date: 2026-12-18 09:33:45
 image: 'https://m.media-amazon.com/images/I/31v0XnqnB5L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B083ZJZ8K2/?tag=tolees-21'
 descuento: '38.76'
-average: '134.58000000000033'
+average: '134.36774193548416'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Almohada para el talón
 - Espuma viscoelástica refrigerada por aire
 - Slip-Ins
-- Almohada para el talón
 - Vegano
 
 [🛒 Comprar!!!]({{< param buyurl >}})

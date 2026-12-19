@@ -28,14 +28,14 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cuello redondo
 - TECHFIT concentra la energía de tus músculos
 - Tejido elástico
 - Diseño optimizado para una total libertad de movimiento
-- AEROREADY
-- Cuello redondo
 - Compresión baja/media
-- 83% poliéster (reciclado) / 17% elastano
 - Corte ajustado
+- 83% poliéster (reciclado) / 17% elastano
+- AEROREADY
 - Protección contra los rayos UV
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

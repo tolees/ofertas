@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Parte superior en ante y nailon
 - Puntera reforzada
-- Parche con logotipo en la lengüeta
 - Cierre con cordones
 - Tobillo y lengüeta acolchados
+- Parche con logotipo en la lengüeta
 - Con detalles distintivos de la marca
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

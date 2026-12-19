@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Empeine de piel
-- Forro textil
 - Mediasuela Cloudfoam
-- Cierre de cordones
 - Suela de goma
+- Forro textil
 - Horma clásica
+- Cierre de cordones
+- Empeine de piel
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DHZSJ2NB{{</world>}}

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tirante ajustable en tejido idéntico y bordado plano directo en la parte frontal central
 - Características incluyen: tejido en sarga de algodón
+- Tirante ajustable en tejido idéntico y bordado plano directo en la parte frontal central
 - Gorro de pescador para hombre
 
 [🛒 Comprar!!!]({{< param buyurl >}})

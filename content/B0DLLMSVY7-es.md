@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Espuma viscoelástica
 - Ajuste sin atar
+- Espuma viscoelástica
 - Vegano
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- G-Star Insignia RAW en el pecho
-- Diseño acanalado en cuello y dobladillos
-- Aberturas laterales
-- Cierre de botón
 - Cuello de polo
+- Diseño acanalado en cuello y dobladillos
+- Cierre de botón
+- G-Star Insignia RAW en el pecho
+- Aberturas laterales
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DK5D7CZC{{</world>}}

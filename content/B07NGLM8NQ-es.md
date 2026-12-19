@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre: Pull on
 - Lavar a mano
+- Cierre: Pull on
 - Estilo del cuello: Club Collar
 - Gestión efectiva de la humedad
 - Ajuste y comodidad

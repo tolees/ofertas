@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'DANISH ENDURANCE Calcetines Casuales de Bambú 6 Pack Negro 39-42 | Calcetines de Bambú Transpirables Hasta la Pantorilla Reducen el Olor para Oficina y Uso Diario Unisex'
-date: 2026-12-11 23:32:36
+date: 2026-12-18 22:35:19
 image: 'https://m.media-amazon.com/images/I/31OgHzLSGdL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07TCNRRY9/?tag=tolees-21'
 descuento: '50.06'
-average: '23.278541666666563'
+average: '23.145399999999899'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

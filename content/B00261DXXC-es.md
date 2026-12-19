@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Secado rápido.
 - Soporte para caña.
+- Secado rápido.
 - Omni-Wick.
 - Ventilado.
 

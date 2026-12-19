@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Previene la descamación
 - La siguiente información se aplica a cada unidad del paquete
-- Hidrata el cabello
 - El cuero cabelludo no se reseca gracias a su nivel bajo de pH
+- Hidrata el cabello
 - Ofrece una fijación fuerte sin residuos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

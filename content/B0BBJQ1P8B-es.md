@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre con dos botones
 - Cinta firmada en el interior del cuello
+- Cierre con dos botones
 - Cuello y puños de punto acanalado
 
 [🛒 Aquí!!!]({{< param buyurl >}})

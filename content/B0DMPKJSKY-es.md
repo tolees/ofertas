@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- EVA midsole
 - Leather upper
 - High-abrasion-resistant rubber outsole Textile lining
+- EVA midsole
 - Lace closure
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

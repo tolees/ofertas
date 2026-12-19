@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - 100% algodón
-- Corte clásico
 - Cuello redondo de canalé
+- Corte clásico
 - Hombros con las costuras caídas
 
 [🛒 Aquí!!!]({{< param buyurl >}})

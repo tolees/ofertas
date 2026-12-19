@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ajuste regular
 - Pierna recta
+- Ajuste regular
 - Cintura baja
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

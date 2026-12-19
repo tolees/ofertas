@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Logotipo de la marca
 - Fácil de transportar
+- Logotipo de la marca
 - Gran compartimento principal
 
 [🛒 Aquí!!!]({{< param buyurl >}})

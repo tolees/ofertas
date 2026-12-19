@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Suela de goma texturizada con efecto crepé que ofrece la máxima durabilidad
 - Acabado con dos llaveros con logotipo de gamuza como garantía de autenticidad
+- Suela de goma texturizada con efecto crepé que ofrece la máxima durabilidad
 - Parte superior de cuero negro de alta calidad
 
 [🛒 Visítala!!!]({{< param buyurl >}})

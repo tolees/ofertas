@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Suela de goma cosida
+- Parte superior de piel sintética
+- Diseño acolchado
 - Plantilla de EVA
 - Horma clásica
-- Suela de goma cosida
-- Diseño acolchado
-- Parte superior de piel sintética
 - Forro textil
 
 [🛒 Aquí!!!]({{< param buyurl >}})

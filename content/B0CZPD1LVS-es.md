@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Puños con cordón elástico ajustable
-- 87% poliéster (reciclado) / 13% elastano
-- Bolsillos laterales con cremallera
 - Corte ajustado
+- Puños con cordón elástico ajustable
 - Cintura elástica con cordón
+- Bolsillos laterales con cremallera
+- 87% poliéster (reciclado) / 13% elastano
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZPD1LVS{{</world>}}

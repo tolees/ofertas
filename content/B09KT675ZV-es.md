@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Correa de TPU hecha de malla PET con un 5% de contenido reciclado y forrada con poliéster 100% reciclado
 - Correas envolventes cómodas
+- Correa de TPU hecha de malla PET con un 5% de contenido reciclado y forrada con poliéster 100% reciclado
 - Entresuela/suela de espuma EVA de densidad única para un ajuste cómodo y liviano
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

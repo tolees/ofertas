@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Formato: 16.5 x 23.5 cm
 - Papel interior de 120 g con ligero tono ahuesado
+- Formato: 16.5 x 23.5 cm
 - Cuaderno grueso de 160 páginas (interior en blanco)
 
 [🛒 Comprar!!!]({{< param buyurl >}})

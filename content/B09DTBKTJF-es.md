@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Vaqueros Ajustados
 - Cintura mediana
 - Composición: 99% algodón orgánico, 1% elastano
+- Vaqueros Ajustados
 - Hecho de algodón orgánico
 
 [🛒 Comprar!!!]({{< param buyurl >}})

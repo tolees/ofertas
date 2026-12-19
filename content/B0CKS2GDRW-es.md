@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Empeine sintético
 - Cierre con correas autoadherentes
-- Forro textil
-- Forro textil
 - Horma clásica
+- Forro textil
+- Forro textil
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CKS2GDRW{{</world>}}

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Detalles : Detalles de bordado
-- Modo de vida : Tradicional
-- Mangas : Sisa en disminución
-- Cuello : Cuello redondo
 - Corte : Corte relaxed
+- Modo de vida : Tradicional
+- Detalles : Detalles de bordado
+- Cuello : Cuello redondo
+- Mangas : Sisa en disminución
 - Artículo : Camiseta
 - Manga : Manga corta
 

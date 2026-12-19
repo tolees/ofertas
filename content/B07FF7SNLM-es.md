@@ -28,14 +28,14 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre: Cordones
-- Composición: Textil
-- Altura del tacón: 3 centímetros
 - Anchura del zapato: Medium
-- Revestimiento: Sintético
-- Material exterior: Sintético
+- Cierre: Cordones
 - Tipo de tacón: Plano
+- Revestimiento: Sintético
+- Altura del tacón: 3 centímetros
+- Composición: Textil
 - Material de la suela: Caucho
+- Material exterior: Sintético
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07FF7SNLM{{</world>}}

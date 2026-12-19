@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- SNEAKERS
 - V-26
 - VERDE
-- SNEAKERS
 - MUJER
 - ANCHO
 

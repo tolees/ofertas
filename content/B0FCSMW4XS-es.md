@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Detalle en bolsillos delanteros
-- Cierre de cremallera y botón
-- Regulador en el interior de la cintura con goma elastica
-- Fit Flare, estilo cargo y tiro medio
 - Pantalón en tejido sarga elástica para niña
+- Cierre de cremallera y botón
+- Fit Flare, estilo cargo y tiro medio
+- Regulador en el interior de la cintura con goma elastica
+- Detalle en bolsillos delanteros
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FCSMW4XS{{</world>}}

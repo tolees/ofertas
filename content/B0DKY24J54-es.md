@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre de cremallera y botón
 - Composición: 98 % algodón
-- Tinte de prenda
-- 2 % elastano
 - Parches
+- Cierre de cremallera y botón
+- 2 % elastano
+- Tinte de prenda
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DKY24J54{{</world>}}

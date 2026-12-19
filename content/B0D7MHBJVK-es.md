@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Calidad transpirable
-- 60 Denier
-- Costuras planas y agradables
 - Adecuado para todo el año
 - Corte ajustado
+- 60 Denier
+- Calidad transpirable
+- Costuras planas y agradables
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D7MHBJVK{{</world>}}

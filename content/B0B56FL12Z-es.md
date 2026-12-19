@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Banda lateral con inscripción
 - Bolsillos laterales
 - Logotipo bordado
+- Banda lateral con inscripción
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0B56FL12Z{{</world>}}

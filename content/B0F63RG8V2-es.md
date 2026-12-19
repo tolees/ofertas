@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tipo de superficie: Correr por carretera
-- Exterior de malla técnica
 - Cierre de cordones
 - Recomendado para: pronadores neutros
+- Tipo de superficie: Correr por carretera
+- Exterior de malla técnica
 - Suela de goma divida en zonas
 
 [🛒 Visítala!!!]({{< param buyurl >}})

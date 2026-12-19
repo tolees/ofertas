@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - 60 % algodón, 40 % acrílico
-- Sweater de la colección mujer
 - Colección primavera-verano
+- Sweater de la colección mujer
 - Color: Blanco roto
 - Hecho en: China
 

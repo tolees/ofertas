@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Hasbro Gaming Juego Priorities - Versión en español'
-date: 2026-12-14 19:22:16
+date: 2026-12-18 18:40:56
 image: 'https://m.media-amazon.com/images/I/41JWdDl31EL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FP3TD7SQ/?tag=tolees-21'
 descuento: '49.47'
-average: '13.624166666666751'
+average: '13.353076923077'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Una prenda clásica y suave con cuello en pico que combina con todo
 - Su perfección no es casual
+- Una prenda clásica y suave con cuello en pico que combina con todo
 - Diseñada para ofrecer una comodidad y versatilidad
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

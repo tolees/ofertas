@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Empeine de material sintético
 - Forro textil
 - Horma clásica
-- Empeine de material sintético
 - Suela sintética
 
 [🛒 Comprar!!!]({{< param buyurl >}})

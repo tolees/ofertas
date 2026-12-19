@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- La siguiente información se aplica a cada unidad del paquete
+- APTO Para lavavajillas, nevera, congelador y microondas, desde -40ºC a 100º
 - LIBRE DE BPA Fabricado con plásicos de alta calidad libre de BPA y tóxicos
 - Fabricado en España con sello de garantía TATAY
-- APTO Para lavavajillas, nevera, congelador y microondas, desde -40ºC a 100º
 - CON ROSCA Tapa de cierre con rosca asegurando una mejor conservación de alimentos
 - MEDIDAS 12 x 12 x 12,5 cm
 - Cumple con la normativa de Seguridad en Plásticos
+- La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CM31D5T4{{</world>}}

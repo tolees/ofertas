@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Logotipo redondo de Kipling
 - Compartimentos para teléfonos móviles
-- Bolsillo con cremallera
 - Compartimento principal magnético y con cremallera con
+- Bolsillo con cremallera
 - Bandolera ajustable
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

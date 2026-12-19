@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Ajuste cómodo para el uso diario
-- Cuello polo
 - Tejido ligero
+- Cuello polo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F4QM4XMB{{</world>}}

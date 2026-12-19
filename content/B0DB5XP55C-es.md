@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- AEROREADY
 - Logotipo del equipo Mercedes - AMG Petronas Formula One Team
 - Corte clásico
-- Cuello redondo de canalé
-- AEROREADY
 - 100% poliéster (reciclado)
+- Cuello redondo de canalé
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DB5XP55C{{</world>}}

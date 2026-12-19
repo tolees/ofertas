@@ -29,12 +29,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Nueva tecnología Leafjet Siphon que aporta un mayor volumen de aire para una mayor rendimiento
-- Indicador de carga de nivel de batería
 - Motor Brushless (sin escobillas), que proporciona mayor potencia, autonomía y vida útil del motor
 - Lleva 2 modos de operación permitiendo potenciar la velocidad de aire o el volumen de aire expulsado
-- Diseño innovador compacto y muy ligero con máxima potencia
 - Dos velocidades para optimizar el tiempo de utilización o el rendimiento.
 - Plataforma PowerShare. Batería extraíble e intercambiable con todas las herramientas eléctricas y de jardín de la gama 20V y 40V (2x20V) de Worx
+- Diseño innovador compacto y muy ligero con máxima potencia
+- Indicador de carga de nivel de batería
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B098XPP8QQ{{</world>}}

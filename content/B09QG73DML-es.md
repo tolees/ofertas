@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Construcción de copa envolvente
 - Lengüeta acolchada de espuma y entrada para mayor comodidad y apoyo
-- Suela de goma resistente a la abrasión
 - Forro de malla
+- Suela de goma resistente a la abrasión
 - Parte superior de cuero, nobuck y/o ante
 
 [🛒 Aquí!!!]({{< param buyurl >}})

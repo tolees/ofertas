@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Hecho de algodón con ala curva y correa trasera ajustable para un ajuste personalizado
 - Pepe Jeans Logotipo bordado en la parte delantera en un tono claro, añadiendo un toque distintivo y elegante
+- Hecho de algodón con ala curva y correa trasera ajustable para un ajuste personalizado
 - Gorra de béisbol
 
 [🛒 Aquí!!!]({{< param buyurl >}})

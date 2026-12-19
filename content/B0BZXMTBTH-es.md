@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Parte superior de malla ligera y transpirable
 - Suela ligera y duradera. Tipo de encaje: lazo estándar con correa de velcro
 - Entresuela acolchada de EVA para comodidad durante todo el día
-- Parte superior de malla ligera y transpirable
 - Recubrimiento de talón de TPU para mayor durabilidad y apoyo, cierre de correa de velcro ajustable para poner y quitar fácilmente
 - Plantilla de EVA de longitud completa para mayor comodidad y un ajuste personalizado
 

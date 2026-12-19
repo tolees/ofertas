@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Longitud 53.3 cm - corto
-- Cintura fija con cierre de cremallera y botón
 - Corte clásico recto más estrecho en las piernas
+- Cintura fija con cierre de cremallera y botón
 - Dos bolsillos con ribete cilíndrico y solapa En La parte trasera
 - Bolsillo lateral en la parte delantera
 

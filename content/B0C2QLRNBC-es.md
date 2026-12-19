@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Horma clásica
-- Mediasuela de EVA ligera
 - Forro textil
+- Mediasuela de EVA ligera
 - Cierre de cordones
 
 [🛒 Visítala!!!]({{< param buyurl >}})

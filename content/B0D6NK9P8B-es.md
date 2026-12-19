@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Composición: 68 por ciento de algodón 32 por ciento lyocell
-- Jeans Pantalones Largos
 - Ajuste: pierna ancha de cintura alta
+- Jeans Pantalones Largos
+- Composición: 68 por ciento de algodón 32 por ciento lyocell
 - Tipo de estiramiento: no elástico
 - Instrucciones de cuidado: apto para lavadora
 

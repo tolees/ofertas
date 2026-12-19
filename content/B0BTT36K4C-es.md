@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Fabricada en material cómodo y ligero
-- Camiseta de manga corta
-- Ofrece libertad de movimiento
 - Detalles distintivos de la marca
+- Ofrece libertad de movimiento
+- Camiseta de manga corta
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BTT36K4C{{</world>}}

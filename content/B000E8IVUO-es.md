@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Willow Tree Figura de niña con Flores Home Deco Enesco'
-date: 2026-12-17 14:50:51
+date: 2026-12-18 22:21:28
 image: 'https://m.media-amazon.com/images/I/31Vx6Sd+CHL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B000E8IVUO/?tag=tolees-21'
 descuento: '37.75'
-average: '19.37142857142857'
+average: '19.486666666666665'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

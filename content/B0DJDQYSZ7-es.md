@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Cuello: cuello redondo
-- Largo: estándar
-- Corte: estándar
-- Material principal: punto simple
 - Manga corta
+- Corte: estándar
+- Largo: estándar
+- Material principal: punto simple
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DJDQYSZ7{{</world>}}

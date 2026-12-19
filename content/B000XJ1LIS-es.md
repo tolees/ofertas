@@ -1,7 +1,7 @@
 ---
 layout: post
 title: '2054 Destornillador hexagonal para usos electrónicos Hex-Plus 2.5 mm x 60 mm'
-date: 2026-11-12 19:27:35
+date: 2026-12-18 15:10:12
 image: 'https://m.media-amazon.com/images/I/21xsg-N8AhL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B000XJ1LIS/?tag=tolees-21'
 descuento: '63.06'
-average: '4.53'
+average: '4.0433333333333339'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

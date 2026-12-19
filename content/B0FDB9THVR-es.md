@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- 100 % poliéster
-- COMODIDAD: Tecnología dryCELL que absorbe el sudor para mantenerte seco y cómodo
-- Producto con licencia oficial
-- Escudo del Manchester City en la pierna derecha
 - Corte normal
+- Producto con licencia oficial
+- 100 % poliéster
+- Escudo del Manchester City en la pierna derecha
+- COMODIDAD: Tecnología dryCELL que absorbe el sudor para mantenerte seco y cómodo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FDB9THVR{{</world>}}

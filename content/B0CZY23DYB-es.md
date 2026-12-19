@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Ninja Double Stack XL Freidora de Aire de Doble Cajón 9 5L Negro/Cobre | Doble Cesta Vertical 4 Niveles de Cocción 2 Rejillas Diseño Compacto 6 Funciones hasta 8 Porciones - SL400EUCP'
-date: 2026-12-11 14:06:59
+date: 2026-12-18 15:12:34
 image: 'https://m.media-amazon.com/images/I/41VYFB686+L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CZY23DYB/?tag=tolees-21'
 descuento: '37.04'
-average: '186.07374999999968'
+average: '185.12764705882324'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

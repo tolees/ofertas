@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Doble pantalla para temperatura interior y exterior
 - Sonda exterior y cable de 2 metros
+- Doble pantalla para temperatura interior y exterior
 - Rango interior: -10+50ºC. Rango exterior: -50+70ºC
 
 [🛒 Comprar!!!]({{< param buyurl >}})

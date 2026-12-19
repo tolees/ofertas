@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Forro textil
 - Suela de goma que no deja marcas
 - Fiel a la talla
 - Parte superior de piel sintética
+- Forro textil
 - La parte superior contiene al menos un 50% de material reciclado
 
 [🛒 Visítala!!!]({{< param buyurl >}})

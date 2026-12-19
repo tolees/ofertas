@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cinturón
 - chino
 - Pantalones cortos sostenibles
+- Cinturón
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08VD1XZ9R{{</world>}}

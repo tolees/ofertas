@@ -28,15 +28,15 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Efecto a largo plazo: protección y humedad duradera
-- Fórmula sin microplástico
-- Con complejo de aceite de cuidado
-- Protege contra la sequedad
-- Magnolia y manteca de karité
-- Para pieles muy secas y dañadas
-- Vegano
 - Tubo con un 30% de papel
 - Cuidado rico
+- Vegano
+- Para pieles muy secas y dañadas
+- Fórmula sin microplástico
+- Magnolia y manteca de karité
+- Efecto a largo plazo: protección y humedad duradera
+- Protege contra la sequedad
+- Con complejo de aceite de cuidado
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07BRQ4SC7{{</world>}}

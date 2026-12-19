@@ -28,15 +28,15 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Ropa EarthWash
-- Jeans Pantalones Largos
-- Número de modelo: W28BJX386
-- Instrucciones de cuidado: lavable a máquina
-- Ajuste: Bootfit
-- Composición: 80% algodón, 18% poliéster, 2% elastano
 - Tobillo clásico Bootcut
-- Una pierna estrecha desde el muslo hasta la rodilla
+- Jeans Pantalones Largos
 - Tipo de estiramiento: elasticidad media
+- Composición: 80% algodón, 18% poliéster, 2% elastano
+- Instrucciones de cuidado: lavable a máquina
+- Una pierna estrecha desde el muslo hasta la rodilla
+- Ajuste: Bootfit
+- Número de modelo: W28BJX386
+- Ropa EarthWash
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CB1F7FQJ{{</world>}}

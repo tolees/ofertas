@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Disponible en tallas pequeñas y altas
-- Tiro medio
-- Bolsillos laterales exteriores y bolsillos traseros de parche
-- La tela GOFLEX cuenta con una suave sensación al tacto "similar al algodón" y acabado mate
 - Apertura ligera
+- Tiro medio
+- Disponible en tallas pequeñas y altas
+- La tela GOFLEX cuenta con una suave sensación al tacto "similar al algodón" y acabado mate
+- Bolsillos laterales exteriores y bolsillos traseros de parche
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B08X6GL5DC{{</world>}}

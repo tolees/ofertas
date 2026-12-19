@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Capacidad de 16 GB
-- Memoria USB
 - Negro
+- Memoria USB
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00KIOWRGI{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'adidas Mujer Essentials 3-Stripes Track Suit Black XL'
-date: 2026-12-13 21:31:19
+date: 2026-12-18 00:16:16
 image: 'https://m.media-amazon.com/images/I/31FCdZuA8YL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CZPNPGP9/?tag=tolees-21'
 descuento: '61.50'
-average: '31.758'
+average: '30.956666666666667'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

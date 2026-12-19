@@ -29,14 +29,14 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Cordones
-- Empeine textil
-- Mediasuela CLOUDFOAM
 - Empeine de malla ligera y transpirable
+- Mediasuela CLOUDFOAM
+- Empeine textil
 - Peso: 317 g
 - Plantilla OrthoLite
-- Drop de la mediasuela: 8 mm (talón: 30 mm, antepié: 22 mm)
 - Suela de goma
 - Corte clásico
+- Drop de la mediasuela: 8 mm (talón: 30 mm, antepié: 22 mm)
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F1XDHRZ2{{</world>}}

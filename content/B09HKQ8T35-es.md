@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 100% poliéster (reciclado)
 - Puños con cremallera
 - Bolsillos en las costuras laterales
-- Corte ajustado con cintura de talle medio
 - Tecnología transpirable AEROREADY
 - Puños con cremallera
+- Corte ajustado con cintura de talle medio
+- 100% poliéster (reciclado)
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B09HKQ8T35{{</world>}}

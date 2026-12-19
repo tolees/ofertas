@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Un polo refinado con estilo, versátil y todo menos aburrido
-- Fit ajustado para un look informal y desenfadado
-- Textura de piqué clásico
 - Este producto es original Levis
+- Fit ajustado para un look informal y desenfadado
+- Un polo refinado con estilo, versátil y todo menos aburrido
+- Textura de piqué clásico
 - Acabado en tonos luz malva
 
 [🛒 Comprar!!!]({{< param buyurl >}})

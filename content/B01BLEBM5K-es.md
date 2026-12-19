@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Árnica 100% natural
-- Relajante para piernas y pies
-- Tonifica y rejuvenece
-- Mejora la apariencia de la piel incluso en varices
 - Poder refrescante
+- Tonifica y rejuvenece
+- Árnica 100% natural
+- Mejora la apariencia de la piel incluso en varices
+- Relajante para piernas y pies
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B01BLEBM5K{{</world>}}

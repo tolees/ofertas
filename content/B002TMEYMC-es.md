@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Cuerpo ergonómico triangular grueso
-- Calidad alemana
-- Fabricado con madera certificada FSC
-- Gama de 12 colores
 - Mina de 4,2mm
+- Calidad alemana
+- Gama de 12 colores
+- Fabricado con madera certificada FSC
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B002TMEYMC{{</world>}}

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Estilo deportivo con un toque minimalista
 - De caña baja construido para conquistar las calles de la ciudad
+- Estilo deportivo con un toque minimalista
 - Suela de aspecto vulcanizado que le aporta un toque retro
 
 [🛒 Comprar!!!]({{< param buyurl >}})

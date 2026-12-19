@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Pantalón con bolsillos
-- Pantalones cortos de tenis
 - Omini Kappa
 - Máxima comodidad para el juego
+- Pantalones cortos de tenis
+- Pantalón con bolsillos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07P7MHK6M{{</world>}}

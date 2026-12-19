@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Diseño de corte bajo
 - Suela ligera que ofrece libertad de movimiento
 - Aptas para superficies naturales firmes y césped artificial
+- Diseño de corte bajo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CKJ856PM{{</world>}}

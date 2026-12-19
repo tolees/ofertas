@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- - Título del Metal / Tipo de Metal: 925-Sterling
-- Material
 - - Producto: Pulsera
-- - Fabricante: Pandora
+- Material
 - Otros detalles
+- - Título del Metal / Tipo de Metal: 925-Sterling
+- - Fabricante: Pandora
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09TCJ7ZKT{{</world>}}

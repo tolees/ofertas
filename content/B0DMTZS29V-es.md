@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Carretera
 - Zapatilla trail
+- Carretera
 - Material superior: Material textil
 - Material suela: Rubber
 

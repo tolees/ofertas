@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Zapatos deportivos/zapatillas de moda
-- Logotipo clásico en el cuarto
 - Combinaciones de materiales y colores
+- Logotipo clásico en el cuarto
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CSP6WPH2{{</world>}}

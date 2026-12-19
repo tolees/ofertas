@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Perfecto para inspirar y respirar
-- Caramelos balsámicos sin azúcar
-- Caramelo duro sin azúcar de limón y melisa
 - Conservar en un lugar fresco y seco
 - Suave efecto balsámico
+- Caramelo duro sin azúcar de limón y melisa
+- Caramelos balsámicos sin azúcar
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00XAOYDGA{{</world>}}

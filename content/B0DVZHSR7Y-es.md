@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tamaño: 24
-- Genero: Femenino
 - Color: Gris
+- Tamaño: 24
 - Country Of Origin: España
+- Genero: Femenino
 - Modelo: 251341
 
 [🛒 Visítala!!!]({{< param buyurl >}})

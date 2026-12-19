@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Cierre ajustable en la nuca
+- Talla única
 - Tejido técnico 100% poliéster reciclado
 - Estructura de seis paneles
-- Talla única
 - Visera curvada
 
 [🛒 Comprar!!!]({{< param buyurl >}})

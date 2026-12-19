@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Suela de goma vulcanizada
 - Mediasuela con amortiguación
 - Compra 1 talla más grande
-- Parte superior de piel
 - Forro textil
+- Suela de goma vulcanizada
+- Parte superior de piel
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CKLX3CXY{{</world>}}

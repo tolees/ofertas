@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Forro de malla
 - Estampado gráfico de G-STAR en la parte delantera
-- Elástico con cordón en la cinturilla
 - Bolsillo con ribete en la parte posterior
+- Elástico con cordón en la cinturilla
 - Bolsillos en las costuras laterales
 
 [🛒 Aquí!!!]({{< param buyurl >}})
