@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Libreta A4 con tapa extradura y encuadernación en espiral.
-- Con 240 páginas cuadriculadas y microperforadas, en su interior, lo que facilita arrancar sus páginas para archivarlas después en un carpesano.
 - En la parte interior de la portada encontramos una cuadrícula pensada para anotar en ella el horario del curso escolar.
-- Cuenta con la certificación FSC, que garantiza que ha sido fabricada con papel proveniente de bosques gestionados de forma responsable.
 - Además, incluye una hoja de pegatinas.
+- Con 240 páginas cuadriculadas y microperforadas, en su interior, lo que facilita arrancar sus páginas para archivarlas después en un carpesano.
+- Cuenta con la certificación FSC, que garantiza que ha sido fabricada con papel proveniente de bosques gestionados de forma responsable.
+- Libreta A4 con tapa extradura y encuadernación en espiral.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F7GSHVVF{{</world>}}

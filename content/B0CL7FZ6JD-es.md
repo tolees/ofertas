@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Puños, cuello y dobladillo acanalados
-- Corte holgado
 - Con tejido cepillado
+- Corte holgado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CL7FZ6JD{{</world>}}

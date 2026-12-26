@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cepillo provisto de una tapa , siempre eficaz y discreto ordenado
 - Fina funda 100% algodón con ribetes satén suntuosa
+- Cepillo provisto de una tapa , siempre eficaz y discreto ordenado
 - El labio goma en parte delantera del recogedor ayuda eliminar todo el polvo sola vez
 - De diseño ergonómico se adapta perfectamente a la mano
 - Más rígidas cerdas rojas para barrer las esquinas

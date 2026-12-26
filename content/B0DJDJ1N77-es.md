@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Talle: media
 - Largo: normal
+- Talle: media
 - Corte: normal
 - Material principal: punto plano
 

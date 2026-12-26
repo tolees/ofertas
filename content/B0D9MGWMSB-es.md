@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Proporciona comodidad
-- Cintura elástica con cordón en el interior
 - Bolsillos con ribete por delante
+- Cintura elástica con cordón en el interior
 - Bordado de G-STAR debajo de la cadera
+- Proporciona comodidad
 - Una mirada original
 
 [🛒 Comprar!!!]({{< param buyurl >}})

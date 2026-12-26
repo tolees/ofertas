@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Ajuste regular
-- Jersey de largo clásico con capucha
 - Bordado en el frente
+- Jersey de largo clásico con capucha
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DFC72FZY{{</world>}}

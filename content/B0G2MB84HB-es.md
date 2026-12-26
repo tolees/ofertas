@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Diseño ligero para movimientos rápidos y ágiles.
-- Mediasuela con tecnología GEL para una excelente amortiguación.
 - Suela de goma duradera para una tracción óptima.
+- Mediasuela con tecnología GEL para una excelente amortiguación.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0G2MB84HB{{</world>}}

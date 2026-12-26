@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'VTech - Skye Mascota interactiva ¡Al Rescate! Juguete para niños +3 años Completa Las misiones de Rescate Versión ESP'
-date: 2026-12-01 15:47:35
+date: 2026-12-25 21:39:05
 image: 'https://m.media-amazon.com/images/I/41sF8EP8zcL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

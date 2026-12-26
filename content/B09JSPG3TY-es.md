@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Long Sleeves
-- Hybrid jacket
 - Care Label:
 - Regular Fit
+- Hybrid jacket
 - materialFabricComposition: Outer: 100% Polyester; Lining: 100% Polyester; Padding: 100% Polyester; Sleeve: 100% Polyester
 
 [🛒 Aquí!!!]({{< param buyurl >}})

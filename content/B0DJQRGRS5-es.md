@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Dimensiones: 16 cm x 29 cm x 9,5 cm
-- CLIMACOOL
 - Cierre ajustable en la nuca
-- Paneles de malla
+- Dimensiones: 16 cm x 29 cm x 9,5 cm
 - Diseño ligero
+- CLIMACOOL
+- Paneles de malla
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DJQRGRS5{{</world>}}

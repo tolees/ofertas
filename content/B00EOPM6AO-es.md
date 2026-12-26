@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Capucha completa con goma.
+- Gramaje: 40 g/m².
 - Con cremallera.
 - Los bordes de las mangas y las perneras completan con puños de punto, por lo que el traje de protección ofrece una mejor estanqueidad.
 - 100% polipropileno.
-- Gramaje: 40 g/m².
-- Capucha completa con goma.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00EOPM6AO{{</world>}}

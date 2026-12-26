@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Tommy Hilfiger Suéter de algodón gofre con Cuello Redondo para Hombre Mw0mw44771 Azul Marino carbón XL'
-date: 2026-12-17 10:44:59
+date: 2026-12-25 07:47:29
 image: 'https://m.media-amazon.com/images/I/31Yc9MXq32L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0GF9JV7MC-es Tommy Hilfiger Suéter de algodón gofre con Cuello Redondo...'
 sku: 'B0GF9JV7MC-es'
 tags: [ '🇪🇸', ]
-actualPrice: 70.26 EUR
+actualPrice: 51.22 EUR
 currency: EUR
-price: 70.26
+price: 51.22
 comparePrice: 139.9 EUR
 prodname: 'Tommy Hilfiger Suéter de algodón gofre con Cuello Redondo para Hombre Mw0mw44771 Azul Marino carbón XL'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GF9JV7MC/?tag=tolees-21'
-descuento: '49.78'
-average: '70.26'
+descuento: '63.39'
+average: '60.74'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Elemis Superfood AHA Glow Cleansing Butter 90g | Limpiador facial diario que elimina el maquillaje limpia y ayuda a iluminar nutrir e hidratar la piel.'
-date: 2026-12-16 17:23:12
+date: 2026-12-25 16:16:30
 image: 'https://m.media-amazon.com/images/I/41YFRbg0PvL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B08BPWRJ5D-es Elemis Superfood AHA Glow Cleansing Butter 90g | Limpiador...'
 sku: 'B08BPWRJ5D-es'
 tags: [ '🇪🇸', ]
-actualPrice: 25.57 EUR
+actualPrice: 26.9 EUR
 currency: EUR
-price: 25.57
+price: 26.9
 comparePrice: 47.0 EUR
 prodname: 'Elemis Superfood AHA Glow Cleansing Butter 90g | Limpiador facial diario que elimina el maquillaje limpia y ayuda a iluminar nutrir e hidratar la piel.'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08BPWRJ5D/?tag=tolees-21'
-descuento: '45.60'
-average: '29.989999999999995'
+descuento: '42.77'
+average: '29.217499999999998'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

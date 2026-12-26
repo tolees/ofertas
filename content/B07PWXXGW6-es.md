@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cordones, zapatillas bajas
 - Ancho del zapato: Medium
+- Cordones, zapatillas bajas
 - País de fabricación: Vietnam
 - Aspecto elegante
 

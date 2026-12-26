@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cómodo y práctico
 - Temporada: Todas las estaciones
+- Cómodo y práctico
 - Código de vestimenta: informal
 - Patrón: el diseño de la marca es visible
 

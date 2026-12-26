@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- marca PUMA
+- Forro de Textil. Exterior de Sintético. Tipo de construcción: Pegado. Fabricado en Vietnam.
 - Talla: 20
 - modelo SMASH 3.0 HOLO 2.0 V
-- color BLANCO
 - Zapatillas Niña
-- Forro de Textil. Exterior de Sintético. Tipo de construcción: Pegado. Fabricado en Vietnam.
+- marca PUMA
+- color BLANCO
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CKJ91PS6{{</world>}}

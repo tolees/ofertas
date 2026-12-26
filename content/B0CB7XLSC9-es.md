@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Entresuela de EVA
 - Forro textil
+- Entresuela de EVA
 - Ajuste regular
 - Parte superior de nailon con superposiciones en ante sintético
 

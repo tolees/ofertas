@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Forro textil
-- Suela para césped natural seco / multisuperficie
 - Empeine de Fiberskin con estampado Sprintgridcarcasa
+- Suela para césped natural seco / multisuperficie
+- Forro textil
 - Horma clásica
 
 [🛒 Comprar!!!]({{< param buyurl >}})

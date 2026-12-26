@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Bolsillos en la cintura
 - Manga larga con ribetes
-- Cuello alzado, trabilla en el interior
 - Bajo recto con ribete elástico
+- Cuello alzado, trabilla en el interior
 - Proporciona comodidad
 
 [🛒 Comprar!!!]({{< param buyurl >}})

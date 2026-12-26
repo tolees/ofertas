@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Imágenes paso a paso para seguir
 - Hojas preimpresas para facilitar su uso
-- Optimo para artistas principiantes
 - Fabricado en el Reino Unido
+- Imágenes paso a paso para seguir
+- Optimo para artistas principiantes
 - Set de actividades de acuarela opaca/témpera con el temática de gato
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

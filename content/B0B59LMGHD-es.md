@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Lavar a mano
-- Manga larga
 - 100% Compuesto
+- Manga larga
 - Para hombres
 
 [🛒 Comprar!!!]({{< param buyurl >}})

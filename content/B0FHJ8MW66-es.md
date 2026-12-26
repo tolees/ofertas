@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Forro textil
 - Empeine de material sintético
+- Forro textil
 - Amortiguación CLOUDFOAM
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cuello redondo
 - Detalle de manga enrollada
+- Cuello redondo
 - Bajo recto
 
 [🛒 Aquí!!!]({{< param buyurl >}})

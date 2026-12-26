@@ -31,8 +31,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 - Drawcord adjustable hood.
 - Adjustable sleeve cuffs.
 - Drawcord adjustable hem.
-- Omni-Tech waterproof/breathable fully seam sealed.
 - Zippered chest and hand pockets.
+- Omni-Tech waterproof/breathable fully seam sealed.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0GFPTP83H{{</world>}}

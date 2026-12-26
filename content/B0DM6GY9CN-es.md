@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Parte superior en ante y nailon
-- Puntera reforzada
-- Cierre con cordones
-- Con detalles distintivos de la marca
 - Tobillo y lengüeta acolchados
+- Parte superior en ante y nailon
+- Con detalles distintivos de la marca
+- Cierre con cordones
+- Puntera reforzada
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DM6GY9CN{{</world>}}

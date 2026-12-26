@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Adecuado para las etapas finales de la actividad
 - A base de maltodextrina y fructosa
 - Tiene sabor a naranja
-- Adecuado para las etapas finales de la actividad
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B009AXWO2K{{</world>}}

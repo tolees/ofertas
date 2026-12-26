@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Corte: normal
+- Material principal: punto simple
+- Largo: corto
 - Cuello: cuello redondo
 - Manga corta
-- Largo: corto
-- Material principal: punto simple
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DJDQZ6BR{{</world>}}

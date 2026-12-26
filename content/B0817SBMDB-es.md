@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Diseño atemporal para disfrutar todo el año
-- El ajuste ajustado que conoces y amas
-- Cintura ajustable
 - Diseño tradicional de 5 bolsillos
+- Cintura ajustable
+- El ajuste ajustado que conoces y amas
 - Cierre de cremallera
 
 [🛒 Visítala!!!]({{< param buyurl >}})

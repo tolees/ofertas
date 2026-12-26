@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Flor te ofrece suavidad y frescor duradero en tu ropa, descubre el resto de fragancias Flor y encuentra tu favorita
-- Aroma Azul, disfruta del placer de una fragancia fresca moderna
 - Suavizante concentrado para la ropa con hasta 200 días de suavidad y frescor con solo medio tapón
-- La siguiente información se aplica a cada unidad del paquete
-- Protege las fibras del daño que puede provocar el lavado, ayudando a mantener su forma y evitando que se rompan
 - Le informazioni seguenti si applicano a ciascuna unità della confezione
+- Aroma Azul, disfruta del placer de una fragancia fresca moderna
+- Flor te ofrece suavidad y frescor duradero en tu ropa, descubre el resto de fragancias Flor y encuentra tu favorita
+- Protege las fibras del daño que puede provocar el lavado, ayudando a mantener su forma y evitando que se rompan
+- La siguiente información se aplica a cada unidad del paquete
 - Evita la electricidad estática en tus prendas
 
 [🛒 Comprar!!!]({{< param buyurl >}})

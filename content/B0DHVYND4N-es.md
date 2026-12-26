@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Horma clásica
-- Empeine de tejido ripstop con refuerzos
 - Cierre de cordones
 - Plantilla OrthoLite
+- Empeine de tejido ripstop con refuerzos
+- Horma clásica
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DHVYND4N{{</world>}}

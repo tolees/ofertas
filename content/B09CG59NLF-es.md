@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Fabricada con 70 % de poliéster reciclado.
 - Tela de forro polar suave Skech-Sweats.
+- Fabricada con 70 % de poliéster reciclado.
 - Bolsillo estilo canguro.
 - Forro polar de punto otomano.
 

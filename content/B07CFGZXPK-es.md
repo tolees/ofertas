@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Corte cargo
 - Tejido cómodo y suave
+- Corte cargo
 - Cuenta con un diseño ligero
 - Hecho de material duradero y ligero
-- JACK & JONES apoya la iniciativa Better Cotton usando algodón orgánico o reciclado
 - Tiene detalles distintivos de la marca
+- JACK & JONES apoya la iniciativa Better Cotton usando algodón orgánico o reciclado
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07CFGZXPK{{</world>}}

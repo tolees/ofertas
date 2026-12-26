@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Oral-B Pro 3D White Clinical Dentífrico Blanqueante 4x75ml | Pasta de Dientes Blanqueadora con Sabor a Menta Siempreverde Elimina Las Manchas Superficiales Blanqueamiento Intensivo'
-date: 2026-12-15 22:48:05
+date: 2026-12-25 07:13:39
 image: 'https://m.media-amazon.com/images/I/41DwtEDVi-L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FWQT71KB/?tag=tolees-21'
 descuento: '59.56'
-average: '11.847058823529318'
+average: '11.632777777777688'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

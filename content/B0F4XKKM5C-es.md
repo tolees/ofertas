@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte relajado
 - Detalle delantero con logotipo
+- Corte relajado
 - Cuello redondo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

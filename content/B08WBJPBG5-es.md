@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Consigue unos labios suaves y flexibles
-- Los tonos combinan con las barras de labios Colour Elixir
 - Perfilador de labios firme que se siente suave en su aplicación
+- Los tonos combinan con las barras de labios Colour Elixir
 - Moldea y define tus labios
 - Formato en lápiz fácil de aplicar
+- Consigue unos labios suaves y flexibles
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B08WBJPBG5{{</world>}}

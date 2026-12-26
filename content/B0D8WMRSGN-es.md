@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Long sleeves
-- Provides comfort
-- Button fly
 - Lightweight fabric
+- Button fly
+- Provides comfort
 - Shirt collar
 
 [🛒 Aquí!!!]({{< param buyurl >}})

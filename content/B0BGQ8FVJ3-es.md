@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Levi s Housemark Flexfit Cap Housemark Flexfit Gorra Hombre Azul Navy Blue Talla Única'
-date: 2026-12-23 21:53:37
+date: 2026-12-25 21:56:34
 image: 'https://m.media-amazon.com/images/I/31z6+Rgd-OL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0BGQ8FVJ3-es Levi s Housemark Flexfit Cap Housemark Flexfit Gorra...'
 sku: 'B0BGQ8FVJ3-es'
 tags: [ '🇪🇸', ]
-actualPrice: 14.93 EUR
+actualPrice: 12.5 EUR
 currency: EUR
-price: 14.93
+price: 12.5
 comparePrice: 25.0 EUR
 prodname: 'Levi s Housemark Flexfit Cap Housemark Flexfit Gorra Hombre Azul Navy Blue Talla Única'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BGQ8FVJ3/?tag=tolees-21'
-descuento: '40.28'
-average: '16.576000000000004'
+descuento: '50.00'
+average: '16.096470588235295'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tipo: Condensador back electret
-- Impedancia: <680 ohmios
-- Respuesta en frecuencia: 20 Hz a 20 kHz
-- Tipo de producto: Micrófono de diadema
 - Sensibilidad: -44 ±2 dB (a 1 kHz)
+- Impedancia: <680 ohmios
+- Tipo de producto: Micrófono de diadema
+- Tipo: Condensador back electret
+- Respuesta en frecuencia: 20 Hz a 20 kHz
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0073CZW1K{{</world>}}

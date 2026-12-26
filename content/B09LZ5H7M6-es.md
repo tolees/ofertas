@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tirantes: tirantes ajustables con lazada
-- Tejido: tejido suave, elástico y resistente
-- Acolchado: Almohadillas extraíbles
 - Diseño: diseño de triángulo
+- Tejido: tejido suave, elástico y resistente
+- Tirantes: tirantes ajustables con lazada
+- Acolchado: Almohadillas extraíbles
 - Sujeción: sujeción baja
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

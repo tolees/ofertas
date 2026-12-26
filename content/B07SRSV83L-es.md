@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Logo de TPR moldeado en el panel lateral
-- Lengüeta y cuello acolchados con espuma para mayor confort y sujeción
 - Tejido interior de malla, mayor confort
+- Lengüeta y cuello acolchados con espuma para mayor confort y sujeción
 - __Parte superior:__ parte superior con múltiples paneles
 - __Parte superior:__ parte superior en cuero, nobuk o malla (dependiendo del color)
 

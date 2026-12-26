@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Con capucha
 - Mango largo
 - Puños acanalados
+- Con capucha
 - Ajuste normal
 
 [🛒 Aquí!!!]({{< param buyurl >}})

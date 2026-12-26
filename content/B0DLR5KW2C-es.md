@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Fabricado con contenido reciclado
-- Ribete elástico en el cuello
 - Bolsillos con cremallera
+- Ribete elástico en el cuello
 - Ribete elástico en puños y dobladillo.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Zapato de salón efecto charol
 - punta afilada
-- plantilla acolchada
 - Altura tacón: 3 cm
+- plantilla acolchada
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DTYYRGMZ{{</world>}}

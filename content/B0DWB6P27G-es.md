@@ -30,10 +30,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Fit: Regular
 - Estampado Art
-- Tejido ligero
-- Cuello: Redondo
 - Manga: Larga
+- Cuello: Redondo
 - Desigual
+- Tejido ligero
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DWB6P27G{{</world>}}

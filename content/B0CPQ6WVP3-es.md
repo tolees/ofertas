@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Plantilla extraíble
 - Cierre de encaje y cremallera
 - Calzado fácil de poner
-- Plantilla extraíble
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CPQ6WVP3{{</world>}}

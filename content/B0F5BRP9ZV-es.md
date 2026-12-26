@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- AMPLIFOAM mejorado para mayor comodidad
 - Ideal para correr y caminar
+- AMPLIFOAM mejorado para mayor comodidad
 - Parte superior de malla ligera y transpirable.
 - Suela duradera para entrenamientos diarios.
 - GEL en el talón para absorción de impactos

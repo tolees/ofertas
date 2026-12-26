@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Botones
 - Detalles bordados
-- Ojetes bordados
 - Composición: 100 % algodón
+- Ojetes bordados
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DKY1JKG3{{</world>}}

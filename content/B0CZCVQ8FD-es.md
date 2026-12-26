@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Puños semielásticos
 - 87% poliéster (reciclado) / 13% elastano
-- Bolsillos laterales con cremallera compatibles con mochila
 - Cierre de cremallera, cuello alto y capucha
+- Bolsillos laterales con cremallera compatibles con mochila
 - Corte clásico
 
 [🛒 Aquí!!!]({{< param buyurl >}})

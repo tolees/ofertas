@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Pretina Ancha
 - Conjunto De Calzoncillos Boxer
-- Estiramiento
 - Paquete Triple
+- Pretina Ancha
+- Estiramiento
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B01187MUQK{{</world>}}

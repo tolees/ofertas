@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Válido para PS Vita
-- Cable USB de repuesto
-- Color negro
-- Longitud 110cm aproximado
 - Para el modelo PCH-1000
+- Color negro
+- Válido para PS Vita
+- Longitud 110cm aproximado
+- Cable USB de repuesto
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00WERXML6{{</world>}}

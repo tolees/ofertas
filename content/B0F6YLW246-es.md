@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Punto simple
-- Largo estándar
-- Manga corta
-- Cuello redondo
 - Ajuste estándar
+- Largo estándar
+- Cuello redondo
+- Manga corta
+- Punto simple
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F6YLW246{{</world>}}

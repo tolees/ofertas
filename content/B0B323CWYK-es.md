@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Horma clásica
-- Cierre de cordones
 - Forro sintético
+- Cierre de cordones
+- Horma clásica
 - Suela de goma cosida
 
 [🛒 Aquí!!!]({{< param buyurl >}})

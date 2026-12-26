@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ancho: 325 mm.
-- Longitud: 265 mm.
-- 1 unidad.
-- Material: acero inoxidable.
 - Altura: 150 mm.
+- Material: acero inoxidable.
+- Ancho: 325 mm.
+- 1 unidad.
+- Longitud: 265 mm.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B005NYM4XY{{</world>}}

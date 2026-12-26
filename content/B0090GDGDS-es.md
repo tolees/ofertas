@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cubiertas con una cáscara crujiente
+- Ideal para compartir
 - Mantener en un lugar fresco y seco
 - Cacahuetes seleccionados de alta calidad
+- Cubiertas con una cáscara crujiente
 - Con delicioso chocolate con leche
-- Ideal para compartir
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0090GDGDS{{</world>}}

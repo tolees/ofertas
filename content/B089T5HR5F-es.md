@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ajuste: normal
 - Material exterior: algodón
 - algodón
+- Ajuste: normal
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B089T5HR5F{{</world>}}

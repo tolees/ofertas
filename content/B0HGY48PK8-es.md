@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'POCO C95 Pro smartphone de 8+256 GB negro 7500 mAh y carga de 45 W | Pantalla inmersiva de 6 9" a 120 Hz potente Helio G91-Ultra HyperOS 3'
-date: 2026-12-24 01:50:45
+date: 2026-12-25 18:43:34
 image: 'https://m.media-amazon.com/images/I/41AWqVJiJ-L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0HGY48PK8/?tag=tolees-21'
 descuento: '36.35'
-average: '222.66818181818178'
+average: '221.61166666666662'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

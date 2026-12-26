@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Hecho de una suave mezcla de algodón
 - Sudadera sencilla de cuello redondo
+- Hecho de una suave mezcla de algodón
 - Estilo polar
 - Cuello redondo clásico
 

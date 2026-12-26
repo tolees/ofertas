@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cuello de camisa
+- Bolsillos oblicuos con cremallera en el pecho
 - Manga corta con borde con vuelta
 - Largo acortado
-- Bolsillos oblicuos con cremallera en el pecho
 - Bajo recto con cordón en el interior
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

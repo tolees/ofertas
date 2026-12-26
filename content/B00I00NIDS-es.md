@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Producto de calidad
 - Adecuado para dos jugadores
 - Diseño moderno y funcional
+- Producto de calidad
 - Marca: Learning Resources
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cordones
-- Suela de goma cosida
 - Forro textil
 - Contiene al menos un 20 % de material reciclado
 - Estructura clásica de puntera en T
+- Suela de goma cosida
+- Cordones
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DHVV2B22{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Vichy Sérum Concentrado y Fortificante Efecto Hidratante Reparador y Fortalecedor Con Ácido Hialurónico y Agua Volcánica Fórmula Única Minéral 89 50 ml'
-date: 2026-12-24 16:15:44
+date: 2026-12-25 21:51:31
 image: 'https://m.media-amazon.com/images/I/31EmmgJ9OnL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B06XC5PQGL/?tag=tolees-21'
 descuento: '47.23'
-average: '17.515'
+average: '15.71'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

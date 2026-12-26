@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Plantilla de espuma viscoelástica
-- OB E FO SR
 - EN ISO 20347:2020
 - Zapatos deportivos sin cordones con parte inferior antideslizante
+- Plantilla de espuma viscoelástica
+- OB E FO SR
 - Ajuste sin atar
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

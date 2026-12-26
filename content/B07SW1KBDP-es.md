@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Estilo versátil.
 - La suela no deja huella.
+- Estilo versátil.
 - Suela flexible
 - Tipo de cierre: elástico.
 

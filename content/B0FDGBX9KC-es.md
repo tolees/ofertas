@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Hebilla metálica rectangular
 - Detalles distintivos de Tommy Hilfiger
+- Hebilla metálica rectangular
 - Acabado texturizado
 
 [🛒 Comprar!!!]({{< param buyurl >}})

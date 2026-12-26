@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Cuello redondo de canalé
 - 100% poliéster (reciclado)
+- AEROREADY
 - Corte ajustado
 - Espacio para personalización
-- AEROREADY
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZ9LGGLL{{</world>}}

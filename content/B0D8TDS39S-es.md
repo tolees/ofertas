@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela exterior inspirada en alpargatas
 - Plantilla de espuma viscoelástica para una comodidad instantánea
+- Suela exterior inspirada en alpargatas
 - Inserción elástica para un ajuste seguro
 - Diseño sin cordones: se puede llevar con el talón caído
 - Yute en el lateral

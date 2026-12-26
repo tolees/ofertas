@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Regular fit
-- Ropa deportiva atlética
-- Soft fabric
-- Fácil de usar
 - Tipo de fábrica: 100% cotton
+- Fácil de usar
+- Soft fabric
+- Ropa deportiva atlética
+- Regular fit
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07T1NM1LX{{</world>}}

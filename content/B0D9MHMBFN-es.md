@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Diseñado en Barcelona
-- Color: Multicolor
-- bordado a contraste
 - Confeccionada con materiales reciclados
+- Diseñado en Barcelona
+- bordado a contraste
+- Color: Multicolor
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D9MHMBFN{{</world>}}

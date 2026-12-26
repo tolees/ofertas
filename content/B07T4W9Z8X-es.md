@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Con pequeño cuello alto
 - Opaco gracias al ligero tejido inferior
-- Encaje elaborado – aporta un toque romántico a cualquier look en un abrir y cerrar de ojos
 - camiseta de encaje femenina y elegante
+- Encaje elaborado – aporta un toque romántico a cualquier look en un abrir y cerrar de ojos
+- Con pequeño cuello alto
 - Versátil combinable: como básico de buen gusto en la vida cotidiana, para ocasiones festivas o para salir por la noche
 
 [🛒 Aquí!!!]({{< param buyurl >}})

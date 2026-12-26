@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- AJUSTE: Corte cropped con ajuste regular en el cuerpo para comodidad diaria
-- MEJOR PARA: Uso diario y estilo casual inspirado en tendencias
 - TEJIDO: Punto liso de algodón 170 GSM (100% algodón) que ofrece suavidad, transpirabilidad y caída ligera
+- MEJOR PARA: Uso diario y estilo casual inspirado en tendencias
+- AJUSTE: Corte cropped con ajuste regular en el cuerpo para comodidad diaria
 - DISEÑO Y ESTILO: Camiseta cropped de algodón que ofrece comodidad ligera con actitud moderna
 - CARACTERÍSTICAS: Color Playful Pink con silueta cropped que aporta un look contemporáneo lleno de energía
 

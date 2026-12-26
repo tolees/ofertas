@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Control simplificado: Esta cafetera con espumador de leche incluye una pantalla táctil intuitiva que permite seleccionar con facilidad el café según tu ánimo
 - Personaliza tu experiencia de café: Ajusta la intensidad y la cantidad de tu bebida con el menú My Coffee Choice, con tres ajustes para acomodar a tu preferencia
+- Aptos para ser utilizado en máquinas automáticas de grano, una vez molido, se puede utilizar en todo tipo de cafeteras
 - Espuma suave y sedosa: Con el espumador de leche Panarello obtén leche texturado, diseñado con solo dos componentes para una limpieza fácil
 - Café en grano 100% arábica, intensidad 8
-- Aptos para ser utilizado en máquinas automáticas de grano, una vez molido, se puede utilizar en todo tipo de cafeteras
+- Control simplificado: Esta cafetera con espumador de leche incluye una pantalla táctil intuitiva que permite seleccionar con facilidad el café según tu ánimo
 - El paisaje de la zona rural de Colombia y la leyenda de el dorado son la inspiración para lor Colombia, un espresso con cuerpo con un carácter complejo y ácido que perdura en el paladar
 
 [🛒 Comprar!!!]({{< param buyurl >}})

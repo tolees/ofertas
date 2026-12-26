@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Comodidad duradera
 - Diseño transpirable
+- Comodidad duradera
 - Corte regular
 
 [🛒 Comprar!!!]({{< param buyurl >}})

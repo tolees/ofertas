@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Artículo : Zapatillas
 - Modo de vida : Ocio, Al aire libre, Tradicional
-- Suela : Suela de goma EVA
 - Cierre : Con cordones
 - Forro : Forro de poliéster para mayor comodidad
+- Suela : Suela de goma EVA
 - Detalles : Detalle del logo
+- Artículo : Zapatillas
 - Puntera : Punta almendrada
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Ancho regular
 - Suela de goma
-- Cierre de cordones
-- Tira PUMA Formstrip en los lados laterales
 - Puntera en T y talón de gamuza
+- Tira PUMA Formstrip en los lados laterales
+- Cierre de cordones
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DJ9KK8ZG{{</world>}}

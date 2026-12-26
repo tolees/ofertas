@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Etiqueta con el logotipo por detrás
 - Esta versión de los jeans 3301 ofrece una cintura alta para un aspecto femenino.
+- Etiqueta con el logotipo por detrás
 - Skinny Fit Jeans 3301 es un jean clásico de 5 bolsillos, que ofrece un ajuste apretado de arriba a abajo.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

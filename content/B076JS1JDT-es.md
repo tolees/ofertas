@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Ingredientes seleccionados
 - Tipo de producto - Moldeador
 - Género - Mujer
-- Ingredientes seleccionados
 - Marca - Wella
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Entresuela Flex Lite que absorbe los golpes
 - Suela de tracción de goma flexible
+- Entresuela Flex Lite que absorbe los golpes
 - Plantilla acolchada de espuma viscoelástica refrigerada por aire
 
 [🛒 Visítala!!!]({{< param buyurl >}})

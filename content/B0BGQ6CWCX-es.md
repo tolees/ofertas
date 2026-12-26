@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bolsillos tipo canguro en la parte delantera
 - Sudadera con capucha
 - RIB en las mangas y en la parte inferior
+- Bolsillos tipo canguro en la parte delantera
 - Logotipo ROXY en lámina en la parte delantera
 - Cómodo jersey de algodón y poliéster
 

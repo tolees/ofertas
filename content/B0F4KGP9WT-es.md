@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Dos bolsillos ribeteados en diagonal en la cintura
 - Cinta distintiva en la cadera
 - Sarga de algodón elástico
+- Dos bolsillos ribeteados en diagonal en la cintura
 - Cierre de cremallera con botón
 - Pequeño bolsillo delantero
 

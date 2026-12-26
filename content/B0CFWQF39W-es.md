@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Revise el símbolo PAO
 - Agradable sensación en la piel
+- Revise el símbolo PAO
 - Fragancia personal
 
 [🛒 Comprar!!!]({{< param buyurl >}})

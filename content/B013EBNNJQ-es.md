@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Con revestimiento antiadherente
-- Con 2 asas
 - 30 cm
+- Con 2 asas
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B013EBNNJQ{{</world>}}

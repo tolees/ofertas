@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Puma Tira en el lateral
-- Superposiciones de gamuza
 - Cierre de cordones
+- Superposiciones de gamuza
+- Puma Tira en el lateral
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D2KR3X69{{</world>}}

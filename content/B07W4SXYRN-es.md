@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tienen ajuste regular
-- Cinturilla elástica con cordón
-- Pantalones cortos para hombre
 - Con tejido Nike Dry
+- Pantalones cortos para hombre
+- Cinturilla elástica con cordón
+- Tienen ajuste regular
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07W4SXYRN{{</world>}}

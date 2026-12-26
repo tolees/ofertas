@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Jaguar Modelo Reloj Executive J853/2
 - Analógico para hombre
+- Jaguar Modelo Reloj Executive J853/2
 - 15 milimetros calendario Día y fecha correa ajustable
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

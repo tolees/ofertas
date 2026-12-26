@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Flex
-- Ultra Go
 - Lavable a
+- Flex
 - Espuma viscoelástica refrigerada por aire
+- Ultra Go
 - Almohadilla para talón
 
 [🛒 Aquí!!!]({{< param buyurl >}})

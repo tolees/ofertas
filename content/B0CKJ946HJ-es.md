@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela ligera con múltiples tacos
 - Diseño de corte bajo
+- Suela ligera con múltiples tacos
 - Adecuadas para el uso en césped artificial y superficies naturales duras
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

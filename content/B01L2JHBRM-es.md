@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- 3 ATM de resistencia al agua; el agua del grifo o la lluvia no daña los relojes siempre y cuando la caja, la corona y el cristal permanezcan intactos
-- Esfera blanca
-- Correa de silicona blanca con diseño petit piqué
 - Grosor de la caja de 10.45 mm; diámetro de la caja: 38 mm
+- Esfera blanca
+- 3 ATM de resistencia al agua; el agua del grifo o la lluvia no daña los relojes siempre y cuando la caja, la corona y el cristal permanezcan intactos
+- Correa de silicona blanca con diseño petit piqué
 - Movimiento de cuarzo de tres manecillas
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Estilo retro
 - zapatos de skate
 - Diseño ligero
+- Estilo retro
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08QB2RHQV{{</world>}}

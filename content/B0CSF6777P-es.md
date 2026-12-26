@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Impresiones llamativas en el pecho
-- Cuello redondo clásico
 - Hecho de tela mixta de alta calidad
 - Corte regular
 - Elegante camiseta de Lonsdale
+- Cuello redondo clásico
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CSF6777P{{</world>}}

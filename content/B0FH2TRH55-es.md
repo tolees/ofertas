@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Composición: 100 % piel
 - Cinturón
+- Composición: 100 % piel
 - Instrucciones de cuidado: limpiar con un paño húmedo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -29,12 +29,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Horma clásica
-- Sistema Torsion
-- Mediasuela Bounce
 - Parte superior de malla transpirable
+- Cierre de cordones
+- Mediasuela Bounce
 - Contiene al menos un 20% de material reciclado; hemos medido la huella de carbono del producto
 - Forro textil
-- Cierre de cordones
+- Sistema Torsion
 - Puntera Adituff y suela Adiwear
 
 [🛒 Comprar!!!]({{< param buyurl >}})

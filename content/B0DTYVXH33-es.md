@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- planta acolchada
-- Altura tacón: 2,5 cm.
-- Mocasin gioseppo
 - Tachas
+- Altura tacón: 2,5 cm.
+- planta acolchada
+- Mocasin gioseppo
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DTYVXH33{{</world>}}

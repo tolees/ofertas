@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Acolchado ligero y sensible de la entresuela ultraligera.
-- Lavar a máquina, secar al aire.
 - Las Skechers Max Cushioning están diseñadas para proporcionar un confort y apoyo excepcionales.
+- Lavar a máquina, secar al aire.
 - Plantilla transpirable Skechers Air-Cooled Goga Mat con acolchado de alto rebote.
 - NRT: Tecnología Natural Rocker para transiciones suaves del talón a los dedos.
 

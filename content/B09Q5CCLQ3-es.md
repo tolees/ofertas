@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Cinta correctora en seco con botón pulsador retráctil.
-- 5 mm de ancho x 6 m de largo.
-- Serie Acid, color azul translúcido.
 - Correcciones sobre todo tipo de papel, no deja marcas en fotocopias o fax.
 - Rápida, limpia y precisa.
+- Serie Acid, color azul translúcido.
+- 5 mm de ancho x 6 m de largo.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B09Q5CCLQ3{{</world>}}

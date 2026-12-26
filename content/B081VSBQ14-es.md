@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cómodo de llevar y suave al tacto
 - Cintura media
+- Cómodo de llevar y suave al tacto
 - Longitud estándar
 
 [🛒 Comprar!!!]({{< param buyurl >}})

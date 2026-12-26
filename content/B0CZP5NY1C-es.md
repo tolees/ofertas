@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 100% algodón
-- Diseño con bloques de color
 - Cuello redondo
+- Diseño con bloques de color
+- 100% algodón
 - Corte clásico
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Sutil detalle estampado
 - Un ajuste cómodo
 - Bajo recto
 - Cuello de polo
+- Sutil detalle estampado
 - Cierre de botones
 
 [🛒 Visítala!!!]({{< param buyurl >}})

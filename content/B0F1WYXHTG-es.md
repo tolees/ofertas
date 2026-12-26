@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cordones
 - Corte clásico
-- Empeine de material sintético
-- Suela de goma cosida
 - Suela de goma
 - Plantilla textil
-- Cordones
+- Empeine de material sintético
+- Suela de goma cosida
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F1WYXHTG{{</world>}}

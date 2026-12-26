@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Modelo: Flying V Crew Teerpa20232023 Longitud: Longitud estándar. Colección: Primavera Verano 20. Modelo: FL. Camiseta Ying V Crew
 - Colección: primavera-verano 20
-- Longitud: longitud estándar
 - Camiseta Vans WM PLYING V CREW Tee VN0A3UP4BLK Donna Nera
+- Longitud: longitud estándar
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07MZ2Q1CB{{</world>}}

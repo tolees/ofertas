@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Compatible con los sistemas de telefonía actuales, menús digitales, etc.
-- Diseño icónico de los años 60 y 70 en Gran Bretaña
 - Tradicional diseño de disco para marcar y cable en espiral
+- Diseño icónico de los años 60 y 70 en Gran Bretaña
 - Timbre tradicional auténtico
 
 [🛒 Aquí!!!]({{< param buyurl >}})

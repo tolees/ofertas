@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Philips Sonicare 6100 cepillo dental eléctrico sónico con 2 modos de cepillado y 3 niveles de intensidad EasyStart estuche de viaje blanco HX7400/02 [Nueva Tecnología]'
-date: 2026-11-11 18:37:41
+date: 2026-12-25 21:02:34
 image: 'https://m.media-amazon.com/images/I/41Z9FSFUuKL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DCGJQL4M/?tag=tolees-21'
 descuento: '40.00'
-average: '93.323333333333324'
+average: '92.489999999999981'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Costuras de cuentas en dobladillo, cuello y puños
-- Corte informal
 - Cuello redondo
+- Corte informal
 - Hombro caído
 
 [🛒 Aquí!!!]({{< param buyurl >}})

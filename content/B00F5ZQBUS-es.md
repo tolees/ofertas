@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ajuste regulable
 - Adecuado para viajar en coche con tu perro
+- Ajuste regulable
 - Producto de calidad
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Tipo de fábrica: 50% Algodón 50% Poliéster
-- De la marca Nike
 - Diseño funcional
 - Alta calidad
+- De la marca Nike
 - Productos ideales para ti y tu vida diaria
 - Tipo de deporte: Running
 

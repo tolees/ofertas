@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Tejido super élastico sin PFC
 - Impermeables WP 10000
 - Costuras encintadas
-- Tejido super élastico sin PFC
 - Relleno en guata CMP Feel Warm Flat
 - Cortaviento y respirable MVP 5000
 

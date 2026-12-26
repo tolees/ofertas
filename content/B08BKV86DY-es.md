@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Básicos, Ropa de Calle
+- Medidas: tamaño estándar
+- Tejanos con las siguientes características:
 - Descubre todas las marcas de EMP!
 - Vaqueros || Merch para fans y divertido || Patrón: Liso
-- Tejanos con las siguientes características:
-- Medidas: tamaño estándar
+- Básicos, Ropa de Calle
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B08BKV86DY{{</world>}}

@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Calcetines deportivos para hombre
-- Número de modelo: 50388454
 - Ocasión: informal
+- Número de modelo: 50388454
 - 82 por ciento de algodón
 
 [🛒 Aquí!!!]({{< param buyurl >}})

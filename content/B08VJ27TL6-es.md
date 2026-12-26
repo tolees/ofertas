@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bolsillo protegido por cremallera
 - Corte holgado
 - Estampado reflectante en zonas clave
+- Bolsillo protegido por cremallera
 - Culote interior extraíble con badana
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Fabricada en material cómodo y ligero
 - Camiseta de manga corta
-- Detalles distintivos de la marca
 - Ofrece libertad de movimiento
+- Detalles distintivos de la marca
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BTT21C21{{</world>}}

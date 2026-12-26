@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Descubre todas las marcas de EMP!
 - Camiseta con las siguientes características:
-- Festival, Ropa de Calle
 - Ajuste : Regular
 - Camiseta || Mangas Normales || Cuello Redondo Sin cuello || Material duradero
+- Festival, Ropa de Calle
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B008JXRW4C{{</world>}}

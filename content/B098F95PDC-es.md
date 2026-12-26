@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cordones redondos
-- Ojales de
-- Mezcla de piel nobuck y nailon balístico
 - Logotipo de metal
+- Cordones redondos
+- Mezcla de piel nobuck y nailon balístico
+- Ojales de
 - Forro Shearling
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

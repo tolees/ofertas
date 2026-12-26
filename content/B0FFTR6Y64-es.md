@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Con una pequeña marca impresa en el pecho
 - Polo de rayas estampadas
 - Con aberturas laterales; ajuste regular
-- Con una pequeña marca impresa en el pecho
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FFTR6Y64{{</world>}}

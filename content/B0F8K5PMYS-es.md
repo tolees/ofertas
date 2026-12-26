@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Manga : Manga corta
+- Corte : Corte regular
 - Mangas : Sisa en disminución
+- Cuello : Cuello redondo
+- Artículo : Camiseta
 - Modo de vida : Tradicional
 - Estampado : Estampa en la parte delantera del producto, Estampado con pigmentos para un acabado delicado en los tejidos más ligeros
-- Corte : Corte regular
-- Artículo : Camiseta
-- Cuello : Cuello redondo
-- Manga : Manga corta
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F8K5PMYS{{</world>}}

@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Cartón forrado
 - Folio
-- Cartón forrado
 - Producto de alta calidad
+- Cartón forrado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00YVQH4EY{{</world>}}

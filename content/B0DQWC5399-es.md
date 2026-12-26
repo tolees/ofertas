@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Braun Recortadora Todo en Uno Series 7 AIO7565 Azul | Kit de Styling 13en1 para Barba Pelo Orejas Nariz Y Cuerpo 14 Longitudes 120 Min de Uso Lámina Ultra Afilada'
-date: 2026-12-24 17:37:39
+date: 2026-12-25 20:04:19
 image: 'https://m.media-amazon.com/images/I/41bc1qpBVyL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DQWC5399/?tag=tolees-21'
 descuento: '39.13'
-average: '75.994137931034473'
+average: '75.794'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

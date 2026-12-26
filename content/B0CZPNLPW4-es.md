@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Corte ajustado
 - 90% algodón / 10% elastano
+- Corte ajustado
 - Talle alto
 
 [🛒 Comprar!!!]({{< param buyurl >}})

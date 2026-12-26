@@ -29,11 +29,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cuello: Redondo
-- Manga: Larga
 - Estampado Arty
-- Fit: Regular
-- Desigual
 - Detalle de logo bordado
+- Desigual
+- Fit: Regular
+- Manga: Larga
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DWBJ6VJH{{</world>}}

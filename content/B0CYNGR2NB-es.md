@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Horma clásica
-- Empeine de piel sintética
 - Panel alrededor del tobillo y forro de malla
 - Puntera de ante
+- Empeine de piel sintética
+- Horma clásica
 - Suela de goma
 
 [🛒 Visítala!!!]({{< param buyurl >}})

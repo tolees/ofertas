@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Color: Blanco roto
-- Colección primavera-verano
-- Camiseta manga larga de la colección mujer
 - Hecho en: Marruecos
 - 97 % poliéster, 3 % elastano
+- Colección primavera-verano
+- Camiseta manga larga de la colección mujer
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FGPBSPTV{{</world>}}

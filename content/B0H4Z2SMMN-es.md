@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Calefactor Bajo Consumo 2000W PTC Calefactor Baño Calentador de 3 Modos | Modo ECO 70° Oscilación Temporizador 12h 45dB Bajo Ruido Control Remoto Protección contra Sobrecalentamiento/Vuelco'
-date: 2026-12-22 20:17:31
+date: 2026-12-25 13:09:14
 image: 'https://m.media-amazon.com/images/I/41qRAk82i2L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H4Z2SMMN/?tag=tolees-21'
 descuento: '37.50'
-average: '53.918571428571433'
+average: '53.427500000000009'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

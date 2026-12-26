@@ -28,14 +28,14 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre de cremallera en la parte delantera
+- Apliques solapas con un botón en el pecho
 - Cuello de solapa
+- Cárdigan manga larga cuello de solapa
+- Cierre de cremallera en la parte delantera
+- Corte recto y corto
 - Manga larga
 - Punto fino
-- Cárdigan manga larga cuello de solapa
-- Apliques solapas con un botón en el pecho
 - Punto aterciopelado
-- Corte recto y corto
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DYDZ2DTJ{{</world>}}

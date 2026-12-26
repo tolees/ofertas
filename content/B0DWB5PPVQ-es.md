@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Fit: Regular
-- Estampado Arty
-- Cintura elástica
-- Desigual
-- Largo: Midi
 - Tejido elástico
+- Estampado Arty
+- Largo: Midi
+- Fit: Regular
+- Desigual
+- Cintura elástica
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DWB5PPVQ{{</world>}}

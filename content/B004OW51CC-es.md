@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Sistema luminoso
-- Táctil
 - Molinillo de pimienta
+- Táctil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B004OW51CC{{</world>}}

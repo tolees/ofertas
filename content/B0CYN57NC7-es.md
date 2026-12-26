@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Amortiguación LIGHTMOTION
 - Horma clásica
-- Cierre de cordones con correa superior autoadherente
-- Refuerzo de goma en el talón
 - Empeine de malla
 - Forro textil
+- Refuerzo de goma en el talón
+- Amortiguación LIGHTMOTION
+- Cierre de cordones con correa superior autoadherente
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CYN57NC7{{</world>}}

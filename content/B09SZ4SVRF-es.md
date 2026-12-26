@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Cintura ajustable mediante cordón
+- Confeccionado en 100% poliéster interlock reciclado
 - La chaqueta tiene bolsillos con cremallera y puños y bajos en rib para mejorar el ajuste
 - Conjunto de chaqueta y pantalón
 - Cremallera en el bajo del pantalón para quitar y poner con facilidad
-- Confeccionado en 100% poliéster interlock reciclado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09SZ4SVRF{{</world>}}

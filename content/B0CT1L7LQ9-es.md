@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Impregnación sin PFA, buena para usted y el medio ambiente
-- ajuste lateral de la cintura, cremallera de 2 vías
 - 10.000 mm de columna de agua, costuras selladas, impermeable
 - Transpirable (3.000 g/m²/24 h), cortaviento
+- ajuste lateral de la cintura, cremallera de 2 vías
 - Parka funcional con capucha ajustable con cremallera
 
 [🛒 Comprar!!!]({{< param buyurl >}})

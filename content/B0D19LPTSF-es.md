@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- 55% algodón / 36% poliéster (reciclado) / 9% viscosa
+- Corte clásico
 - Bolsillo canguro
 - Capucha con cordón ajustable
-- Corte clásico
+- 55% algodón / 36% poliéster (reciclado) / 9% viscosa
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D19LPTSF{{</world>}}

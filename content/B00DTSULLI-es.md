@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Camisa || Mangas Enrollables || Cuello Redondo Cuello Camiseta || Material duradero
 - Manga Larga con las siguientes características:
-- Ajuste : Estrechos
-- Ropa Rockera
 - Descubre todas las marcas de EMP!
+- Ajuste : Estrechos
+- Camisa || Mangas Enrollables || Cuello Redondo Cuello Camiseta || Material duradero
+- Ropa Rockera
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00DTSULLI{{</world>}}

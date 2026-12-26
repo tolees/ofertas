@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- The dense, bubble shape allows you to dab on makeup and blend
-- Triple threat brush design to level up your makeup routine
-- The Real Techniques Bubble Blending Makeup Brush applies makeup for easy, quick coverage
-- Ultraplush dense bristles for maximum pickup and laydown
-- 100% Cruelty-Free and Vegan- Real Techniques products are never tested on animals
-- Multipurpose makeup brush can be used in any step of your routine - prep, apply, or blend foundation, contour, blush, and more
 - Best used with liquid, powder, and cream formulas
 - Features a custom-cut bubble head shape
+- Ultraplush dense bristles for maximum pickup and laydown
+- Triple threat brush design to level up your makeup routine
+- The Real Techniques Bubble Blending Makeup Brush applies makeup for easy, quick coverage
+- The dense, bubble shape allows you to dab on makeup and blend
+- Multipurpose makeup brush can be used in any step of your routine - prep, apply, or blend foundation, contour, blush, and more
+- 100% Cruelty-Free and Vegan- Real Techniques products are never tested on animals
 - Designed for long-lasting makeup application
 - The 260 brush provides buildable coverage for a fast, all-over finish
 

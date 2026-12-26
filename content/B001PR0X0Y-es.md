@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Puede utilizarse como liner o sombra de ojos
-- Fórmula resistene al agua a prueba de roces
-- Textura ultra suave enriquecida con vitamina E y con aceite de joboba
 - Disponible en 3 acabados: semi mate, brillante y metalizado
+- Puede utilizarse como liner o sombra de ojos
+- Textura ultra suave enriquecida con vitamina E y con aceite de joboba
 - Lápiz de ojos resistente al agua de color vibrante
+- Fórmula resistene al agua a prueba de roces
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B001PR0X0Y{{</world>}}

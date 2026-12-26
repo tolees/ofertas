@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Con capucha
 - Nailon y poliéster
 - Logotipo PUMA Cat en el pecho
-- Con capucha
 - Manga larga
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Cintura ajustable
 - Composición del material: 72% algodón, 26% poliéster, 2% elastano
 - Tela vaquera súper suave
 - Cadera: ajustada Piernas: X-slim fit
-- Cintura ajustable
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08NPXX3ZV{{</world>}}

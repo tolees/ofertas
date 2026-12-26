@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Suela de goma
-- Horma estándar
 - Cierre de cordones
+- Suela de goma
 - Empeine de ante
+- Horma estándar
 - Forro de malla
 
 [🛒 Aquí!!!]({{< param buyurl >}})

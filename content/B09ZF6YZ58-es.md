@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Parte superior de piel de cerdo y malla
 - Cordones 100% reciclados, cincha y forro de malla
+- Parte superior de piel de cerdo y malla
 - La lengüeta de fuelle mantiene fuera los desechos
 - Membrana impermeable GORE-TEX, transpirabilidad excepcional y rendimiento impermeable
 - Puntera protectora y suela de goma Vibram TC5+

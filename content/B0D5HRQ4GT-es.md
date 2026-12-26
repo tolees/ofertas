@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Corte personalizado
 - Lo suficientemente elástico como para mantenerse cómodo todo el día
+- Corte personalizado
 - Piernas más ajustadas
 
 [🛒 Comprar!!!]({{< param buyurl >}})

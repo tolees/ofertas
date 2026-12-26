@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Jersey de baloncesto
-- Hecho 100 % de poliéster
 - Portátil a dos caras
+- Hecho 100 % de poliéster
+- Jersey de baloncesto
 - Con DRY MX para control
 
 [🛒 Aquí!!!]({{< param buyurl >}})

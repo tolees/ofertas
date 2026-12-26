@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Forro textil y sintético
+- Cierre de cordones
 - Empeine textil y sintético
 - Horma clásica
-- Cierre de cordones
-- Forro textil y sintético
 - Amortiguación Lightstrike
 
 [🛒 Aquí!!!]({{< param buyurl >}})

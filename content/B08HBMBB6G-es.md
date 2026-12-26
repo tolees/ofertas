@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Empeine perforado de piel sintética lisa de “durabuck”.
-- Entresuela acolchada de aire visible Skech-Air.
 - Ajuste de cuña con tacón oculto de 2,5 cm
 - Cómoda plantilla de espuma viscoelástica transpirable.
+- Entresuela acolchada de aire visible Skech-Air.
+- Empeine perforado de piel sintética lisa de “durabuck”.
 - Suela de tracción de goma flexible
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

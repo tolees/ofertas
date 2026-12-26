@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Tejido elástico
-- Dos bolsillos traseros y cinco trabillas para cinturón
 - Longitud del tobillo
+- Dos bolsillos traseros y cinco trabillas para cinturón
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B09VGPR8J3{{</world>}}

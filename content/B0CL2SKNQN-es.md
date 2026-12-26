@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'adidas Mujer Optime Essentials Stash Pocket 7Inch Short Leggings Tights black M'
-date: 2026-12-24 09:48:18
+date: 2026-12-25 14:18:08
 image: 'https://m.media-amazon.com/images/I/31eRc-g1fdL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CL2SKNQN/?tag=tolees-21'
 descuento: '52.20'
-average: '19.61'
+average: '18.65'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

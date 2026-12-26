@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Composición: 71 por ciento algodón 28 por ciento poliéster 1 por ciento elastano
-- Pierna recta
 - Corte estándar
+- Pierna recta
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FH2N3ZQX{{</world>}}

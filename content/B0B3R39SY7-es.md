@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Ajuste de la iluminación RGB mediante NZXT web cam
-- Ventilador PWM para ajustes de refrigeración optimizados
 - El controlador del ventilador y la iluminación son compatibles con NZXT web cam
 - El buen diseño del marco con esquinas de goma que amortiguan las vibraciones reduce el nivel de ruido
+- Ventilador PWM para ajustes de refrigeración optimizados
 - Rodamiento liso hidrodinámico patentado
 
 [🛒 Visítala!!!]({{< param buyurl >}})

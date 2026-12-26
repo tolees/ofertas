@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Cierre de cremallera
 - Cuello alzado
+- Puños ajustables con botones a presión
 - Aberturas laterales
 - Bolsillos delanteros con cremallera, cogidos en la costura
-- Puños ajustables con botones a presión
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D1XQQY9Y{{</world>}}

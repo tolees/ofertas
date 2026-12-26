@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cuello : Cuello redondo
-- Manga : Manga larga
 - Artículo : Jersey de punto
 - Corte : Corte loose
+- Cuello : Cuello redondo
+- Manga : Manga larga
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09F6XK2C7{{</world>}}

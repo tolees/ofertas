@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Clásico
 - Cuello redondo y serigrafía en parte delantera
-- Camiseta Para hombre
 - Cómodo
+- Clásico
+- Camiseta Para hombre
 - Corte normal
 
 [🛒 Comprar!!!]({{< param buyurl >}})

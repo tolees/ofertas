@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Gancho en la caja de zapatos
-- Tanga de goma colgante en la caja de zapatos y logotipo clásico en tanga y plantilla
 - Sandalia Bay Beach Party M con suela de EVA
+- Tanga de goma colgante en la caja de zapatos y logotipo clásico en tanga y plantilla
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FFTRW9VF{{</world>}}

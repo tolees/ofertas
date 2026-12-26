@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Suela softlight
 - Forro de Microfibra
 - Plantilla extraíble
+- Suela softlight
 - Zapatos para mujer
 
 [🛒 Aquí!!!]({{< param buyurl >}})

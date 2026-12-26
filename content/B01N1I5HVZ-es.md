@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Color cereza. Aromas de mora, balsámicas, eucalipto. Elegante con taninos dulces con matices de cuero, especias.
-- Origen: Central Valley Regions
-- Degustar con las carnes de ternera y buey, los pescados, las salsas especiadas. Servir a 17 º C.
 - Puede disfrutarlo desde ahora, bien conservado aguantará 5 - 7 años.
+- Origen: Central Valley Regions
 - Graduación: 13,5% vol.
+- Degustar con las carnes de ternera y buey, los pescados, las salsas especiadas. Servir a 17 º C.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B01N1I5HVZ{{</world>}}

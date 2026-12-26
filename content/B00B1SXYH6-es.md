@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Capucha forrada con cordón de ajuste y tope de cordón
 - Tiene detalles distintivos de la marca
 - Ofrece comodidad y libertad de movimiento
 - Cuenta con un diseño ligero
+- Capucha forrada con cordón de ajuste y tope de cordón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00B1SXYH6{{</world>}}

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Ropa de Calle
 - Pantalones cortos con las siguientes características:
 - Medidas: tamaño estándar
 - Descubre todas las marcas de EMP!
-- Ropa de Calle
 - Pantalones cortos || Merch para fans y divertido || Patrón: Liso
 
 [🛒 Comprar!!!]({{< param buyurl >}})

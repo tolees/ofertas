@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Forro textil
 - Puntera de ante
 - Cordones elásticos y cierre autoadherente
+- Forro textil
 - Horma clásica
 - Empeine de piel
 

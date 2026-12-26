@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Opción de preparación de 4 a 12 tazas, función de mantenimiento del calor, pausar y servir
+- Jarra de cristal con capacidad para 12 tazas (1,25 litros)
 - Molinillo incluído y selector digital de molienda: grueso o fino, filtro permanente con soporte de filtro extraíble
 - Temporizador digital programable de 24 horas y visor de nivel del agua
-- Jarra de cristal con capacidad para 12 tazas (1,25 litros)
+- Opción de preparación de 4 a 12 tazas, función de mantenimiento del calor, pausar y servir
 - Dispone de placa calefactora automática y soporte de filtro lavable
 
 [🛒 Visítala!!!]({{< param buyurl >}})

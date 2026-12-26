@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tipo de cierre: CORDONES
 - Zapatillas New Balance modelo 411
+- Tipo de cierre: CORDONES
 - Punta: REDONDEADA
 
 [🛒 Aquí!!!]({{< param buyurl >}})

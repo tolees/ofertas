@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- La unidad Max Air en el talón está diseñada para una amortiguación cómoda.
 - La parte superior combina malla, gamuza y tela para lograr un look en capas que está diseñado para durar.
+- La unidad Max Air en el talón está diseñada para una amortiguación cómoda.
 - El forro interior elástico ofrece un ajuste firme.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

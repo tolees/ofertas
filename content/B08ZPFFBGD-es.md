@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Rimmel London Natural Bronzer Bronceador Tono 2 Sunbronze - 14 g'
-date: 2026-12-16 17:57:15
+date: 2026-12-25 08:07:20
 image: 'https://m.media-amazon.com/images/I/51PhJcVo8TL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B08ZPFFBGD-es Rimmel London Natural Bronzer Bronceador Tono 2 Sunbronze...'
 sku: 'B08ZPFFBGD-es'
 tags: [ '🇪🇸', ]
-actualPrice: 3.59 EUR
+actualPrice: 5.4 EUR
 currency: EUR
-price: 3.59
+price: 5.4
 comparePrice: 10.62 EUR
 prodname: 'Rimmel London Natural Bronzer Bronceador Tono 2 Sunbronze - 14 g'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08ZPFFBGD/?tag=tolees-21'
-descuento: '66.20'
-average: '5.1637288135593247'
+descuento: '49.15'
+average: '5.1714754098360682'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

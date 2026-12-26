@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Entresuela y suela ligera y sensible con amortiguación 5GEN
 - Suela de goma flexible
-- Lavable a máquina, secar al aire
 - Parte superior de malla de aire atlética transpirable casi sin costuras
+- Lavable a máquina, secar al aire
 - Plantilla acolchada Goga Max
 
 [🛒 Visítala!!!]({{< param buyurl >}})

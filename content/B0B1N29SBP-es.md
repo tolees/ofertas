@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Reebok Glide Zapatillas Mujer Ftwr White Ftwr White Cold Grey 2 39 EU'
-date: 2026-12-16 10:29:16
+date: 2026-12-25 22:49:12
 image: 'https://m.media-amazon.com/images/I/21R91gDjdLL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0B1N29SBP/?tag=tolees-21'
 descuento: '48.59'
-average: '38.271428571428572'
+average: '37.986250000000005'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello alto y bien ajustado
-- Forro polar Polartec Power Grid ligero y muy elástico con excelente gestión de la humedad
 - Secado rápido y transpirable
+- Cuello alto y bien ajustado
 - 2 bolsillos laterales con cremallera
+- Forro polar Polartec Power Grid ligero y muy elástico con excelente gestión de la humedad
 - Contenido de poliéster reciclado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

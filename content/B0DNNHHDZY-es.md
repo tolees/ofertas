@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Estilo informal
 - Cierre de cremallera
+- Estilo informal
 - Chaqueta de manga larga
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Etiqueta de bandera lateral
-- Pockets: __ Chest Pocket
 - Cuello:
+- Pockets: __ Chest Pocket
 - Impresión suave a mano en el bolsillo
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Short de equipamiento
 - Tiene una cintura elástica
-- Cuenta con la tecnología DRY Mix que aleja el sudor de la piel
+- Short de equipamiento
 - Logotipo de Joma en la pierna izquierda
+- Cuenta con la tecnología DRY Mix que aleja el sudor de la piel
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00IXMCOII{{</world>}}

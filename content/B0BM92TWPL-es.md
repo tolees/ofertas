@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Top Curvy Print
 - Espalda con botón
+- Top Curvy Print
 - Tejido elástico
 
 [🛒 Visítala!!!]({{< param buyurl >}})

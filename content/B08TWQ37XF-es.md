@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Olaplex Bond Maintenance Champú Nº-4 250 ml
 - Fácil de usar
+- Olaplex Bond Maintenance Champú Nº-4 250 ml
 - Repara y mantiene los enlaces capilares
 - Es un regalo adecuado en cualquier momento
 

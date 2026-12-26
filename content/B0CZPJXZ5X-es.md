@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Horma clásica
-- Cierre de cordones
 - Contiene al menos un 20% de material reciclado
+- Horma clásica
 - Lengüeta sintética ligera
 - Suela para césped natural seco/multisuperficie
 - Empeine sintético
+- Cierre de cordones
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZPJXZ5X{{</world>}}

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 3M Scotchgard
-- Tecnología Goga Mat
 - Ultra Go
 - Sin cordones
+- Tecnología Goga Mat
+- 3M Scotchgard
 - Alfombrilla Goga refrigerada por aire
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

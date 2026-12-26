@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ajustado
-- Corte clásico
-- 70 % algodón, 30 % poliéster (reciclado)
 - Bolsillos frontales con cremallera
+- 70 % algodón, 30 % poliéster (reciclado)
 - Contiene al menos un 70 % de material reciclado y renovable.
+- Ajustado
 - Cintura elástica con cordón
+- Corte clásico
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZ7LP2B9{{</world>}}

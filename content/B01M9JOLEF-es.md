@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Vaqueros ajustados
-- Detalles destruidos
-- Composición del material: 54 % algodón, 22 % poliéster, 14 % lyocell, 9 % viscosa, 1 % elastano
 - Talle bajo
+- Composición del material: 54 % algodón, 22 % poliéster, 14 % lyocell, 9 % viscosa, 1 % elastano
+- Detalles destruidos
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B01M9JOLEF{{</world>}}

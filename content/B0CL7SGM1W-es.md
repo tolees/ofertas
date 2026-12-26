@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Manga larga
-- Cierre alto
 - Composición del material: 50 % poliéster reciclado, 50 % algodón
+- Cierre alto
 - Corte regular
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

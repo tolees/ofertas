@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Aberturas laterales
 - Una mirada original
-- Proporciona comodidad
-- Cuello redondo
 - Manga corta
+- Aberturas laterales
+- Cuello redondo
+- Proporciona comodidad
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07VMMSSGF{{</world>}}

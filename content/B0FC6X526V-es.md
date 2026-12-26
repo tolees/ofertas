@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Una camiseta de manga larga para diario
 - LEVIS TAB: Existen diferentes variaciones de la conocida lengüeta roja. Todos los productos son originales de Levis, no importa si pone LEVIS, Levis, no está escrito o es de otro color.
+- Una camiseta de manga larga para diario
 - Confeccionada con un tejido de punto suave
 - Diseñada con un fit relajado inspirado en la moda urbana
 

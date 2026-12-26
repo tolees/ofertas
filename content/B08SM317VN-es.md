@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'fischer - Surtido de tornillos para madera 220 uds'
-date: 2026-12-09 16:23:07
+date: 2026-12-25 17:13:05
 image: 'https://m.media-amazon.com/images/I/41fCg7EfrDL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08SM317VN/?tag=tolees-21'
 descuento: '45.72'
-average: '13.9865517241379'
+average: '13.890645161290294'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

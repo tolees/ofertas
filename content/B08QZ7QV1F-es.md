@@ -28,14 +28,14 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Capucha con cordón
-- Manga larga
 - Ofrece comodidad y libertad de movimiento
 - Ajuste regular
-- 82% Algodón, 18% Poliéster
 - Casual
-- Tecnología Dri-Fit
 - Cierre: Ponerse
+- Tecnología Dri-Fit
+- Manga larga
+- Capucha con cordón
+- 82% Algodón, 18% Poliéster
 - Lavar a máquina
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

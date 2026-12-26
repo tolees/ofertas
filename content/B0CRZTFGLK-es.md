@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cierre de cremallera
 - Bolsillos en la cintura cubiertos con cinta y cierre de botón a presión
 - Cuello alzado acanalado por dentro
+- Cierre de cremallera
 - Bajo y puños elásticos
 - Bolsillo y trabilla en el interior
 

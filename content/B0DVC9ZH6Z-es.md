@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Cuello: Redondo
 - Combinación de colores
+- Manga: Larga
 - Fit: Slim
 - Estampado Arty
-- Manga: Larga
 - Desigual
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

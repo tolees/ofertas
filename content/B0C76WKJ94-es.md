@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Skechers Go Walk Flex Grand Entry Zapatillas Mujer Ribete Textil Negro 39 EU'
-date: 2026-12-15 12:50:46
+date: 2026-12-25 13:20:58
 image: 'https://m.media-amazon.com/images/I/41cn1PhRVGL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0C76WKJ94/?tag=tolees-21'
 descuento: '43.50'
-average: '48.975'
+average: '48.65'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

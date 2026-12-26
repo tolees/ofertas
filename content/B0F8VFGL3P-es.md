@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Diseño ligero para correr sin esfuerzo.
 - Tecnología de amortiguación avanzada para una comodidad superior.
+- Diseño ligero para correr sin esfuerzo.
 - Diseño transpirable para mantener los pies frescos y secos.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

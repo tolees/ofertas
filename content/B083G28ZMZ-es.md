@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tejido suave
 - Paquete de 3 pares
+- Tejido suave
 - Acolchado en zonas clave
 
 [🛒 Aquí!!!]({{< param buyurl >}})

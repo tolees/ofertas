@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Hot Wheels Pack de 5 Coches Ferrari a Escala 1:64 | Set Oficial con Licencia de 5 vehículos Ferrari de Metal Fundido para Jugar o exponer de colección JLN12'
-date: 2026-12-24 11:52:02
+date: 2026-12-25 16:30:54
 image: 'https://m.media-amazon.com/images/I/51l938lmiLL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FHKLTSS6/?tag=tolees-21'
 descuento: '41.70'
-average: '9.1536363636363625'
+average: '8.9733333333333309'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

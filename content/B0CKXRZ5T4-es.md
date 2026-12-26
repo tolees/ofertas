@@ -28,15 +28,15 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Peso: 248 g (talla 38 2/3)
-- Horma ancha
-- Drop: 9 mm (talón: 31 mm / antepié: 22 mm)
 - Cierre de cordones
-- Empeine de malla
+- Drop: 9 mm (talón: 31 mm / antepié: 22 mm)
 - Plantilla OrthoLite
+- Horma ancha
+- Forro textil
+- Empeine de malla
 - Suela Adiwear
 - Mediasuela Cloudfoam
-- Forro textil
+- Peso: 248 g (talla 38 2/3)
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CKXRZ5T4{{</world>}}

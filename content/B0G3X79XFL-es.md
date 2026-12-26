@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Monster High x Wednesday Addams Muñeca en vestido negro | Miércoles Muñeca coleccionista con vestido medias a juego Dedos bolso y soporte JNJ91'
-date: 2026-12-21 13:32:20
+date: 2026-12-25 12:38:52
 image: 'https://m.media-amazon.com/images/I/51scciT4N4L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0G3X79XFL/?tag=tolees-21'
 descuento: '41.83'
-average: '39.035999999999994'
+average: '38.274999999999992'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

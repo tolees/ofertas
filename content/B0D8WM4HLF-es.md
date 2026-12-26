@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuello plano
-- Panel en los hombros, pinza para crear volumen debajo
 - Cierre de cremallera
 - Bolsillos con ribete y cierre a presión oculto en el pecho
+- Panel en los hombros, pinza para crear volumen debajo
+- Cuello plano
 - Bolsillos de solapa 3D en la parte delantera, bolsillos laterales por debajo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

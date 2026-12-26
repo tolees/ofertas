@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Protección UVA/UVB 400
 - Montura: 100 % policarbonato, lente: 100 % policarbonato
+- Protección UVA/UVB 400
 - Vans Marca en el lateral
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

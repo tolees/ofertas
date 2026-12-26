@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Entresuela que absorbe los golpes
 - Suela de tracción flexible
+- Entresuela que absorbe los golpes
 - Diseño ligero
 
 [🛒 Comprar!!!]({{< param buyurl >}})

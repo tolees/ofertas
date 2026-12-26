@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - 100% poliéster (reciclado)
-- Cuello redondo de canalé
 - Corte clásico
+- Cuello redondo de canalé
 - AEROREADY
 
 [🛒 Comprar!!!]({{< param buyurl >}})

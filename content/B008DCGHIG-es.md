@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Lápices Alpino
 - Acuarelables
 - Caja de cartón con 12 unidades
+- Lápices Alpino
 - Colores surtidos
 
 [🛒 Aquí!!!]({{< param buyurl >}})

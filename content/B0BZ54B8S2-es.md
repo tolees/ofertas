@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cables ópticos
-- RJ45
 - Ethernet
+- RJ45
+- Cables ópticos
 - 20 m
 
 [🛒 Visítala!!!]({{< param buyurl >}})

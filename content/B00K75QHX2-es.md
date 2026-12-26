@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tipo de deporte: cyclisme
-- GARMIN 0101125140 ACCESORIO
 - SOPORTE BICI.GARMIN EDGE FRONTAL PLANO
 - Producto original
+- Tipo de deporte: cyclisme
+- GARMIN 0101125140 ACCESORIO
 - Producto de marca reconocida
 
 [🛒 Visítala!!!]({{< param buyurl >}})

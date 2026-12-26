@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Garantía de 10 años
-- Juego de puntas de destornillador y tornillos de 122 piezas
 - Puntas de destornillador de acero al cromo-vanadio
+- Juego de puntas de destornillador y tornillos de 122 piezas
+- Garantía de 10 años
 - En cartucho de plástico práctico
 
 [🛒 Aquí!!!]({{< param buyurl >}})

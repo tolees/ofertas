@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Corte : Ajuste relajado con cintura media, muslo, rodillas y parte baja holgados
-- Cierre : Bragueta con cremallera
 - Cintura : Talle medio
+- Cierre : Bragueta con cremallera
+- Corte : Ajuste relajado con cintura media, muslo, rodillas y parte baja holgados
 - Bolsillos : Bolsillos traseros, Bolsillos delanteros
 - Artículo : Pantalones de ajuste relajado
 

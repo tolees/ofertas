@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Plantilla de espuma viscoelástica
-- Suela de tracción de goma flexible con absorción de impactos
-- Suela flexible
 - Estilo sin cordones con un nudo decorativo frontal de encaje
+- Suela flexible
+- Suela de tracción de goma flexible con absorción de impactos
 - Colgador opcional
 
 [🛒 Aquí!!!]({{< param buyurl >}})

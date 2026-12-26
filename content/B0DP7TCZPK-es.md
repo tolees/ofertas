@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Trail
 - Alfombrilla Goga refrigerada por aire
-- Nuestro planeta importa: reciclado
-- Repelente al agua
 - Zancada suave
+- Repelente al agua
+- Nuestro planeta importa: reciclado
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DP7TCZPK{{</world>}}

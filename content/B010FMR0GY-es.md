@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Retevis RT628 Walkie Talkie Niños Juguetes para Niños de 4-12 Años Regalo | Walkie Talkie para Cámping Caminar y Aventuras VOX Bloqueo de Tecla Regalos para Cumpleaños y Vacaciones Fácil de Usar'
-date: 2026-12-23 22:28:28
+date: 2026-12-24 22:30:50
 image: 'https://m.media-amazon.com/images/I/41BeJ+ZaBiL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B010FMR0GY/?tag=tolees-21'
 descuento: '43.60'
-average: '12.26'
+average: '12.683333333333334'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

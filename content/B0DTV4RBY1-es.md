@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Dobladillo ajustable con banda integrada
 - Bolsillos traseros con solapa, botón de presión oculto
-- Bolsillos insertados, cinta tejida a lo largo del borde
 - Bolsillos cargo en el muslo, botón oculto detrás de un bolsillo con cremallera
+- Bolsillos insertados, cinta tejida a lo largo del borde
 - Cremallera
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

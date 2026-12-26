@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Manga corta
-- Paquete de 2 camisetas
 - Cuello redondo
+- Paquete de 2 camisetas
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0B3VLHY74{{</world>}}

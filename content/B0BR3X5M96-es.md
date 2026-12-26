@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Ahorra material de relleno y garantiza un buen aislamiento acústico y té
 - para juntas (puerta, ventana ...)
-- para sellar juntas en mamparas, elementos prefabricados, juntas en suelos con selladores elastoméricos
 - rollo sellado espuma, polietileno PE
+- para sellar juntas en mamparas, elementos prefabricados, juntas en suelos con selladores elastoméricos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BR3X5M96{{</world>}}

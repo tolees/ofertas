@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Acabado: cepillado
-- Color plata
 - Medidas: longitud: 220 mm, ancho: 17.5 mm, altura: 20 mm
 - Material: acero inoxidable
+- Acabado: cepillado
+- Color plata
 - Tipo de cierre: aro
 
 [🛒 Aquí!!!]({{< param buyurl >}})

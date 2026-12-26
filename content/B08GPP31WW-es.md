@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Material interior: sintético
-- Suela: goma
 - Cordones
+- Suela: goma
+- Material interior: sintético
 - Material exterior: piel
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Pantalla LCD de fácil lectura
-- Con flexómetro
 - Adaptable a otros objetos con asas
 - Ideal para viajes, te da el peso exacto de la maleta
+- Pantalla LCD de fácil lectura
+- Con flexómetro
 - Con correa para no dañar la maleta
 - Pequeño y manejable
 

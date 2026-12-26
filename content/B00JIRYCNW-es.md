@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Recomendamos una talla más grande
 - Flaco
+- Recomendamos una talla más grande
 - Ajuste: delgado
 - La combinación perfecta de deportividad y feminidad: los jeggings de ONLY Evoca una silueta bien formada con una calidad elástica brillante. La elasticidad garantiza un alto nivel de comodidad y resalta las piernas.
 

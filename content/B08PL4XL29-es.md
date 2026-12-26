@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material exterior: Cuero
-- Fácil de llevar para un confort optimo
-- Transpirable
 - Flexibilidad
+- Material exterior: Cuero
+- Transpirable
+- Fácil de llevar para un confort optimo
 - Revestimiento: Sintético
 
 [🛒 Comprar!!!]({{< param buyurl >}})

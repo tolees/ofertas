@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Tejido suave al tacto
-- Logotipo icónico PUMA No1 en estampado completo
 - Bóxer clásico
+- Logotipo icónico PUMA No1 en estampado completo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B089QMJJ7F{{</world>}}

@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Aplica perfume en aquellas zonas del cuerpo donde late el pulso: las muñecas, las clavículas, detrás de las orejas, o en la parte posterior del codo
+- Cuando apliques el perfume, no lo frotes
 - No perfumar la ropa para evitar manchas irreparables en ésta
 - Guarda el perfume en un lugar fresco
-- Cuando apliques el perfume, no lo frotes
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B09M758WMD{{</world>}}

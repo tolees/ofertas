@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Cecotec Placa Vitrocerámica 3 Zonas Bolero Squad V 3100 5700W Control Táctil 9 Niveles Triple Anillo Temporizador Individualizado Indicador Calor Residual Bloqueo Seguridad para Niños'
-date: 2026-12-24 10:02:53
+date: 2026-12-25 16:58:38
 image: 'https://m.media-amazon.com/images/I/41Ax99DmyUL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

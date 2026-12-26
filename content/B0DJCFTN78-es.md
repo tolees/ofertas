@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- AEROREADY
-- Cuello redondo
-- Mangas de malla
-- 100% poliéster (reciclado)
 - Corte ajustado
+- 100% poliéster (reciclado)
+- AEROREADY
+- Mangas de malla
+- Cuello redondo
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DJCFTN78{{</world>}}

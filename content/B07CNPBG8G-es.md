@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Con tarjetero interior y tarjeta
-- Color verde con cierre de gomas
 - Carpeta separadora de polipropileno con rayado vertical
-- Tamaño folio con 13 posiciones
 - Con etiquetas para los visores: abecedario, meses y personalizable
+- Color verde con cierre de gomas
+- Con tarjetero interior y tarjeta
+- Tamaño folio con 13 posiciones
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07CNPBG8G{{</world>}}

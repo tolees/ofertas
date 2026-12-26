@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Suministro: Bosch Broca para martillo Expert SDS plus-7X de 12 x 200 x 265 mm
 - Punta de broca duradera con la tecnología Bosch Carbide Technology
 - Duran hasta 3 veces más que una broca convencional
-- Suministro: Bosch Broca para martillo Expert SDS plus-7X de 12 x 200 x 265 mm
 - Adecuado para perforar agujeros en hormigón armado, por ejemplo, para anclar instalaciones interiores como aire acondicionado, tuberías de calefacción, cableado eléctrico y luces
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Training
-- Sportware
 - Nike
+- Sportware
+- Training
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07WC4GKLY{{</world>}}

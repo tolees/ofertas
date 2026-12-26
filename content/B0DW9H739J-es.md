@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Largo: Midi
 - Estampado de rayas
+- Largo: Midi
 - Cuello: Redondo
-- Desigual
 - Fit: Slim
 - Manga: Larga
+- Desigual
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DW9H739J{{</world>}}

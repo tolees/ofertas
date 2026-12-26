@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - EMPEINE DE CUERO RALLY PREMIUM: Base de cuero resistente con refuerzos superpuestos a juego para un look clásico y limpio.
-- DISEÑO ICÓNICO HERITAGE: Lanzadas originalmente en 1983 como zapatillas de running, combinan cuero suave de alta calidad con la silueta de rendimiento inspirada en la época.
-- IDEAL PARA EL USO DIARIO: Diseñadas para un estilo versátil y comodidad durante todo el día.
-- DETALLES INSPIRADOS EN EL ARCHIVO: Incluye lengüeta de nylon 210D y pin esmaltado “archive bring-back” en el lateral con el crosscheck para un estilo auténtico.
 - AJUSTE REGULAR: Talla estándar para una comodidad óptima en el día a día.
+- DISEÑO ICÓNICO HERITAGE: Lanzadas originalmente en 1983 como zapatillas de running, combinan cuero suave de alta calidad con la silueta de rendimiento inspirada en la época.
+- DETALLES INSPIRADOS EN EL ARCHIVO: Incluye lengüeta de nylon 210D y pin esmaltado “archive bring-back” en el lateral con el crosscheck para un estilo auténtico.
+- IDEAL PARA EL USO DIARIO: Diseñadas para un estilo versátil y comodidad durante todo el día.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FC2SWN7T{{</world>}}

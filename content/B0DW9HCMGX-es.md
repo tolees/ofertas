@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Vegano
 - Espuma viscoelástica refrigerada por aire
+- Vegano
 - Lavable a máquina
 
 [🛒 Comprar!!!]({{< param buyurl >}})

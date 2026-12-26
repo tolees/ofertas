@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre a presión
-- Lavar a máquina
 - Manga corta
 - Material: 100% algodón
-- Polo
 - Mapa polo
+- Lavar a máquina
+- Polo
+- Cierre a presión
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FCSL882Q{{</world>}}

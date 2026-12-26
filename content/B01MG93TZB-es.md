@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Vaqueros pitillo
 - Composición del material: 54% algodón, 22% poliéster, 14% lyocell, 9% viscosa, 1% elastano
-- Detalles rotos
 - Tiro bajo
+- Detalles rotos
+- Vaqueros pitillo
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B01MG93TZB{{</world>}}

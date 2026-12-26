@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - DETALLE 1: Logo Alpha en el pecho
 - FIT: Regular Fit
-- Sudadera de mujer
 - DETALLE 2: Súper cómodo
+- Sudadera de mujer
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CF5HFPLJ{{</world>}}

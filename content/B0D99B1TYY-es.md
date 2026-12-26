@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- materialFabricComposition: Main fabric: 58% Polyester, 42% Cotton
 - Plain
 - Sweat shorts
+- materialFabricComposition: Main fabric: 58% Polyester, 42% Cotton
 - Regular Fit
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

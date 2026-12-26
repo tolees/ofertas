@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Regular Fit
 - Wide leg trousers
+- Mid waist
 - materialFabricComposition: 95% Polyester, 5% Elastane
 - Care Label:
-- Mid waist
-- Regular Fit
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B085VSX4DS{{</world>}}

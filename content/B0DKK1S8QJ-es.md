@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Bolsillos en el pecho con cierre de botón
 - Manga larga
 - Ajuste holgado
+- Bolsillos en el pecho con cierre de botón
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DKK1S8QJ{{</world>}}

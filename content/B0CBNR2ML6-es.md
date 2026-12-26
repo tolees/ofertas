@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Mattel Games UNO Show Em No Mercy Juego de Cartas 7+ 2-6 | Incluye cartas extra reglas especiales y penalizaciones más duras para niños adolescentes y noches en familia HWV18'
-date: 2026-12-21 12:42:27
+date: 2026-12-24 23:47:31
 image: 'https://m.media-amazon.com/images/I/51eStYKks8L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CBNR2ML6/?tag=tolees-21'
 descuento: '52.03'
-average: '9.660344827586254'
+average: '9.5009677419355274'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

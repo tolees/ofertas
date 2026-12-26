@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Suela sintética
 - Forro textil
 - Cordones
-- Suela sintética
-- Horma clásica
 - Mediasuela Cloudfoam
+- Horma clásica
 - Empeine textil
 
 [🛒 Aquí!!!]({{< param buyurl >}})

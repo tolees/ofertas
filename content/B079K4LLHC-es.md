@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- 2 capas
-- Blancos y Decorados
 - Maxiabsorbentes
 - Tamaño XXL
+- 2 capas
+- Blancos y Decorados
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B079K4LLHC{{</world>}}

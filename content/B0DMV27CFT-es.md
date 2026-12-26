@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Material superior: Material textil
-- Carretera
-- Material suela: Rubber
 - Zapatilla trail
+- Material suela: Rubber
+- Carretera
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DMV27CFT{{</world>}}

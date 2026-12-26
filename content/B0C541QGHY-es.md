@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Parte superior de piel
-- Forro textil
 - Horma clásica
+- Forro textil
 - Cierre de cordones
+- Parte superior de piel
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0C541QGHY{{</world>}}

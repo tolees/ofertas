@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Almohadilla para talón
-- Lavable a
-- Espuma de memoria
 - Vegano
+- Espuma de memoria
+- Lavable a
 - Slip-ins
 
 [🛒 Comprar!!!]({{< param buyurl >}})

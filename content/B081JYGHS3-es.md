@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Tejido en sarga de algodón
 - Gorra con ajuste posterior a presión para hombre
 - Visera semi-curvada
-- Tejido en sarga de algodón
 - Características incluyen: diseño estructurado de 5 paneles con cierre ajustable a presión
 - Parche con estampado de alta densidad y cierre ajustable con corchete de plástico
 

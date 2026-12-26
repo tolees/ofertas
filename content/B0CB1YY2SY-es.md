@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Cierre de botones a presión
-- Cuello de camisa
 - Bolsillos con cierre de botón a presión en el pecho
 - Puño alto, botones a presión
+- Cuello de camisa
 - Panel en los hombros, costura con forma en vertical
 
 [🛒 Visítala!!!]({{< param buyurl >}})

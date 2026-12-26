@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Ideal para jardín, terraza, balcón, sótano, lavadero, garaje, etc.
 - Tensión nominal: 230 voltios (V) // Corriente nominal: 16 amperios (A) // Consumo máximo de energía: 3500 vatios (W)
-- Carcasa de plástico resistente y duradera // Mayor protección de contacto // Interruptor de encendido/apagado iluminado
 - Regleta de enchufes exterior deleyCON de 4 tomas // 4 enchufes con conexión a tierra
+- Carcasa de plástico resistente y duradera // Mayor protección de contacto // Interruptor de encendido/apagado iluminado
 - Para uso en interiores y exteriores // Resistente a salpicaduras IP44
 
 [🛒 Aquí!!!]({{< param buyurl >}})

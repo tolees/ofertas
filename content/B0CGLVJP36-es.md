@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - FORMULADA CON TÉ VERDE La fórmula de la Crema Desodorante al Té Verde de Elizabeth Arden ha sido creada como una experiencia de autoindulgencia definitiva, infusionada con té verde
-- ESENCIAL EN LA VIDA COTIDIANA Tu aliado de belleza diario. Para una sensación de limpieza y frescura
 - DESODORANTE GREEN TEA Descubre todo el placer de la fragancia Green Tea de Elizabeth Arden en un desodorante en crema
-- MODO DE USO Utiliza el desodorante diariamente después de la ducha
 - DESCUBRE LA RUTINA GREEN TEA Para completar la experiencia Green Tea, combina el gel de ducha y la crema corporal de la línea Té Verde
+- MODO DE USO Utiliza el desodorante diariamente después de la ducha
+- ESENCIAL EN LA VIDA COTIDIANA Tu aliado de belleza diario. Para una sensación de limpieza y frescura
 - La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

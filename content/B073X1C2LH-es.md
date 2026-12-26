@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Con grip
-- Bolígrafo punta de bola
 - Recargable
 - Tinta base de aceite
+- Con grip
+- Bolígrafo punta de bola
 - Retráctil
 
 [🛒 Visítala!!!]({{< param buyurl >}})

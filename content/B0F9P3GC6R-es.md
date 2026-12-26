@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Sudadera
-- Alta calidad
-- Cómodo
 - Tecnología Dri-FIT
+- Alta calidad
+- Sudadera
+- Cómodo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F9P3GC6R{{</world>}}

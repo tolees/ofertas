@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Artículo : Shorts de ajuste regular
-- Klavado/acabado : Rasgaduras abiertas
 - Corte : Ajuste regular con cintura media, muslo regular y parte baja regular
-- Cintura : Talle medio
-- Cierre : Bragueta con cremallera
+- Klavado/acabado : Rasgaduras abiertas
 - Bolsillos : Bolsillos traseros, Bolsillo relojero, Bolsillos delanteros
+- Cierre : Bragueta con cremallera
+- Cintura : Talle medio
+- Artículo : Shorts de ajuste regular
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CZS2HRTK{{</world>}}

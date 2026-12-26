@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Joma - Camiseta Deportiva Manga Larga Hombre - Ligera y Transpirable Ideal para Todo Tipo de Deporte - Combi M - Marino'
-date: 2026-12-24 07:00:55
+date: 2026-12-25 13:17:23
 image: 'https://m.media-amazon.com/images/I/31tdB88Il2L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07P5JND72/?tag=tolees-21'
 descuento: '59.61'
-average: '7.640714285714286'
+average: '7.391875'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

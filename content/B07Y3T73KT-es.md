@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'ONLY Cardigan ONLLESLY Cardigan Black m Black 1 M | Corte regular fit Manga larga Largo Casual Proceso suave a una temperatura máxima de 30°C'
-date: 2026-12-20 18:31:57
+date: 2026-12-25 11:34:21
 image: 'https://m.media-amazon.com/images/I/21GUqQbRd+L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07Y3T73KT/?tag=tolees-21'
 descuento: '54.02'
-average: '16.984444444444435'
+average: '16.894999999999989'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

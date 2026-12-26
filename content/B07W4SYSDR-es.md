@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tiene bolsillos laterales oblicuos
 - Con tecnología Nike Dri-FIT para eliminar el sudor de la piel y para una evaporación rápida
+- Tiene bolsillos laterales oblicuos
 - Chaqueta de deporte para hombre
 - Cuenta con el logo de la marca en el pecho
 

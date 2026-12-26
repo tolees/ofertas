@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tejido antidesgarro de nailon 30D a prueba de plumón
-- Cremalleras YKK
 - DWR libre de PFC
+- Tejido antidesgarro de nailon 30D a prueba de plumón
 - CREMALLERA YKK
+- Cremalleras YKK
 - Dos bolsillos delanteros para las manos
 
 [🛒 Visítala!!!]({{< param buyurl >}})

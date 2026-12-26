@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Marca: Rubies
-- Para disfrazarte de tu personaje favorito
-- Disfraz infantil para Halloween
 - Presentación en bolsa con percha
+- Marca: Rubies
+- Disfraz infantil para Halloween
+- Para disfrazarte de tu personaje favorito
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0813RSKYF{{</world>}}

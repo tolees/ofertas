@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Bolsillos con botones en la parte trasera
 - Tinte para prendas con lavado reactivo
+- Bolsillos con botones en la parte trasera
 - Pantalón chino ajustado de algodón en estructura de sarga
 
 [🛒 Aquí!!!]({{< param buyurl >}})

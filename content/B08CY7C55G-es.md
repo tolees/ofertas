@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - El Zinc ayuda a frenar la caída del cabello revitalizando y fortaleciendo desde las raíces
-- CrueltyFree
 - Champú 2en1 Pro Boost para cabellos debilitados elaborado con extractos naturales. Fortalece las fibras capilares para tener un cabello visiblemente más grueso, fuerte y saludable
+- CrueltyFree
 - Extractos naturales: Zinc 30 biotoni
 - 0% Siliconas-Keratina Vegetal-Antipolución
 

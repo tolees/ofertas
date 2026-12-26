@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'ANVOFONG Pack de 2 Sillas de Comedor Tapizadas Comfort Gris Oscuro | Diseño Moderno Sillas de Cocina Tela de Chenille con Patas de Metal Robusta para Comedor Salón Oficina Recepción'
-date: 2026-12-23 12:24:11
+date: 2026-12-25 08:36:43
 image: 'https://m.media-amazon.com/images/I/41XIloF1GrL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

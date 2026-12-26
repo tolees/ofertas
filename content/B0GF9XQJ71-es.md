@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Tommy Hilfiger Camiseta Estampada Love RWB para Hombre Mw0mw44875 S/S Narciso Claro M'
-date: 2026-12-22 21:40:37
+date: 2026-12-25 22:15:41
 image: 'https://m.media-amazon.com/images/I/31fqWpqWLFL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GF9XQJ71/?tag=tolees-21'
 descuento: '68.40'
-average: '13.309999999999999'
+average: '13.076666666666664'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'EMME Manta Peluda Manta Sofa para Cama 90 130x150 cm | Manta Polar Reversible Piel sintética Suave y cálida Ligera Suave Decorativa Toda Estación Color Marrón'
-date: 2026-12-22 08:02:37
+date: 2026-12-25 11:31:23
 image: 'https://m.media-amazon.com/images/I/51fMSxjPEQL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B096FQL3J4/?tag=tolees-21'
 descuento: '37.51'
-average: '19.63'
+average: '19.701999999999998'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

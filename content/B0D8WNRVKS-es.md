@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Un ajuste cómodo
+- Estampado de G-STAR en el pecho
 - Cuello acanalado
 - Una mirada original
 - Proporciona comodidad
-- Estampado de G-STAR en el pecho
-- Un ajuste cómodo
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D8WNRVKS{{</world>}}

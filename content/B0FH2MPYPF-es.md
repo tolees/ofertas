@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Estilo informal
-- Cierre frontal con botones
 - Manga corta
+- Cierre frontal con botones
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FH2MPYPF{{</world>}}

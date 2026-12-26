@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Amortiguación
 - estilo retro
+- Amortiguación
 - zapatos de baloncesto
 
 [🛒 Aquí!!!]({{< param buyurl >}})

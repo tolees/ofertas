@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Chaqueta de Invierno con las siguientes características:
 - Ajuste : Normal
-- Chaqueta || Ajuste normal || Color intenso || Material duradero
-- Descubre todas las marcas de EMP!
+- Chaqueta de Invierno con las siguientes características:
 - Básicos
+- Descubre todas las marcas de EMP!
+- Chaqueta || Ajuste normal || Color intenso || Material duradero
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CGKSCZ43{{</world>}}

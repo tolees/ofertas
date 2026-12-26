@@ -28,14 +28,14 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Capacidad de la depósito de residuos: 21 L
 - Capacidad de la cisterna de agua: 15 L
-- Indicador de nivel del depósito de residuos: Si
-- Peso neto: 5 Kg
-- Dimensiones (alto x ancho x fondo) 448 x 388 x 450 mm
-- Indicador de nivel de la cisterna de agua: Si
 - Tamaño: Grande lujo
+- Peso neto: 5 Kg
+- Indicador de nivel de la cisterna de agua: Si
 - Sistema de descarga de la cisterna: Eléctrico
+- Capacidad de la depósito de residuos: 21 L
+- Dimensiones (alto x ancho x fondo) 448 x 388 x 450 mm
+- Indicador de nivel del depósito de residuos: Si
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B006DAHSF6{{</world>}}

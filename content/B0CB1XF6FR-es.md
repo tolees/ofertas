@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Puño ajustable con botón
 - Cierre de botones
 - Cuello de camisa
 - Un bolsillo en el pecho
-- Puño ajustable con botón
 - Panel en los hombros con detalle de trabilla debajo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

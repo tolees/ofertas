@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Talla única
 - Diseño ligero
 - 100% poliéster (100% reciclado)
-- Cordón ajustable
-- Talla única
 - Primegreen
+- Cordón ajustable
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F5BH9YCB{{</world>}}

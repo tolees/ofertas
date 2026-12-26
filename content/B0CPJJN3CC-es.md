@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tela Suave
 - Corte normal
 - Logotipo de Nike en el frente
+- Tela Suave
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CPJJN3CC{{</world>}}

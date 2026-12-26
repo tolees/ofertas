@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Forro: malla 100% poliéster reciclado
+- Cintura elástica de talle medio con cordón ajustable
 - Bolsillos laterales
 - Tejido principal: tejido técnico 100% poliéster reciclado
-- Cintura elástica de talle medio con cordón ajustable
 - Corte clásico
+- Forro: malla 100% poliéster reciclado
 - AEROREADY
 
 [🛒 Visítala!!!]({{< param buyurl >}})

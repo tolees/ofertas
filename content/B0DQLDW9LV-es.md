@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Garantía internacional de 2 años
-- Transparent light grey
 - NO
+- Transparent light grey
 - Talla 55/18/145
 
 [🛒 Comprar!!!]({{< param buyurl >}})

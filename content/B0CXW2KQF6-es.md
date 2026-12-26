@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Enriquecida con ácido hialurónico y escualeno.
-- Textura rica y suave.
 - Fórmula limpia y vegana.
+- Textura rica y suave.
+- Enriquecida con ácido hialurónico y escualeno.
 - Aplicador único XXL.
 - Efecto labios rellenos.
 

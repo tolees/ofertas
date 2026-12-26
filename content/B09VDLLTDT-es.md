@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Figura no articulada pintada a mano
-- Decoración para fiestas y cumpleaños. Ideal para regalar
 - Completa el resto de la colección. Producto oficial
+- Decoración para fiestas y cumpleaños. Ideal para regalar
 - Las figuras de acción fomentan la creatividad y la imaginación
+- Figura no articulada pintada a mano
 - Figura hecha de plástico termoplástico de alta calidad, libre de PVC
 
 [🛒 Comprar!!!]({{< param buyurl >}})

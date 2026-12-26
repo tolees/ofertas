@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Lentes de policarbonato
+- Tratamiento antivaho y protección UV
+- Estructura de silicona
 - Correa doble de silicona de fácil ajuste
 - Hebilla de palanca para un ajuste preciso
-- Estructura de silicona
-- Tratamiento antivaho y protección UV
-- Lentes de policarbonato
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BXFKX1SQ{{</world>}}

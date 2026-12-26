@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- De caña baja construido para conquistar las calles de la ciudad
 - Estilo deportivo con un toque minimalista
 - Suela de aspecto vulcanizado que le aporta un toque retro
-- De caña baja construido para conquistar las calles de la ciudad
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DVCH6WPW{{</world>}}

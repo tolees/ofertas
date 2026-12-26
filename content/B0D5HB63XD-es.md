@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Básicos
-- Descubre todas las marcas de EMP!
-- Sudadera con capucha || Ajuste normal || Color intenso || Material duradero
 - Ajuste : Regular
+- Sudadera con capucha || Ajuste normal || Color intenso || Material duradero
 - Sudadera con capucha con las siguientes características:
+- Descubre todas las marcas de EMP!
+- Básicos
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D5HB63XD{{</world>}}

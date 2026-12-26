@@ -1,8 +1,8 @@
 ---
 layout: post
 title: 'Mr. Wonderful - Libreta A5 peluche - Capibara'
-date: 2026-12-15 13:13:39
-image: 'https://m.media-amazon.com/images/I/41nLTyV6m8L._SL500_._SL400_.jpg'
+date: 2026-12-24 21:45:13
+image: 'https://m.media-amazon.com/images/I/41QtlKgwm4L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'

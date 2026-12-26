@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- 95% poliéster reciclado - 5% Elastano
-- Running
 - Unisex - Braga de cuello
+- Running
+- 95% poliéster reciclado - 5% Elastano
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DSJKGFR2{{</world>}}

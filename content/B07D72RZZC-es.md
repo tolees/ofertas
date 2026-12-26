@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Diseño auténtico: El auténtico estilo Samba
 - Parte superior de piel granulada con refuerzos de ante y detalles dorados
-- Suela vintage: El dibujo de la suela con punto de pivote se inspira en el calzado de fútbol vintage
-- Horma clásica
 - Forro de piel sintética; suela de goma color caramelo
+- Suela vintage: El dibujo de la suela con punto de pivote se inspira en el calzado de fútbol vintage
+- Diseño auténtico: El auténtico estilo Samba
+- Horma clásica
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07D72RZZC{{</world>}}

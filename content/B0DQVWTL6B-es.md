@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Felpa
 - Con capucha
 - Cierre de cremallera
 - Corte estándar
-- Felpa
 - Largo estándar
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

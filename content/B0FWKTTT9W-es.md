@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'JACK & JONES Male Corte Relaxed Algodón Morada L | Corte Relaxed fit Logotipo Manga Larga Casual Proceso Suave a una Temperatura máxima de 40°C'
-date: 2026-12-23 22:01:49
+date: 2026-12-25 22:26:47
 image: 'https://m.media-amazon.com/images/I/31K3aUyMFLL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

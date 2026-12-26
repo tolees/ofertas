@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Cuello abotonado
+- Popelina de algodón melocotón
 - Puños redondos de un botón
 - Pliegues en la parte trasera
-- Popelina de algodón melocotón
-- Cuello abotonado
 - Tecnología Flex
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Corte: normal
-- Cierre: de cremallera
-- Manga larga
-- Cuello: cuello camisero
 - Material principal: tejido spacer
+- Cuello: cuello camisero
+- Manga larga
+- Cierre: de cremallera
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DJDDZ2PS{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'BaByliss Shape & Smooth Cepillo Secador de Pelo 800W Negro | Cepillo secador con accesorios de 20 y 30 mm función de aire frío secado y peinado rápidos cabello corto AS82E'
-date: 2026-12-23 17:35:26
+date: 2026-12-25 08:40:10
 image: 'https://m.media-amazon.com/images/I/41bljjFjdvL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07ZHPDPQR/?tag=tolees-21'
 descuento: '37.59'
-average: '23.568333333333332'
+average: '23.758571428571425'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

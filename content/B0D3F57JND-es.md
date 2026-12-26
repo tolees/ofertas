@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Los paneles de malla en la espalda y las axilas brindan transpirabilidad donde los atletas más la necesitan.
 - Ayuda a tus equipos a lucir y jugar lo mejor posible con la camiseta Nike Dri-FIT Park Derby IV
+- Los paneles de malla en la espalda y las axilas brindan transpirabilidad donde los atletas más la necesitan.
 - El cuerpo y las mangas están confeccionados con tejido Nike Dri-FIT que capilariza el sudor para mantener a los jugadores secos.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Pantalones chinos ajustados
 - Lavado enzimático para mayor suavidad
 - Composición del material: 78% algodón, 20% algodón reciclado, 2% elastano
 - El porcentaje elástico garantiza u gran comodidad
+- Pantalones chinos ajustados
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CBW4PSXF{{</world>}}

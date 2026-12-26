@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cierre de botones
+- Contiene detalles gráficos
 - Manga larga
 - Cuello Granddad
-- Contiene detalles gráficos
+- Cierre de botones
 - Un ajuste cómodo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- La siguiente información se aplica a cada unidad del paquete
 - Rizos vivos y elásticos
+- La siguiente información se aplica a cada unidad del paquete
 - Con activo hidratante
 - Extracto de bambú
 - Espuma con cinco acciones

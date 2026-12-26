@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Chaqueta acolchada con mangas largas
 - Composición del material: 50% poliéster, 50% poliéster reciclado
 - Solapa de botón a presión
-- Chaqueta acolchada con mangas largas
 - Cuello redondo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

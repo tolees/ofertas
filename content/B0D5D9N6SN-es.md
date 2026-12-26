@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Logotipo en el talón y ventana de la marca
-- Reebok
 - Cuello y lengüeta acolchados
+- Logotipo en el talón y ventana de la marca
 - Clip de talón de TPU
+- Reebok
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D5D9N6SN{{</world>}}

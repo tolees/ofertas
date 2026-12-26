@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Uso interior y exterior.
-- Multisuperficie: madera, cartón, escayola, papel, cartón, lienzo y otros soportes porosos.
 - Sin olor.
 - Pintura al agua permanente adecuada para trabajos de artesanía y manualidades.
 - Certificado de uso en juguetes.
+- Uso interior y exterior.
+- Multisuperficie: madera, cartón, escayola, papel, cartón, lienzo y otros soportes porosos.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08LBFX8F8{{</world>}}

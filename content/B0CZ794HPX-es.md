@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Tejido Infinitex
-- 78% poliamida (reciclada) / 22% elastano
-- Pernera de corte medio
 - Corte ajustado
+- Pernera de corte medio
+- 78% poliamida (reciclada) / 22% elastano
 - Forro en la entrepierna
 
 [🛒 Comprar!!!]({{< param buyurl >}})

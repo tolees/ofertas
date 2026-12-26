@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tejido texturizado
-- Algodón peinado puro
-- Cuello, puños y dobladillo de punto acanalado
 - Cuello redondo
 - Cinta distintiva en el interior del cuello
+- Algodón peinado puro
+- Tejido texturizado
+- Cuello, puños y dobladillo de punto acanalado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F4KFMJV4{{</world>}}

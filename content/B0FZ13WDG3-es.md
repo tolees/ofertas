@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'UA B BOXED SPORTS UPDATE SS'
-date: 2026-11-24 00:01:03
+date: 2026-12-25 22:31:24
 image: 'https://m.media-amazon.com/images/I/317uSEmSH4L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -12,13 +12,13 @@ tags: [ '🇪🇸', ]
 actualPrice: 10.0 EUR
 currency: EUR
 price: 10.0
-comparePrice: 16.09 EUR
+comparePrice: 23.0 EUR
 prodname: 'UA B BOXED SPORTS UPDATE SS'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FZ13WDG3/?tag=tolees-21'
-descuento: '37.85'
+descuento: '56.52'
 average: '10.0'
 ---
 

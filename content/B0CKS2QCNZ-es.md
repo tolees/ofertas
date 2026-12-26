@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cordones elásticos y correa autoadherente
-- Horma clásica
 - Forro textil
 - Suela de goma
 - Empeine de piel sintética reciclada
+- Horma clásica
+- Cordones elásticos y correa autoadherente
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CKS2QCNZ{{</world>}}

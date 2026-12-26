@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Estampado estilo collage
-- Desigual
 - Estampado Arty
+- Desigual
 - Cuello: Redondo
 - Maga: Corta
 - Fit: Regular
+- Estampado estilo collage
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DW9K9YQN{{</world>}}

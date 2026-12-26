@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Material: Acero inoxidable plata, inoxidable/Superficie brillante
-- Se puede lavar en el lavavajillas.
 - Tamaño: 9 cm aprox.
+- Se puede lavar en el lavavajillas.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B079WXB99Q{{</world>}}

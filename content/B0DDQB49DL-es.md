@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Tecnología Goga Mat
 - Plantilla Goga Mat contorneada
 - Lavable a máquina
 - Slip-Ins
-- Tecnología Goga Mat
 - Ultra Go
 
 [🛒 Comprar!!!]({{< param buyurl >}})

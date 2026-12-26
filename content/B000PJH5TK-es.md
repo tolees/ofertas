@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Vida al aire libre
 - Hornillo para acampada
+- Vida al aire libre
 - Estufa portátil
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

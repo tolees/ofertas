@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Puños y dobladillo de canalé
+- Corte clásico
+- Capucha con cordón ajustable
 - Bolsillo canguro
 - Felpa 70% algodón / 30% poliéster reciclado
-- Corte clásico
-- Puños y dobladillo de canalé
-- Capucha con cordón ajustable
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08VRRG28V{{</world>}}

@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Horma clásica
 - Suela de goma
+- Puntera de ante
+- Forro textil
 - Cierre con correas autoadherentes
 - Forro textil
-- Forro textil
 - Empeine de piel sintética
-- Puntera de ante
+- Horma clásica
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CKS13K9D{{</world>}}

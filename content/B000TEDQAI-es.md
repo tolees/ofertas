@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - ISO 400 y 27 fotogramas
-- Formato de película: 135 película (24x36mm)
 - Sumergible hasta 3 metros
+- Formato de película: 135 película (24x36mm)
 - 28mm lente fija de enfoque y Enfoque: 1m - ∞
 - Cámara sumergible desechable de 27 disparos
 

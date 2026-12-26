@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Instrucciones de cuidado: lavable a máquina
 - Tipo de estiramiento: Medium Stretch
-- Jeans Pantalones Largos
 - Ajuste: llamarada
 - Composición: 70% algodón 29 por ciento poliéster 1 por ciento elastano
+- Jeans Pantalones Largos
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D6RQYR2Q{{</world>}}

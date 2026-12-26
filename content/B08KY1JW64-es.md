@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Corte : Corte regular
-- Manga : Manga larga
 - Cierre : Cierre de botones
+- Corte : Corte regular
 - Bolsillos : Bolsillo en la pechera
 - Artículo : Camisa informal
+- Manga : Manga larga
 - Cuello : Cuello abotonado
 
 [🛒 Comprar!!!]({{< param buyurl >}})

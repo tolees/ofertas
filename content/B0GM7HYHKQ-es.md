@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Final Fantasy VII Rebirth'
-date: 2026-12-23 20:31:32
+date: 2026-12-25 17:04:54
 image: 'https://m.media-amazon.com/images/I/41mVVBGXNNL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0GM7HYHKQ-es Final Fantasy VII Rebirth'
 sku: 'B0GM7HYHKQ-es'
 tags: [ '🇪🇸', ]
-actualPrice: 29.9 EUR
+actualPrice: 27.9 EUR
 currency: EUR
-price: 29.9
+price: 27.9
 comparePrice: 61.99 EUR
 prodname: 'Final Fantasy VII Rebirth'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GM7HYHKQ/?tag=tolees-21'
-descuento: '51.77'
-average: '43.685079365079446'
+descuento: '54.99'
+average: '43.199384615384695'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

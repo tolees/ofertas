@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LA ESPAÑOLA Aceite de Oliva Virgen Extra Garrafa 3L | Aceite de Oliva Ideal para Cocinar Aliñar y Disfrutar en Crudo Envase PET de 3 Litros'
-date: 2026-12-24 15:29:32
+date: 2026-12-25 22:46:52
 image: 'https://m.media-amazon.com/images/I/418Enta8ERL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09GRZF6VP/?tag=tolees-21'
 descuento: '46.33'
-average: '14.21'
+average: '14.123684210526317'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

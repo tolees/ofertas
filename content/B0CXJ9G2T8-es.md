@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - 🍉 Fórmula vegana y cruelty free.
 - 🍉 Hidratación profunda con aceite de aguacate, manteca de karité y vitamina E.
-- 🍉 Descripción olfativa: Salida a frutal sandía, plátano y cereza, cuerpo a dulce caramelo con un toque de anís, muguet y acordes lácteos, para finalizar con un fondo almizclado a vainilla y frambuesas.
 - 🍉 Crema Corporal Sandía The Fruit Company Efecto Seda
+- 🍉 Descripción olfativa: Salida a frutal sandía, plátano y cereza, cuerpo a dulce caramelo con un toque de anís, muguet y acordes lácteos, para finalizar con un fondo almizclado a vainilla y frambuesas.
 - 🍉 Pack de 3 cremas corporales de 200 ml cada una.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

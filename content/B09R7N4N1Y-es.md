@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Fabricante: Pierre Fabre Pharma GmbH, Deutschland
-- para la protección de la piel contra los rayos UV
-- Crema para uso en la piel
-- Dermocosméticos de la Farmacia (PZN: 17293319)
 - protector solar médico de alta calidad
+- Dermocosméticos de la Farmacia (PZN: 17293319)
+- Crema para uso en la piel
+- para la protección de la piel contra los rayos UV
+- Fabricante: Pierre Fabre Pharma GmbH, Deutschland
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09R7N4N1Y{{</world>}}

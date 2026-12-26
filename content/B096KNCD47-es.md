@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Zapato cómodo
-- Vegano
-- Lavable a máquina
 - Espuma viscoelástica
+- Lavable a máquina
+- Vegano
+- Zapato cómodo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B096KNCD47{{</world>}}

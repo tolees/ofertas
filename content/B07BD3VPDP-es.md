@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cools and soothes the skin.
-- Dermatologically tested.
-- Best for oily to normal skin: neem oil provides hydration for skin and soothes it with all of its earthy properties.
-- Regulates excess oil production.
 - Made with natural herbal ingredients.
+- Cools and soothes the skin.
+- Best for oily to normal skin: neem oil provides hydration for skin and soothes it with all of its earthy properties.
+- Dermatologically tested.
+- Regulates excess oil production.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07BD3VPDP{{</world>}}

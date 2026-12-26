@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Perfil bota medio alto
 - Entresuela de goma
+- Perfil bota medio alto
 - Plantilla SOFTFOAM+: la plantilla de doble densidad de PUMA proporciona dos capas únicas de amortiguación para una comodidad personalizada, un ajuste y una durabilidad duraderos
 - Exterior de material sintético
 - Suela de goma

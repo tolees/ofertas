@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LIGE Reloj Inteligente Hombre 1.43" HD 1000mAh para Android/iOS Plateado | Pantalla HD AMOLED Batería de Gran Capacidad 170+ Modos Deportivo IP68 Llamadas Bluetooth Monitoreo Salud 24/7 2 Correa'
-date: 2026-12-24 07:59:49
+date: 2026-12-25 09:13:19
 image: 'https://m.media-amazon.com/images/I/511GfjHHvKL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

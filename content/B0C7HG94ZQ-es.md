@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Manga: manga larga
-- Tipo de producto: sudadera con capucha y cremallera
 - Composición del material: 61% poliéster, 39% algodón
+- Tipo de producto: sudadera con capucha y cremallera
+- Manga: manga larga
 - Escote: capucha
 
 [🛒 Comprar!!!]({{< param buyurl >}})

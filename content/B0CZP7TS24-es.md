@@ -29,11 +29,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Contiene al menos un 70% de material reciclado y renovable
+- Puños y dobladillo de canalé
 - Capucha con cordón ajustable
 - 55% algodón / 36% poliéster (reciclado) / 9% viscosa
-- Corte holgado
 - Bolsillo canguro
-- Puños y dobladillo de canalé
+- Corte holgado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZP7TS24{{</world>}}

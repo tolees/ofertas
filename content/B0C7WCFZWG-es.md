@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Regular fit
 - V-neck
 - Short sleeves
+- Regular fit
 - Deep V-Neck Tee
 
 [🛒 Visítala!!!]({{< param buyurl >}})

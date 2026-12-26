@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Con una plantilla cómoda
 - Disponen de una suave amortiguación
+- Con una plantilla cómoda
 - Presentan un estilo informal
 
 [🛒 Visítala!!!]({{< param buyurl >}})

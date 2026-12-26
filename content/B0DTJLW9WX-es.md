@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Una camisa clásica de corte estrecho hecha de un fino peso ligero
 - 100% algodón
+- Una camisa clásica de corte estrecho hecha de un fino peso ligero
 - Lavado limpio y oscuro
 
 [🛒 Comprar!!!]({{< param buyurl >}})

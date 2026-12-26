@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Polo de corte entallado
 - Estilo clásico de polo
-- Composición: 100% algodón
 - Con tejido de piqué clásico
+- Polo de corte entallado
+- Composición: 100% algodón
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CZS5ZD3V{{</world>}}

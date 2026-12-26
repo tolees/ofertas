@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Empeine de Fiberskin con estampado Sprintgrid
-- Horma clásica
 - Forro textil
-- Suela de goma para moqueta
 - Mediasuela de EVA
+- Suela de goma para moqueta
+- Horma clásica
+- Empeine de Fiberskin con estampado Sprintgrid
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DHV3ZDQ3{{</world>}}

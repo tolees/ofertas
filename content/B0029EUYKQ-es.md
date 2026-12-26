@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- 2 cm de longitud de las púas
 - púas redondeadas, cuidado delicado del pelo
+- 2 cm de longitud de las púas
 - para cuidado especial del subpelo
 - asa plástico, agarre antideslizante de goma
 

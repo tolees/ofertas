@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - SOMBRERO
-- Hombre
 - New Era Gorro
+- Hombre
 - poliéster
 - 30 x 24 x 18 cm
 

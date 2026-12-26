@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Corte : Corte relaxed
-- Artículo : Sudadera
 - Cuello : Cuello redondo
+- Corte : Corte relaxed
 - Manga : Manga larga
-- Detalles : Interior de la prenda cepillado
 - Mangas : Sisa en disminución
+- Artículo : Sudadera
+- Detalles : Interior de la prenda cepillado
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DQNZ7GZS{{</world>}}

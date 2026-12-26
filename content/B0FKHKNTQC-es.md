@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Bóxer abierto. Apertura frontal.
-- Patrón clásico, con bragueta con cierre de botón y cinturilla con goma recubierta.
 - 100% algodón.
+- Patrón clásico, con bragueta con cierre de botón y cinturilla con goma recubierta.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FKHKNTQC{{</world>}}

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Material interior: piel
-- Forma del talón: plano
 - Cierre: goma
-- Material exterior: sintético
+- Material interior: piel
 - Cuero: Cuero
+- Forma del talón: plano
+- Material exterior: sintético
 - Talla del zapato: Medium
 
 [🛒 Aquí!!!]({{< param buyurl >}})

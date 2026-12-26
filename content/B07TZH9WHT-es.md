@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Jersey de punto
 - Hecho de material duradero y ligero
-- Diseño moderno
 - Ajuste cómodo
+- Diseño moderno
+- Jersey de punto
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07TZH9WHT{{</world>}}

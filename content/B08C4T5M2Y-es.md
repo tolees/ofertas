@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Excelente capacidad para gestionar la humedad
+- Confección en 2 capas
 - Producto bluesign
 - Artículos entregados: 1x Helly Hansen Womens W Lifa Active Pant - Basleayer Pant BLACK M
-- Confección en 2 capas
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08C4T5M2Y{{</world>}}

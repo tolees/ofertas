@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ajuste óptimo
-- Proporciona libertad de movimiento
 - Omini Kappa bordado el pecho y Kappa impreso en la pierna izquierda
 - Elástico en la cintura y puños acanalados en las mangas
+- Proporciona libertad de movimiento
+- Ajuste óptimo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B079SS15QC{{</world>}}

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Pack de 2 para hombre
-- Cinturilla cómoda
 - La base para look
+- Cinturilla cómoda
 - Tela elástica de algodón suave
+- Pack de 2 para hombre
 - Contiene algodón orgánico
 
 [🛒 Visítala!!!]({{< param buyurl >}})

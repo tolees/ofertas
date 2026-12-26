@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tejido ligero
 - Ofrece comodidad y libertad de movimiento
+- Tejido ligero
 - Detalles distintivos de la marca
 - Material de calidad
 

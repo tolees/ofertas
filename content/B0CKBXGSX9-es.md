@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuello de camisa
 - Panel en los hombros
-- Cierre de botones
 - Puños ajustables con cierre de botón
+- Cierre de botones
+- Cuello de camisa
 - Bolsillos con solapa en el pecho con cierre de botón
 
 [🛒 Comprar!!!]({{< param buyurl >}})

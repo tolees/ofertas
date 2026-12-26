@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Gorro de punto
 - Gorro cálido
+- Gorro de punto
 - Pernera enrollable
 
 [🛒 Aquí!!!]({{< param buyurl >}})

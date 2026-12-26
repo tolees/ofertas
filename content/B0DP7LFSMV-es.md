@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Almohada para el talón
 - Tenis sin cordones con cincha en la lengüeta
 - Ligeras
 - Cierre adaptable
-- Almohada para el talón
 - Skechers Sin cordones manos libres
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Confeccionado con la tecnología Omni-Shade UPF 50, Protección del sol
-- Corte regular con una entrepierna de 8"/10", Lavable a máquina
 - Pantalones cortos de senderismo para hombre, Mezcla de algodón y protección solar
 - Bolsillos de seguridad con cremallera, Bolsillos para las manos y posteriores con cierre
+- Confeccionado con la tecnología Omni-Shade UPF 50, Protección del sol
+- Corte regular con una entrepierna de 8"/10", Lavable a máquina
 - Contenido: 1x Columbia Hombre Pantalón corto Flex Roc Utility, Color: Gris (City Grey), Talla: 28, Art.: 2072761
 
 [🛒 Visítala!!!]({{< param buyurl >}})

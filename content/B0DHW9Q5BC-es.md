@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Horma clásica
-- Parte superior de piel sintética
-- Suela de goma que no deja marcas
 - Forro textil
+- Suela de goma que no deja marcas
+- Parte superior de piel sintética
+- Horma clásica
 - La parte superior contiene al menos un 50% de material reciclado
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

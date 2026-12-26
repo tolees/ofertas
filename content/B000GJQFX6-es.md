@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Los aminoácidos son la base de las proteínas
-- Aminoácido esencial
-- Apto para veganos, vegetarianos y kosher
-- No sustituyen una dieta variada, equilibrada y estilo de vida sano
 - 1-2/día
+- Apto para veganos, vegetarianos y kosher
+- Aminoácido esencial
+- No sustituyen una dieta variada, equilibrada y estilo de vida sano
+- Los aminoácidos son la base de las proteínas
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B000GJQFX6{{</world>}}

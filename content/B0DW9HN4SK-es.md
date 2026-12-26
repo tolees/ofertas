@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Estampado Arty
+- Maga: Corta
 - Desigual
 - Estampado de Mickey Mouse
-- Maga: Corta
+- Estampado Arty
 - Cuello: Redondo
 - Confeccionado con materiales sostenibles
 

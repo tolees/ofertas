@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Horma clásica
 - La parte superior contiene al menos un 50% de material reciclado
-- Empeine de nobuk sintético
 - Suela de goma de aspecto vulcanizado
 - Tirador de tela en el talón
 - Cierre de cordones
+- Empeine de nobuk sintético
+- Horma clásica
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F337NLFM{{</world>}}

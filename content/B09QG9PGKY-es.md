@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Forro de malla
+- Lengüeta acolchada de espuma y entrada para mayor comodidad y apoyo
 - Parte superior de cuero, nobuck y/o ante
 - Construcción de copa envolvente
-- Lengüeta acolchada de espuma y entrada para mayor comodidad y apoyo
-- Forro de malla
 - Suela de goma resistente a la abrasión
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- zapato de fútbol
 - Combina detalles de diseño de alto rendimiento con estilo urbano.
 - Máximo agarre en el campo
+- zapato de fútbol
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D4TZNRJY{{</world>}}

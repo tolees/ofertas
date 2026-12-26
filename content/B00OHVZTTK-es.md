@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Llaves de 9 mm hechas a mano
 - Impedancia: 39Ω
 - Respuesta de frecuencia: 20hz-20khz
 - Conexión: enchufe de 3,5 mm
 - Sensibilidad: 99db
+- Llaves de 9 mm hechas a mano
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00OHVZTTK{{</world>}}

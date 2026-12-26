@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - PROPIEDADES: El NADH es una sustancia que se encuentra de forma natural en las células. Está implicado en multitud de procesos en el organismo, destacando la obtención de energía
-- COMPLEMENTOS, MUJER. Gluconato de Zinc, NADH, Calcio, Hierro
 - MODO DE USO: Tomar una cápsula al día, preferiblemente, en el desayuno
 - BENEFICIOS: Multivitamínico que ayuda al aporte de energía, a los huesos, a los músculos, a mantener el cabello, la piel y las uñas…
 - Ynergy - Mujer es un multivitamínico que combina una revolucionaria fórmula de vitaminas y minerales con NADH para ayudar a las mujeres que precisen de un aporte vitamínico y mineral
+- COMPLEMENTOS, MUJER. Gluconato de Zinc, NADH, Calcio, Hierro
 - ETIQUETAS: Este producto es apto para celíacos
 
 [🛒 Aquí!!!]({{< param buyurl >}})

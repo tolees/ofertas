@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Composición: 71% algodón, 22% poliéster, 5% algodón reciclado, 2% elastano
-- Corte ajustado
 - Vaqueros Ajustados
+- Corte ajustado
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CL7N2QDX{{</world>}}

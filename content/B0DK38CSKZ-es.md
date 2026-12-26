@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Corte entallado
+- Cuello redondo de canalé
 - 100% poliéster (reciclado)
 - Espacio para personalizarla
 - AEROREADY
-- Cuello redondo de canalé
-- Corte entallado
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DK38CSKZ{{</world>}}

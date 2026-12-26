@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Aberturas laterales
-- Corte clásico
 - Cintura elástica con cordón
+- Corte clásico
 - 100% poliéster (reciclado)
+- Aberturas laterales
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZ9SLLWS{{</world>}}

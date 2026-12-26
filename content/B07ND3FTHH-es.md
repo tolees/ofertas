@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Protección contra sobrecalentamiento
 - Selector rotativo 3 posiciones: ventilación, calor medio y calor máximo
-- 2 potencias de calor: 1.000 2.000 W
-- Asa de transporte
 - Termostato regulable de temperatura ambiente
+- Asa de transporte
+- 2 potencias de calor: 1.000 2.000 W
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07ND3FTHH{{</world>}}

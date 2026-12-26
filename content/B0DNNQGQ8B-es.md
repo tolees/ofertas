@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tejido ligero y suave
 - Detalles distintivos de la marca
 - Con un estilo casual
+- Tejido ligero y suave
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DNNQGQ8B{{</world>}}

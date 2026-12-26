@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Marca: Nike
-- Manga corta
-- Cierre: Botón
 - Lavar a mano
+- Marca: Nike
+- Cierre: Botón
+- Manga corta
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09HMHWPNF{{</world>}}

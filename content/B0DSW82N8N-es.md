@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Un look original
 - Ajuste cómodo
 - Cómodo de llevar
+- Un look original
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DSW82N8N{{</world>}}

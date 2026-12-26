@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre de cordones
 - Logotipo de la marca
+- Cierre de cordones
 - Punta redonda
 
 [🛒 Visítala!!!]({{< param buyurl >}})

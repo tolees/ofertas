@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Informal
 - Ajuste regular
+- Informal
 - Ropa casual
 
 [🛒 Aquí!!!]({{< param buyurl >}})

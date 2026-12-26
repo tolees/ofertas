@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Plantilla acolchada para asegurar el mayor confort
-- Garantía certificada Global Recycled Standard (GRS)
 - La suela combina una parte forrada en rafia y EVA
+- Garantía certificada Global Recycled Standard (GRS)
 - Sandalia deportiva con cuña
 
 [🛒 Comprar!!!]({{< param buyurl >}})

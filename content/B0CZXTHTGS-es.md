@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Corte holgado
 - Cintura elástica con cierre de cordón elástico
 - 100% poliamida (reciclada)
 - Bolsillo trasero con solapa
-- Corte holgado
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZXTHTGS{{</world>}}

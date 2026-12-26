@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Contenido del paquete: Contenido del paquete: 1 x 5 en 1 reflector set 1 x bolsa de transporte
-- Reflexión de la luz favorable, trae finos efecto de luz para tu foto de shooting en el estudio
 - Colores de la final: luz permeable, plata, Negro, Oro, Blanco
-- Forma de reflector: Ovalado
 - Reflector Tamaño (cm): 120 x 180
+- Forma de reflector: Ovalado
+- Reflexión de la luz favorable, trae finos efecto de luz para tu foto de shooting en el estudio
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00GNV226K{{</world>}}

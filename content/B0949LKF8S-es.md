@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Suela original de gofre
-- Construcción vulcanizada
 - Vans Marca Sidestripe
 - Cierre de cordones
+- Suela original de gofre
+- Construcción vulcanizada
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0949LKF8S{{</world>}}

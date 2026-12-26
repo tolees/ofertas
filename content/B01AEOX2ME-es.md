@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tipo de cierre: Velcro
 - Tacón: Plano
+- Tipo de cierre: Velcro
 - Material exterior: Sintético
 
 [🛒 Visítala!!!]({{< param buyurl >}})

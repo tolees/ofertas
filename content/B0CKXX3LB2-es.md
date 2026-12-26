@@ -28,16 +28,16 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Horma clásica
+- Drop: 8 mm (talón: 20 mm / antepié: 12 mm)
 - Herramienta adiFIT(R) de medición para un ajuste preciso impreso en la plantilla
-- Empeine de ripstop con refuerzos sintéticos
-- Cierre de cordones
 - Peso: 193,25 g
 - Suela Traxion
-- Drop: 8 mm (talón: 20 mm / antepié: 12 mm)
-- Horma clásica
-- Contiene al menos un 20% de material reciclado
+- Empeine de ripstop con refuerzos sintéticos
 - Membrana impermeable RAIN.RDY
+- Contiene al menos un 20% de material reciclado
 - Forro textil
+- Cierre de cordones
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CKXX3LB2{{</world>}}

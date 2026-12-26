@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Extras: con una sección posterior extendida y ranuras laterales para máxima libertad de movimiento
-- Aspectos destacados del diseño: óptica táctica con un soporte para gafas debajo de la barra de botones
-- Material: poliéster (tela de secado rápido)
 - Secado rápido y absorción de la humedad, ligero y transpirable.
+- Aspectos destacados del diseño: óptica táctica con un soporte para gafas debajo de la barra de botones
+- Extras: con una sección posterior extendida y ranuras laterales para máxima libertad de movimiento
+- Material: poliéster (tela de secado rápido)
 - Ideal para ropa casual y actividades al aire libre, como golf, pesca, trabajo al aire libre, senderismo, camping, caza, ciclismo, etc.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

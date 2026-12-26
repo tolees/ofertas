@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Blanco
-- Cestas blancas
 - Tela, sintética, goma, 178, tenis bajos
+- Cestas blancas
 - Tenis bianche
+- Blanco
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07XPF9H9C{{</world>}}

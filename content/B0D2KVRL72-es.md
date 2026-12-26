@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Upper in a rich mix of colors and materials.
-- Side-panel design-lines inspired by the iconic FILA flag.
 - PCF = Pro Comfort Foam Insock.
+- Side-panel design-lines inspired by the iconic FILA flag.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D2KVRL72{{</world>}}

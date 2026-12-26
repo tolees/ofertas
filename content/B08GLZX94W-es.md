@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cerdas suaves para una mayor suavidad del cabello
-- Tecnología avanzada de plasma con sistema iónico dual que equilibra la humedad y aporta brillo y suavidad
-- Cepillo de aire caliente moldeador con 700W de potencia
 - Gran cepillo giratorio de 50 mm con barril de cerámica
+- Tecnología avanzada de plasma con sistema iónico dual que equilibra la humedad y aporta brillo y suavidad
+- Cerdas suaves para una mayor suavidad del cabello
+- Cepillo de aire caliente moldeador con 700W de potencia
 - Cepillo de aire con 2 ajustes de calor y un ajuste de frío para fijar el peinado
 - Cepillo multidireccional con 2 velocidades de rotación para un control total del peinado
 

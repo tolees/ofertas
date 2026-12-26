@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Espuma viscoelástica
-- Slip-Ins integrados
 - Slip-Ins
+- Slip-Ins integrados
+- Espuma viscoelástica
 - Vegano
 
 [🛒 Aquí!!!]({{< param buyurl >}})

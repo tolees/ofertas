@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Para un maquillaje óptimo
 - Fácil de aplicar
+- Para un maquillaje óptimo
 - Producto de calidad óptima
 
 [🛒 Visítala!!!]({{< param buyurl >}})

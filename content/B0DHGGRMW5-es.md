@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Mediasuela Cloudfoam
 - Horma clásica
 - Suela de EVA
+- Mediasuela Cloudfoam
 - Empeine de piel y material sintético
 - Forro textil
 

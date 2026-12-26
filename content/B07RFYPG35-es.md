@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- An original look
-- Back pocket
-- Inset pockets
 - Provides comfort
+- Back pocket
 - Drawstring closure
+- An original look
+- Inset pockets
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B07RFYPG35{{</world>}}

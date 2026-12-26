@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Gorro de punto
+- insignias
 - 50% acrílico y 50% poliéster - reciclado
 - engañado
-- insignias
-- Gorro de punto
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09JZTGY52{{</world>}}

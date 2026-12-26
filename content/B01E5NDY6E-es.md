@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cintura elástica con cordón de tracción, 100% de poliéster
 - Pantalón corto que se caracteriza por su resistencia y elasticidad
 - Logotipo de Joma bordado en la pierna izquierda
-- Cintura elástica con cordón de tracción, 100% de poliéster
 - Indicado para deportistas que buscan la máxima comodidad, sea cual sea el deporte que practiquen, y máxima transpirabilidad Idea
 - Presenta los dos lados del pantalón, interior y exterior, con el mismo tejido
 

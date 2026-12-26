@@ -28,16 +28,16 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Lengüeta reforzada
+- Peso: 393,5 g (talla 42 2/3)
 - Empeine textil y sintético con refuerzos de gran resistencia al desgaste
+- Lengüeta reforzada
 - Horma clásica
-- Suela con compuesto de caucho Continental
-- Contiene al menos un 20% de material reciclado
-- Cierre de cordones
-- Membrana GORE-TEX
 - Drop: 10 mm (talón: 29 mm / antepié: 19 mm)
 - Mediasuela de EVA
-- Peso: 393,5 g (talla 42 2/3)
+- Suela con compuesto de caucho Continental
+- Contiene al menos un 20% de material reciclado
+- Membrana GORE-TEX
+- Cierre de cordones
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DHVVHG4V{{</world>}}

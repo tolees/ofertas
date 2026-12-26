@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Ajuste regular a estrecho
-- Construcción de corte bajo sin cordones
 - Puma Detalles de la marca
+- Construcción de corte bajo sin cordones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D1YKZVSV{{</world>}}

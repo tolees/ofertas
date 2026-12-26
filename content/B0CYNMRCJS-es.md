@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Horma clásica
+- Empeine de piel sintética
 - Puntera de ante
 - Suela de goma
-- Empeine de piel sintética
+- Horma clásica
 - Panel alrededor del tobillo y forro de malla
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

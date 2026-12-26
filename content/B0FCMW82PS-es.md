@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Botón crudo y logotipo de springfield a juego bordados
-- Camisa casual de manga larga
 - Ligera
 - Tejido oxford en 100% algodón
+- Camisa casual de manga larga
 - Ajuste regular
 
 [🛒 Visítala!!!]({{< param buyurl >}})

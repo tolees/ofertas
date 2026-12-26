@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Manga larga
 - Logotipo Batwing de Levis en el pecho
-- Cuello redondo y puños acanalados
-- Ajuste regular
 - Corte recortado
+- Ajuste regular
+- Cuello redondo y puños acanalados
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B086Y2J9DJ{{</world>}}

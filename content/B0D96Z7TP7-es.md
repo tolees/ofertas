@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Calidad de fácil cuidado con poliéster reciclado
-- Puños elásticos
-- Cintura media
 - Moderno bañador de Jack & Jones
+- Puños elásticos
+- Calidad de fácil cuidado con poliéster reciclado
+- Cintura media
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D96Z7TP7{{</world>}}

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Confección en tejido técnico
+- Material Principal: 100% Poliéster(100% Reciclado)
 - Corte clásico
 - Cintura totalmente elástica
-- Material Principal: 100% Poliéster(100% Reciclado)
+- Confección en tejido técnico
 - Material de secado rápido con tecnología transpirable
 
 [🛒 Comprar!!!]({{< param buyurl >}})

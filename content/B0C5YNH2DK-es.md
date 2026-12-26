@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Detalles distintivos de la marca
 - Adecuados para el verano
+- Detalles distintivos de la marca
 - Con trabillas para el cinturón
 
 [🛒 Visítala!!!]({{< param buyurl >}})

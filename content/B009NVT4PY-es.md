@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Transparente
 - Flexible
+- Transparente
 - Fuerte
 
 [🛒 Comprar!!!]({{< param buyurl >}})

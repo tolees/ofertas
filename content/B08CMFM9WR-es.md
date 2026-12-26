@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Producto de cuidado personal
-- Proporciona una limpieza óptima
 - Marca: COTTAGE
 - Apto para todo tipo de piel
+- Proporciona una limpieza óptima
+- Producto de cuidado personal
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08CMFM9WR{{</world>}}

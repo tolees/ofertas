@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Desigual
-- Color: Liso
-- Largo: Midi
-- Fit: Slim
-- Cintura elástica
 - Estampado diseñado por Monsieur Christian Lacroix.
+- Desigual
+- Cintura elástica
+- Largo: Midi
+- Color: Liso
+- Fit: Slim
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DWB2N76P{{</world>}}

@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Material: platos hondos y de postre de porcelana decorada; platos hondos de cerámica.
 - Composición: 6 platos llanos Ø 27 cm. 6 platos hondos Ø 20,5 cm; 6 platos de postre Ø 20,5 cm.
+- Aptos para lavavajillas y microondas.
 - Decoraciones mix & match.
 - Vajilla de 18 piezas, ideal para 6 personas.
-- Aptos para lavavajillas y microondas.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B079SBYTBC{{</world>}}

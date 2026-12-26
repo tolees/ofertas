@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- - Función de la Luneta: -
+- - Forma de la Carcasa: Redondo
+- Carcasa
 - - Color de la caja: Oro
 - - Material de la Carcasa: Metal
-- - Función de la Luneta: -
-- Carcasa
-- - Forma de la Carcasa: Redondo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B000AYYIYK{{</world>}}

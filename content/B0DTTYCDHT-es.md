@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Plantilla acolchada
-- Material : piel
-- adorno flecos
 - Altura tacón: 5cm
+- Plantilla acolchada
+- adorno flecos
+- Material : piel
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DTTYCDHT{{</world>}}

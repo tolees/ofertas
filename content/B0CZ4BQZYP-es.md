@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tejido Infinitex
 - 78% poliamida (reciclada) / 22% elastano
+- Tejido Infinitex
 - Corte ajustado
 
 [🛒 Comprar!!!]({{< param buyurl >}})

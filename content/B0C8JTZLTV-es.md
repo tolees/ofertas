@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- HDMI y DisplayPort
 - Reducción de la Luz Azul PRO
+- HDMI y DisplayPort
 - Confort ocular certificado por TÜV Rheinland Antiparpadeo
 - Soporte inclinable y montable en VESA
 - Alta tasa de refresco de 100 Hz y óptimo tiempo de respuesta de 1 ms (MPRT)

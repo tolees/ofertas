@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Chaqueta ligera
 - Tela con acabado opaco
+- Chaqueta ligera
 - Cremallera completa
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

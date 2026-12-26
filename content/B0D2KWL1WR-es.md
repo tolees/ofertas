@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Patrón: el diseño de la marca es visible
-- Temporada: Todas las estaciones
 - Código de vestimenta: informal
+- Temporada: Todas las estaciones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D2KWL1WR{{</world>}}

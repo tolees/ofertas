@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Traje de corte muy ajustado
 - Solapas y botones brillan un poco
 - Totalmente forrado
+- Traje de corte muy ajustado
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B098TJYNZL{{</world>}}

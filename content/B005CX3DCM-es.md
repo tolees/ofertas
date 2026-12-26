@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ajuste : Regular
-- Camiseta Manga Larga con las siguientes características:
-- Básicos, Ropa de Calle
 - Manga larga || Mangas Normales || Cuello Redondo Sin cuello || + [Efectos/Características especiales] +
+- Básicos, Ropa de Calle
+- Camiseta Manga Larga con las siguientes características:
+- Ajuste : Regular
 - Descubre todas las marcas de EMP!
 
 [🛒 Aquí!!!]({{< param buyurl >}})

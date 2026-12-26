@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tejido duradero
 - Riñonera deportiva
 - Se puede llevar en la cintura, cruzando el cuerpo o sobre el hombro
+- Tejido duradero
 - Correa cómoda y fácil de ajustar
 
 [🛒 Comprar!!!]({{< param buyurl >}})

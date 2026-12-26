@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Composición del material: 70 % algodón, 30 % poliéster
-- Sudadera con capucha para hombre
-- Manga larga
 - Bolsillos: bolsillo frontal de canguro
+- Manga larga
+- Sudadera con capucha para hombre
+- Composición del material: 70 % algodón, 30 % poliéster
 - Con logotipo impreso en el pecho en la parte delantera
 
 [🛒 Aquí!!!]({{< param buyurl >}})

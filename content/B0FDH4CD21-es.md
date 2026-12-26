@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Gancho para colgar
-- __Tejido:__ semi PU y poliéster reciclado [600D]
-- __Capacidad:__ 6 L
 - __Dimensiones:__ 15.5 (alto) x 25 (ancho) x 15 (profundidad) cm
 - __Compartimentos/cierre:__ compartimento principal con cremallera, bolsillo frontal
+- __Tejido:__ semi PU y poliéster reciclado [600D]
+- __Capacidad:__ 6 L
+- Gancho para colgar
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FDH4CD21{{</world>}}

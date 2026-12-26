@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Vaqueros de cintura alta
+- Forma de pierna ancha
 - Composición: 100% algodón
 - Cierre frontal
-- Forma de pierna ancha
-- Vaqueros de cintura alta
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0964NTMTQ{{</world>}}

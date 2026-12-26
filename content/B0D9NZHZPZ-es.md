@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuenta con un estilo casual
 - Estampado de logo en el pecho
 - Ajuste cómodo
+- Cuenta con un estilo casual
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D9NZHZPZ{{</world>}}

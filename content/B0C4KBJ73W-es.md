@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Fácil encontrar tu tono y que haga match con tu labial
 - No transfiere
 - Perfilador de labios en forma de lápiz
+- Fácil encontrar tu tono y que haga match con tu labial
 - Textura deslizante
-- La siguiente información se aplica a cada unidad del paquete
 - Hasta 8 h de color
+- La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C4KBJ73W{{</world>}}

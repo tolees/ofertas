@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Bolsillos traseros
 - Bragueta de botones
+- Bolsillos traseros
 - Etiqueta trasera de G-STAR hecha de un tejido de papel que imita a la piel
 - Pinzas laterales para crear un efecto arqueado
 - Bolsillos insertados con remaches de refuerzo, bolsillo para monedas

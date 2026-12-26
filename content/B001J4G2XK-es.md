@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cuerdas tubulares de aluminio que favorece una colada sin arrugas
-- Medidas: 176/106x56x112 cm
-- Bloqueo que evita el plegado accidental.
 - Tendedero con alas de estructura metálica y acabado epoxi.
 - Con patas antideslizantes.
+- Medidas: 176/106x56x112 cm
+- Bloqueo que evita el plegado accidental.
+- Cuerdas tubulares de aluminio que favorece una colada sin arrugas
 - Color Gris Plata
 
 [🛒 Visítala!!!]({{< param buyurl >}})

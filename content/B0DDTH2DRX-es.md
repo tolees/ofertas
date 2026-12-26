@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Lavable a máquina
 - Slip-Ins
-- Espuma viscoelástica refrigerada por aire
 - Ajuste elástico
+- Espuma viscoelástica refrigerada por aire
+- Lavable a máquina
 - Vegano
 
 [🛒 Visítala!!!]({{< param buyurl >}})

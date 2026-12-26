@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Puños con cordón elástico ajustable
 - Bolsillos laterales con cremallera
 - Corte clásico
-- Puños con cordón elástico ajustable
 - 87% poliéster (reciclado) / 13% elastano
 - Cintura elástica con cordón
 

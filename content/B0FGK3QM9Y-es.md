@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- 95 % algodón, 5 % elastano
 - Vestido sin mangas de la colección mujer
+- Color: Negro
 - Colección primavera-verano
 - Hecho en: Marruecos
-- 95 % algodón, 5 % elastano
-- Color: Negro
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FGK3QM9Y{{</world>}}

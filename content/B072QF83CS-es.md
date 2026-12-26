@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tiene detalles distintivos de la marca
-- Polo con protección solar para hombre
 - Ofrece comodidad y libertad de movimiento
+- Polo con protección solar para hombre
+- Tiene detalles distintivos de la marca
 - Producto óptimo para completar los looks informales de todos los días
 
 [🛒 Aquí!!!]({{< param buyurl >}})

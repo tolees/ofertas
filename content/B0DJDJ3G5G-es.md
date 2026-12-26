@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Pantalones deportivos
 - Mejora tu experiencia deportiva
+- Pantalones deportivos
 - Cómodo de llevar
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

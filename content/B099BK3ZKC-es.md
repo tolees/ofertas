@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Bolsillos exteriores laterales y traseros.
-- Costuras planas para una experiencia sin rozaduras.
 - Refuerzo de doble capa.
 - Dobladillo acampanado.
+- Costuras planas para una experiencia sin rozaduras.
+- Bolsillos exteriores laterales y traseros.
 - Cintura de doble capa de compresión con diseño de espalda en V y tiro alto.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

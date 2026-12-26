@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Comodidad
-- Logotipo de la marca
 - Puntera cerrada
+- Logotipo de la marca
+- Comodidad
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CB246VDJ{{</world>}}

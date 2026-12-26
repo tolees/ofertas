@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Forro textil
 - Empeine textil
+- Horma clásica
 - Mediasuela Cloudfoam
 - Cierre de cordones
-- Horma clásica
 - Suela de goma
 
 [🛒 Aquí!!!]({{< param buyurl >}})

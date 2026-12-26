@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Suela de goma
-- Empeine de gamuza
 - Cierre de cordones
+- Empeine de gamuza
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D2KNFNCM{{</world>}}

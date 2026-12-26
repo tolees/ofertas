@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello alzado con cremallera hasta el pecho
+- 100% poliéster (reciclado)
 - Cuello interior en contraste
 - Tejido suave y ligero
-- 100% poliéster (reciclado)
+- Cuello alzado con cremallera hasta el pecho
 - Corte clásico
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

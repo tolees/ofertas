@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Licra básica con pequeño estampado frontal
 - Composición: 95 % algodón, 5 % elastano
+- Licra básica con pequeño estampado frontal
 - Camiseta ajustada de manga corta
 
 [🛒 Visítala!!!]({{< param buyurl >}})

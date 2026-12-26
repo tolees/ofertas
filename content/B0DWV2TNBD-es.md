@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Logo metálico
 - Bolso de mujer
+- Logo metálico
 - Estilo elegante
 
 [🛒 Visítala!!!]({{< param buyurl >}})

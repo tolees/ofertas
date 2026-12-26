@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Acabado granulado
-- Correa cruzada extraíble
 - Dos asas superiores
+- Correa cruzada extraíble
+- Acabado granulado
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FDGY3ZZD{{</world>}}

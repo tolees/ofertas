@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Mangas : Sisa en disminución
+- Modo de vida : Tradicional
 - Artículo : Camiseta
 - Manga : Manga corta
-- Modo de vida : Tradicional
 - Cuello : Cuello redondo
 - Corte : Corte regular
 - Estampado : Estampa en la parte delantera del producto, Estampado con pigmentos para un acabado delicado en los tejidos más ligeros

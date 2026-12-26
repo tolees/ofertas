@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela de tracción flexible
-- Entresuela de airbag visible Skech-Air
-- Parte superior Durabuck con ribete de gamuza en el talón
 - Skechers Plantilla cómoda de espuma viscoelástica refrigerada por aire
+- Suela de tracción flexible
+- Parte superior Durabuck con ribete de gamuza en el talón
+- Entresuela de airbag visible Skech-Air
 - Diseño clásico de tenis de moda con cordones
 
 [🛒 Comprar!!!]({{< param buyurl >}})

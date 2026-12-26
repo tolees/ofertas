@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bandera de Tommy Hilfiger bordada en el pecho
-- Marca Tommy Hilfiger
-- Banda distintiva en el escote
-- algodón peinado puro
 - escote redondo
+- algodón peinado puro
+- Bandera de Tommy Hilfiger bordada en el pecho
+- Banda distintiva en el escote
 - cuello, puños y dobladillo acanalados
+- Marca Tommy Hilfiger
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F4KDNNBF{{</world>}}

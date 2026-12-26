@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Suela: Otros Materiales
 - Forro Y Plantilla: Textil
 - Corte clásico
-- Sin cordones
 - Empeine: Otros Materiales / Textil
-- Suela: Otros Materiales
+- Sin cordones
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F342D8SM{{</world>}}

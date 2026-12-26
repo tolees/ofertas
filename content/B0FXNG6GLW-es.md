@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'NEW UA Essential Crossbody'
-date: 2026-12-23 17:49:47
+date: 2026-12-24 20:37:56
 image: 'https://m.media-amazon.com/images/I/31Qdh41MkkL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FXNG6GLW/?tag=tolees-21'
 descuento: '48.12'
-average: '17.1825'
+average: '16.34'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Lengüetas en los hombros con botones a presión
-- Proporciona comodidad
-- Cuello de solapa con cierre a presión
 - Manga larga con cierre de cremallera
 - Bolsillos con cremallera en la cintura
+- Lengüetas en los hombros con botones a presión
+- Cuello de solapa con cierre a presión
+- Proporciona comodidad
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CB1W73N9{{</world>}}

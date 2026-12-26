@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Color: Liso
-- Tejido ligero
 - Cuello: Redondo
+- Tejido ligero
 - Manga: Larga
+- Color: Liso
 - Fit: Regular
 - Desigual
 

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Ajuste clásico
 - Espuma viscoelástica refrigerada por aire
 - Ropa de calle
-- Ajuste clásico
 - Goga Mat Arch
 
 [🛒 Comprar!!!]({{< param buyurl >}})

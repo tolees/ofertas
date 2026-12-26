@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Puntera redondeada
 - Correa Fit Plus para un amplio bloqueo de cordones
+- Puntera redondeada
 - Goma Protread que proporciona durabilidad y gran tracción
 
 [🛒 Aquí!!!]({{< param buyurl >}})

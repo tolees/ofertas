@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Empeine textil con puntera reforzada
-- Cierre de cordones
-- Forro textil
 - Horma clásica
+- Cierre de cordones
+- Empeine textil con puntera reforzada
+- Forro textil
 - Mediasuela de EVA
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

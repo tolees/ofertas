@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Talle medio
-- Corte clásico
 - 100% poliéster (reciclado)
 - Cintura elástica con cordón
+- Corte clásico
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CZXRL2ZF{{</world>}}

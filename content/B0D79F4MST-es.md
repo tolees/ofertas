@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Parte superior de malla técnica
 - Ideal para un estilo de vida deportivo
 - Mediasuela avanzada para una comodidad superior
-- Parte superior de malla técnica
 - Suela duradera y estable.
 - Amortiguación de gel de 360°
 

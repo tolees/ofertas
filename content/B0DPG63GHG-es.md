@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Bolsillos
-- Contrasted bands at side legs with coloured piping
-- Tejido orgánico: algodón terry fleece
 - Encased elastic at waistband and ankle hems
+- Tejido orgánico: algodón terry fleece
+- Contrasted bands at side legs with coloured piping
+- Bolsillos
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DPG63GHG{{</world>}}

@@ -29,13 +29,13 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Esta bonita libreta de puntos es perfecta para hacer bullet journal, diario y estudio.
-- CUADERNO A5 con 100 hojas (200 páginas) y diseño exclusivo tanto en portada como en guarda (parte trasera de la portada).
-- TAMAÑO A5 15x22cm
 - Libretas bonitas para regalar.
 - Cuaderno de notas fabricado en España y diseñado por UO en nuestro bonito estudio de Valencia.
-- Páginas interiores con líneas punteadas.
-- PAPEL extra opaco de 90gr con excelente calidad
 - Tapa dura y encuadernación con espiral wire-o
+- CUADERNO A5 con 100 hojas (200 páginas) y diseño exclusivo tanto en portada como en guarda (parte trasera de la portada).
+- Páginas interiores con líneas punteadas.
+- TAMAÑO A5 15x22cm
+- PAPEL extra opaco de 90gr con excelente calidad
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09FT1H2QR{{</world>}}

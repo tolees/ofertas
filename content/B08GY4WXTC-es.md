@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Camisa Mujer || Ajuste normal || Color intenso || Material duradero
 - Descubre todas las marcas de EMP!
 - Manga Larga con las siguientes características:
 - Ajuste : Regular
 - Básicos
+- Camisa Mujer || Ajuste normal || Color intenso || Material duradero
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08GY4WXTC{{</world>}}

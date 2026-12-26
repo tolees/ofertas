@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Care Label:
-- materialFabricComposition: 78% Cotton, 20% Recycled Cotton, 2% Elastane
 - Cargo trousers
+- materialFabricComposition: 78% Cotton, 20% Recycled Cotton, 2% Elastane
+- Care Label:
 - Low rise
 - Slim Fit
 

@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Cinco bolsillos, incluido un bolsillo para monedas
 - Proporciona comodidad
-- Cinturilla entallada sin huecos
 - Bragueta de cremallera
+- Cinturilla entallada sin huecos
 - Etiqueta trasera de G-STAR hecha de un tejido de papel que imita a la piel
 
 [🛒 Aquí!!!]({{< param buyurl >}})

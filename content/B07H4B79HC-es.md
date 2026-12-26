@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Detalles distintivos de la marca
-- Ajuste regular
-- Logotipo de Nike en la parte delantera
 - Tela suave
+- Logotipo de Nike en la parte delantera
+- Ajuste regular
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07H4B79HC{{</world>}}

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Parte superior sintética
-- Plantilla contorneada
 - Forro textil
-- Compra 1 talla más grande
 - Entresuela Cloudfoam
+- Parte superior sintética
+- Compra 1 talla más grande
+- Plantilla contorneada
 - Construcción sin cordones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

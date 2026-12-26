@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre con cremallera
-- Chaqueta y pantalón: Bolsillos laterales
-- Pantalón: Cintura elástica ajustable con cordón
 - Corte clásico
+- Chaqueta y pantalón: Bolsillos laterales
 - 95 % poliéster (reciclado), 5 % elastano
+- Cierre con cremallera
+- Pantalón: Cintura elástica ajustable con cordón
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DJFG4CFQ{{</world>}}

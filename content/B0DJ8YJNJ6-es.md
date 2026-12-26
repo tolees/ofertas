@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Plantilla SoftFoam
+- Detalles de la marca PUMA
 - Perfil bajo
 - Corte para alto rendimiento
-- Detalles de la marca PUMA
-- Plantilla SoftFoam
 - Nivel de amortiguación: Medio
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

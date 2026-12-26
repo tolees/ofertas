@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Horma clásica
-- Parte superior de piel revestida
 - Forro textil
 - Cierre de cordones
+- Parte superior de piel revestida
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DHGKHK4K{{</world>}}

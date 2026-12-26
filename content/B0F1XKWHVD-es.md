@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela: Otros Materiales
 - Empeine: Otros Materiales
-- Horma clásica
+- Suela: Otros Materiales
 - Forro Y Plantilla: Textil / Otros Materiales
+- Horma clásica
 - Cordones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

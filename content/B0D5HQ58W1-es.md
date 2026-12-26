@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Material: 81% algodón, 18% lino, 1% elastano
+- Estilo de pantalones: Cónico
 - Ajuste: Atlético
 - Cierre: Pull on
-- Estilo de pantalones: Cónico
-- Material: 81% algodón, 18% lino, 1% elastano
 - Estilo informal: Perfecto para occasions casuales
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

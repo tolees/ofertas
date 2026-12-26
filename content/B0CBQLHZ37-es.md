@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Ventilación lateral
-- Solapa de botones
 - Cuello con punta de punto plano
+- Solapa de botones
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CBQLHZ37{{</world>}}

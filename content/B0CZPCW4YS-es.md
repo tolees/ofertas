@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cintura elástica
 - Corte clásico
+- Cintura elástica
 - 100% algodón
 
 [🛒 Comprar!!!]({{< param buyurl >}})

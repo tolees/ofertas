@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Con capucha
+- Desigual
+- Acabado metalizado
 - Manga: Larga
 - Cintura con goma ajustable
-- Acabado metalizado
-- Desigual
+- Con capucha
 - Color: Liso
 
 [🛒 Aquí!!!]({{< param buyurl >}})

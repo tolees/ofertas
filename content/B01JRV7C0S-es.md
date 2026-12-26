@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 100% poliéster tejido en marrón del equipo oficial
 - Tipo de deporte: No aplicable (colecciones de temporada)
+- 100% poliéster tejido en marrón del equipo oficial
 - Corona contorneada ajustada con visera curvada frontal
 - Nombre del departamento: Unisex
 

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Diseño:
 - Producto duradero y bueno
+- Diseño:
 - Buena relación calidad-precio
 
 [🛒 Aquí!!!]({{< param buyurl >}})

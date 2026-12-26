@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - De alta calidad
 - Materiales resistentes
-- De la marca Vans
 - Diseno funcional
+- De la marca Vans
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0949NRKN1{{</world>}}

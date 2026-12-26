@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Características incluyen: tejido en punto jersey de algodón
 - Cuello redondo y estampado gráfico en la parte frontal
 - Cómodo
+- Características incluyen: tejido en punto jersey de algodón
 - Camiseta sin mangas para hombre
 - Corte normal
 

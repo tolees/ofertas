@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Horma clásica
-- Cierre de cordones
-- Amortiguación LIGHTMOTION
 - Forro textil
+- Cierre de cordones
 - Suela de goma
+- Amortiguación LIGHTMOTION
 - Empeine de malla técnica con refuerzos de ante
 
 [🛒 Comprar!!!]({{< param buyurl >}})

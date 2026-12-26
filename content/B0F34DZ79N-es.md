@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cordones
 - Empeine textil y sintético
 - Plantilla textil
 - Suela de goma que no deja huella
 - Corte clásico
+- Cordones
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F34DZ79N{{</world>}}

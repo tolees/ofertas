@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Care Label:
 - Detail
+- Raincoat
 - Hood with String Regulation
 - materialFabricComposition: Outer: 100% Polyester; Lining: 100% Polyester
-- Raincoat
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B08KW38NG1{{</world>}}

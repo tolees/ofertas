@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Envoltura de papel
-- Fácil de borrar
 - No producen polvo ni arena
 - Tizas para pizarra de colores intensos
+- Fácil de borrar
+- Envoltura de papel
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B000KJKGB4{{</world>}}

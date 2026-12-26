@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Antideslizante
 - Cierre: sintético
+- Antideslizante
 - Colección: Otoño/Invierno 19
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

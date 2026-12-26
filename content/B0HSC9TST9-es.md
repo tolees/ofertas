@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Ufesa Crystal Crane Freidora de Aire de Cristal 1200W | Cubetas de vidrio de 4 5L y 3L 10 programas pantalla táctil 80-200 °C tecnología Air Pulse 360° sin PTFE'
-date: 2026-12-24 17:25:19
+date: 2026-12-26 04:09:34
 image: 'https://m.media-amazon.com/images/I/312+KAFhQfL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

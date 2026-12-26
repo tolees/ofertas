@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela de cuña para una comodidad superior
 - Diseño moderno adecuado para diferentes ocasiones.
+- Suela de cuña para una comodidad superior
 - Interior de tela para mayor transpirabilidad.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

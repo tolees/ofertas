@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cuello y talón de color de contraste
 - Zapatos/zapatillas deportivas
+- Cuello y talón de color de contraste
 - Estilo básico de tenis vulcanizado de corte bajo
 
 [🛒 Aquí!!!]({{< param buyurl >}})

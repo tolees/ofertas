@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Ajuste: corte de bota regular original
-- Composición: 100% algodón
 - Instrucciones de cuidado: lavable a máquina
-- Cierre: cremallera y botón
+- Composición: 100% algodón
 - Jeans Pantalones Largos
+- Cierre: cremallera y botón
+- Ajuste: corte de bota regular original
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DR3642NH{{</world>}}

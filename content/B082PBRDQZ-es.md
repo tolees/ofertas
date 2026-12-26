@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Cotton
 - Trunks
-- Care Label:
 - Detail
 - materialFabricComposition: 95% Cotton, 5% Elastane
+- Care Label:
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B082PBRDQZ{{</world>}}

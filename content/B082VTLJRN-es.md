@@ -29,11 +29,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Cada pastilla dura 10 horas: Para una noche entera de protección, incluso con las ventanas abiertas.
-- Clasificación de acuerdo con el Reglamento (EC) Nº 1272/2008 (CLP)
 - Fórmula en pastillas: Insecticida eléctrico protección eficaz contra mosquitos comunes y mosquitos tigre. Elimina y protege
+- Clasificación de acuerdo con el Reglamento (EC) Nº 1272/2008 (CLP)
+- Uso no profesional
 - Sistema inoloro sin liquidos
 - Aparato con enchufe europeo, enchufe C
-- Uso no profesional
 - Construcción en aluminio: Permite una difusión óptima del componente activo
 
 [🛒 Visítala!!!]({{< param buyurl >}})

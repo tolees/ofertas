@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Pintura extrafina para pósters
 - Candy Collection - Una nueva colección vibrante y moderna para niñas amantes de la creatividad y los colores de moda. Los colores suaves y los estampados de ensueño evocan el mundo de los dulces y las hadas.
-- Envase reutilizable
+- Pintura extrafina para pósters
 - Incluye 1 lápiz de grafito con cuerpo plateado y un pincel de pelo sintético
+- Envase reutilizable
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D233C5GC{{</world>}}

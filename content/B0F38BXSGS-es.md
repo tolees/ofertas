@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- 48 % poliéster (reciclado), 46 % poliamida (reciclada), 6 % elastano
 - Cierre con cremallera
 - Corte entallado
-- 48 % poliéster (reciclado), 46 % poliamida (reciclada), 6 % elastano
 - CLIMACOOL
 
 [🛒 Aquí!!!]({{< param buyurl >}})

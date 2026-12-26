@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Cordones
-- Embalaje: caja
 - Con forro interior
+- Embalaje: caja
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0C5S67MKL{{</world>}}

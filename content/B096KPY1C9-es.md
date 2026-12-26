@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Skech Air
 - Vegano
+- Skech Air
+- Espuma viscoelástica
 - Lavable a máquina
 - Zapato cómodo
-- Espuma viscoelástica
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B096KPY1C9{{</world>}}

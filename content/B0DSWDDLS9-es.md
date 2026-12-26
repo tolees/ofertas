@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cinco bolsillos
-- Una mirada original
 - Proporciona comodidad
+- Una mirada original
+- Cinco bolsillos
 - Etiqueta G-STAR en la parte trasera
 - Bragueta de cremallera
 

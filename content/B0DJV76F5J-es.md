@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Jacket
 - Hood
 - materialFabricComposition: Outer: 100% Polyester; Lining: 100% Polyester
+- Jacket
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DJV76F5J{{</world>}}

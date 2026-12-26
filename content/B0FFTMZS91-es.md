@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Estampado frontal y trasero
 - Camiseta regular de manga corta de punto individual
+- Estampado frontal y trasero
 - 100% algodón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Marca PUMA en la lengüeta
-- Logotipo de PUMA N° 2 en el lateral
-- Suela de goma texturizada
 - Parte superior de cuero con superposiciones sintéticas.
 - Cierre de cordones para un ajuste cómodo
+- Marca PUMA en la lengüeta
+- Suela de goma texturizada
+- Logotipo de PUMA N° 2 en el lateral
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09YY6N2YV{{</world>}}

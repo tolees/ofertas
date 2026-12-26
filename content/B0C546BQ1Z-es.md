@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Detalles reflectantes
-- Cinta en el interior de la nuca para una mayor suavidad
-- Detalles reflectantes
-- Corte clásico
 - 86% poliéster (reciclado) / 14% elastán
+- Detalles reflectantes
+- Cinta en el interior de la nuca para una mayor suavidad
+- Corte clásico
 - AEROREADY
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

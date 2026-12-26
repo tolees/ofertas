@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cintura : Cintura media
 - Artículo : Vaqueros ajustados
 - Bolsillos : Bolsillos traseros, Bolsillo relojero, Bolsillos delanteros
-- Cierre : Bragueta con cremallera
-- Corte : Corte slim straight
-- Klavado/acabado : Lavado a la piedra para un acabado desgastado y desteñido
 - Detalles : Trabillas, Remaches
+- Cierre : Bragueta con cremallera
+- Klavado/acabado : Lavado a la piedra para un acabado desgastado y desteñido
+- Cintura : Cintura media
+- Corte : Corte slim straight
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CXJDH1QH{{</world>}}

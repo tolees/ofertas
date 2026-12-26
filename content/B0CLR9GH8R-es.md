@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Diseño flexible y detalles reflectantes
 - Bolsillo y bolsillos laterales con cremallera
+- Diseño flexible y detalles reflectantes
 - Cremallera completa con ajuste regular
 
 [🛒 Aquí!!!]({{< param buyurl >}})

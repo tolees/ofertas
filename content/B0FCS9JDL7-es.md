@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Corte holgado
-- __Tejido:__ doble gasa de algodón
 - Cuello con base
+- Corte holgado
 - Placa metálica con la marca
 - Placa metálica con la marca
+- __Tejido:__ doble gasa de algodón
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FCS9JDL7{{</world>}}

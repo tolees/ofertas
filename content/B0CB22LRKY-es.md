@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Ligeras
 - Punta redonda
+- Ligeras
 - No es resistente al agua
 
 [🛒 Visítala!!!]({{< param buyurl >}})

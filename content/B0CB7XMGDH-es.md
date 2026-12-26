@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Silueta sencilla
-- Caña baja
 - Detalles distintivos de la marca
 - Un modelo imprescindible para diario
+- Caña baja
+- Silueta sencilla
 - Logotipo en el talón en bajo relieve
 
 [🛒 Visítala!!!]({{< param buyurl >}})

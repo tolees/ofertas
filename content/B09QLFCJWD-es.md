@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tejido de Algodón Stretch: Hecho de 95% algodón y 5% elastano para comodidad, flexibilidad y retención de forma.
-- Estilo de Manga Corta: Ideal para uso diario y clima cálido.
 - Cuello Redondo Clásico: Escote atemporal para un estilo versátil.
 - Colección Pepe Jeans London: Parte de la colección SS27, combinando estilo esencial con comodidad cotidiana.
 - Diseño Slim Fit: Silueta ceñida para un aspecto favorecedor y moderno.
+- Tejido de Algodón Stretch: Hecho de 95% algodón y 5% elastano para comodidad, flexibilidad y retención de forma.
+- Estilo de Manga Corta: Ideal para uso diario y clima cálido.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09QLFCJWD{{</world>}}

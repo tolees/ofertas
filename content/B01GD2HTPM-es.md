@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Es una crema ligera que aporta a la piel los niveles de hidratación óptimos
 - Suaviza la piel áspera expuesta a las agresiones ambientales
+- Es una crema ligera que aporta a la piel los niveles de hidratación óptimos
 - Aplicación fácil, práctica y cómoda
 - Favorece la salud de la piel
 

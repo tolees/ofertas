@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- 55% algodón / 36% poliéster (reciclado) / 9% viscosa
-- Dobladillo trasero ligeramente más corto
-- Puños y dobladillo de canalé
-- Cuello redondo de canalé
-- Corte clásico
-- Hombros con la costura caída
 - Contiene al menos un 70% de material reciclado y renovable
+- Cuello redondo de canalé
+- Puños y dobladillo de canalé
+- Hombros con la costura caída
+- 55% algodón / 36% poliéster (reciclado) / 9% viscosa
+- Corte clásico
+- Dobladillo trasero ligeramente más corto
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D1979PGZ{{</world>}}

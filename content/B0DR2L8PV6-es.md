@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tiene detalles distintivos de la marca "MR WONDERFUL"
 - Para líquidos fríos o calientes
+- Tiene detalles distintivos de la marca "MR WONDERFUL"
 - Taza para beber
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

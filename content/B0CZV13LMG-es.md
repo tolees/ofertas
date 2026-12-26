@@ -28,14 +28,14 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Contiene al menos un 70% de material reciclado y renovable
-- Bolsillo canguro
-- 70% algodón / 30% poliéster (reciclado)
-- Dobladillo trasero ligeramente más corto
-- Corte clásico
-- Puños y dobladillo de canalé
 - Hombros con la costura caída
+- Dobladillo trasero ligeramente más corto
+- Bolsillo canguro
+- Corte clásico
 - Capucha con cordón ajustable
+- 70% algodón / 30% poliéster (reciclado)
+- Contiene al menos un 70% de material reciclado y renovable
+- Puños y dobladillo de canalé
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CZV13LMG{{</world>}}

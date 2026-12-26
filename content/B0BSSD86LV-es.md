@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Tiradores de cremallera con agujeros para candado.
 - Contiene dos compartimentos, uno de ellos con bolsillo con cremallera y el otro contiene un bolsillo con gomas elásticas y espejito para llevar todos tus accesorios de aseo personal bien ordenados.
-- Neceser de 29 cm x 21 cm x 15 cm fabricado en ABS.
 - Posibilidad de llevarla con la bandolera que incorpora o de adaptarla a la maleta con la banda trasera para ahorrar espacio.
+- Neceser de 29 cm x 21 cm x 15 cm fabricado en ABS.
 - De Joumma Bags.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

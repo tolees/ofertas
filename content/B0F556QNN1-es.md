@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Bolsillo canguro
-- Corte clásico
 - Mínima cantidad de costuras
-- 55% algodón / 36% poliéster (reciclado) / 9% viscosa
+- Corte clásico
 - Diseño con capucha
+- 55% algodón / 36% poliéster (reciclado) / 9% viscosa
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F556QNN1{{</world>}}

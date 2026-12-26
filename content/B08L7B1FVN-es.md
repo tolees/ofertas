@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Suela acanalada.
 - Punta redondeada y suave.
 - Talón rígido.
-- Suela acanalada.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B08L7B1FVN{{</world>}}

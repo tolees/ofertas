@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Medidas: 16.5cm-25 cm
 - De color negro
 - Material: semiprecioso
 - Acabado: mate
 - Tipo de cierre: control deslizante
-- Medidas: 16.5cm-25 cm
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07JV9D2ST{{</world>}}

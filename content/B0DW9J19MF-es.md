@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Manga: Larga
-- Desigual
 - Fit: Regular
 - Cuello: Redondo
-- Fit: Loose
+- Manga: Larga
+- Desigual
 - Acabados deshilachados
+- Fit: Loose
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DW9J19MF{{</world>}}

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tipo de cierre Cordones
-- Material de la suela EVA
-- Tipo de tacón Plano
 - Material principal Textil
 - Altura Tacón Bajo (de 1 A 3 cm)
+- Tipo de tacón Plano
+- Material de la suela EVA
+- Tipo de cierre Cordones
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0B82HMP28{{</world>}}

@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Skechers Detalle del logotipo
-- Cordones elásticos
 - Parte superior de malla y sintética
+- Cordones elásticos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CB21BMPF{{</world>}}

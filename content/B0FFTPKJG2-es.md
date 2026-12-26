@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Camiseta regular de manga corta
 - 100% algodón
+- Camiseta regular de manga corta
 - Camiseta individual con logotipo bordado en la parte delantera
 
 [🛒 Visítala!!!]({{< param buyurl >}})

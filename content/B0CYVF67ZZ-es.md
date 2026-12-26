@@ -28,16 +28,16 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Forro textil
 - Mediasuela de EVA
-- Peso: 373 g (talla 42 2/3)
-- Contiene al menos un 20% de material reciclado
+- Suela Traxion con tacos
 - Cierre de cordones
+- Contiene al menos un 20% de material reciclado
+- Drop: 7 mm (talón: 23 mm / antepié: 16 mm)
+- Peso: 373 g (talla 42 2/3)
+- Forro textil
 - Membrana GORE-TEX
 - Horma clásica
 - Empeine textil con refuerzos sintéticos
-- Suela Traxion con tacos
-- Drop: 7 mm (talón: 23 mm / antepié: 16 mm)
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CYVF67ZZ{{</world>}}

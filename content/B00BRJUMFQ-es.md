@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Para todo tipo de tejidos
 - Potencia: 700 w
+- Para todo tipo de tejidos
 - Mango plegable
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

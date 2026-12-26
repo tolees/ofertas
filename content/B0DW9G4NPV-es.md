@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Skech-Air
 - Espuma viscoelástica refrigerada por aire
 - Ajuste de cuña
+- Skech-Air
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DW9G4NPV{{</world>}}

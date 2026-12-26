@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Embellece y unifica la tez, como una segunda piel
-- Se transforma en maquillaje al entrar en contacto con la piel consiguiendo una textura nude óptima
 - Cobertura ultraligera, no grasa, se absorbe óptimamente y sin efecto máscara
+- Se transforma en maquillaje al entrar en contacto con la piel consiguiendo una textura nude óptima
 - BB cream infusionada con extracto de higo y cocktail de vitaminas para 24 H de hidratación
 
 [🛒 Aquí!!!]({{< param buyurl >}})

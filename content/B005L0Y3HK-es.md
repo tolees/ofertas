@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Número OE: 9470000436
-- NGK Bujía de encendido
 - Elija su vehículo en el selector para comprobar su compatibilidad con el producto.
+- NGK Bujía de encendido
+- Número OE: 9470000436
 - Juego De Bujías, Bujías De Encendido, Bujía De Motor, Bujías, Bujía:
 
 [🛒 Aquí!!!]({{< param buyurl >}})

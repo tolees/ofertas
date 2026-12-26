@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bragueta de cremallera
 - Etiqueta de G-STAR Originals tejida en la costura lateral
+- Bragueta de cremallera
 - Proporciona comodidad
 - Bolsillos insertados con remache de refuerzo
 - Bolsillos traseros

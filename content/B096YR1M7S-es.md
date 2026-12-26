@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- POLO DEPORTIVO: diseñado para jugar al golf y como ropa deportiva
-- CORTE ESTÁNDAR: corte ajustado en los hombros, el pecho y la cintura
 - DETALLES: Solapa con tres botones, cuello acanalado, tela que absorbe la humedad y aberturas laterales para mayor movilidad
+- CORTE ESTÁNDAR: corte ajustado en los hombros, el pecho y la cintura
+- POLO DEPORTIVO: diseñado para jugar al golf y como ropa deportiva
 - PIQUÉ DE SECADO RÁPIDO: el piqué de poliéster ofrece una superficie texturizada y absorbe la humedad para ofrecer comodidad en movimiento
 
 [🛒 Visítala!!!]({{< param buyurl >}})

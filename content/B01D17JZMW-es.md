@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Compartimento principal con correas cruzadas.
-- Paradiver Light: variada mezcla de modelos, desde equipaje de gran volumen hasta mochilas diarias.
 - Bolso de viaje/mochila con 2 ruedas 55 (equipaje de mano: 2 días de viaje): 40 x 25 x 55 cm - 51 l - 2,4 kg.
+- Paradiver Light: variada mezcla de modelos, desde equipaje de gran volumen hasta mochilas diarias.
 - Materiales resistentes a la intemperie: poliuretano duradero y poliéster.
 - Correas para mochila ergonómicas y acolchadas.
 

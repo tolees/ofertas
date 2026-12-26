@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bordado G- STAR en el pecho
-- Ofrece comodidad
-- Ajuste cómodo
 - Un aspecto original
+- Bordado G- STAR en el pecho
 - Cuello acanalado
+- Ajuste cómodo
+- Ofrece comodidad
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DK5CXF1T{{</world>}}

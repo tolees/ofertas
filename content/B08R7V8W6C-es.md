@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cinturón con hebilla de rodillo
-- Logotipo estampado en el extremo
-- Hebilla con el grabado de G-Star RAW
 - Remaches de refuerzo
+- Hebilla con el grabado de G-Star RAW
+- Cinturón con hebilla de rodillo
 - Correa de piel gruesa
+- Logotipo estampado en el extremo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B08R7V8W6C{{</world>}}

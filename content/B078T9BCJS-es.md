@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tipo de fábrica: 95% Algodón, 5% Elastán
 - Diseño estructurado de 6 paneles
+- Tipo de fábrica: 95% Algodón, 5% Elastán
 - Bordado en 3D en el centro del frente
 - Telas con spandex
 

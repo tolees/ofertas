@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Instrucciones de cuidado: lavable a máquina
+- Número de modelo: L70W
 - Composición: 67 por ciento algodón 32 por ciento lyocell 1 por ciento elastano
+- Apertura de pierna normal
+- Instrucciones de cuidado: lavable a máquina
+- Ajuste relajado en muslos y rodillas
 - Jeans Pantalones Largos
 - Costuras doradas
 - Cierre: cremallera y botón
-- Número de modelo: L70W
-- Ajuste relajado en muslos y rodillas
-- Apertura de pierna normal
 - Ajuste: recto relajado
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

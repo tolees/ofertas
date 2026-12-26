@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Parte superior sintética para un control preciso del balón.
 - Suela diseñada para una tracción óptima en superficies interiores.
+- Parte superior sintética para un control preciso del balón.
 - El diseño liviano promueve la velocidad y la agilidad.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

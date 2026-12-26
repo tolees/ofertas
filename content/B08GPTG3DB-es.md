@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- suela: goma
+- Material exterior: piel
 - material interior: sintético
 - cordones
-- Material exterior: piel
+- suela: goma
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08GPTG3DB{{</world>}}

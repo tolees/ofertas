@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Artículo : Camisa
 - Manga : Manga corta
-- Cuello : Cuello cubano
 - Cierre : Cierre de botones
 - Corte : Corte relaxed
+- Cuello : Cuello cubano
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D1C33S6K{{</world>}}

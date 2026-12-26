@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - 99 % algodón, 1 % elastano
-- Detalles de cinco bolsillos
 - Corte recto en la pierna
+- Detalles de cinco bolsillos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DTJB6WZM{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Ring Videotimbre 2K con batería Battery Video Doorbell 2K última gen. | Videotimbre inalámbrico Retinal 2K Zoom 6x Comunicación bidireccional Prueba gratuita de 30 días de suscripción Ring'
-date: 2026-12-20 12:00:30
+date: 2026-12-25 08:41:34
 image: 'https://m.media-amazon.com/images/I/21-hRAed5mL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FHJ91JY5/?tag=tolees-21'
 descuento: '50.01'
-average: '51.913076923076901'
+average: '51.775714285714265'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'CeraVe Fluido Protector Invisible Hidratante SPF50 UVB + UVA 50 ml | Alta protección UVA y UVB en fórmula ligera que fortalece la barrera y sella la hidratación.'
-date: 2026-12-24 17:43:29
+date: 2026-12-25 21:56:22
 image: 'https://m.media-amazon.com/images/I/317bYknQmGL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0G1NHVHPF/?tag=tolees-21'
 descuento: '54.27'
-average: '10.959655172413791'
+average: '10.916451612903224'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

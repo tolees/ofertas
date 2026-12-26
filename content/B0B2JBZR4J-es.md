@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Gráfico de Helly Hansen Nord en el pecho
-- Tejido mezcla de algodón y poliéster
-- Cuello redondo
 - Artículos entregados: 1x Sudadera Helly Hansen Womens W Nord Graphic - Sudadera con capucha Ocean XS
+- Gráfico de Helly Hansen Nord en el pecho
+- Cuello redondo
+- Tejido mezcla de algodón y poliéster
 - RIB - dobladillo inferior/puños
 
 [🛒 Comprar!!!]({{< param buyurl >}})

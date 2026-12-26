@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Acoplamiento universal con Aqua Stop
 - Diámetro de 34 pulgadas
+- Acoplamiento universal con Aqua Stop
 - Con 10 m de manguera PrimoFlex
 - Conexión de grifos G34
 - Un acoplamiento de mangueras universales

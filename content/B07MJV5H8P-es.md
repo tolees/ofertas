@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Logo DC bordado en la parte delantera
-- DC Shoes es un nombre de marca reconocido
-- X-fit flexfit
 - Visera curva
+- X-fit flexfit
+- DC Shoes es un nombre de marca reconocido
 - Tipo de fábrica: 98% Algodón, 2% Elastano
 
 [🛒 Aquí!!!]({{< param buyurl >}})

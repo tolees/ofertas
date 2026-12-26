@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Composición: 100% algodón
 - Ajuste: corte regular
+- Camiseta informal
 - Color: negro
 - Instrucciones de cuidado: lavable a máquina
-- Camiseta informal
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C9TNHHM8{{</world>}}

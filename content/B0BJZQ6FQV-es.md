@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bolsillo de seguridad exterior en la espalda
 - Forro interior con bolsillos adicionales
+- Bolsillo de seguridad exterior en la espalda
 - Mochila con un compartimento principal con cremallera y solapa magnética
 - Dimensiones: 21,5 x 26 x 12cm
 - Asa y correas ajustables y extraíbles

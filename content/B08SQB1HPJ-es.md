@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tela transpirable
 - Comodidad de uso agradable
+- Tela transpirable
 - Tirantes ajustables en la parte delantera
 - Soporte medio
 

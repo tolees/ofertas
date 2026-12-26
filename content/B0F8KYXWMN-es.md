@@ -29,11 +29,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Mangas : Sisa en disminución
-- Modo de vida : Tradicional
 - Cuello : Cuello redondo
-- Estampado : Estampa en la parte delantera del producto, Estampado con pigmentos para un acabado delicado en los tejidos más ligeros
-- Manga : Manga corta
 - Artículo : Camiseta
+- Manga : Manga corta
+- Estampado : Estampa en la parte delantera del producto, Estampado con pigmentos para un acabado delicado en los tejidos más ligeros
+- Modo de vida : Tradicional
 - Corte : Corte relaxed
 
 [🛒 Aquí!!!]({{< param buyurl >}})

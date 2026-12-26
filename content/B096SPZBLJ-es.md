@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Futbol Sala
-- Cordones
-- 65% Piel sintética + 35% Textil
-- Lima
 - Lavar en frío, no usar secadora
+- Futbol Sala
+- Lima
+- 65% Piel sintética + 35% Textil
+- Cordones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B096SPZBLJ{{</world>}}

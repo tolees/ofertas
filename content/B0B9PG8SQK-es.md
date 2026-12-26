@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Características: trabillas para cinturón
-- Tela: elástica, softshell en 4 direcciones
-- Bolsillo: bolsillos para las manos
 - Artículos entregados: 1 x Helly Hansen Brono Softshell Shorts - Short Pebble M
+- Tela: elástica, softshell en 4 direcciones
+- Características: trabillas para cinturón
 - Obra de arte - Logotipo de impresión HH
+- Bolsillo: bolsillos para las manos
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0B9PG8SQK{{</world>}}

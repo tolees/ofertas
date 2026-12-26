@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Exterior de ante
+- Ojetera de diseño actualizado
 - Logotipo PUMA n.º 1 en la lengüeta
 - Cierre de cordones para un ajuste perfecto
+- Exterior de ante
 - Cuello acolchado y pespunteado
-- Ojetera de diseño actualizado
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DS426SG3{{</world>}}

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Stand up collar
-- An original look
 - Provides comfort
-- Zip closure
+- An original look
+- Stand up collar
 - Padded and quilted
+- Zip closure
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D9MFC5VT{{</world>}}

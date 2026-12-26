@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Montura para Micro Cuatro Tercios
 - Campo de visión en diagonal de 180 grados en sensores de formato completo (formato 24 x 36mm)
+- Recubrimiento de alta calidad anti-reflexión NCS de nanocristales
 - Enfoque manual
 - Incluye parasol extraíble
-- Recubrimiento de alta calidad anti-reflexión NCS de nanocristales
-- Montura para Micro Cuatro Tercios
 - Ultra gran angular para cámaras con sensor Full Frame, Ojo de pez
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

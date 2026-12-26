@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Manga: Larga
+- Largo: Midi
 - Cuello: Redondo
 - Fit: Regular
-- Desigual
-- Largo: Midi
 - Estampado floral
-- Manga: Larga
+- Desigual
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DW9H6RD4{{</world>}}

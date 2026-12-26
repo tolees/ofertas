@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Sarga de algodón elástico
-- Dos bolsillos ribeteados en diagonal en la cintura
-- Cierre de cremallera con botón
-- Cinta distintiva en la cadera
 - Pequeño bolsillo delantero
+- Sarga de algodón elástico
+- Cierre de cremallera con botón
+- Dos bolsillos ribeteados en diagonal en la cintura
+- Cinta distintiva en la cadera
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F4KKHQ9M{{</world>}}

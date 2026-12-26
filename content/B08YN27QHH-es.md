@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Longitud del collar: 61 cm
-- Cierre: mosquetón
 - Decorada con logotipo de Tommy Hilfiger esmaltado
-- Material: Acero inoxidable
 - Collar con placa para hombre de Tommy Hilfiger
+- Cierre: mosquetón
+- Longitud del collar: 61 cm
+- Material: Acero inoxidable
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08YN27QHH{{</world>}}

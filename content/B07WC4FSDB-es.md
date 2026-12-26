@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Nike dry fabric
+- Ribbed crewneck
 - Regular fit
 - Tipo de deporte: fútbol
-- Ribbed crewneck
-- Nike dry fabric
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07WC4FSDB{{</world>}}

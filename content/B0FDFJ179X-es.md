@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Adecuada para uso diario
-- Zapatilla deportiva
 - Cierre con cordones
+- Zapatilla deportiva
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FDFJ179X{{</world>}}

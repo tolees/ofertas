@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Plantilla textil
 - Suela de goma
-- Empeine de ante y material sintético
 - Logotipos de adidas
 - Horma clásica
+- Empeine de ante y material sintético
 - Cordones
 
 [🛒 Visítala!!!]({{< param buyurl >}})

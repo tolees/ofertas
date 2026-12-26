@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cierre de cremallera de plástico
 - Marca: impresión de pantalla de alta densidad en el centro frontal
+- Cierre de cremallera de plástico
 - Material: poliéster
 - __Visor:__ Semi-curved bill
 

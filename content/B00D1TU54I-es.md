@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- La mejor funcionalidad: La bujía de encendido de la gama estándar garantiza un funcionamiento suave, tanto a bajo como a alto régimen.
 - Calidad excepcional: La línea de productos Yellow Box es una gama estándar con una variedad de bujías que se ajustan al equipo original.
-- Disipación óptima del calor: Las roscas laminadas en frío con revestimiento resistente a la corrosión son especialmente robustas y disipan perfectamente el calor.
 - Nota: Siga las instrucciones de instalación.
+- Disipación óptima del calor: Las roscas laminadas en frío con revestimiento resistente a la corrosión son especialmente robustas y disipan perfectamente el calor.
+- La mejor funcionalidad: La bujía de encendido de la gama estándar garantiza un funcionamiento suave, tanto a bajo como a alto régimen.
 - Contenido del envío: 1 bujía NGK BR7HS
 
 [🛒 Comprar!!!]({{< param buyurl >}})

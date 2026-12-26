@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Lavar a máquina
-- Sujetador triangular acolchado
 - Colección Lovely Cotton
+- Sujetador triangular acolchado
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FDB9GTQ5{{</world>}}

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tejido diseñado y parte superior sintética con cordones frontales
 - Altura del tacón: 1 1/4 pulgadas
 - Suela de tracción flexible
+- Tejido diseñado y parte superior sintética con cordones frontales
 - Amortiguación de espuma de vapor ultraligera
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

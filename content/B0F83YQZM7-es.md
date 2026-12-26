@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Corte: estándar
+- Material principal: felpa francesa
 - Cremallera inversa
 - Largo: estándar
-- Material principal: felpa francesa
-- Corte: estándar
 - Bolsillos: laterales
 
 [🛒 Visítala!!!]({{< param buyurl >}})

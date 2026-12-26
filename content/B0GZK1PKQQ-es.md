@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Fórmula hidratante
-- La siguiente información se aplica a cada unidad del paquete
 - Fácil aplicación
+- La siguiente información se aplica a cada unidad del paquete
+- Fórmula hidratante
 - Efecto refrescante
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

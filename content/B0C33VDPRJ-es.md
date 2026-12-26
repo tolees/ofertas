@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Puma Logotipo de gato en la parte trasera del talón en la suela
 - Puma Logotipo n.º 2 en el lateral
 - Suela de goma para mayor agarre
-- Puma Logotipo de gato en la parte trasera del talón en la suela
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C33VDPRJ{{</world>}}

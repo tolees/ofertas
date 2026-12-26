@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Plantilla Cloudfoam Comfort
-- Forro textil
 - Empeine de malla
+- Forro textil
 - Horma clásica
+- Plantilla Cloudfoam Comfort
 - Forro textil
 - Suela sintética
 

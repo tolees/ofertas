@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Delineador deslizante para un look de duración
 - Crea una película elástica
 - Para definir y exaltar los ojos
+- Delineador deslizante para un look de duración
 - Resistente al agua
 - Proporciona un alto impacto de color
 

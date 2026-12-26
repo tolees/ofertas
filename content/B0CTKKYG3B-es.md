@@ -1,8 +1,8 @@
 ---
 layout: post
 title: 'DANISH ENDURANCE Gorro Beanie con Forro Polar Verde One size | Gorro Beanie con Forro Polar Suave Elástico y Reciclado para Frío y Deportes de Invierno Unisex'
-date: 2026-11-07 13:00:26
-image: 'https://m.media-amazon.com/images/I/51n1ZEPEECL._SL500_._SL400_.jpg'
+date: 2026-12-25 11:06:12
+image: 'https://m.media-amazon.com/images/I/41j5iwYdN0L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'

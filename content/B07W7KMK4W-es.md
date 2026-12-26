@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Logitech G G413 TKL SE Teclado Mecánico Gaming | Teclado Compacto Retroiluminado Interruptores Mecánicos Táctiles Anti-Ghosting Windows macOS QWERTY Español - Negro'
-date: 2026-12-23 07:06:52
+date: 2026-12-24 20:41:47
 image: 'https://m.media-amazon.com/images/I/31P2UYfjn1L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B07W7KMK4W-es Logitech G G413 TKL SE Teclado Mecánico Gaming | Teclado...'
 sku: 'B07W7KMK4W-es'
 tags: [ '🇪🇸', ]
-actualPrice: 37.11 EUR
+actualPrice: 37.99 EUR
 currency: EUR
-price: 37.11
+price: 37.99
 comparePrice: 69.99 EUR
 prodname: 'Logitech G G413 TKL SE Teclado Mecánico Gaming | Teclado Compacto Retroiluminado Interruptores Mecánicos Táctiles Anti-Ghosting Windows macOS QWERTY Español - Negro'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07W7KMK4W/?tag=tolees-21'
-descuento: '46.98'
-average: '51.318928571428494'
+descuento: '45.72'
+average: '51.16211764705875'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

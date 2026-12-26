@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Pantalones de la marca VERO MODA
 - Adecuado para todo el año
+- Pantalones de la marca VERO MODA
 - Fabricado con materiales sostenibles
 - Diseño ligero y transpirable
 

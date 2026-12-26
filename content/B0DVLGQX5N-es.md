@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Mellerware - Freidora sin aceite Crunchy Plus 5.5L 1500W | 11 Menús Predefinidos | Capacidad para 3-5 raciones | Temporizador Programable | Pantalla para controlar la temperatura | Air Fryer 80-200º'
-date: 2026-11-04 19:45:43
+date: 2026-12-25 10:57:19
 image: 'https://m.media-amazon.com/images/I/418nev0AuwL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

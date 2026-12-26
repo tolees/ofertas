@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - 0.81kg peso x 18.5L volumen
-- 100% Poliamida
-- 29 altura x 41 ancho x 16 profundidad cm
 - Bolsa de trabajo con bandolera amovible
+- 100% Poliamida
 - Hidrófugo
+- 29 altura x 41 ancho x 16 profundidad cm
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B083YF46KJ{{</world>}}

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Dazzling stacked rhinestone outline graphic adds standout shine
 - El ajuste regular se combina fácilmente con jeans, joggers o pantalones cortos
 - Hecho de 100% algodón para una sensación suave y transpirable
 - Elevates casual looks with a audaz, stylish edge
+- Dazzling stacked rhinestone outline graphic adds standout shine
 - Diseño clásico de cuello redondo para un uso diario sin tiempo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Parte superior de malla para mayor transpirabilidad.
 - Parte delantera del pie flexible para mayor comodidad.
 - Entresuela de espuma para amortiguación
 - Estructura diseñada para ofrecer un ajuste cómodo y un soporte efectivo durante el uso diario, actividades deportivas o tiempo libre.
-- Parte superior de malla para mayor transpirabilidad.
 - El reconocible estilo NIKE combinado con materiales de calidad diseñados para garantizar durabilidad, ligereza y rendimiento a lo largo del tiempo.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

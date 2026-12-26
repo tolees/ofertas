@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Formstrip de PUMA en el lateral interior y exterior
-- Exterior de piel sintética
-- Detalles de la marca PUMA en el exterior, el talón y la lengüeta
-- Entresuela de goma
 - Suela de goma
+- Detalles de la marca PUMA en el exterior, el talón y la lengüeta
+- Exterior de piel sintética
+- Formstrip de PUMA en el lateral interior y exterior
+- Entresuela de goma
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C2QMM9B3{{</world>}}

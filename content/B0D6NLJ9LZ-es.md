@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ligeras y transpirables
 - Diseño relajado y veraniego
+- Ligeras y transpirables
 - Adecuadas para llevar a diario
 
 [🛒 Comprar!!!]({{< param buyurl >}})

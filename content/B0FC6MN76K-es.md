@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Welt pockets
-- Flexible waistband for added stretch and extra comfort
 - Refined chino pant with water- repellent, stain-proof, no-iron technology
-- Slim fit
 - Wrinkle-free stretch cotton fabric with water- and stain-repellent protection
+- Flexible waistband for added stretch and extra comfort
+- Welt pockets
+- Slim fit
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FC6MN76K{{</world>}}

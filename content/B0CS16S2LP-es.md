@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Capucha con visera, alzada por delante y con cordón ajustable por dentro
-- Cremallera bidireccional, panel cortavientos y cierre de botones a presión oculto
-- Bolsillo y trabilla en el interior
 - Bolsillos con solapa en el pecho y en la cintura, botones a presión ocultos
+- Cremallera bidireccional, panel cortavientos y cierre de botones a presión oculto
+- Capucha con visera, alzada por delante y con cordón ajustable por dentro
+- Bolsillo y trabilla en el interior
 - Cintura ajustable con cordón en el interior
 
 [🛒 Visítala!!!]({{< param buyurl >}})

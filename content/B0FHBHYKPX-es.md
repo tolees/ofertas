@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Alta calidad
 - Libertad de movimiento
+- Alta calidad
 - Corte perfecto
 - Cómodo
 

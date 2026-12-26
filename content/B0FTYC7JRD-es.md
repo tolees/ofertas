@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- PARA TODO TIPO DE CABELLO: Un protector térmico suavizante ideal para todo tipo de cabello.
-- CABELLO SEDOSO Y PERFUMADO: Brilla sin límites con un cabello irresistiblemente perfumado y sedoso.
 - SUAVIDAD SATINADA: Deja un cabello con un acabado satinado y una definición suave.
-- SÉRUM PROTECTOR TÉRMICO: Taming Elixir Dark Oil de Sebastian Professional es un sérum protector térmico y antiencrespamiento.
 - CABELLO SUAVE Y SIN ENCRESPAMIENTO: Ideal para suavizar, hidratar y dominar el encrespamiento.
+- CABELLO SEDOSO Y PERFUMADO: Brilla sin límites con un cabello irresistiblemente perfumado y sedoso.
+- PARA TODO TIPO DE CABELLO: Un protector térmico suavizante ideal para todo tipo de cabello.
+- SÉRUM PROTECTOR TÉRMICO: Taming Elixir Dark Oil de Sebastian Professional es un sérum protector térmico y antiencrespamiento.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FTYC7JRD{{</world>}}

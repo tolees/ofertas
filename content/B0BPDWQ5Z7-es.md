@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Horma clásica
 - Forro textil
+- Parte superior de piel sintética
+- Horma clásica
 - Suela de goma
 - Mediasuela con amortiguación para una pisada más cómoda
-- Parte superior de piel sintética
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BPDWQ5Z7{{</world>}}

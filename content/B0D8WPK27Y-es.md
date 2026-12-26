@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- An original look
-- Side pockets
-- Zip & button closure
-- Provides comfort
 - Back welt pockets
+- Zip & button closure
+- Side pockets
+- Provides comfort
+- An original look
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D8WPK27Y{{</world>}}

@@ -31,8 +31,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - FÓRMULA CON EXCELENTE LAVABILIDAD: las témperas se eliminan fácilmente de la piel y las telas
 - JUEGO DE TEMPERATURAS ULTRA LAVABLES: témperas lavables en botes resellables de 5ml/cada uno, pincel y bandeja para mezclar los colores
 - INFORMACIÓN ÚTIL: a partir de 4 años; los botes se pueden cargar con las témperas de Crayola
-- CREATIVIDAD Y DIVERSIÓN: excelente para cualquier proyecto creativo en el hogar y la escuela
 - COLORES BRILLANTES: 12 colores clásicos intensos y vivos surtidos, aplicación homogénea y excelente cobertura
+- CREATIVIDAD Y DIVERSIÓN: excelente para cualquier proyecto creativo en el hogar y la escuela
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B01NBYC1IW{{</world>}}

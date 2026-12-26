@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bolsillo canguro y manga larga
-- Material muy cómodo, ligero, de secado rápido y duradero
 - Ajuste regular
+- Material muy cómodo, ligero, de secado rápido y duradero
+- Bolsillo canguro y manga larga
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DJDFN69K{{</world>}}

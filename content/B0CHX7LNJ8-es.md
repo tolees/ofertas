@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Parte superior de cuero
 - Tobillo acolchado
 - Etiqueta tejida en la lengüeta
-- Parte superior de cuero
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CHX7LNJ8{{</world>}}

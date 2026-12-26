@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Diseño ligero de tenis sin cordones
-- Entresuela visible con amortiguación de aire
 - Malla transpirable y parte sintética
 - Plantilla acolchada y cómoda
 - Parte delantera elástica con cordones y correa de velcro
+- Entresuela visible con amortiguación de aire
 - Suela de tracción flexible
 
 [🛒 Aquí!!!]({{< param buyurl >}})

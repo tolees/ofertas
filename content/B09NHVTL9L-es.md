@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Plantilla de EVA
-- Suela de goma
-- Forro textil
-- Parte superior de piel sintética
-- Diseño acolchado
 - Horma clásica
+- Suela de goma
+- Parte superior de piel sintética
+- Plantilla de EVA
+- Forro textil
+- Diseño acolchado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09NHVTL9L{{</world>}}

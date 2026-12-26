@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- MARINO
+- V-26
+- ANCHO
 - MUJER
 - SANDALIAS PLANAS
-- ANCHO
-- V-26
+- MARINO
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FNY3MJQK{{</world>}}

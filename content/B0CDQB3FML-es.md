@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Forro sintético
 - El empeine contiene al menos un 50% de material reciclado
 - Empeine sintético
 - Cierre de cordones
-- Forro sintético
-- Horma clásica
 - Suela de goma
+- Horma clásica
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CDQB3FML{{</world>}}

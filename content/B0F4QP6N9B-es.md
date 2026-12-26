@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Forro polar de mezcla de algodón
-- Bolsillo tipo canguro
 - Puños y dobladillo de punto acanalado
+- Bolsillo tipo canguro
 - Cuello con capucha y cordón
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- AEROREADY
+- Fiel a la talla
 - 86% poliéster (reciclado) / 14% elastán
 - Detalles reflectantes
-- Fiel a la talla
+- AEROREADY
 - Tecnología transpirable
 
 [🛒 Visítala!!!]({{< param buyurl >}})

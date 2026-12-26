@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre: de cremallera y botón
-- Desigual
-- Grandes bolsillos en las perneras
-- Fit: Cargo
-- Bolsillos laterales
 - Color: Liso
+- Cierre: de cremallera y botón
+- Fit: Cargo
+- Grandes bolsillos en las perneras
+- Bolsillos laterales
+- Desigual
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DW9GYJYH{{</world>}}

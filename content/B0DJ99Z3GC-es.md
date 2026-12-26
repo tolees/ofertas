@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- De perfil bajo
 - Ofrecen comodidad y rendimiento
+- De perfil bajo
 - Detalles distintivos de la marca
 
 [🛒 Aquí!!!]({{< param buyurl >}})

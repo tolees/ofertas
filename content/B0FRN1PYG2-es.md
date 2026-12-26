@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre de cordones
-- Horma clásica
 - Forro textil
+- Horma clásica
+- Cierre de cordones
 - Empeine textil
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Omini Kappa
 - Máxima comodidad para el juego
+- Omini Kappa
 - Pantalón con bolsillos
 - Pantalones cortos de tenis
 

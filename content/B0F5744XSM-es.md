@@ -29,12 +29,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - 100% poliéster (reciclado)
-- Corte clásico con talle medio
-- Pantalón con puños elásticos
-- Cintura elástica con cordón
-- Cierre de cremallera y cuello alzado
 - Cintura elástica con cordón
 - CLIMACOOL
+- Pantalón con puños elásticos
+- Cierre de cremallera y cuello alzado
+- Cintura elástica con cordón
+- Corte clásico con talle medio
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F5744XSM{{</world>}}

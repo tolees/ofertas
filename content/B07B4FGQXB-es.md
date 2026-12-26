@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Idioma español
 - Duración 20 min
+- Idioma español
 - De 3 a 5 jugadores
 - Para mayores de 8 años
 

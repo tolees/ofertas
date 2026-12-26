@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- ámbar
 - Cilantro, Menta
+- ámbar
 - Lavanda
 
 [🛒 Comprar!!!]({{< param buyurl >}})

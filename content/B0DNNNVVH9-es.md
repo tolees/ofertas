@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Acabado con un sutil logotipo en el pecho
 - Esta es la camiseta esencial en su máxima expresión
 - Una silueta cuadrada con hombros caídos
+- Acabado con un sutil logotipo en el pecho
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DNNNVVH9{{</world>}}

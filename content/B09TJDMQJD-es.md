@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tejido: Tejido reciclado, elástico, suave y resistente al cloro
-- Acolchado: Almohadillas extraíbles
 - Tirantes: tirantes ajustables con lazada
+- Acolchado: Almohadillas extraíbles
+- Tejido: Tejido reciclado, elástico, suave y resistente al cloro
 - Sujeción: sujeción baja
 - Diseño: diseño de triángulo
 

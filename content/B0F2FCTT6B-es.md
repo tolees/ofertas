@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cordones
-- Plantilla textil
-- Plantilla de espuma con memoria
-- Suela de goma
 - Horma clásica
 - Empeine de material sintético
+- Cordones
+- Suela de goma
+- Plantilla textil
+- Plantilla de espuma con memoria
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F2FCTT6B{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Monster High Clawdeen Wolf Muñeca con Cachorro Lobo | Hombre Lobo en Chaqueta Morada y Falda Peluda con Mascota Luna y 7 Accesorios como Libro Croissant y Bolso JHK30'
-date: 2026-12-23 17:01:37
+date: 2026-12-25 02:16:25
 image: 'https://m.media-amazon.com/images/I/41+oD+TEEfL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FDH1BBCK/?tag=tolees-21'
 descuento: '57.16'
-average: '20.442857142857143'
+average: '20.079333333333334'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Logo serigrafiado en la pierna izquierda
+- Cintura: cintura totalmente elástica con cordón de ajuste
 - Tejido Repreve elástico en 4 direcciones, fabricado a base de botellas de plástico
 - Corte: Corte de longitud media
-- Cintura: cintura totalmente elástica con cordón de ajuste
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B083TMY92Y{{</world>}}

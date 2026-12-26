@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Material: Sintético
-- Tipo de tacón: Plano
-- Parte superior de material sintético y tela
-- Material de la suela: Goma
-- Cordones elásticos con correa de velcro
 - Mediasuela de EVA ligera
+- Parte superior de material sintético y tela
+- Tipo de tacón: Plano
+- Material: Sintético
+- Cordones elásticos con correa de velcro
+- Material de la suela: Goma
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0827WLPVL{{</world>}}

@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Patillas regulables para un ajuste perfecto
 - Fabricado con acetato duradero y cómodo
-- La montura RXable permite el uso de lentes graduadas
 - Diseñado en forma aviator para un aspecto clásico
 - Tamaño grande y ajuste global
+- La montura RXable permite el uso de lentes graduadas
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CR6XSCM3{{</world>}}

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre de cordones para un ajuste perfecto
 - Exterior de ante
 - Ojetera de diseño actualizado
-- Logotipo PUMA n.º 1 en la lengüeta
 - Cuello acolchado y pespunteado
+- Cierre de cordones para un ajuste perfecto
+- Logotipo PUMA n.º 1 en la lengüeta
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DS49CLTL{{</world>}}

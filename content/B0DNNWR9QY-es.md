@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Estilo de 5 bolsillos
 - Con trabillas para el cinturón
+- Estilo de 5 bolsillos
 - Detalles distintivos de la marca
 
 [🛒 Comprar!!!]({{< param buyurl >}})

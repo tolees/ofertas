@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Desechable
 - Roller
 - Pegamento
+- Desechable
 - Permanente
 
 [🛒 Aquí!!!]({{< param buyurl >}})

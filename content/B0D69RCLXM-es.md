@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Parte superior de piel
 - Suela de goma muy resistente a la abrasión Forro textil
+- Parte superior de piel
 - Entresuela de EVA
 - Cierre con cordón
 

@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Un grande bolsillo canguro
-- Cuello con capucha
 - Ajuste regular
+- Cuello con capucha
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B082L8CQD8{{</world>}}

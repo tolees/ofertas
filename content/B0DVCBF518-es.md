@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Desigual
-- Confeccionado con materiales sostenibles
 - Largo: Largo
-- Combinación de colores
-- Colección AW25
 - Cintura elástica
+- Desigual
+- Colección AW25
+- Combinación de colores
+- Confeccionado con materiales sostenibles
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DVCBF518{{</world>}}

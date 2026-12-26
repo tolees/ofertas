@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Composición: 80% algodón, 20% poliéster
-- Corte: normal
 - Tipo de estiramiento: no elástico
-- Sudadera
 - Instrucciones de cuidado: lavable a máquina
+- Corte: normal
+- Composición: 80% algodón, 20% poliéster
+- Sudadera
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DQYCPG27{{</world>}}

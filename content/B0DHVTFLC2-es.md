@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Refuerzo de goma en el talón
-- Amortiguación LIGHTMOTION
 - Suela de goma Adiwear
 - Forro textil
 - Empeine sintético y textil
+- Refuerzo de goma en el talón
+- Amortiguación LIGHTMOTION
 - Horma clásica
 
 [🛒 Visítala!!!]({{< param buyurl >}})

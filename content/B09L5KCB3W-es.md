@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Líneas verticales anchas en el talón
-- Suela y suela de goma
 - Parte de cuero con empeine perforado
+- Suela y suela de goma
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B09L5KCB3W{{</world>}}

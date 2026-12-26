@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Parte superior sintética
 - Cierre de encaje
 - Silueta de bota baja
 - Solapa del talón de ante
+- Parte superior sintética
 - Perforación en la puntera
 
 [🛒 Aquí!!!]({{< param buyurl >}})

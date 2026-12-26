@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Abre y revela el slime de Salsa para descubrir al tercer personaje
-- Deja caer la hamburguesa en el agua y activa la revelación de forma efervescente
-- Descubre 8 figuras espeluznantes y misteriosas en 9 compuestos asquerosos en tu menú Super Cubo; hay cuatro formas de revelar todas las figuras; incluye una bolsita de salsa apestosa
 - Aplasta y rompe las Patatas crujientes, la mazorca de maíz y la alita de pollo y observa como sale el slime para revelar otro personaje
+- Deja caer la hamburguesa en el agua y activa la revelación de forma efervescente
+- Abre y revela el slime de Salsa para descubrir al tercer personaje
+- Descubre 8 figuras espeluznantes y misteriosas en 9 compuestos asquerosos en tu menú Super Cubo; hay cuatro formas de revelar todas las figuras; incluye una bolsita de salsa apestosa
 - Retira la tapa y abre el batido mohoso y el helado mohoso para descubrir la figura en su interior
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

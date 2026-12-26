@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tamaño: 200 ml
 - aloe vera gel puro al 100%
+- Tamaño: 200 ml
 - los mejores productos para el cuidado y la salud personal.
 - Marca: ESI
 

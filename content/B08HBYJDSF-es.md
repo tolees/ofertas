@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Ajuste de cuña con tacón oculto de 2,5 cm.
 - Zapatillas con plantilla de espuma viscoelástica transpirable y cómoda.
 - Entresuela acolchada de aire visible Skech-Air.
-- Ajuste de cuña con tacón oculto de 2,5 cm.
 - Empeine perforado de piel sintética suave “durabuck”.
 - Suela de tracción de goma flexible.
 

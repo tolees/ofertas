@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Puños y dobladillo elásticos
 - Tecnología transpirable AEROREADY
-- 100% poliéster (reciclado)
-- Corte entallado
 - Puños y dobladillo elásticos
+- Puños y dobladillo elásticos
+- 100% poliéster (reciclado)
 - Bolsillos frontales de ojal
+- Corte entallado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09T6TJ9DP{{</world>}}

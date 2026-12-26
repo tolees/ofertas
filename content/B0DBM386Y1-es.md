@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Bolsillos delanteros y traseros
-- Cintura elástica
 - Tobillos acanalados para un aspecto clásico que resalta tus zapatillas
+- Cintura elástica
 - Tejido de forro polar cepillado para una sensación suave y sedosa
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

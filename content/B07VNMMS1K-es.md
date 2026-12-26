@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Aberturas laterales
 - Cuello redondo
-- Manga corta
 - Una mirada original
+- Manga corta
+- Aberturas laterales
 - Proporciona comodidad
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

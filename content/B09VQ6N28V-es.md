@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Camisetas versátiles para cualquier ocasión
-- Ideal para combinar con vaqueros o pantalones cortos.
 - Hecho de materiales suaves y duraderos.
+- Camisetas versátiles para cualquier ocasión
 - Cómodo cuello redondo.
+- Ideal para combinar con vaqueros o pantalones cortos.
 - Disponible en varios colores y diseños
 
 [🛒 Aquí!!!]({{< param buyurl >}})

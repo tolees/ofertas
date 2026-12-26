@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Leggings || Longitud: Normal || altura de la cintura: Talla Grande
-- Descubre todas las marcas de EMP!
-- Leggins con las siguientes características:
-- Básicos, Ropa de Calle
 - Ajuste : Estrechos
+- Leggins con las siguientes características:
+- Leggings || Longitud: Normal || altura de la cintura: Talla Grande
+- Básicos, Ropa de Calle
+- Descubre todas las marcas de EMP!
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07PBYX5B3{{</world>}}

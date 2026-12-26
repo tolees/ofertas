@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'adidas Unisex adulto 3S Linear Halfcrew Cushioned 3 Pair Pack Socks White/Black 37-40'
-date: 2026-12-24 00:18:36
+date: 2026-12-25 23:49:49
 image: 'https://m.media-amazon.com/images/I/31J6NGhzygL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BP2QZLH7/?tag=tolees-21'
 descuento: '35.60'
-average: '6.7316666666666665'
+average: '6.6899999999999995'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Evitar exposición prolongada al sol. Aplicar antes de la exposición solar, renovando generosamente.
-- Aceite Invisible Cell Protect SPF50+ que protege la piel del daño solar a nivel celular con una sensación de aceite seco ultrasensorial. Para el rostro, el cuerpo y las puntas del cabello.
 - Protección solar alta: UVA+ UVB + UVA LARGA. Piel nutrida y radiante. Acabado ligero. Absorción inmediata.
+- Aceite Invisible Cell Protect SPF50+ que protege la piel del daño solar a nivel celular con una sensación de aceite seco ultrasensorial. Para el rostro, el cuerpo y las puntas del cabello.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CW86GGNX{{</world>}}

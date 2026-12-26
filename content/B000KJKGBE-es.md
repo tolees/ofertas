@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tiras transparentes de refuerzo de agujeros
-- Las tiras adhesivas miden 105 x 15 mm y están fabricadas en Alemania
-- Están fabricados con una película dura
 - Fácil de quitar gracias a la innovadora cubierta adhesiva
+- Están fabricados con una película dura
+- Las tiras adhesivas miden 105 x 15 mm y están fabricadas en Alemania
+- Tiras transparentes de refuerzo de agujeros
 - Ideal para reforzar los bordes de los documentos
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Corte normal
 - Tejido: tejido ligero con caída mezcla de viscosa poliéster
-- Cuello con escote redondo abierto y serigrafía en parte delantera
-- Clásico
 - Cómodo
+- Corte normal
+- Clásico
+- Cuello con escote redondo abierto y serigrafía en parte delantera
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0825Q4BTY{{</world>}}

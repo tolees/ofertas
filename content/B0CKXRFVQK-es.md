@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Horma clásica
 - Empeine textil y sintético
 - Forro textil
-- Horma clásica
 - Cierre de cordones
 - Forro textil
 

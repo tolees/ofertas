@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Puntera Adituff
 - Diseño transpirable
-- Cierre de cordones
-- Empeine de piel sintética y malla
 - Horma clásica
+- Empeine de piel sintética y malla
+- Cierre de cordones
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZ13VH5F{{</world>}}

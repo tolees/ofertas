@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Roller punta de bola
-- Visor de tinta
 - Con capuchón
 - No recargable
+- Visor de tinta
 - Tinta Líquida
+- Roller punta de bola
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B000SHP8UW{{</world>}}

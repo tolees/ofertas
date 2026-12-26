@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Polo
 - Composición: 100% algodón
+- Polo
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FH2PYY53{{</world>}}

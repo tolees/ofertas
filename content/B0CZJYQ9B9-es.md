@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - 56% poliéster (reciclado), 40% algodón, 3% elastano, 1% poliamida (reciclada)
-- Media caña
 - Tres pares por paquete
+- Media caña
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZJYQ9B9{{</world>}}

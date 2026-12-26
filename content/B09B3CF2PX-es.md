@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Con certificación Öko-Tex Standard 100, número de prueba: 14.0.49629
+- Corte especial hasta 10 XL
 - Piqué, estructura fina transpirable, muy agradable
 - Ajuste cómodo JP1880
-- Corte especial hasta 10 XL
 - Cuello de polo deportivo
 
 [🛒 Visítala!!!]({{< param buyurl >}})

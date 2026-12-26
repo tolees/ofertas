@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Entresuela de EVA
 - Suela de goma sólida
+- Entresuela de EVA
 - Altura del cuello de corte bajo para una ligereza
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

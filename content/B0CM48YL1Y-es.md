@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bragueta con cremallera
-- Tejido de algodón ultraelástico para una máxima flexibilidad y comodidad
 - Pantalones chinos refinados con tecnología Smart 360 Flex
-- Slim Tapered fit
-- Crafted Khaki Slim Tapered
 - Cuenta con un bolsillo de seguridad con cremallera oculto y un compartimento para monedas
+- Crafted Khaki Slim Tapered
+- Tejido de algodón ultraelástico para una máxima flexibilidad y comodidad
+- Bragueta con cremallera
+- Slim Tapered fit
 - Cintura elástica Flex Comfort Waistband para una mayor elasticidad
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

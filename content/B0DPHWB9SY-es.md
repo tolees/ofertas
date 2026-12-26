@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Con un estilo casual
 - Logotipo de la marca en el pecho
 - Tejido ligero y suave
+- Con un estilo casual
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DPHWB9SY{{</world>}}

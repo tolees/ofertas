@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre de encaje
-- Solapa del talón de ante
 - Perforación en la puntera
 - Parte superior sintética
 - Silueta de bota baja
+- Solapa del talón de ante
+- Cierre de encaje
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B082SDGDHT{{</world>}}

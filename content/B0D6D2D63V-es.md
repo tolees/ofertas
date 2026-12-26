@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Merch para fans y divertido
 - Tu artículo favorito de EMP!
-- Fan merch, Película
-- ¡Un auténtico destacado para tu casa!
 - ¡Funko Pop! con las siguientes características:
+- Fan merch, Película
+- Merch para fans y divertido
+- ¡Un auténtico destacado para tu casa!
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D6D2D63V{{</world>}}

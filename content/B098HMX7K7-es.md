@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Extras: Kordelzug
 - Beinabschluss: weit
+- Gattung: Hose
+- Extras: Kordelzug
 - Ausschnitt: default
 - Futter: default
-- Gattung: Hose
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B098HMX7K7{{</world>}}

@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Envasado en Lituania
-- Conservar en un lugar fresco y seco
 - Aceite de sésamo tostado
+- Conservar en un lugar fresco y seco
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FM3YQGZT{{</world>}}

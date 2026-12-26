@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuello: Redondo
+- Sin mangas
 - Estampado de paisaje marino
 - Desigual
-- Sin mangas
+- Cuello: Redondo
 - Estampado en la parte frontal
 - Fit: Regular
 

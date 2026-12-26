@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Adecuada para el día a día ya sea con unos vaqueros o unos pantalones cortos
 - Contenido: 1x Columbia Camiseta Estampada para Hombre, Rapid Ridge II, Color: Naranja (Tuscan, Heavenly Horizons), Talla: L, Art.: 1934824
-- Camiseta estampada para hombre, Ligera y fresca, Un básico imprescindible para el verano
 - Disponible en una gran variedad de colores modernos
+- Camiseta estampada para hombre, Ligera y fresca, Un básico imprescindible para el verano
 - Diseño del logotipo de Columbia en la espalda con colores vivos
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

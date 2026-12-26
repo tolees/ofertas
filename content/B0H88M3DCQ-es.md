@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Deshumidificador 12L/Día - Deshumificadores Eléctrico con Compresor 3 Modos Silencioso y de Bajo Consumo Drenaje Continuo Depósito 1 8L Temporizador 24H Control Automático de Humedad para Hogar'
-date: 2026-12-23 19:59:27
+date: 2026-12-24 23:03:18
 image: 'https://m.media-amazon.com/images/I/41NN7m3TQrL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

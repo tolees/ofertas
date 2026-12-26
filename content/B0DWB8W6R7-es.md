@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Desigual
-- Manga: Larga
 - Confeccionado con materiales sostenibles
 - Estampado diseñado por Monsieur Christian Lacroix.
 - Cuello: Tortuga
+- Manga: Larga
+- Desigual
 - Color liso
 
 [🛒 Visítala!!!]({{< param buyurl >}})

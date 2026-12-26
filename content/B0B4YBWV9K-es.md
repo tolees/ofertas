@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Helly tech performance
 - Aislamiento soplable sintético
+- Helly tech performance
 - Cremalleras ykk
 - Artículos entregados: 1x Helly-Hansen mens active puffy long jacket - parka nimbus clou s
 - Dobladillo y capucha ajustable

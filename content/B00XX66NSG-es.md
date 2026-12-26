@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Material: poliéster
 - Práctico y cómodo
 - Gorro con pequeño logotipo impreso
-- Material: poliéster
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00XX66NSG{{</world>}}

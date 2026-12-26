@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Capacidad de 4 GB
-- Tarjeta de memoria SD
 - Grado 10
+- Tarjeta de memoria SD
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B008XWZRVE{{</world>}}

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Longitud: 15 m
 - Microtubo de pe 4 x 6 mm
 - Permite distribuir el agua desde una tuberia principal
-- Longitud: 15 m
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00PYJ1D5S{{</world>}}

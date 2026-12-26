@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tamaño: 56 cm de diámetro
-- __Marca: __ Parche de cuero con logotipo.
 - Tela: tela de sarga de algodón
+- __Marca: __ Parche de cuero con logotipo.
 - Visera: Ala curvada
+- Tamaño: 56 cm de diámetro
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FD47HHP4{{</world>}}

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Ajuste regular
+- Logotipo de Nike en la parte delantera
 - Ropa deportiva
 - Tecnología Dri-Fit
-- Logotipo de Nike en la parte delantera
-- Ajuste regular
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07W6YJ2WK{{</world>}}

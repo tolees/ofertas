@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Suela de tracción flexible
-- Parte superior de cuero
 - Skechers Detalle del logotipo
+- Parte superior de cuero
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BYB5J74B{{</world>}}

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bolsillos para las manos con cremallera YKK
-- Solapa delantera interior completa
-- Manga raglán para libertad de movimiento.
-- Dobladillo elástico
 - Puños elásticos
+- Solapa delantera interior completa
+- Dobladillo elástico
+- Manga raglán para libertad de movimiento.
+- Bolsillos para las manos con cremallera YKK
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BKLPG9K4{{</world>}}

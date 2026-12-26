@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Entresuela que absorbe los golpes
-- Suela de tracción flexible
 - Lavable a máquina
+- Suela de tracción flexible
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0B3MKD6WH{{</world>}}

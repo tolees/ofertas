@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Manga larga
-- 2 bolsillos
-- Malla fina
-- Chaqueta recta larga
 - Cuello con gruñido
+- Malla fina
+- 2 bolsillos
+- Chaqueta recta larga
+- Manga larga
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0869WFMDB{{</world>}}

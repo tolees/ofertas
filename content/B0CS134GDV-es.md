@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Bolsillos con solapa en el pecho y en la cintura, botones a presión ocultos
-- Cremallera bidireccional, panel cortavientos y cierre de botones a presión oculto
 - Cintura ajustable con cordón en el interior
 - Capucha con visera, alzada por delante y con cordón ajustable por dentro
+- Cremallera bidireccional, panel cortavientos y cierre de botones a presión oculto
 - Bolsillo y trabilla en el interior
 
 [🛒 Comprar!!!]({{< param buyurl >}})

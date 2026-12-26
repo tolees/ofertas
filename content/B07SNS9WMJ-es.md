@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Con logo en Saumende.
 - Agradable comodidad gracias al algodón suave.
-- Logotipo impreso en el pecho con serigrafía de alta calidad.
 - Alpha Industries Sweater Basic en los colores de moda.
+- Con logo en Saumende.
+- Logotipo impreso en el pecho con serigrafía de alta calidad.
 - Cuello redondo y elástico acanalado, dobladillo y puños
 
 [🛒 Comprar!!!]({{< param buyurl >}})

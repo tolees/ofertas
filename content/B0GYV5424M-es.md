@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Compendio del mundo. 60 páginas con tapa dura
 - Figura de Coen Purearts (23 cm)
-- Mapa del mundo
-- Steelbook
 - Juego base
+- Steelbook
+- Compendio del mundo. 60 páginas con tapa dura
+- Mapa del mundo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0GYV5424M{{</world>}}

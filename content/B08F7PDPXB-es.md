@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Módulos LED triples
-- Iluminación LED ARGB
 - Compatible exclusivamente con controladoras ARGB integradas en placa base.
+- Iluminación LED ARGB
+- Módulos LED triples
 - Instalación magnética y adhesiva
 
 [🛒 Visítala!!!]({{< param buyurl >}})

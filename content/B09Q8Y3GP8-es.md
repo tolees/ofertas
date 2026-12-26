@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Cuello redondo ribeteado
-- Construcción con cintas para acortar las mangas
 - Manga larga ligeramente ampliada
-- Bajo recto
+- Construcción con cintas para acortar las mangas
 - Estampado gráfico en la parte delantera
+- Bajo recto
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B09Q8Y3GP8{{</world>}}

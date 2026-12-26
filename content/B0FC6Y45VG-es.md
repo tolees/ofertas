@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- LEVIS TAB: Existen diferentes variaciones de la conocida lengüeta roja. Todos los productos son originales de Levis, no importa si pone LEVIS, Levis, no está escrito o es de otro color.
-- Este no es un polo cualquiera. Diseñado con tecnología de alto rendimiento, aporta un tacto y un aspecto cool incluso en los días más duros del verano.
-- Llévalo con una talla más para tener un estilo informal o quédate en tu talla para un estilo clásico
 - Confeccionado en piqué ligero y transpirable
+- LEVIS TAB: Existen diferentes variaciones de la conocida lengüeta roja. Todos los productos son originales de Levis, no importa si pone LEVIS, Levis, no está escrito o es de otro color.
+- Llévalo con una talla más para tener un estilo informal o quédate en tu talla para un estilo clásico
+- Este no es un polo cualquiera. Diseñado con tecnología de alto rendimiento, aporta un tacto y un aspecto cool incluso en los días más duros del verano.
 - Un polo versátil, elegante y holgado para completar tu look
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

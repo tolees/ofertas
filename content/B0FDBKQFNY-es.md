@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Solo se admiten cambios o devoluciones con precinto o en productos defectuosos o con taras
 - Silueta ancha brasileña ideal para realzar la silueta con cobertura equilibrada
 - Fruncido en la espalda que aporta un toque estilizado
+- Solo se admiten cambios o devoluciones con precinto o en productos defectuosos o con taras
 - Combínala con sujetadores de la misma gama para conjuntos coordinados
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

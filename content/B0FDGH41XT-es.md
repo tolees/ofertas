@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Gorra con visera
 - Tiene detalles distintivos de la marca
+- Gorra con visera
 - Accesorio básico y versátil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

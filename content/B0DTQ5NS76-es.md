@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Plano tipo de tacón
 - No Strap
-- Cordones cierre
 - no es resistente al agua
+- Cordones cierre
+- Plano tipo de tacón
 - material de suela: Caucho
 - Casual
 

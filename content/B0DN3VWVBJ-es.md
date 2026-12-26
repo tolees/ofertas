@@ -28,14 +28,14 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Corte ajustado
-- Sin relleno
-- Sin relleno
-- Infinitex
-- Pernera de corte medio
 - Espalda en forma de U
-- 78% poliamida (reciclada) / 22% elastano
 - Primegreen
+- Corte ajustado
+- Pernera de corte medio
+- Sin relleno
+- 78% poliamida (reciclada) / 22% elastano
+- Infinitex
+- Sin relleno
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DN3VWVBJ{{</world>}}

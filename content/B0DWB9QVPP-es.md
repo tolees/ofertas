@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Capucha extraíble
-- Manga: Larga
-- Largo: Largo
 - Fit: Regular
-- Estampado Arty
 - Desigual
+- Manga: Larga
+- Capucha extraíble
+- Largo: Largo
+- Estampado Arty
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DWB9QVPP{{</world>}}

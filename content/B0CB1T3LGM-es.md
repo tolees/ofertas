@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Punta redondeada
 - Slip On
 - Logotipo de la marca
-- Punta redondeada
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CB1T3LGM{{</world>}}

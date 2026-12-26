@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Sudadera con capucha
 - Cómodo jersey de algodón y poliéster
 - Bolsillos tipo canguro en la parte delantera
 - RIB en las mangas y en la parte inferior
 - Logotipo ROXY en lámina en la parte delantera
-- Sudadera con capucha
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BGQ7FR2B{{</world>}}

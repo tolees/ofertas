@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Color: Mitiandi-15315
 - Tipo de producto: SALUD CUIDADO PERSONAL
-- Marca: Vaselina
 - Vaselina Intensive Care Crema corporal iluminadora con cacao 600 ml
+- Marca: Vaselina
+- Color: Mitiandi-15315
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CFT1FQ1P{{</world>}}

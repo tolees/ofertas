@@ -28,16 +28,16 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Función de deriva: movimientos laterales y diagonales.
-- Un coche teledirigido para todos los terrenos gracias a su tracción a las cuatro ruedas y a sus neumáticos de gran agarre.
-- 2 posiciones: el coche se transforma girando las ruedas para realizar nuevas y más impresionantes acrobacias.
-- Modo demo: deja que el coche te muestre lo que puede hacer.
-- A partir de los 6 años.
-- ¡Increíbles efectos de luz!
 - Escala: 1/20. Velocidad máxima: 8km/h.
 - Uso duradero gracias a la batería recargable y el cable USB incluidos. Tiempo de carga: 2-3 horas / Tiempo de reproducción: 15 minutos.
+- Modo demo: deja que el coche te muestre lo que puede hacer.
+- Función de deriva: movimientos laterales y diagonales.
+- Un coche teledirigido para todos los terrenos gracias a su tracción a las cuatro ruedas y a sus neumáticos de gran agarre.
+- A partir de los 6 años.
+- ¡Increíbles efectos de luz!
 - Alimentación: 1 batería recargable (incluida) + 2 pilas LR6 / AA (no incluidas).
 - Frecuencia de 2,4 GHz para un alcance optimizado y una gran reducción de los problemas de interferencias.
+- 2 posiciones: el coche se transforma girando las ruedas para realizar nuevas y más impresionantes acrobacias.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09T5PT1DX{{</world>}}

@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Klavado/acabado : Rasgaduras abiertas
-- Bolsillos : Bolsillos traseros, Bolsillo relojero, Bolsillos delanteros
-- Corte : Ajuste regular con cintura media, muslo regular y parte baja regular
-- Cierre : Bragueta con cremallera
 - Cintura : Talle medio
+- Cierre : Bragueta con cremallera
+- Corte : Ajuste regular con cintura media, muslo regular y parte baja regular
+- Klavado/acabado : Rasgaduras abiertas
 - Artículo : Shorts de ajuste regular
+- Bolsillos : Bolsillos traseros, Bolsillo relojero, Bolsillos delanteros
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZS29SLL{{</world>}}

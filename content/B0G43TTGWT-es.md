@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Barbie Mascotas Patina y Corre Muñeca con Perrito Rubio | Perrito patinador correa patines a juego gafas de sol y accesorios JMJ44'
-date: 2026-12-22 16:05:22
+date: 2026-12-25 13:35:46
 image: 'https://m.media-amazon.com/images/I/41414l5hwpL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0G43TTGWT/?tag=tolees-21'
 descuento: '50.65'
-average: '18.635384615384631'
+average: '18.124000000000013'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

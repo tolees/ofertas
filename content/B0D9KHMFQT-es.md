@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tiro regular
 - Cintura expuesta
+- Tiro regular
 - Embalaje: caja
 
 [🛒 Comprar!!!]({{< param buyurl >}})

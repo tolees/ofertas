@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Material exterior: Cuero
-- Material de la suela: Caucho
 - Revestimiento: Sintético
+- Material de la suela: Caucho
 - Cierre: Cordones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

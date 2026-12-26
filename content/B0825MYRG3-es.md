@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Cuello redondo y serigrafía en parte delantera
-- Cómodo
-- Camiseta Para hombre
 - Clásico
 - Corte normal
+- Cómodo
+- Camiseta Para hombre
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0825MYRG3{{</world>}}

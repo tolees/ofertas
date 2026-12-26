@@ -28,15 +28,15 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Contiene al menos un 20% de material reciclado
-- Suela de goma
 - Plantilla Cloudfoam Plus
 - Empeine de malla
-- Forro textil
-- Mediasuela Bounce 2.0
-- Fiel a la talla
 - Peso: 306 g (talla 42 2/3)
+- Fiel a la talla
 - Drop: 5 mm (talón: 29 mm / antepié: 24 mm)
+- Forro textil
+- Suela de goma
+- Contiene al menos un 20% de material reciclado
+- Mediasuela Bounce 2.0
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DHXD6PS7{{</world>}}

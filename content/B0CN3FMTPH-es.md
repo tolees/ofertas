@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Congelador Vertical
-- Puerta reversible
 - 192 kWh/año
-- Altura 143.5 cm
+- Puerta reversible
+- Congelador Vertical
 - Clase Energetica E
+- Altura 143.5 cm
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CN3FMTPH{{</world>}}

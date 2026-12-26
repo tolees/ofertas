@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Straight Fit
-- Straight fit jeans
 - materialFabricComposition: 100% Cotton
+- Straight fit jeans
+- Straight Fit
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D42F2TSK{{</world>}}

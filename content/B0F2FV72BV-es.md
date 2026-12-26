@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Suela de goma
 - Empeine de piel sintética y ante
+- Cierre de cordones
+- Suela de goma
 - Clásica puntera con forma de T
 - Horma clásica
-- Cierre de cordones
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F2FV72BV{{</world>}}

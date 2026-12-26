@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Clarks Sandals, Tuscan Strap, Sand Leather, 6,5 (Women)
-- Flexibles
 - Cojín suave
+- Flexibles
 - Alta calidad
+- Clarks Sandals, Tuscan Strap, Sand Leather, 6,5 (Women)
 - Aspecto y tacto clásicos
 
 [🛒 Comprar!!!]({{< param buyurl >}})

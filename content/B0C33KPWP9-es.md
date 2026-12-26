@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Aberturas laterales
 - Cuello de polo
 - Bordado de G-STAR en el pecho
-- Aberturas laterales
 - Proporciona comodidad
 - Cuello y puños acanalados
 

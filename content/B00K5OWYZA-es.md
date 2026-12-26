@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Revestimiento: Tela
-- Tipo de tacón: Plano
-- Material de la suela: Caucho
 - Material exterior: Tela
 - Composición: Parte superior 100% algodón, Suela de caucho
-- Cierre: Cordones
 - Anchura del zapato: Normal
+- Revestimiento: Tela
+- Material de la suela: Caucho
+- Cierre: Cordones
+- Tipo de tacón: Plano
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00K5OWYZA{{</world>}}

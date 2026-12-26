@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Bolsillo canguro
 - Corte clásico
 - 71% algodón / 29% poliéster (reciclado)
-- Bolsillo canguro
 - Diseño con capucha
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

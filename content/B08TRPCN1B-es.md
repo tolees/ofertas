@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cordón
 - Textil
 - 3. Plano
-- Cordón
 - Suecia
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

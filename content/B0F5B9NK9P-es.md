@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Media caña
 - 59% algodón, 37% poliéster, 3% elastano, 1% PA6 (100% reciclado)
+- Media caña
 - Diseño con amortiguación
 - Tres pares por paquete
 

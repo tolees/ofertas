@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Fabricado con prácticas y materiales sostenibles
 - Nuestra icónica cintura media, ajuste delgado en una mezclilla elástica azul oscuro hecha con prácticas y materiales sostenibles
+- Fabricado con prácticas y materiales sostenibles
 - Azul medio
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

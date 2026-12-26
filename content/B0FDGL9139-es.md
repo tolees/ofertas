@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Conjunto de camisa de manga larga y pantalón
-- El tejido principal contiene al menos un 50% de fibras de poliéster reciclado
 - Camiseta de cuello redondo, con el bajo ajustable
+- El tejido principal contiene al menos un 50% de fibras de poliéster reciclado
 - Pantalón largo tipo skinny, con cinturilla elástica y puños en los bajos
 
 [🛒 Comprar!!!]({{< param buyurl >}})

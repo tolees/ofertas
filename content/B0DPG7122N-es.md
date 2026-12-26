@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Diseño flexible y detalles reflectantes
 - Cremallera completa con cuello alto
+- Diseño flexible y detalles reflectantes
 - Ajuste regular y relación calidad-precio
 
 [🛒 Visítala!!!]({{< param buyurl >}})

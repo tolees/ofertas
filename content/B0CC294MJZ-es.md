@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Piso flexible
-- Forro de piel
 - Cierre con hebilla ajustable al tobillo
 - Plantilla acolchada de piel curtida
+- Forro de piel
+- Piso flexible
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CC294MJZ{{</world>}}

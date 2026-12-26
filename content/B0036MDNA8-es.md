@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Pintadas a mano
-- Replicas de animales reales que desarrollan la imaginación de los niños
 - Modelo 53012
+- Replicas de animales reales que desarrollan la imaginación de los niños
+- Pintadas a mano
 - Figuras para jugar y coleccionar y descubrir el mundo
 
 [🛒 Aquí!!!]({{< param buyurl >}})

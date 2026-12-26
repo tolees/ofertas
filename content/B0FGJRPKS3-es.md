@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cintura media acampanada con una cintura más ancha y detalle de 2 botones en la parte central delantera
-- El ajuste se basa en nuestro estilo icónico Venus y se ensancha justo por encima de la rodilla hasta una abertura inferior de 21 pulgadas
 - Confeccionados en un denim elástico cómodo con aspecto lavado a piedra azul claro
+- El ajuste se basa en nuestro estilo icónico Venus y se ensancha justo por encima de la rodilla hasta una abertura inferior de 21 pulgadas
+- Cintura media acampanada con una cintura más ancha y detalle de 2 botones en la parte central delantera
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FGJRPKS3{{</world>}}

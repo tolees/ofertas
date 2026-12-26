@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Material que capilariza el sudor y se seca rápidamente
+- Con el logotipo de la marca visible en el lateral
 - Con cintura elástica
 - Pantalones cortos de la marca Under Armour
 - Bolsillos laterales abiertos
-- Con el logotipo de la marca visible en el lateral
-- Material que capilariza el sudor y se seca rápidamente
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0C12YFCBP{{</world>}}

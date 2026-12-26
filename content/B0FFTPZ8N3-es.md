@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Traje de baño sólido
 - Logotipo impreso en el lateral, con cordones de la marca y bolsa interior
+- Traje de baño sólido
 - Fabricado con tela de poliéster reciclado de secado rápido, cintura totalmente elástica
 
 [🛒 Aquí!!!]({{< param buyurl >}})

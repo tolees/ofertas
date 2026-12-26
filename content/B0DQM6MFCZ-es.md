@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'JACK & JONES Jprblaparker Detail L/S Shirt Noos Black Iris. M'
-date: 2026-12-24 00:51:15
+date: 2026-12-25 20:39:40
 image: 'https://m.media-amazon.com/images/I/31sYSp1wHFL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

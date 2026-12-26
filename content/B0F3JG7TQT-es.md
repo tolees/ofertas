@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Horma clásica
 - Capucha
-- Material Principal: 70% Algodón / 30% Poliéster(100% Reciclado)
+- Horma clásica
 - Tejido de felpa
+- Material Principal: 70% Algodón / 30% Poliéster(100% Reciclado)
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F3JG7TQT{{</world>}}

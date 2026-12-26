@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- REVLON ReStart Volume Magnifying Shampoo 1000 Ml – Shampoo auténtico y reconocido.
 - Presentación versátil de alta calidad, fácil de usar y llevar contigo.
+- REVLON ReStart Volume Magnifying Shampoo 1000 Ml – Shampoo auténtico y reconocido.
 - REVLON colonia premium con aroma único.
 - Disfruta de una experiencia de elegancia con cada aplicación.
 - Ideal para uso diario, aporta beneficio inmediata.

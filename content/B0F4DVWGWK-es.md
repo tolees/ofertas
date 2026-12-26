@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Dimensiones: 33,5 x 69 cm
 - Material Principal: 100% Poliéster(100% Reciclado) / Forro: 100% Poliéster(100% Reciclado) / Acolchado: 100% Polietileno
-- Capacidad: 83,6 l
+- Dimensiones: 33,5 x 69 cm
 - Cierre con cremallera
+- Capacidad: 83,6 l
 - Tejido técnico resistente
 
 [🛒 Comprar!!!]({{< param buyurl >}})

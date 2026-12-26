@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Una mirada original
-- Costuras verticales por delante y por detrás de las perneras
-- Bolsillos insertados
 - Bolsillos con ribete fino en la parte trasera
+- Bolsillos insertados
+- Costuras verticales por delante y por detrás de las perneras
+- Una mirada original
 - Proporciona comodidad
 
 [🛒 Comprar!!!]({{< param buyurl >}})

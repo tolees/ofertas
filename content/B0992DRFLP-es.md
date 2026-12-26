@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Tejido polar en el interior
 - Capucha con cordones escondida en el cuello
 - Abierto con cremallera
 - Bolsillos con botón a presión y cierre con solapa
-- Tejido polar en el interior
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0992DRFLP{{</world>}}

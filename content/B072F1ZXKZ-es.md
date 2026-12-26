@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Irresistible mix de sabores
 - Deliciosas piezas en forma de chupetes
+- Irresistible mix de sabores
 - Caramelos de goma
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

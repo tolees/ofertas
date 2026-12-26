@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Prácticas bolsas de té individualmente envueltas para un sabor fresco y una preparación sencilla.
+- Fabricado por SELEN, reconocido por sus mezclas de té naturales y de alta calidad.
 - Té de hierbas reconfortante para favorecer una sensación agradable en el estómago.
 - Ideal después de las comidas o para un estómago sensible.
-- Fabricado por SELEN, reconocido por sus mezclas de té naturales y de alta calidad.
 - Con hierbas cuidadosamente seleccionadas, que tienen un efecto calmante y equilibrante.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

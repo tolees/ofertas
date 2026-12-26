@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Ajuste normal
-- Detalles de la marca
 - Parte superior sintética ligera
+- Detalles de la marca
 - Puntera redonda
 
 [🛒 Visítala!!!]({{< param buyurl >}})

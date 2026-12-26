@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Smart 36 Flex California Khaki Slim
 - Made with our world-famous and bestselling Smart 36 Flex
-- Zip fly
 - Slim Fit
+- Zip fly
 - Smart 36 Flex stretches vertically and horizontally for maximum flexibility and movement
 - Features Hidden Security Pockets with a concealed zipper and coin compartment
+- Smart 36 Flex California Khaki Slim
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CM4M6G37{{</world>}}

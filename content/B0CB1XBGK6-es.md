@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cuello redondo acanalado
-- Bordado de G-Star RAW en el pecho
 - Proporciona comodidad
 - Bajo recto con borde acanalado
+- Bordado de G-Star RAW en el pecho
 - Manga larga y puños acanalados
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Puños con cremallera
-- Puños con cremallera
 - Tecnología transpirable AEROREADY
+- Puños con cremallera
 - Bolsillos en las costuras laterales
 - Corte ajustado con cintura de talle medio
+- Puños con cremallera
 - 100% poliéster (reciclado)
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Front pleat details
-- Tie at waist
 - Ruffles on pockets
+- Tie at waist
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09SK9SM26{{</world>}}

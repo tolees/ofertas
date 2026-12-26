@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Contiene al menos un 70% de material reciclado y renovable
 - Corte holgado
 - Cremallera y cuello mao
 - Mangas con puños
-- Cintura elástica
-- Contiene al menos un 70% de material reciclado y renovable
-- 55% algodón / 36% poliéster (reciclado) / 9% viscosa
 - Bolsillos frontales
+- 55% algodón / 36% poliéster (reciclado) / 9% viscosa
+- Cintura elástica
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZP6YSQ5{{</world>}}

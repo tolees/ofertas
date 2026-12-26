@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Artículo : Jersey de punto
 - Manga : Manga larga
-- Corte : Corte relaxed
 - Cuello : De cuello vuelto
+- Corte : Corte relaxed
+- Artículo : Jersey de punto
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DZHXSTBL{{</world>}}

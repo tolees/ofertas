@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Lona de 6 onzas / Huachang Lucky
-- Una raya lateral cosida decorativa resalta nuestro identificador único de marca
 - Puntera y cuello acolchados
+- Una raya lateral cosida decorativa resalta nuestro identificador único de marca
 - A través de detalles de diseño únicos, este zapato no sacrifica la comodidad o el estilo
 
 [🛒 Aquí!!!]({{< param buyurl >}})

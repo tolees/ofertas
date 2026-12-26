@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Blazer
+- Forro de poliéster para un uso cómodo
+- Ajuste: corte normal
 - Cuello: cuello de solapa
 - Bolsillos: bolsillos delanteros
-- Blazer
-- Ajuste: corte normal
-- Forro de poliéster para un uso cómodo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CNGWGLXT{{</world>}}

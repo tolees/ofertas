@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- 100% poliéster (reciclado)
-- Bolsillos con cremallera
 - Cierre de cremallera y cuello alzado
 - AEROREADY
+- Bolsillos con cremallera
+- 100% poliéster (reciclado)
 - Corte clásico
 
 [🛒 Visítala!!!]({{< param buyurl >}})

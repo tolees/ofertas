@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Pernera recta con parte inferior cónica
 - Al comprar productos de algodón de PUMA, apoyas un cultivo de algodón más sostenible. Más información en PUMA.COM/FOREVERBETTER
-- Cinturilla elástica
+- Pernera recta con parte inferior cónica
 - Largo completo
+- Cinturilla elástica
 - Bolsillos laterales
 
 [🛒 Aquí!!!]({{< param buyurl >}})

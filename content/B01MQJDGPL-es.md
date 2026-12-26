@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Artículos entregados: 1x Helly Hansen Unisex Guantes De Vela Largos,XL,Negro
 - Duraderos guantes de piel de dedos largos para navegar en condiciones en las que se necesita una buena protección
 - 0
+- Artículos entregados: 1x Helly Hansen Unisex Guantes De Vela Largos,XL,Negro
 - Exterior: 70% Poliamida 28% Poliuretano 2% Elastano
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

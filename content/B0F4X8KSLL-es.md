@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Tela rígida
-- Bragueta de botones
 - Etiqueta G-STAR en la parte trasera
 - Cinco bolsillos
+- Bragueta de botones
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F4X8KSLL{{</world>}}

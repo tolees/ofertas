@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'L Oréal Paris Infaillible Matte Resistance Labial Líquido 635 Worth It Med | Ácido Hialurónico* Acabado Mate Hasta 16 Horas de Duración Sin Transferencia Infaillible Matte Resistance'
-date: 2026-12-24 20:21:31
+date: 2026-12-25 22:53:46
 image: 'https://m.media-amazon.com/images/I/21Xv4FBLyVL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

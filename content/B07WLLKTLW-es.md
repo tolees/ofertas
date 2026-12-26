@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- pantalones cortos deportivos
 - Logotipo de Nike
 - Tecnología Dri-Fit
-- pantalones cortos deportivos
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07WLLKTLW{{</world>}}

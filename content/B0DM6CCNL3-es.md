@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Puntera reforzada
-- Parte superior en ante y nailon
-- Con detalles distintivos de la marca
 - Cierre con cordones
+- Con detalles distintivos de la marca
+- Parte superior en ante y nailon
+- Puntera reforzada
 - Tobillo y lengüeta acolchados
 
 [🛒 Aquí!!!]({{< param buyurl >}})

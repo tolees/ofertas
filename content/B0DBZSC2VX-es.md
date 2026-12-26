@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre: cordones
 - Talla Del Zapato: 43 EU
-- Género: Masculino
-- Material: textil, sintético
+- Cierre: cordones
 - Edad: Adulto
+- Material: textil, sintético
+- Género: Masculino
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DBZSC2VX{{</world>}}

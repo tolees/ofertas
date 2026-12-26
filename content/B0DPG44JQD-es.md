@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Cuello de la pluma
 - Quiksilver woven label at sleeve.
 - Impresión de pantalla en chest
-- Cuello de la pluma
 - Tejido de algodón reciclado
 
 [🛒 Comprar!!!]({{< param buyurl >}})

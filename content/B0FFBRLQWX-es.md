@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Nos oponemos a los experimentos con animales; cosnova aparece internacionalmente con essence y CATRICE tanto en PETA Alemania como en PETA
-- Hidratar, humectar; de larga duración
 - Formato en stick para una aplicación fácil y sin complicaciones
-- Mejora la fijación y duración del maquillaje
+- Hidratar, humectar; de larga duración
 - Hidrata y nutre la piel
+- Mejora la fijación y duración del maquillaje
+- Nos oponemos a los experimentos con animales; cosnova aparece internacionalmente con essence y CATRICE tanto en PETA Alemania como en PETA
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FFBRLQWX{{</world>}}

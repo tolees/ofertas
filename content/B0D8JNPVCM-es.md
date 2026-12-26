@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Lavado a máquina
-- Corte holgado
-- Cuello redondo
 - Con nuestro diseño vintage de Batwing
 - 100% algodón
 - Camiseta clásica con gráficos
+- Lavado a máquina
+- Cuello redondo
+- Corte holgado
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D8JNPVCM{{</world>}}

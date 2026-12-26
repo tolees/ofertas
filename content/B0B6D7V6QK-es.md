@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- HH Pro-Guard
 - HH Max-Vent
 - HH Power-Stride
 - HH Secado rápido
+- HH Pro-Guard
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0B6D7V6QK{{</world>}}

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Estampado de Mickey Mouse
 - Maga: Corta
+- Estampado de Mickey Mouse
 - Estampado Arty
 - Desigual
 - Confeccionado con materiales sostenibles

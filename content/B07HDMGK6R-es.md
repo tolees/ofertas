@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Care Label:
-- materialFabricComposition: 98% Cotton, 2% Elastane
 - Long Sleeves
-- Denim jacket
+- Care Label:
 - Spread Collar
+- materialFabricComposition: 98% Cotton, 2% Elastane
+- Denim jacket
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07HDMGK6R{{</world>}}

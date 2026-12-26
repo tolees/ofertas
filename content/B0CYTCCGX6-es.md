@@ -28,14 +28,14 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cierre de cordones
+- Drop: 10 mm (talón: 34 mm / antepié: 24 mm)
+- Plantilla OrthoLite
+- Mediasuela Bounce
 - Suela de goma
 - Peso: 277 g (talla 38 2/3)
-- Drop: 10 mm (talón: 34 mm / antepié: 24 mm)
 - Empeine textil y de malla sintética
-- Mediasuela Bounce
-- Plantilla OrthoLite
 - Corte clásico
-- Cierre de cordones
 - Forro textil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Composición: 95% algodón, 5% elastano
-- Forma en H anatómica correcta para mayor comodidad
 - Tejido mixto resistente y flexible
+- Forma en H anatómica correcta para mayor comodidad
+- Composición: 95% algodón, 5% elastano
 - Cintura elástica en color de contraste
 
 [🛒 Aquí!!!]({{< param buyurl >}})

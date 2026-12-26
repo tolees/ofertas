@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- 78% poliamida (reciclada) / 22% elastano
-- Sujeción ligera
-- Cintura elástica
 - Corte ajustado
+- 78% poliamida (reciclada) / 22% elastano
 - Tejido Infinitex Fitness
+- Cintura elástica
+- Sujeción ligera
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZ78VFF9{{</world>}}

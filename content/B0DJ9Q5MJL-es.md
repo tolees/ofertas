@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Detalles de la marca PUMA
-- Ancho: estándar
-- Tipo de talón: plano
 - Tipo de puntera: redondeada
+- Detalles de la marca PUMA
+- Tipo de talón: plano
+- Ancho: estándar
 - Cierre: de cordones
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Provides comfort
 - Cargo-inspired front pockets
-- Back flap button pockets
 - Adjustable hem
+- Back flap button pockets
 - Zip fly
+- Provides comfort
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CRZG9DV7{{</world>}}

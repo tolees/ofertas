@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Protección uv
 - Puente de nariz ajustable
-- Diseñado para niños de entre 6-14 years-old
 - Las lentes antivaho fogbuster para un control fantástico de la humedad
+- Diseñado para niños de entre 6-14 years-old
+- Protección uv
 - Ideal para uso en interiores y al aire libre natación
 
 [🛒 Aquí!!!]({{< param buyurl >}})

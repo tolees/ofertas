@@ -28,15 +28,15 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Peso: 290 g (talla 42 2/3)
-- Horma ancha
-- Suela Adiwear
-- Cierre de cordones
-- Plantilla OrthoLite
 - Mediasuela Cloudfoam
-- Forro textil
-- Drop: 10 mm (talón: 33 mm / antepié: 23 mm)
 - Empeine de malla
+- Forro textil
+- Cierre de cordones
+- Drop: 10 mm (talón: 33 mm / antepié: 23 mm)
+- Suela Adiwear
+- Horma ancha
+- Plantilla OrthoLite
+- Peso: 290 g (talla 42 2/3)
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CKXT9PV3{{</world>}}

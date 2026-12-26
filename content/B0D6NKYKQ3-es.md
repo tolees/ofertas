@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ajuste: regular
 - Composición: 55 por ciento algodón 30 por ciento lyocell 13 por ciento poliéster 2 por ciento elastano
 - Tipo de estiramiento: alta elasticidad
-- Instrucciones de cuidado: apto para lavadora
 - Jeans Pantalones Largos
+- Ajuste: regular
+- Instrucciones de cuidado: apto para lavadora
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D6NKYKQ3{{</world>}}

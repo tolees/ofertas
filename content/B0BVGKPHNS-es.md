@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Pantalón corto con cintura elastica ajustable
 - Set de dos piezas
+- Pantalón corto con cintura elastica ajustable
 - Camiseta de manga corta
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

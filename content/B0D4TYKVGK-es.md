@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ajuste natural y adaptable.
 - Zapato de fútbol
+- Ajuste natural y adaptable.
 - Sensibilidad amplificada
 
 [🛒 Comprar!!!]({{< param buyurl >}})

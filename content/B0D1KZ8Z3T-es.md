@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- punta perforada
 - Banda de rodadura adherente y resistente a la abrasión
+- punta perforada
 - parte superior delgada hecha de una mezcla de cueros
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Diseño sin relleno
-- Manga larga
-- Diseño con capucha
 - Un ajuste cómodo
+- Diseño con capucha
+- Manga larga
 - Botón a presión y cierre con cremallera
 
 [🛒 Aquí!!!]({{< param buyurl >}})

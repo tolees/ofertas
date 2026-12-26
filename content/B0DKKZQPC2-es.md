@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Manga : Manga larga
-- Cierre : Cierre de cremallera
-- Artículo : Chaqueta bomber
-- Cuello : Cuello béisbol
 - Bolsillos : Bolsillos delanteros
+- Manga : Manga larga
+- Cuello : Cuello béisbol
+- Artículo : Chaqueta bomber
 - Puños : Puños acanalados
+- Cierre : Cierre de cremallera
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DKKZQPC2{{</world>}}

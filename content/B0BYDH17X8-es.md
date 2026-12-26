@@ -28,16 +28,16 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tecnologías: Estrobel, K-Flex, Phylon Tech, Pro Lace, Textile Upper, Thermo-Tech, Ultragrip
-- Color: Negro Negro
-- Deporte: Running
-- Suela:
-- Público: Unisex
 - Tipo de cierre: Cordones
+- Color: Negro Negro
 - Material de la suela: Goma
-- Tallaje correcto, elige tu talla habitual
 - Composición: 60% Textil + 40% Piel sintética
 - Instrucciones de lavado: Humedecer con un paño, limpiar con un cepillo suave con jabón neutro y aclarar de nuevo con un paño. Dejar secar al sol.
+- Tecnologías: Estrobel, K-Flex, Phylon Tech, Pro Lace, Textile Upper, Thermo-Tech, Ultragrip
+- Tallaje correcto, elige tu talla habitual
+- Deporte: Running
+- Público: Unisex
+- Suela:
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BYDH17X8{{</world>}}

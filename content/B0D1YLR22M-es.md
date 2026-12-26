@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Líneas de malla elevadas
-- Ajuste regular a ancho
 - Juega con o sin cordones
+- Ajuste regular a ancho
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D1YLR22M{{</world>}}

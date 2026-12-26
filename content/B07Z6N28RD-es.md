@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Cargador Portatil Intenso Power Bank XS5000 Batería Externa 5000mAh para Smartphones Tabletas y más Negro'
-date: 2026-12-20 09:55:28
+date: 2026-12-25 17:39:49
 image: 'https://m.media-amazon.com/images/I/41Ugnx-q-gL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07Z6N28RD/?tag=tolees-21'
 descuento: '44.34'
-average: '8.5703703703703678'
+average: '8.5931034482758602'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

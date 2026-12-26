@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Material de calidad
-- Guantes de portero
 - Ofrece comodidad y libertad de movimiento
+- Guantes de portero
+- Material de calidad
 - Detalles distintivos de la marca
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'REVLON Limitless Matte Labial Mate de larga duración Tono 011 FIRE OFF | Mate de larga duración y máximo confort Fórmula Vegana sin sensación tirante. Apto para labios sensibles. 24H de Duración.'
-date: 2026-12-24 15:17:30
+date: 2026-12-25 21:53:06
 image: 'https://m.media-amazon.com/images/I/31eJx3+fjfL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CGCFJSHY/?tag=tolees-21'
 descuento: '46.12'
-average: '7.5400000000000009'
+average: '7.3909090909090915'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

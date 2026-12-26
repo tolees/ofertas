@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Figurilla decorativa creada por el artista Jim Shore
 - Producto adecuado para regalar, decorar o coleccionar
 - Material del producto: resina de piedra
 - El producto es pintado a mano
 - Nombre de la colección: Disney Traditions
+- Figurilla decorativa creada por el artista Jim Shore
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B078SQHZY1{{</world>}}

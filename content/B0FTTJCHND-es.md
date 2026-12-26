@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 6 ranuras CC/1 cremallera interior
 - Cremallera trasera, pies, dije extraíble
+- 6 ranuras CC/1 cremallera interior
 - Herrajes dorados brillantes
 - 11 x 3 x 6 pulgadas
 

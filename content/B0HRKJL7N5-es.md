@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Todocama Manta Franela Extrasuave para Cama y Sofa Azul Oscuro 150x200 cm | Extrasuave y cálida Franela de Tacto Agradable Ideal para Cama y sofá Lavable a máquina Oeko-Tex® Standard 100'
-date: 2026-12-22 17:06:04
+date: 2026-12-24 23:45:54
 image: 'https://m.media-amazon.com/images/I/41TK7mpCn8L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

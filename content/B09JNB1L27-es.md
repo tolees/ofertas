@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Lavar la prenda del revés
 - Panel de pulgar de tela de rizo para limpiar el sudor
-- Palma de cuero para protección y agarre
 - Cierre de muñeca ajustable para un ajuste personalizado y seguro con pestaña de tracción para poner y quitar más fácilmente
+- Palma de cuero para protección y agarre
+- Lavar la prenda del revés
 - Tejido texturizado y duradero en la parte superior de la mano
 
 [🛒 Visítala!!!]({{< param buyurl >}})

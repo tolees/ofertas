@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Con trabillas para cinturón
 - Estilo casual
 - Ofrecen una comodidad óptima
+- Con trabillas para cinturón
 - Este producto es original Levis
 
 [🛒 Aquí!!!]({{< param buyurl >}})

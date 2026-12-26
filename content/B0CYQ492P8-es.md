@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Parte superior de piel revestida
-- Horma clásica
 - Cierre de cordones
 - Forro textil
+- Parte superior de piel revestida
+- Horma clásica
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CYQ492P8{{</world>}}

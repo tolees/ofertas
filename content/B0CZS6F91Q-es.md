@@ -28,14 +28,14 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Dimensiones: 22 cm x 56 cm x 28 cm
 - Correa ajustable para el hombro con refuerzo móvil acolchado
 - Bolsillo interior con cremallera y bolsillos sin cierre
-- Bolsillos laterales y en los extremos con cremallera
-- Dimensiones: 22 cm x 56 cm x 28 cm
 - Compartimento independiente para el calzado
-- Exterior: 100% poliéster (reciclado); Interior: 100% elastómero termoplástico
-- Capacidad: 39,75 l
 - Dos asas de mano con refuerzo acolchado
+- Exterior: 100% poliéster (reciclado); Interior: 100% elastómero termoplástico
+- Bolsillos laterales y en los extremos con cremallera
+- Capacidad: 39,75 l
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZS6F91Q{{</world>}}

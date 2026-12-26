@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Camiseta mujer de algodón Regular fit
 - Estampado ROXY en la parte delantera del pecho
 - Base redondeada de la camiseta
-- Camiseta mujer de algodón Regular fit
 - Manga corta enrollada
 
 [🛒 Comprar!!!]({{< param buyurl >}})

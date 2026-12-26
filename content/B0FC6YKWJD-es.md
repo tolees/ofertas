@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - LEVIS TAB: Existen diferentes variaciones de la conocida lengüeta roja. Todos los productos son originales de Levis, no importa si pone LEVIS, Levis, no está escrito o es de otro color.
-- Acabado con un diseño de pedrería
 - Su perfección no es casual
+- Acabado con un diseño de pedrería
 - Una prenda suave con el clásico cuello redondo que combina con todo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

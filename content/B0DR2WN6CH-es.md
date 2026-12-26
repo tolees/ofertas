@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cuello alto
+- Chaqueta de plumón
 - Composición del material: capa exterior: 60 % poliéster, 40 % nailon. Forro: 100 % poliéster. Relleno: 100 % poliéster
 - Manga larga
-- Chaqueta de plumón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DR2WN6CH{{</world>}}

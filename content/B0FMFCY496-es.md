@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Instrucciones de cuidado: lavar a máquina
 - Marca: Generic
-- Pantalones deportivos para hombre, cintura elástica con bolsillos, transpirables, ligeros
 - Tipo de cierre: sin cierre
+- Pantalones deportivos para hombre, cintura elástica con bolsillos, transpirables, ligeros
+- Instrucciones de cuidado: lavar a máquina
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FMFCY496{{</world>}}

@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Vino Tinto Gran Reserva DO Ribera del Duero
 - 24 meses de crianza en barricas y posteriormente 3 en botella
-- Vino complejo que armoniza a la perfección con todo tipo de carnes rojas, de caza, guisos o quesos
 - Servir entre 17 y 18ºC. Es aconsejable decantar este vino o servir media hora después de abrir la botella
+- Vino complejo que armoniza a la perfección con todo tipo de carnes rojas, de caza, guisos o quesos
 - Elaborado a partir de uvas tintas Tempranillo, procedentes de viñas viejas
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

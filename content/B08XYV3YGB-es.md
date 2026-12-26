@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- cuidado médico de la piel de alta calidad
-- Crema para uso en la piel
 - Fabricante: Pierre Fabre Pharma GmbH, Deutschland
+- cuidado médico de la piel de alta calidad
 - Dermocosméticos de la Farmacia (PZN: 16507801)
+- Crema para uso en la piel
 - para el cuidado de la piel
 
 [🛒 Aquí!!!]({{< param buyurl >}})

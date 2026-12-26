@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Revestimiento: Sintético
-- Altura del tacón: 1 centímetros
-- Composición: Cuero
-- Cierre: Cordones
-- Tipo de tacón: Plano
-- Anchura del zapato: Normal
-- Material de la suela: Caucho
 - Material exterior: Cuero
+- Anchura del zapato: Normal
+- Tipo de tacón: Plano
+- Cierre: Cordones
+- Material de la suela: Caucho
+- Altura del tacón: 1 centímetros
+- Revestimiento: Sintético
+- Composición: Cuero
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00PWDXT9O{{</world>}}

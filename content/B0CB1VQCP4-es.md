@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Proporciona comodidad
+- Proporciona comodidad
 - Cuello de camisa con trabilla en el interior
-- Proporciona comodidad
-- Proporciona comodidad
 - Puños con cierre de botón sin ojales
 - Una mirada original
 

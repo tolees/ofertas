@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Asiento plantar: EVA suave con inscripción ROXY grabada
-- Suela exterior: suela de TPR con inscripción ROXY
 - Empeine: empeine con bridas de sintético
+- Suela exterior: suela de TPR con inscripción ROXY
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07DYC7WXS{{</world>}}

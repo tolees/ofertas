@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Available in 2 sizes with a stainless steel or black finish.
-- Secure stainless steel wire gates with SlideLocks to lock gates and secure contents.
-- Size #2 dimensions: 2in x .88in
 - Gates can be independently locked.
+- Size #2 dimensions: 2in x .88in
+- Secure stainless steel wire gates with SlideLocks to lock gates and secure contents.
 - High quality stainless steel construction.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

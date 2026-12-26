@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- 🎮 Taza para desayuno XL que cambiará de color según la temperatura de tu bebida ¡Querido Gamer esta taza videojuegos es para ti!
-- 🎮 Nos aseguramos que nuestros productos lleguen a su destino en optimas condiciones, por ello se envía empaquetada con su caja protectora
-- 🎮 Taza de desayuno perfecta para disfrutar de tu bebida favorita con tus amigos o en familia, en la casa o en el trabajo, conviertiendose en una vaso ideal como tazón cereales
 - 🎮 ERIK - Calidad y diseño es lo que nos caracteriza. Especializados en papelería, merchandising y póster con las licencias más actuales del mercado
+- 🎮 Nos aseguramos que nuestros productos lleguen a su destino en optimas condiciones, por ello se envía empaquetada con su caja protectora
+- 🎮 Taza para desayuno XL que cambiará de color según la temperatura de tu bebida ¡Querido Gamer esta taza videojuegos es para ti!
+- 🎮 Taza de desayuno perfecta para disfrutar de tu bebida favorita con tus amigos o en familia, en la casa o en el trabajo, conviertiendose en una vaso ideal como tazón cereales
 - 🎮 Fabricada con con gres, un porcelánico de pasta compacta y dura. Mide 14x10 cm y tiene una capacidad de 520 ml
 
 [🛒 Comprar!!!]({{< param buyurl >}})

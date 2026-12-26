@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Taurus Atacama 2002 Calefactor Cerámico Oscilante 2000W PTC Termostato | Torre oscilante 2 niveles función ventilador antivuelco base antideslizante'
-date: 2026-12-23 06:47:56
+date: 2026-12-24 22:22:14
 image: 'https://m.media-amazon.com/images/I/31CNlEHsTPL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FRZQBD79/?tag=tolees-21'
 descuento: '37.58'
-average: '44.84'
+average: '44.456666666666663'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

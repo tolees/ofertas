@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cinturón tejido ajustable
 - Impresión completa
 - Marca clásica Vans
-- Cinturón tejido ajustable
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B01MS6DOZZ{{</world>}}

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Este producto es original Levis
+- Diseñados para lucir piernas
 - Una silueta bootcut clásica que alarga la pierna
 - Corte ajustado en la cadera y los muslos y tiro alto que te mantiene bien
-- Diseñados para lucir piernas
+- Este producto es original Levis
 - Prenda confeccionada con TENCEL Lyocell, una fibra suave que se obtiene de madera de origen sostenible
 
 [🛒 Comprar!!!]({{< param buyurl >}})

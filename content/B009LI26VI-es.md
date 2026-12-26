@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Debido a los diferentes ajustes de pantalla, los colores pueden variar.
-- Madera
 - Diámetro: 6 cm
+- Madera
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B009LI26VI{{</world>}}

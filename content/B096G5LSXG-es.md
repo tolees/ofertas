@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - A partir de 8 años
-- Licencia Oficial
-- 1h 30min
 - 2-6 Jugadores
+- Licencia Oficial
 - Monopoly
+- 1h 30min
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B096G5LSXG{{</world>}}

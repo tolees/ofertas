@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- CONFORT ERGONÓMICO: Asiento triangular con espuma DDF de doble densidad; reparto uniforme del peso pélvico, acolchado suave tipo silla de montar, base firme con grosor de 9 cm
 - CERTIFICADOS: Recomendado por el Instituto Alemán IGR según DIN 26800 EN ISO 15537, con certificación TÜV y GS
 - CONTENIDO: 1 x Leitz Ergo Taburete Regulable en Altura con ruedas y embalaje totalmente reciclable; asiento ergonómico tipo silla de montar para mayor comodidad diaria
-- CONFORT ERGONÓMICO: Asiento triangular con espuma DDF de doble densidad; reparto uniforme del peso pélvico, acolchado suave tipo silla de montar, base firme con grosor de 9 cm
-- COMPACTO Y VERSÁTIL: Taburete con ruedas giratorias 360° aptas para cualquier suelo; instalación rápida sin herramientas, apto para oficinas, talleres, estudios, salones y espacios creativos
 - AJUSTABLE Y COMPACTO: Regulación neumática de altura de 46 a 59 cm mediante 3 botones bajo el asiento; diseño compacto para espacios reducidos, base de 60 cm que evita vuelcos y soporte de hasta 110 kg
+- COMPACTO Y VERSÁTIL: Taburete con ruedas giratorias 360° aptas para cualquier suelo; instalación rápida sin herramientas, apto para oficinas, talleres, estudios, salones y espacios creativos
 - CONFORT PRODUCTIVO: Taburete multifunción con asiento de piel sintética y superficie lavable; favorece una postura saludable y puede aliviar molestias, con sensación ergonómica tipo cojín
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

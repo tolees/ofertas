@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Horma clásica
-- Paneles acolchados en la lengüeta y alrededor del tobillo
 - Cierre de cordones
+- Paneles acolchados en la lengüeta y alrededor del tobillo
+- Horma clásica
 - Mediasuela de EVA
 - Empeine de malla transpirable y material sintético
 

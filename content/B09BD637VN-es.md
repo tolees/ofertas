@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Longitud: 10 mm
 - Cierre: mariposa
 - Pendientes de pasador de Tommy Hilfiger
-- Longitud: 10 mm
 - Decorarada con cristale y con rayas esmaltadas en los colores de Tommy Hilfiger en el pendiente
 - Chapado iónico color oro dorado
 

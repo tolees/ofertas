@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ayuda a ocultar pigmentaciones, capilares rotos, manchas y pequeñas imperfecciones
 - Suaviza las líneas finas y las arrugas
 - Cobertura muy alta acabado suave e hidratado
 - Formato barra para una aplicación más rápida
+- Ayuda a ocultar pigmentaciones, capilares rotos, manchas y pequeñas imperfecciones
 - Ideal para todo tipo de pieles
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

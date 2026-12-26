@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Manga: Larga
-- Ligeramente largo
 - Fit: Regular
 - Color: Liso
+- Ligeramente largo
 - Cuello: Redondo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

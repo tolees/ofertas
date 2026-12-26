@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ajuste óptimo
 - Tejido transpirable
 - Tiene detalles distintivos de la marca
+- Ajuste óptimo
 - Es un regalo adecuado en cualquier momento
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Pure Classic Aura Altavoz Bluetooth portátil 40W con batería 10000mAh función Powerbank Luces ambientales 30h autonomía USB-C Entrada AUX Resistente a Salpicaduras IPX2 – Marrón Café/Nogal'
-date: 2026-12-23 20:27:47
+date: 2026-12-25 12:27:15
 image: 'https://m.media-amazon.com/images/I/41EIo-PK-aL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

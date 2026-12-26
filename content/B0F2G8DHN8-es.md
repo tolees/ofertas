@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Forro textil
-- Horma clásica
-- Cierre de cordones
-- Mediasuela de EVA
 - Empeine textil con puntera reforzada
+- Forro textil
+- Cierre de cordones
+- Horma clásica
+- Mediasuela de EVA
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F2G8DHN8{{</world>}}

@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Moisture wicking
 - __UV protection:__ UPF 50 sun protection
 - __Fit:__ Snug fit
-- Moisture wicking
 - Chlorine resistant
 
 [🛒 Aquí!!!]({{< param buyurl >}})

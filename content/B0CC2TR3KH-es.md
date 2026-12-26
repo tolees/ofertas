@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Clarks Sandals, Aristella Sun, Black Leather, 5 (Women)
 - Alta calidad
 - Flexibles
+- Clarks Sandals, Aristella Sun, Black Leather, 5 (Women)
 - Cojín suave
 - Aspecto y tacto clásicos
 

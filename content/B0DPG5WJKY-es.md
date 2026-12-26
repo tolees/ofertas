@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Hood with Drawcord
-- Ajuste: __ Comfort Fit
 - Material: algodón, reciclado, poliéster, 280 g/m2
+- Ajuste: __ Comfort Fit
+- Hood with Drawcord
 - Rib 1 x 1 en cuffs and Bottom Hem
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

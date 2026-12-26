@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Una mirada original
-- Un ajuste cómodo
-- Proporciona comodidad
-- Etiqueta de G-STAR Originals tejida en el bajo
 - Cuello acanalado
+- Un ajuste cómodo
+- Etiqueta de G-STAR Originals tejida en el bajo
+- Proporciona comodidad
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BS1BHYRS{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Lékué Molde repostería Savarín Espiral Silicona Platino Rojo 20 cm'
-date: 2026-10-11 01:13:23
+date: 2026-12-25 11:49:12
 image: 'https://m.media-amazon.com/images/I/21UwM4GuldL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07B1DCHZ5/?tag=tolees-21'
 descuento: '46.19'
-average: '7.742'
+average: '7.9128571428571428'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

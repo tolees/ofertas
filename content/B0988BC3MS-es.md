@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Para uso diario
 - Hecho de ingredientes de calidad
-- Marca del producto: Jimmy Choo
 - Apto para un regalo
+- Marca del producto: Jimmy Choo
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0988BC3MS{{</world>}}

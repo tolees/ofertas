@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Entresuela de EVA
+- Empeine de piel
 - Cierre de cordones
 - Suela de goma resistente a la abrasión y forro textil
-- Empeine de piel
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DMSYMBP9{{</world>}}

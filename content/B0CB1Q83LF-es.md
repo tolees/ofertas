@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Cierre de cordones
+- Horma clásica
 - Mediasuela de aspecto vulcanizado
 - Forro textil
-- Horma clásica
-- Cierre de cordones
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CB1Q83LF{{</world>}}

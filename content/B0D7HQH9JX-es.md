@@ -30,14 +30,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Producto oficial: disfruta de tu infusión matutina con la taza con forma de cara de Beetlejuice, con una capacidad extra grande de 650 ml, con esta taza de cerámica con forma de cabeza icónica de poltergeist.
 - Care instructions: Lavado a mano
-- Capacity: 650.0 milliliters
-- Pattern type: Sólido
-- Reusability: Reutilizable
 - Recommended uses for product: Hogar
-- Theme: Superhéroe, película
 - Item weight: 0.99 pounds
+- Pattern type: Sólido
 - Specific uses for product: Bebidas frías y calientes
 - Occasion type: Cualquier
+- Capacity: 650.0 milliliters
+- Reusability: Reutilizable
+- Theme: Superhéroe, película
 - Included components: Asa
 
 [🛒 Comprar!!!]({{< param buyurl >}})

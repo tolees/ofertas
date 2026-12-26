@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Elevada rentabilidad
 - De fácil aplicación
-- Limpieza preservativa
 - Probado en turbocompresores y catalizadores
+- Elevada rentabilidad
+- Limpieza preservativa
 - Apto para filtros de partículas diésel
 
 [🛒 Comprar!!!]({{< param buyurl >}})

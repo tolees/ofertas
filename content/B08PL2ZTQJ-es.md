@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Transpirable
 - Flexibilidad
 - Fácil de llevar para un confort optimo
 - Revestimiento: Sintético
-- Transpirable
 - Material exterior: Cuero
 
 [🛒 Visítala!!!]({{< param buyurl >}})

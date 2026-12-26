@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- álbum para enchufar de gran valor
-- con cubierta de alta calidad
-- diseño moderno
-- espacio para etiquetado
-- con capacidad para 200 fotos en el formato 11,5 x 15,5 cm
 - con el bolsillo archivo para un CD o las tiras de negativos
+- espacio para etiquetado
+- álbum para enchufar de gran valor
+- diseño moderno
+- con capacidad para 200 fotos en el formato 11,5 x 15,5 cm
+- con cubierta de alta calidad
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0045NYI4W{{</world>}}

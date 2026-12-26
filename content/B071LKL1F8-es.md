@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Coat
+- materialFabricComposition: Outer: 85% Polyester, 15% Cotton; Lining: 85% Polyester, 15% Cotton
 - Care Label:
 - Long Sleeves
 - Hood
-- materialFabricComposition: Outer: 85% Polyester, 15% Cotton; Lining: 85% Polyester, 15% Cotton
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B071LKL1F8{{</world>}}

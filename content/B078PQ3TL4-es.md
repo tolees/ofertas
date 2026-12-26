@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre: Cordones
-- Revestimiento: Tela
-- Material de la suela: Goma
-- Material exterior: Cuero
-- Precio mínimo ofrecido por este vendedor en los 30 días anteriores a la oferta: 53.9€
 - Tipo de tacón: Plano
+- Material exterior: Cuero
+- Cierre: Cordones
+- Material de la suela: Goma
+- Revestimiento: Tela
+- Precio mínimo ofrecido por este vendedor en los 30 días anteriores a la oferta: 53.9€
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B078PQ3TL4{{</world>}}

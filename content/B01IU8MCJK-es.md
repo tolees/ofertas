@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Gallina Blanca Caldo para Paella Fácil de Marisco 1L Paquete de 2'
-date: 2026-12-23 20:40:50
+date: 2026-12-25 08:26:35
 image: 'https://m.media-amazon.com/images/I/51Mrr5AtEZL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B01IU8MCJK/?tag=tolees-21'
 descuento: '46.22'
-average: '3.518333333333334'
+average: '3.5142857142857147'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

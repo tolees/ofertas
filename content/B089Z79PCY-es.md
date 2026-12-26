@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Puños elásticos
-- Ribetes en color de contraste en forma de V en el pecho
-- Bolsillos laterales
-- Cuello alzado y cierre de cremallera completo
 - Corte normal
+- Ribetes en color de contraste en forma de V en el pecho
+- Puños elásticos
+- Cuello alzado y cierre de cremallera completo
+- Bolsillos laterales
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B089Z79PCY{{</world>}}

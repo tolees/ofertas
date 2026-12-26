@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'AEG Aspiradora de Trineo 750W 3L AB31C1GG | 750 w 3 l ruido 78 db a aspirador con bolsa'
-date: 2026-12-22 22:28:48
+date: 2026-12-25 18:57:55
 image: 'https://m.media-amazon.com/images/I/31Zx5j-SawL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DC728N2L/?tag=tolees-21'
 descuento: '44.95'
-average: '66.529166666666683'
+average: '66.026923076923097'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

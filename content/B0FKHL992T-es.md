@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Colores básicos con cinturilla recubierta.
 - Algodón Elástico cotton Stretch.
+- Colores básicos con cinturilla recubierta.
 - Comodidad para el día a día.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

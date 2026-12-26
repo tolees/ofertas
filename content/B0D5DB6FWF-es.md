@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Impresión a base de agua
 - Tecnología Bee Cool
-- Poliéster reciclado
 - Corte normal
+- Poliéster reciclado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D5DB6FWF{{</world>}}

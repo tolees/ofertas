@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Pata Negra Roble - Vino Tinto D.O. Toro - Caja de 6 Botellas x 750 ml'
-date: 2026-12-23 16:41:55
+date: 2026-12-25 21:13:04
 image: 'https://m.media-amazon.com/images/I/51TnOdrqzlL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B01ET9V90M/?tag=tolees-21'
 descuento: '40.19'
-average: '25.250000000000004'
+average: '25.126'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

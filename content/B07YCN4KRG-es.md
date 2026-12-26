@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tiro medio
 - Diseño clásico Levis de 5 bolsillos
+- Confeccionado en denim rígido tradicional con un toque de stretch
+- Tiro medio
 - Corte skinny desde la cadera hasta el tobillo
 - Cintura ajustable
-- Confeccionado en denim rígido tradicional con un toque de stretch
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07YCN4KRG{{</world>}}

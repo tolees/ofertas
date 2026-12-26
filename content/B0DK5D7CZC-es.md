@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre de botón
 - Cuello de polo
-- Aberturas laterales
+- Cierre de botón
 - G-Star Insignia RAW en el pecho
+- Aberturas laterales
 - Diseño acanalado en cuello y dobladillos
 
 [🛒 Visítala!!!]({{< param buyurl >}})

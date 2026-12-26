@@ -1,19 +1,19 @@
 ---
 layout: post
-title: 'LAUNCH Creader E1 OBD2 Diagnóstico para Coche Escáner de Motor | Motor y emisiones lee y borra códigos de error datos en vivo estado I/M voltaje de batería Freeze‑Frame'
-date: 2026-11-21 15:46:52
-image: 'https://m.media-amazon.com/images/I/415aCFpOqtL._SL500_._SL400_.jpg'
+title: 'LAUNCH Creader E1 Escáner OBD2 Coche máquina Diagnosis Motor EOBD 12V | Lector códigos Error Datos en Vivo Cuadro congelado botón I/M ITV Voltaje batería Pantalla 1 77" menú español sin App'
+date: 2026-12-25 11:01:34
+image: 'https://m.media-amazon.com/images/I/41NBvL0mBmL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B0G6XC6S7R-es LAUNCH Creader E1 OBD2 Diagnóstico para Coche Escáner de...'
+slug: 'B0G6XC6S7R-es LAUNCH Creader E1 Escáner OBD2 Coche máquina Diagnosis...'
 sku: 'B0G6XC6S7R-es'
 tags: [ '🇪🇸', ]
 actualPrice: 23.74 EUR
 currency: EUR
 price: 23.74
 comparePrice: 39.0 EUR
-prodname: 'LAUNCH Creader E1 OBD2 Diagnóstico para Coche Escáner de Motor | Motor y emisiones lee y borra códigos de error datos en vivo estado I/M voltaje de batería Freeze‑Frame'
+prodname: 'LAUNCH Creader E1 Escáner OBD2 Coche máquina Diagnosis Motor EOBD 12V | Lector códigos Error Datos en Vivo Cuadro congelado botón I/M ITV Voltaje batería Pantalla 1 77" menú español sin App'
 country: 'es'
 flag: '🇪🇸'
 brand: ''

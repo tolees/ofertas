@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Inserción frontal del cuello y detalle de ribetes
 - Tejido entrelazado
+- Inserción frontal del cuello y detalle de ribetes
 - Chevrones y logotipo impresos a base de agua
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Detalles de perforaciones en la puntera
 - Logotipo estampado en el talón y el panel lateral
+- Detalles de perforaciones en la puntera
 - REEBOK REEBOK GLIDE CBLACK/PURGRY/CBLACK 40 WOMENS
 - Entresuela de EVA Suela serrada en goma
 - Talón y lengüeta acolchados Aplicación con el logotipo en la lengüeta

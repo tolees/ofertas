@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Nota: el iPad y el soporte no están incluidos
-- Para tocar y compartir música cómodamente
-- Ajustable para un ángulo de visión perfecto
 - Apto para iPad y tabletas de 6 a 9,7 pulgadas
+- Para tocar y compartir música cómodamente
 - Fabricado en metal y plástico, estable para engancharlo al pie de micrófono o al atril
+- Nota: el iPad y el soporte no están incluidos
+- Ajustable para un ángulo de visión perfecto
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B01NBILOUA{{</world>}}

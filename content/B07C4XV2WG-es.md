@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Altura del tacón: 2.3 centímetros
-- Cierre: Cremallera
 - Material de la suela: Sintético
 - Material exterior: Sintético
 - Tipo de tacón: Plano
 - Revestimiento: Sintético
+- Cierre: Cremallera
+- Altura del tacón: 2.3 centímetros
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07C4XV2WG{{</world>}}

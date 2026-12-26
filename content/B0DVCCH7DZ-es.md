@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Con capucha
 - Acabado metalizado
 - Desigual
 - Manga: Larga
-- Con capucha
 - Color: Liso
 - Cintura con goma ajustable
 

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cortavientos y con acabado hidrófugo
 - CLIMAWARM
-- 100 % poliéster (reciclado)
-- Bolsillos con cremallera
+- Cortavientos y con acabado hidrófugo
 - Corte clásico
+- Bolsillos con cremallera
+- 100 % poliéster (reciclado)
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DJGZLGF6{{</world>}}

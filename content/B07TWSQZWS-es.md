@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Colgante de Pac-Man
-- Repelente al agua
 - Organización interna
+- Repelente al agua
 - Compartimento principal con cremallera
 
 [🛒 Visítala!!!]({{< param buyurl >}})

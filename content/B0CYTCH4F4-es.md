@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Horma clásica
-- Empeine sintético
 - Cierre de cordones
+- Empeine sintético
 - Forro sintético
 - Suela de goma
 

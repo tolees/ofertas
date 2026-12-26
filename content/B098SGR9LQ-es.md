@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tejido ligero
 - Tiene detalles distintivos de la marca
 - Ofrece comodidad y libertad de movimiento
+- Tejido ligero
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B098SGR9LQ{{</world>}}

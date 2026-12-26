@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Un raspador profesional para cocinar sobre cocinas
 - Con cuchilla intercambiable y irrigación
-- Ancho de la hoja de 7 mm
 - Largo del producto de 14 cm
+- Ancho de la hoja de 7 mm
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00583CJKI{{</world>}}

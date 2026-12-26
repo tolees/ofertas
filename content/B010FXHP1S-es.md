@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Equipación deportiva de la marca Joma
 - Adecuado para niños
-- Tiene detalles distintivos de la marca
 - El diseño otorga libertad a los movimientos
+- Tiene detalles distintivos de la marca
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B010FXHP1S{{</world>}}

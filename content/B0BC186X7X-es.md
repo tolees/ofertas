@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Care Label:
+- Chino trousers
 - Low rise
 - Slim Fit
 - materialFabricComposition: 68% Polyester, 29% Viscose, 3% Elastane
-- Chino trousers
+- Care Label:
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BC186X7X{{</world>}}

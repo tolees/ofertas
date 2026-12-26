@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Ajuste regular
-- Tiene logotipo de la marca impreso en el pecho
 - Capucha con cordón
+- Tiene logotipo de la marca impreso en el pecho
 - Tela suave
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

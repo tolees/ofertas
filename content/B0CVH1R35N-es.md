@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- 0-3 años
 - 3.5–15 kg, 53–100 cm
 - Resistente y cómoda
-- 0-3 años
 - Cuatro posiciones para llevar al bebé
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

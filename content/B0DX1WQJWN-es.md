@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Bear Aspirador antiácaros para colchones 15 kpa 35000 rpm UV-C combate chinches elimina 99 9% bacterias alérgenos cable 4 m'
-date: 2026-12-18 09:15:42
+date: 2026-12-25 14:44:28
 image: 'https://m.media-amazon.com/images/I/41zhd9BA-dL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Cuello con cierre de botones
-- Confección en tejido de punto
 - 100% poliéster (100% reciclado)
+- Confección en tejido de punto
 - Corte clásico
 
 [🛒 Aquí!!!]({{< param buyurl >}})

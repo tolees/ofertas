@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- no es resistente al agua
 - Cordones cierre
-- material de suela: Caucho
 - No Strap
-- Plano tipo de tacón
+- material de suela: Caucho
+- no es resistente al agua
 - Casual
+- Plano tipo de tacón
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DTQ62Y3T{{</world>}}

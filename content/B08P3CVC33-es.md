@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - EL aplicador preciso aporta definición a cada pelo y la brocha permite difuminar y dar naturalidad
-- Tinte para cejas de larga duración
-- La fórmula pigmentada aporta un tono natural
-- Cejas llenas y de aspecto natural
 - Resultado natural e instantáneo que dura hasta dos días
+- Tinte para cejas de larga duración
+- Cejas llenas y de aspecto natural
+- La fórmula pigmentada aporta un tono natural
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08P3CVC33{{</world>}}

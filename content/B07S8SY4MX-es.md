@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Parte superior de piel lisa
-- Horma clásica
 - Plantilla ligera de EVA Adibouncy
+- Horma clásica
 - Cierre de cordones
 - Suela de goma; forro textil
 

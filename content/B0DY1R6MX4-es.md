@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Camiseta de punto de manga corta 100 % algodón
 - Gran logotipo de BOSS estampado en la parte delantera
+- Camiseta de punto de manga corta 100 % algodón
 - Corte recto
 
 [🛒 Comprar!!!]({{< param buyurl >}})

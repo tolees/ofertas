@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Suela resistente para deportes escolares
 - Ideal para niños dinámicos y activos
 - Amortiguación AMPLIFOAM para una comodidad que dura todo el día
 - Parte superior de malla transpirable y ligera.
-- Suela resistente para deportes escolares
 - Gel en el talón para protección articular
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,15 +28,15 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Plano tipo de tacón
-- Caucho de goma
+- informal
+- Sin correa
+- Cordones cierre
+- tipo_ocasión Multiocasión
 - material de suela: Caucho
 - Material interno: sintético
-- tipo_ocasión Multiocasión
+- Caucho de goma
+- Plano tipo de tacón
 - no es resistente al agua
-- Cordones cierre
-- Sin correa
-- informal
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DMPKP1D8{{</world>}}

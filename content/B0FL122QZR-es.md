@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'DIY Book Nook-Tienda navideña-con Caja de música y luz LED Kit de rincón de Lectura para Adultos Rompecabezas de Madera 3D casa en Miniatura decoración de estantería'
-date: 2026-12-17 08:04:38
+date: 2026-12-25 15:24:33
 image: 'https://m.media-amazon.com/images/I/51R+X1JB9bL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- 100 % poliéster
 - Negro/Verde oscuro/Blanco/Escarlata
+- 100 % poliéster
 - adidas Conjunto completo de pantalones de punto de 3 rayas
 
 [🛒 Comprar!!!]({{< param buyurl >}})

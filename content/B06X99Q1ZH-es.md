@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Fácil de aplicar
 - Para un maquillaje óptimo
 - Producto de calidad óptima
+- Fácil de aplicar
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B06X99Q1ZH{{</world>}}

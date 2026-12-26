@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- plantilla extraíble
 - Altura plataforma: 4 cm
-- Material : piel
+- plantilla extraíble
 - forro transpirable
+- Material : piel
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DTYXHD8G{{</world>}}

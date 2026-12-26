@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Mattel Mega Bloks MB BB - Big Building Bag 60Pc Pink | 60 piezas de colores juego creativo libre almacenamiento rosa preescolar 1+ años DCH54'
-date: 2026-12-23 06:20:43
+date: 2026-12-26 01:50:40
 image: 'https://m.media-amazon.com/images/I/51++1I5hdsL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0083F2XDQ/?tag=tolees-21'
 descuento: '49.47'
-average: '10.428888888888945'
+average: '10.387692307692362'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

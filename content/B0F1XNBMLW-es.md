@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Empeine de piel
-- Horma clásica
-- Cierre de cordones
 - Forro textil
+- Cierre de cordones
+- Horma clásica
+- Empeine de piel
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F1XNBMLW{{</world>}}

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Fórmula con ácido hialurónico y SPF 30
-- Utiliza el Mastertouch concealer para conseguir una piel sin imperfecciones
-- Piel perfecta durante todo el día
-- Pasa de sólida a líquida al contacto con la piel
 - Proporciona un suave acabado mate
+- Fórmula con ácido hialurónico y SPF 30
+- Pasa de sólida a líquida al contacto con la piel
+- Piel perfecta durante todo el día
+- Utiliza el Mastertouch concealer para conseguir una piel sin imperfecciones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07JG51LJM{{</world>}}

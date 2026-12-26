@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- 1300 lúmenes
-- Iluminación led
-- 15000 h de vida útil
 - Cri80
+- Iluminación led
+- 1300 lúmenes
+- 15000 h de vida útil
 - Material: sintético
 
 [🛒 Aquí!!!]({{< param buyurl >}})

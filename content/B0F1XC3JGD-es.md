@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Suela de material sintético
-- Horma clásica
-- Empeine de material sintético
 - Cordones
+- Empeine de material sintético
+- Horma clásica
 - Plantilla textil
 
 [🛒 Aquí!!!]({{< param buyurl >}})

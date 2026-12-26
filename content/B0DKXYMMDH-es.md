@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Composición: 90 % algodón
-- 10 % poliéster
 - Cuello redondo
+- 10 % poliéster
+- Composición: 90 % algodón
 - Detalles estampados
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

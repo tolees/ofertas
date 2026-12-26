@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cómodas plantillas para hundirse
 - Correa trasera icónica para mayor funcionalidad
+- Cómodas plantillas para hundirse
 - Suela de goma para mayor agarre
 
 [🛒 Visítala!!!]({{< param buyurl >}})

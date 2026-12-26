@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Lavar a mano
 - Marca: Nike
 - 100% Compuesto
-- Lavar a mano
 - Manga corta
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

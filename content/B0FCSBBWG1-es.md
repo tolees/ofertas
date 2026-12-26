@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Ajuste: __ normal
 - Bolsos: __ Ribbed Collar, Cuff and Bottom Hem
 - Material: algodón, poliéster
-- Ajuste: __ normal
 - Características del interior:
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

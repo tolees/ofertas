@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Productos de excelente calidad
 - Bolsillo frontal tipo canguro
+- Productos de excelente calidad
 - Forro polar de mezcla de algodón ultrasuave con interior cepillado para mayor calidez
 - Puños y dobladillo inferior acanalados
 

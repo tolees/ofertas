@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Parte superior de ante
+- Forro textil
 - Horma clásica
+- Parte superior de ante
+- Mediasuela con amortiguación
 - Suela de goma vulcanizada
 - Cierre de cordones
-- Forro textil
-- Mediasuela con amortiguación
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C53XVZYN{{</world>}}

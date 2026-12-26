@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Varias formas y sabores
+- La siguiente información se aplica a cada unidad del paquete
 - Bolsa de 1 kg
 - Delicioso mix de diferentes piezas
-- La siguiente información se aplica a cada unidad del paquete
+- Varias formas y sabores
 - Surtido de caramelos de goma
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material interior: sintético
-- Material exterior: sintético
 - Forma del talón: plano
 - Suela: Caucho
+- Material interior: sintético
+- Material exterior: sintético
 - Cierre: Pull On
 
 [🛒 Comprar!!!]({{< param buyurl >}})

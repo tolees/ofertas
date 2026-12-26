@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Plantilla de espuma termoformada extraíble
+- Detalles acolchados en los laterales, suela de goma
 - Logotipo de pepe jeans termosellado en el lateral
 - Detalles brillantes en el talón y el ojal
-- Detalles acolchados en los laterales, suela de goma
 - Cierre de cordones, entresuela de EVA extraligera de dos tonos
 
 [🛒 Visítala!!!]({{< param buyurl >}})

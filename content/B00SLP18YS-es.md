@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Incluye parasol extraíble
 - Gran angular para cámaras réflex digitales con sensor APS-C, Ojo de pez
+- Con revestimiento UMC anti-reflectante
+- Campo de visión diagonal de 180°
 - Montura para Nikon F
 - Enfoque manual
 - Con soportes compatibles con el sistema de enfoque Follow Focus
-- Con revestimiento UMC anti-reflectante
-- Campo de visión diagonal de 180°
-- Incluye parasol extraíble
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00SLP18YS{{</world>}}

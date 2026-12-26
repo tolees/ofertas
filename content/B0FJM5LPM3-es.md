@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Forro interior de poliéster
 - Suela de plataforma para un toque moderno.
+- Forro interior de poliéster
 - Parte superior de ante, malla y piel lisa.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

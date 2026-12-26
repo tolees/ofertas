@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Hecho 100% de poliéster
-- Camiseta cerrado con cremallera
 - Chándal completo, chaqueta y pantalón
+- Camiseta cerrado con cremallera
+- Hecho 100% de poliéster
 - Adecuado para el deporte y el tiempo libre
 
 [🛒 Comprar!!!]({{< param buyurl >}})

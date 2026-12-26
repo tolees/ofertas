@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Cierre de cordones
-- Revestimiento de ante
 - Textura gruesa en la entresuela
 - Suela de goma
+- Revestimiento de ante
 - Horma estándar
 
 [🛒 Visítala!!!]({{< param buyurl >}})

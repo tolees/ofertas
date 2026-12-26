@@ -28,15 +28,15 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- regular fit
-- m nk dry park vii jsy ls
-- manga larga
-- Tipo de fábrica: 100% Polyester
-- lavar a máquina
-- maximum comfort
-- 100% poliéster, 100% poliéster
-- closure: pull on
 - nike dry fabric
+- 100% poliéster, 100% poliéster
+- m nk dry park vii jsy ls
+- regular fit
+- maximum comfort
+- closure: pull on
+- Tipo de fábrica: 100% Polyester
+- manga larga
+- lavar a máquina
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07WC6LYJF{{</world>}}

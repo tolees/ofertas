@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'La Roche-Posay Effaclar Duo + SPF30 Fluido anti-imperfecciones 40 ml | Tratamiento corrector anti-granos para pieles grasas y con tendencia acneica con fotoprotección SPF 30.'
-date: 2026-12-17 18:46:45
+date: 2026-12-25 17:28:46
 image: 'https://m.media-amazon.com/images/I/31zvc6ag--L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B06XXWTB1C/?tag=tolees-21'
 descuento: '48.04'
-average: '14.072068965517355'
+average: '14.002258064516235'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

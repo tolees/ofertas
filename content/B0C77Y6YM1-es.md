@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Logotipo en el talón deportivo inspirado en los archivos
-- Trabilla en el talón
-- Un modelo distintivo
 - Rayas laterales
+- Trabilla en el talón
 - Puntera perforada
+- Un modelo distintivo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0C77Y6YM1{{</world>}}

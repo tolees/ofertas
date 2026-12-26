@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Revestimiento: Tela
+- Tipo de tacón: Plano
 - Material exterior: Cuero
 - Cierre: Cordones
 - Material de la suela: Goma
-- Tipo de tacón: Plano
+- Revestimiento: Tela
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BNBZ1F49{{</world>}}

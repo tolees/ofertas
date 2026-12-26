@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Sabor a fresa
 - Conservar en lugar fresco y seco
-- Deliciosas piezas de gelatina y espuma con forma de corazones de color rojo
 - La siguiente información se aplica a cada unidad del paquete
 - Caramelos de goma
+- Sabor a fresa
+- Deliciosas piezas de gelatina y espuma con forma de corazones de color rojo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0GSYLGK77{{</world>}}

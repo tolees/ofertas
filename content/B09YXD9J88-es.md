@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Parte superior de gamuza
-- Logotipo de PUMA N° 1 en la lengüeta
-- Cuello acolchado y cosido
-- Diseño de ojal actualizado
 - Cierre de cordones para un ajuste cómodo
+- Diseño de ojal actualizado
+- Logotipo de PUMA N° 1 en la lengüeta
+- Parte superior de gamuza
+- Cuello acolchado y cosido
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B09YXD9J88{{</world>}}

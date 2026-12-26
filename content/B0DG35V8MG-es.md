@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Compatible con portavasos y a prueba de fugas
 - Apto para lavavajillas
+- Compatible con portavasos y a prueba de fugas
 - Fabricado en material duradero, es rellenable y reutilizable
 
 [🛒 Aquí!!!]({{< param buyurl >}})

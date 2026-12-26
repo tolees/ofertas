@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'adidas Unisex adulto 3-Stripes Cushioned Crew 3 Pair Pack Socks White/Black/Black 42-45'
-date: 2026-12-22 17:19:52
+date: 2026-12-26 01:22:32
 image: 'https://m.media-amazon.com/images/I/31iJxkbHpIL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F5B8N1NN/?tag=tolees-21'
 descuento: '40.33'
-average: '9.692'
+average: '9.5683333333333334'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tela suave
 - Producto adecuado para los días de verano
+- Tela suave
 - Material resistente y duradero
 
 [🛒 Comprar!!!]({{< param buyurl >}})

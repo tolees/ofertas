@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Elástico suave al tacto
 - Tejido suave y elástico de mezcla de algodón y modal
-- Biquini
 - Talle bajo con cobertura media
+- Biquini
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B084R2XYP1{{</world>}}

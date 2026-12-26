@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Cómoda tela elástica
 - Cierre de botones
 - Bolsillos cargo en el pecho
 - Cuello de camisa
-- Cómoda tela elástica
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F4XK212K{{</world>}}

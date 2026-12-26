@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- zapatos de baloncesto
-- Amortiguación
 - estilo retro
+- Amortiguación
+- zapatos de baloncesto
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08Q8SW7NW{{</world>}}

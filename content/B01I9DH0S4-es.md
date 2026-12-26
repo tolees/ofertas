@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre: Con bisagras
-- Brazalete trenzado en piel masculino de Tommy Hilfiger
 - Decorada con bandera de Tommy Hilfiger esmaltada en el cierre
 - Detalle "Hilfiger" grabado en el cierre
+- Cierre: Con bisagras
+- Brazalete trenzado en piel masculino de Tommy Hilfiger
 - Material: Piel negra con cierre de Acero inoxidable
 
 [🛒 Comprar!!!]({{< param buyurl >}})

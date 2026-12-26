@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Material exterior: piel
 - Forma del tacón: plano
 - Cierre: cordones
 - Suela: goma
 - Material interior: sintético
-- Material exterior: piel
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0C69JVG4Q{{</world>}}

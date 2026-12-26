@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Revestimiento: Tela
 - Material de la suela: Goma
-- Material exterior: Lona
 - Tipo de tacón: Plano
 - Cierre: Cordones
+- Revestimiento: Tela
+- Material exterior: Lona
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07NJPFVNL{{</world>}}

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Camiseta en paquete de 3 unidades
-- Composición del material: 100% algodón orgánico
 - Cuello redondo clásico
+- Composición del material: 100% algodón orgánico
+- Camiseta en paquete de 3 unidades
 - Hecha de algodón suave
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- De manga corta
-- Ajuste cómodo
-- Vestido corto midi
 - Cuello redondo
+- Vestido corto midi
+- Ajuste cómodo
 - Vestido de mujer de la marca danesa PIECES
+- De manga corta
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0C4WLF7SY{{</world>}}

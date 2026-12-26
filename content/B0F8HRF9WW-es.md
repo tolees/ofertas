@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Múltiples bolsillos: bolsillos laterales con zip ,1 bolsillo trasero con zip
-- Los pantalones cortos pueden haberse arrugado durante el embalaje y transporte. Por favor, lávalos o plánchelos antes de usarlos
 - Ocasión: adecuado para cualquier entorno,para actividades de interior y exterior,por ejemplo,caminar,correr,fitness,nadar,en la playa o en casa
+- Los pantalones cortos pueden haberse arrugado durante el embalaje y transporte. Por favor, lávalos o plánchelos antes de usarlos
 - Longitud de la entrepierna: 7 pulg./ 18 cm
 - Diseño bicolor: a diferencia de los diseños monocromáticos o estampados,estos pantalones cortos combinan un estilo sobrio con un impacto vibrante.Ofrecen una graduación de color madura manteniendo una estética equilibrada y versátil
 

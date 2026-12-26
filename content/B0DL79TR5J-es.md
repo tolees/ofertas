@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cierre de cordones elásticos y correas autoadherentes
-- Forro textil
 - Horma clásica
+- Forro textil
 - Empeine de material sintético
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

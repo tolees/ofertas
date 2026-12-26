@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Forro de Microfibra
-- Zapatillas unisex
 - Softlight
+- Zapatillas unisex
+- Forro de Microfibra
 - Plantilla extraíble
 - Suelas flexibles y mayor comodidad
 

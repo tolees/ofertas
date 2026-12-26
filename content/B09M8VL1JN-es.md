@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Chaqueta de corte regular
 - Blazer para mujer de la marca danesa PIECES
-- Con un tejido ligero
 - Detalles plisados en las mangas
+- Con un tejido ligero
 - Composición: 79% poliéster, 16% viscosa, 5% elastano, forro: 100% poliéster
 - Manga de 3/4
+- Chaqueta de corte regular
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09M8VL1JN{{</world>}}

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Material exterior: lona
-- Material interior: textil
 - Cierre: cordones
+- Material interior: textil
 - Suela: Caucho
+- Material exterior: lona
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B098FGCMFG{{</world>}}

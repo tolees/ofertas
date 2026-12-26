@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Pantalón corto con corte en laterales a contraste
+- El diseño otorga libertad a los movimientos
 - Logo J serigrafiado
 - Cuenta con cintura ajustable elástica y cordón
-- El diseño otorga libertad a los movimientos
-- Pantalón corto con corte en laterales a contraste
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08CBW6F72{{</world>}}

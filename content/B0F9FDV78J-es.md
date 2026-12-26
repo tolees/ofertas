@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- La parte superior transpirable combina malla y tela para lograr un look liviano y en capas.
 - La amortiguación Air Zoom proporciona una amortiguación elástica para una comodidad durante todo el día.
+- La parte superior transpirable combina malla y tela para lograr un look liviano y en capas.
 - La suela de goma ofrece una tracción duradera.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

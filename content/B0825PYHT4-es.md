@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Clásico
-- Punto jersey de algodón ligero
-- Cuello con escote redondo abierto y FOIL Dorado y estampado en la parte delantera
 - Cómodo
+- Punto jersey de algodón ligero
+- Clásico
+- Cuello con escote redondo abierto y FOIL Dorado y estampado en la parte delantera
 - Corte normal
 
 [🛒 Comprar!!!]({{< param buyurl >}})

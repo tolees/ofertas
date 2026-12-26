@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Parte delantera del pie flexible para mayor comodidad.
 - Parte superior de malla para mayor transpirabilidad.
+- Parte delantera del pie flexible para mayor comodidad.
 - Entresuela de espuma para amortiguación
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Material principal: punto simple
+- Cuello: cuello redondo
 - Corte: estándar
 - Manga corta
-- Cuello: cuello redondo
-- Material principal: punto simple
 - Largo: estándar
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ofrecen una comodidad óptima
 - Incluyen detalles de la marca
+- Ofrecen una comodidad óptima
 - Cuentan con suela estriada
 
 [🛒 Comprar!!!]({{< param buyurl >}})

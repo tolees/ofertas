@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Fit: Regular
-- Cuello: Redondo
 - Largo: Midi
+- Fit: Regular
 - Manga: Larga
-- Estampado floral
 - Desigual
+- Estampado floral
+- Cuello: Redondo
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DW9KFG3C{{</world>}}

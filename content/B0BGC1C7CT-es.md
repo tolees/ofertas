@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Parte superior en piel
-- Suela exterior de goma resistente al desgaste que proporciona una respuesta duradera
 - Perforación en la puntera
-- Cuello y lengüeta acolchados en el tobillo
+- Suela exterior de goma resistente al desgaste que proporciona una respuesta duradera
 - Puntera reforzada
+- Cuello y lengüeta acolchados en el tobillo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BGC1C7CT{{</world>}}

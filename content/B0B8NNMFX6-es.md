@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tejido técnico impermeable 100% poliéster reciclado
-- Puños semielásticos
 - Cremallera frontal y capucha oculta
+- Tejido técnico impermeable 100% poliéster reciclado
 - Bolsillos frontales con cremallera
+- Puños semielásticos
 - Corte clásico
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

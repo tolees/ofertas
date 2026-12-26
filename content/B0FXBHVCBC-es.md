@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Depeche Mode: M.'
-date: 2026-12-23 20:40:43
+date: 2026-12-24 22:05:49
 image: 'https://m.media-amazon.com/images/I/41kReAbbY2L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -12,13 +12,13 @@ tags: [ '🇪🇸', ]
 actualPrice: 27.26 EUR
 currency: EUR
 price: 27.26
-comparePrice: 45.31 EUR
+comparePrice: 44.98 EUR
 prodname: 'Depeche Mode: M.'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FXBHVCBC/?tag=tolees-21'
-descuento: '39.84'
+descuento: '39.40'
 average: '27.26'
 ---
 

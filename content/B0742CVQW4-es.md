@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Rimmel London Scandaleyes Waterproof Khol Kajal Liners Tono 1 1.3g - 1 unidad'
-date: 2026-12-23 17:54:39
+date: 2026-12-25 22:05:15
 image: 'https://m.media-amazon.com/images/I/21XiJbTZR1L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0742CVQW4/?tag=tolees-21'
 descuento: '64.65'
-average: '3.337291666666705'
+average: '3.334041095890449'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

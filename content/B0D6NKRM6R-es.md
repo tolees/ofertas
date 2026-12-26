@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEE - Camisa Hombre - Corte Regular - Regular Western Shirt - Negro'
-date: 2026-12-24 01:37:25
+date: 2026-12-25 04:20:59
 image: 'https://m.media-amazon.com/images/I/318hzeW+ikL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

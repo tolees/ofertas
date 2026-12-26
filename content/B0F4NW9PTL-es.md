@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bordado con monograma
 - Cerraduras con botones
-- Mangas largas
+- Bordado con monograma
 - Cuello de encaje
+- Mangas largas
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F4NW9PTL{{</world>}}

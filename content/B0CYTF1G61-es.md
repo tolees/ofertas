@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Empeine sintético
-- Horma clásica
+- Forro textil
 - Plantilla de EVA
 - Cierre de cordones
-- Forro textil
+- Horma clásica
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CYTF1G61{{</world>}}

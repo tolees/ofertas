@@ -1,25 +1,25 @@
 ---
 layout: post
 title: 'iRobot Roomba 115 Combo Robot Aspirador y friegasuelos 2en1 Potencia de succión de 15.000 Pascales Cepillo Lateral Flexible Mopa de fregado extendida Navegación Clearview LiDAR App Negro'
-date: 2026-12-17 09:15:48
-image: 'https://m.media-amazon.com/images/I/312SBEJ9pAL._SL500_._SL400_.jpg'
+date: 2026-12-25 17:46:50
+image: 'https://m.media-amazon.com/images/I/41526oF-LwL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
 slug: 'B0GQVBWMN8-es iRobot Roomba 115 Combo Robot Aspirador y friegasuelos...'
 sku: 'B0GQVBWMN8-es'
 tags: [ '🇪🇸', ]
-actualPrice: 121.99 EUR
+actualPrice: 119.0 EUR
 currency: EUR
-price: 121.99
+price: 119.0
 comparePrice: 249.0 EUR
 prodname: 'iRobot Roomba 115 Combo Robot Aspirador y friegasuelos 2en1 Potencia de succión de 15.000 Pascales Cepillo Lateral Flexible Mopa de fregado extendida Navegación Clearview LiDAR App Negro'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GQVBWMN8/?tag=tolees-21'
-descuento: '51.01'
-average: '138.45923076923097'
+descuento: '52.21'
+average: '137.7385185185187'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

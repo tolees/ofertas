@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Fácil de combinar con diferentes conjuntos
 - Ideal para deportes y actividades informales.
 - Hecho de tela ligera y transpirable
-- Parte de la colección Nike Park 26
 - Diseño clásico de cuello polo
+- Fácil de combinar con diferentes conjuntos
+- Parte de la colección Nike Park 26
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F9PHHTG8{{</world>}}

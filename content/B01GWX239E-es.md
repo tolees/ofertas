@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Ancho del paquete del artículo: 215 mm
 - Peso del paquete del artículo: 0.29 kg
-- Altura del paquete del artículo: 130 mm
 - Longitud del paquete del artículo: 360 mm
+- Altura del paquete del artículo: 130 mm
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B01GWX239E{{</world>}}

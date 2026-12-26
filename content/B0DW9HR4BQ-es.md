@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Desigual
 - Estampado Arty
 - Cuello: Redondo
+- Desigual
 - Largo: Midi
 - Manga: Larga
 - Fit: Straight

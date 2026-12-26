@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ajuste: estándar
-- Cierre: cordones elásticos
+- Pronación: neutra
 - Tipo de talón: plano
 - Tipo de puntera: redondeada
-- Pronación: neutra
+- Cierre: cordones elásticos
+- Ajuste: estándar
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F62YFZL1{{</world>}}

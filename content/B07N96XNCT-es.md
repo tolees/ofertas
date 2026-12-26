@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cintura fija con cierre de cremallera y botón
-- Bolsillo lateral en la parte delantera
 - Longitud 53.3 cm - corto
 - Dos bolsillos con ribete cilíndrico y solapa En La parte trasera
+- Cintura fija con cierre de cremallera y botón
+- Bolsillo lateral en la parte delantera
 - Corte clásico recto más estrecho en las piernas
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Tommy Hilfiger Men Polos Core 1985 Slim POLOMW0MW17771 Yellow Ivory Petal XL'
-date: 2026-12-24 18:31:50
+date: 2026-12-25 20:25:48
 image: 'https://m.media-amazon.com/images/I/31eSnvtEC6L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

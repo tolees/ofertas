@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Artículo : Zapatillas
 - Cierre : Con cordones
+- Artículo : Zapatillas
 - Puntera : Punta redonda
 - Suela : Suela de goma
 

@@ -28,13 +28,13 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tejido transpirable
+- AEROREADY
 - Talle alto
 - Interlock 85% poliéster reciclado / 15% elastán
+- Tejido transpirable
 - Corte ajustado
-- Mínima cantidad de costuras
 - Bolsillo oculto en el muslo
-- AEROREADY
+- Mínima cantidad de costuras
 - Diseño estilizado
 
 [🛒 Visítala!!!]({{< param buyurl >}})

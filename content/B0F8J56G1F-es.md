@@ -28,16 +28,16 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cuello : Capucha
+- Artículo : Sudadera con capucha
+- Dimensiones del accesorio : 20.0
+- Manga : Manga larga
+- Tipo de accesorio : Cinturón fijo
 - Composición de accesorios : Algodón
 - Corte : Corte regular
 - Bolsillos : Bolsillo canguro
-- Tipo de accesorio : Cinturón fijo
-- Cuello : Capucha
-- Dimensiones del accesorio : 20.0
-- Estampado : Estampado de goma para un tacto suave
-- Artículo : Sudadera con capucha
-- Manga : Manga larga
 - Mangas : Sisa en disminución
+- Estampado : Estampado de goma para un tacto suave
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F8J56G1F{{</world>}}

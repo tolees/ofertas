@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 100% poliéster (100% reciclado)
-- Bolsillo trasero con cremallera
 - Tecnología CLIMA365
-- Bolsillos ocultos
-- 3 bandas inclinadas
 - Cordón
+- 3 bandas inclinadas
+- 100% poliéster (100% reciclado)
+- Bolsillos ocultos
+- Bolsillo trasero con cremallera
 - Corte clásico
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

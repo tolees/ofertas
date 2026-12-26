@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Estilo desenfadado
 - Cuello redondo
+- Estilo desenfadado
 - Manga corta
 
 [🛒 Comprar!!!]({{< param buyurl >}})

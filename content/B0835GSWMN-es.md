@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Soporte para teléfono móvil
-- Tipo de tejido: 100% poliéster
-- Bolsillo delantero
 - Paquete de cintura
 - Bolsillo trasero
-- Logo DC delantero
+- Soporte para teléfono móvil
+- Bolsillo delantero
 - 1 compartimento principal con trabilla para llaves en el interior
+- Logo DC delantero
+- Tipo de tejido: 100% poliéster
 - Modelo: EDYBA03077
 - Cierre: cremallera
 

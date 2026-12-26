@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cierre: de cordones
-- Tipo de talón: plano
 - Ancho: estándar
+- Tipo de talón: plano
 - Suela de perfil bajo en goma que no deja marcas para interiores
 - Tipo de puntera: redondeada
 

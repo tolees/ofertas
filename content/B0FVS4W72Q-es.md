@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'TORISKY Mochila Para Ordenador Portátil 32L Para Mujer y Hombre Con Gran Capacidad y Tejido Impermeable Para Viajes Actividades Al Aire Libre y Oficina. DS07-Black'
-date: 2026-12-23 16:23:44
+date: 2026-12-25 01:13:15
 image: 'https://m.media-amazon.com/images/I/31GjH1OAeUL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

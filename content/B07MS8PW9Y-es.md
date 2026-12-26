@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Base giratoria con 5 ruedas para parquet y patas cromadas.
-- Asiento acolchado y comodos reposabrazos fijos.
-- Respaldo transpirable tapizado con tejido 3D.
 - Silla para oficina, escritorio o despacho.
+- Respaldo transpirable tapizado con tejido 3D.
+- Asiento acolchado y comodos reposabrazos fijos.
 - Asiento basculante elevable en altura.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

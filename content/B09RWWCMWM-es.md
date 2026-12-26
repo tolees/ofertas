@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Básicos, Ropa de Calle
 - Ajuste : X-tra Ancho de Botas
 - Descubre todas las marcas de EMP!
-- Leggins con las siguientes características:
+- Básicos, Ropa de Calle
 - Leggings || Longitud: Largo || altura de la cintura: Talla Grande
+- Leggins con las siguientes características:
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09RWWCMWM{{</world>}}

@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ajuste cómodo
 - Ofrece comodidad y libertad de movimiento
+- Ajuste cómodo
 - Cuenta con un diseño ligero
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

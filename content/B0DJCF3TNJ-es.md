@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre con cordones
-- Zapatilla deportiva
 - Ofrece comodidad
+- Zapatilla deportiva
+- Cierre con cordones
 - PUMA Catch Teenager Sneaker para Niño, 37, All Time Red x Black
 
 [🛒 Aquí!!!]({{< param buyurl >}})

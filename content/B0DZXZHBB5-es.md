@@ -30,10 +30,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Cremallera con protector de barbilla
 - chaqueta acolchada ultraligera para mujer
-- especialmente delgada
-- dos bolsillos laterales con cremallera, bolsillo interior
-- Nota: Esta chaqueta es más pequeña
 - con cuello alto
+- especialmente delgada
+- Nota: Esta chaqueta es más pequeña
+- dos bolsillos laterales con cremallera, bolsillo interior
 - Ideal para el verano y el periodo de transición
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

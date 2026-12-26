@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Entresuela acolchada de aire visible Skech-Air
 - Suela de tracción de goma flexible
 - Piel sintética
-- Entresuela acolchada de aire visible Skech-Air
 - Empeine sintético suave y perforado Durabuck
 
 [🛒 Visítala!!!]({{< param buyurl >}})

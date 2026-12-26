@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Bolsillos con ribete en la cintura
-- Etiqueta trasera de G-STAR hecha de tejido de papel imitando al cuero
 - Bolsillos estilo Oeste en el pecho con botones sin ojales
+- Bolsillos con ribete en la cintura
 - Cierre de botón sin ojales
+- Etiqueta trasera de G-STAR hecha de tejido de papel imitando al cuero
 - Cuello plano, trabilla en el interior
 
 [🛒 Visítala!!!]({{< param buyurl >}})

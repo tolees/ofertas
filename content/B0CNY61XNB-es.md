@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Skechers Detalle del logotipo
-- Suela de tracción flexible
 - Parte superior de malla y sintética con cordones elásticos
+- Suela de tracción flexible
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CNY61XNB{{</world>}}

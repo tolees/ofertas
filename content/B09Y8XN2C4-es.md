@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bolsillos laterales funcionales
 - Bolsillos en el pecho
+- Bolsillos laterales funcionales
 - Cierre de botón frontal
 
 [🛒 Comprar!!!]({{< param buyurl >}})

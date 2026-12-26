@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cómodo de usar y fácil de aplicar
 - Encuentra tu tono ideal
-- Incluye un aplicador de brocha para retoques fáciles
 - Delineador de cejas profesional diseñado para realzar y dar forma a tus cejas
+- Cómodo de usar y fácil de aplicar
+- Incluye un aplicador de brocha para retoques fáciles
 - Su fórmula antiadherente llena los espacios y alarga el arco de la ceja para una apariencia natural impresionante
 
 [🛒 Comprar!!!]({{< param buyurl >}})

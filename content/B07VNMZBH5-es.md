@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bajo curvado
 - Bordado de G-Star RAW en el pecho
-- Cuello acanalado
 - Extremos de las mangas con vuelta fija
 - Etiqueta de G-Star RAW tejida en la costura lateral inferior
+- Bajo curvado
+- Cuello acanalado
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B07VNMZBH5{{</world>}}

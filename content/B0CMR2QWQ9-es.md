@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Archivos
 - Entresuela de EVA
+- Archivos
 - Suela exterior de goma
 
 [🛒 Comprar!!!]({{< param buyurl >}})

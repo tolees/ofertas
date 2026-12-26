@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Etiqueta tejida
-- Formstrip de PUMA sintética
 - Forro de malla
 - Plantilla de espuma blanda
+- Formstrip de PUMA sintética
+- Etiqueta tejida
 - Logotipo PUMA en el lateral
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

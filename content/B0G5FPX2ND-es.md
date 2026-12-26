@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- La textura cremosa viste los labios con una suavidad extrema, garantizando una sensación de confort única y un maquillaje de los labios de larga duración
-- Dermatológicamente testado
-- Pintalabios rico y nutritivo
-- La siguiente información se aplica a cada unidad del paquete
 - Muy fácil de aplicar
+- La siguiente información se aplica a cada unidad del paquete
+- Dermatológicamente testado
+- La textura cremosa viste los labios con una suavidad extrema, garantizando una sensación de confort única y un maquillaje de los labios de larga duración
+- Pintalabios rico y nutritivo
 - Liberación inmediata del color, cobertura de media a alta
 
 [🛒 Visítala!!!]({{< param buyurl >}})

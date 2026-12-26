@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Zapatillas deportivas
-- Plantilla estándar
 - Calzado para hombre
+- Plantilla estándar
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D69TBGS1{{</world>}}

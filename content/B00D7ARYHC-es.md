@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Empuñadura de corcho transpirable
 - Pulsador de vapor continuo
+- Empuñadura de corcho transpirable
 - Suela de aluminio
 
 [🛒 Visítala!!!]({{< param buyurl >}})

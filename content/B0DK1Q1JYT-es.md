@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Textura granulada
 - Cuero granulado de grano completo
+- Textura granulada
 - Calvin klein Hebilla con logotipo de monograma
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

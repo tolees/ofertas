@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Crew neck
-- Dockers Graphic tee in cotton jersey
-- Dockers Herren GRAPHIC TEE REGULAR FIT SHIRT
-- Regular fit
 - Short sleeves
+- Regular fit
+- Dockers Herren GRAPHIC TEE REGULAR FIT SHIRT
+- Dockers Graphic tee in cotton jersey
+- Crew neck
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FC6K9C6J{{</world>}}

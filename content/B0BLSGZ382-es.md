@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Correa ajustable
 - Cierre: cremallera
+- Correa ajustable
 - Bolsillo delantero
 
 [🛒 Visítala!!!]({{< param buyurl >}})

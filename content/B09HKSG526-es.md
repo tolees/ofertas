@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - 70% algodón / 30% poliéster (reciclado)
-- Corte clásico con cintura de talle medio
+- Perneras ajustadas
 - Apoya a Better Cotton Initiative
 - Bolsillos en las costuras laterales
-- Perneras ajustadas
+- Corte clásico con cintura de talle medio
 - Puños de canalé
 - Puños de canalé
 

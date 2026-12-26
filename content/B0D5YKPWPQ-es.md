@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Embroidered LeviS Branding
-- Cierre de fabricación automática
-- Hecho con algodón (100% algodón)
 - Construida con una tela relajada y brim
+- Hecho con algodón (100% algodón)
+- Cierre de fabricación automática
+- Embroidered LeviS Branding
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D5YKPWPQ{{</world>}}

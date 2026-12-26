@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- NÚCLEO TRASLÚCIDO BRILLANTE: Además de una hoja luminosa, este sable de luz para niños y niñas también cuenta con un núcleo traslúcido brillante que cambia de color e inspirado en los cristales kyber que se encuentran en el centro de todos los sables de luz
 - CREA TU PROPIO SABLE DE LUZ: Este sable de luz Star Wars de juguete es personalizable y está compuesto por 5 piezas (hoja extensible, 2 tapas, cobertura y núcleo) que permiten a los niños y las niñas armar sus propios sables de luz luminosos
 - REVELA EL LADO OSCURO: Gira la lengüeta dorada en la tapa para revelar un siniestro color rojo, cambia el color de la hoja a rojo presionando el botón de la empuñadura e imagina duelos de sables de luz como el sirviente secreto de lado oscuro de la serie de acción The Acolyte
+- NÚCLEO TRASLÚCIDO BRILLANTE: Además de una hoja luminosa, este sable de luz para niños y niñas también cuenta con un núcleo traslúcido brillante que cambia de color e inspirado en los cristales kyber que se encuentran en el centro de todos los sables de luz
 - SABLE DE LUZ MULTICOLOR: Crea, personaliza, cambia de colores e imagina aventuras de los lados luminoso y oscuro con este sable de luz oficial que incluye luces y efectos de sonido
 - MILES DE COMBINACIONES POSIBLES: Utiliza las piezas de la línea oficial Lightsaber Forge de Hasbro para crear miles de increíbles combinaciones (Requiere de todos los productos Lightsaber Forge. Cada uno se vende por separado según disponibilidad)
 - 5 COLORES DIFERENTES: Con solo presionar un botón, la hoja del sable de luz cambia de color entre azul, verde, amarillo, morado y rojo. ¡Es como tener 5 sables de luz en 1!

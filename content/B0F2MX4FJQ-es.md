@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'WOLFANG Cámara de Coche 2.5K FHD Dashcam de Doble Lente para Coches | 170º Gran Angular Monitor de Aparcamiento 24H con Grabación en Bucle y Sensor G'
-date: 2026-12-23 17:14:39
+date: 2026-12-25 08:13:35
 image: 'https://m.media-amazon.com/images/I/51U2w8YaqdL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F2MX4FJQ/?tag=tolees-21'
 descuento: '43.03'
-average: '30.447692307692307'
+average: '30.307142857142857'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

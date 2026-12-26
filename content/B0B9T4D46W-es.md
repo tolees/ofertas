@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Notas de corazón: flor de azahar, corazón de lavanda Diva, corazón de lavandín
-- Notas de fondo: Burbon de vainilla, miel Accord, vetiver
-- Forma del elemento: líquido
 - Libre Le Parfum
+- Notas de corazón: flor de azahar, corazón de lavanda Diva, corazón de lavandín
+- Forma del elemento: líquido
+- Notas de fondo: Burbon de vainilla, miel Accord, vetiver
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0B9T4D46W{{</world>}}

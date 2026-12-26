@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Suave comodidad al caminar
 - Suela resistente a la abrasión
+- Suave comodidad al caminar
 - Fácil de limpiar
 
 [🛒 Visítala!!!]({{< param buyurl >}})

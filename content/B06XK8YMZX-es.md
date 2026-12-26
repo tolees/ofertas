@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Material interior: sintético
 - Suela: goma
 - Material exterior: sintético
-- Material interior: sintético
 - Cierre: cordones
 
 [🛒 Aquí!!!]({{< param buyurl >}})

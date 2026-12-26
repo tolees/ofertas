@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Apto para entrenamientos.
 - Logo en el pecho.
 - Gran libertad de movimiento.
 - Producto de la marca Leone 1947.
-- Apto para entrenamientos.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07GWXPX8F{{</world>}}

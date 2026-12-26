@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Colección mix and match green house
-- Pijama masculino manga corta
 - Material: 100% algodón
+- Pijama masculino manga corta
+- Colección mix and match green house
 - Lavado a máquina
 
 [🛒 Visítala!!!]({{< param buyurl >}})

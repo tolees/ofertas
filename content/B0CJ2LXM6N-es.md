@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Champú adecuado para cabellos rizados
 - Contenido: 1 l
+- Champú adecuado para cabellos rizados
 - Producto de calidad óptima
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

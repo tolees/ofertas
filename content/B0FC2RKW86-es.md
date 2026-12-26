@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- A través de detalles de diseño únicos, este zapato no sacrifica la comodidad o el estilo
 - Una raya lateral cosida decorativa resalta nuestro identificador único de marca
+- A través de detalles de diseño únicos, este zapato no sacrifica la comodidad o el estilo
 - Puntera y cuello acolchados
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

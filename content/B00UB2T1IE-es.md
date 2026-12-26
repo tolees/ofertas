@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Muy resistente.
 - Ideal higiénico camping baratos.
+- Muy resistente.
 - Volumen: 22 litros.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

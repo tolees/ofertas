@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Corte clásico
 - Suela de goma tipo copa elevada
-- Cordones
+- Corte clásico
 - Forro textil
 - Empeine de piel sintética
+- Cordones
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F3369TNK{{</world>}}

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Construcción duradera
-- Fabricado con materiales sostenibles
 - Estilo clásico
+- Fabricado con materiales sostenibles
+- Construcción duradera
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D87FCWL4{{</world>}}

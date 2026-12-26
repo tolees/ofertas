@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Short Sleeves Short Pant Pyjama Light Purple
-- Multilicense Good Vibes
 - Light Purple
+- Multilicense Good Vibes
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0GLYMP8J9{{</world>}}

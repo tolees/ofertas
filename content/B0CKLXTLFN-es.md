@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Mediasuela con amortiguación
-- Forro textil
-- Suela de goma vulcanizada
 - Compra 1 talla más grande
+- Suela de goma vulcanizada
+- Forro textil
 - Parte superior de piel
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

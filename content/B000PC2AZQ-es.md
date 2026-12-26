@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Carrete de bobinado
 - Para instalar en la pared
 - Carrete para manguera
-- Carrete de bobinado
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B000PC2AZQ{{</world>}}

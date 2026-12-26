@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- PUMA Logotipo de gato en el talón
-- Empeine de gamuza
 - Cuello acolchado
+- Empeine de gamuza
+- PUMA Logotipo de gato en el talón
 - Construcción de bota media
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

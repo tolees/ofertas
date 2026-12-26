@@ -29,13 +29,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Escote en v
-- Punto fino
-- Manga larga
 - Detalles con hilos metalizados
-- Punto acanalado
+- Manga larga
+- Punto fino
 - Cárdigan con escote en v
-- Corte recto
 - Cierre de botones en la parte delantera
+- Punto acanalado
+- Corte recto
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FGDPB569{{</world>}}

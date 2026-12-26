@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Moda mujer moda mezclando ropa
 - Elegantes y originales
-- Jersey de cuello alto
 - Cómodo y práctico
+- Jersey de cuello alto
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B084ZKXFTM{{</world>}}

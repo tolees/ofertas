@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - SANDALIAS PLANAS
-- MUJER
-- CELESTE
 - V-26
+- CELESTE
+- MUJER
 - ANCHO
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Desigual
-- Fit: Regular
-- Cuello: Redondo
-- Manga: Larga
 - Confeccionado con materiales sostenibles
+- Manga: Larga
 - Combinación de tejidos
+- Desigual
+- Cuello: Redondo
+- Fit: Regular
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DVCBM4CF{{</world>}}

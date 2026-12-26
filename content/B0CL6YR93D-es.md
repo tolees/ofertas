@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Puños, cuello y dobladillo acanalados
 - Corte holgado
+- Puños, cuello y dobladillo acanalados
 - Con tejido cepillado
 
 [🛒 Aquí!!!]({{< param buyurl >}})

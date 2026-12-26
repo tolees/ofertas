@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Cuello redondo
 - Ofrece comodidad y libertad de movimiento
 - Tejido suave y cálido
-- Cuello redondo
 - Ajuste regular
 
 [🛒 Visítala!!!]({{< param buyurl >}})

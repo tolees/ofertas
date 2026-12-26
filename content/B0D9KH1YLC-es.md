@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cintura baja
 - Cintura baja con logotipo en contraste
+- Cintura baja
 - Cómodo jersey de algodón con porcentaje de elastano
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

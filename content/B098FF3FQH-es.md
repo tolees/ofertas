@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Material interior: textil
 - Forma del talón: plano
 - Cierre: cordones
 - Material exterior: lona
+- Material interior: textil
 - Suela: Caucho
 
 [🛒 Aquí!!!]({{< param buyurl >}})

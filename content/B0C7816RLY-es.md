@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Parte superior textil ligera
 - Artículo de marca Reebok
-- Forro textil
+- Parte superior textil ligera
 - Tecnología DMX en la entresuela
 - Los zapatos pueden combinar con multitud de conjuntos
+- Forro textil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0C7816RLY{{</world>}}

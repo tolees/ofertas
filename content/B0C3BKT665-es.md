@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Klavado/acabado : Lavado a la piedra para un acabado desgastado y desteñido
-- Corte : Vaqueros holgados de tiro alto, muslo relajado, rodilla holgada, abertura de pierna holgada
-- Artículo : Corte loose
-- Bolsillos : Bolsillos traseros, Bolsillo relojero, Bolsillos delanteros
 - Cintura : Tiro alto
+- Corte : Vaqueros holgados de tiro alto, muslo relajado, rodilla holgada, abertura de pierna holgada
+- Bolsillos : Bolsillos traseros, Bolsillo relojero, Bolsillos delanteros
+- Klavado/acabado : Lavado a la piedra para un acabado desgastado y desteñido
+- Artículo : Corte loose
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0C3BKT665{{</world>}}

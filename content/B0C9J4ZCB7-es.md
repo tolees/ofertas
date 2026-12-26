@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Fermeture en dentelle
-- Semelle : caoutchouc
 - Pointe ronde
+- Semelle : caoutchouc
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0C9J4ZCB7{{</world>}}

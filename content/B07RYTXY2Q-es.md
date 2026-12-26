@@ -29,12 +29,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Vegan friendly.
-- Pelo de corte plano.
-- Brocha DUO de doble fibra.
 - Duo Fibre Powder Brush
-- Tipo de pelo: sintético
+- Brocha DUO de doble fibra.
 - Perfecta para aplicar y difuminar polvos minerales.
 - Resultado capas suaves y ligeras.
+- Tipo de pelo: sintético
+- Pelo de corte plano.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07RYTXY2Q{{</world>}}

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ligeramente largo
-- Cuello: Redondo
 - Color: Liso
-- Manga: Larga
 - Fit: Regular
+- Ligeramente largo
+- Manga: Larga
+- Cuello: Redondo
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DWBMX3H3{{</world>}}

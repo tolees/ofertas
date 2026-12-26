@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Crema de efecto frío-calor
-- Tubo de 120 ml
-- Instrucciones para su uso adecuado: Aplicar con un suave automasaje
 - Desarrollada para ayudar la recuperación muscular y de fácil absorción
+- Instrucciones para su uso adecuado: Aplicar con un suave automasaje
+- Tubo de 120 ml
+- Crema de efecto frío-calor
 - Muy útil para ti y tu hogar
 
 [🛒 Visítala!!!]({{< param buyurl >}})

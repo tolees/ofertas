@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Básicos, Ropa de Calle, Sostenibilidad
+- Leggins con las siguientes características:
 - Leggings || Longitud: Normal || altura de la cintura: normal
 - Ajuste : Corte Botas
-- Básicos, Ropa de Calle, Sostenibilidad
 - Descubre todas las marcas de EMP!
-- Leggins con las siguientes características:
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0B6JQ63PW{{</world>}}

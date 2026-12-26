@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Bolsillo con cremallera en la parte trasera de la cintura
+- Tejido transpirable
 - 100% poliéster (reciclado)
+- Bolsillo con cremallera en la parte trasera de la cintura
 - AEROREADY
 - Bolsillos frontales para calentar las manos
-- Tejido transpirable
 - Detalles reflectantes
 - Compra 1 talla más pequeña
 

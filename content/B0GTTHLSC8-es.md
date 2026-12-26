@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Lehoo Castle Andador Bebes de Madera Caminador Bebé Montessori Dinosaurio | Velocidad Ajustable Centro de Actividades 9 en 1 Dinosaurio Juguete Montessori 1 Año Madera FSC Regalo Niño 1 Año'
-date: 2026-12-07 13:16:57
+date: 2026-12-25 10:11:43
 image: 'https://m.media-amazon.com/images/I/41SMBOOYvFL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0GTTHLSC8-es Lehoo Castle Andador Bebes de Madera Caminador Bebé...'
 sku: 'B0GTTHLSC8-es'
 tags: [ '🇪🇸', ]
-actualPrice: 48.88 EUR
+actualPrice: 46.44 EUR
 currency: EUR
-price: 48.88
+price: 46.44
 comparePrice: 75.99 EUR
 prodname: 'Lehoo Castle Andador Bebes de Madera Caminador Bebé Montessori Dinosaurio | Velocidad Ajustable Centro de Actividades 9 en 1 Dinosaurio Juguete Montessori 1 Año Madera FSC Regalo Niño 1 Año'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GTTHLSC8/?tag=tolees-21'
-descuento: '35.68'
-average: '54.064285714285717'
+descuento: '38.89'
+average: '53.111250000000005'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Diseño ligero para una carrera más natural.
 - Adecuado para sesiones de entrenamiento en carretera y rutas urbanas.
 - Suela exterior de goma resistente para una tracción fiable.
+- Diseño ligero para una carrera más natural.
 - Entresuela con tecnología GEL para una amortiguación óptima.
 - Parte superior de malla transpirable para una ventilación superior.
 

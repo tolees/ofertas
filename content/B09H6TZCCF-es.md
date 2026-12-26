@@ -30,10 +30,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Puños y dobladillo de canalé
 - Apoya a Better Cotton Initiative
-- Apoya a Better Cotton Initiative
-- 70% algodón / 30% poliéster (reciclado)
 - Bolsillo canguro
+- 70% algodón / 30% poliéster (reciclado)
 - Corte clásico
+- Apoya a Better Cotton Initiative
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09H6TZCCF{{</world>}}

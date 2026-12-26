@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Hecho con 95% de contenido reciclado
 - Tejido que evacua la humedad
+- Hecho con 95% de contenido reciclado
 - Óptima elasticidad y comodidad sin costuras para acompañarte
 - Protección solar certificada UPF 50; máxima protección para actividad al aire libre en tiempo soleado
 

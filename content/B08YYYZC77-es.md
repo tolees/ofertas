@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Realizado con fibras naturales
+- Poliéster reciclado
 - Fabricado con prácticas sostenibles
 - Etiqueta Have a nice World
-- Poliéster reciclado
+- Realizado con fibras naturales
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08YYYZC77{{</world>}}

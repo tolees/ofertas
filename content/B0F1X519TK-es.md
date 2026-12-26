@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Forro textil
-- Empeine textil y sintético
-- Cordones elásticos y cierre autoadherente
 - Mediasuela CLOUDFOAM
+- Empeine textil y sintético
+- Forro textil
 - Horma clásica
+- Cordones elásticos y cierre autoadherente
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F1X519TK{{</world>}}

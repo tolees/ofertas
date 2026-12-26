@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bolsillos laterales
-- Diseño corto
-- Diseño de color fijo
-- Malla en el interior
 - Cierre con cordón para un ajuste a medida
+- Diseño de color fijo
+- Diseño corto
+- Malla en el interior
+- Bolsillos laterales
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FJG145TY{{</world>}}

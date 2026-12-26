@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - AEROREADY
-- 73% poliéster (reciclado) / 27% elastano
 - Diseño estilizado y ajustado
-- Cintura elástica
 - Corte ajustado de talle alto
+- 73% poliéster (reciclado) / 27% elastano
+- Cintura elástica
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CL2TKZJX{{</world>}}

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tamaño: EU 39
-- Color: Verde
 - tipo de producto: SHOES
+- Tamaño: EU 39
 - Zuecos Hombres Mujeres Zapatillas de Playa Sandalias Piscina Vernano Zapatos de Jardín Respirable Malla Casual Pantuflas, Verde, 39 EU
+- Color: Verde
 - Marca: Sisttke
 
 [🛒 Visítala!!!]({{< param buyurl >}})

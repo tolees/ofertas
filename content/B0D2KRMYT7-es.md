@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Ancho normal
 - PUMA Tira en los laterales
+- Ancho normal
 - PUMA Logotipo en la lengüeta
 
 [🛒 Visítala!!!]({{< param buyurl >}})

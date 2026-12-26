@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Brillo sin apelmazar
 - Aplicar sobre el cabello seco o húmedo
-- Combínalo con el champú Dark Oil, el acondicionador Dark Oil y la mascarilla Dark Oil de Sebastian Professionals
 - Aceite de peinado ligero
 - Aporta cuerpo
 - Contiene aceites de sándalo, cedro y argán
-- Brillo sin apelmazar
 - Suaviza el cabello hasta 48 horas
+- Combínalo con el champú Dark Oil, el acondicionador Dark Oil y la mascarilla Dark Oil de Sebastian Professionals
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B01CNVYGN0{{</world>}}

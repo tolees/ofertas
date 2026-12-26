@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Diseño ligero para reducir la fatiga del pie.
 - Entresuela acolchada para una comodidad superior al correr.
-- Parte superior de malla transpirable para una ventilación óptima.
 - Suela de goma duradera para una excelente tracción en diversas superficies.
+- Parte superior de malla transpirable para una ventilación óptima.
 - Disponible en varios colores para adaptarse a tu estilo personal.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

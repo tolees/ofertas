@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Adecuado para uso diario
 - Con el monograma CK en la parte delantera
+- Adecuado para uso diario
 - Diseño moderno
 
 [🛒 Comprar!!!]({{< param buyurl >}})

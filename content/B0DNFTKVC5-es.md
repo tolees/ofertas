@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- AJUSTE: Regular
-- TEJIDO DURADERO: Confección en jersey de poliéster para comodidad ligera
-- CAMISETA COMMERCIAL TRAINING: Diseñada para rendimiento fiable en el entrenamiento diario
 - IDEAL PARA: Entrenamiento
+- AJUSTE: Regular
+- CAMISETA COMMERCIAL TRAINING: Diseñada para rendimiento fiable en el entrenamiento diario
+- TEJIDO DURADERO: Confección en jersey de poliéster para comodidad ligera
 - DETALLES DE MARCA: Logo en el pecho por transferencia térmica y cinta Reebok en la parte trasera del cuello
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

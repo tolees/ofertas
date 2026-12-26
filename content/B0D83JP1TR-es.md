@@ -28,15 +28,15 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Diseño optimizado para una total libertad de movimiento
-- Tejido transpirable
-- Costuras en zonas estratégicas que favorecen la silueta
-- Cuello redondo
-- 70% poliéster (reciclado) / 30% rayón
-- Tejido transpirable
-- Costuras en zonas estratégicas que favorecen la silueta
 - AEROREADY
+- Tejido transpirable
+- Cuello redondo
+- Diseño optimizado para una total libertad de movimiento
+- Costuras en zonas estratégicas que favorecen la silueta
 - Corte clásico
+- Tejido transpirable
+- Costuras en zonas estratégicas que favorecen la silueta
+- 70% poliéster (reciclado) / 30% rayón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D83JP1TR{{</world>}}

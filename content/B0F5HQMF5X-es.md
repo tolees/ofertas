@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Fácil de usar: sin medir ni verter, una tableta de lavado Ariel Todo En 1 PODS es todo lo que necesitas
+- EXCELENTE PARA LA LIMPIEZA, NO PARA LAS MANOS DE LOS NIÑOS: Mantén Ariel PODS Todo En 1 fuera del alcance de los niños. Visita keepcapsfromkids.eu para obtener más información]
 - [5 ACCIONES PARA: UNA LIMPIEZA INCREÍBLE 1. QUITAMANCHAS 2. FRESCOR INCREÍBLE 3. LUMINOSIDAD 4. PROTECCIÓN DE LAS FIBRAS 5. SE DISUELVE RÁPIDAMENTE INCLUSO EN FRÍO
+- La siguiente información se aplica a cada unidad del paquete
 - EFICAZ EN FRÍO: El detergente en cápsulas Ariel Todo En 1 PODS incluye la exclusiva tecnología COLD CLEANING
 - LAVA A TEMPERATURAS MÁS FRÍAS: Ahorra energía en cada lavado y reduce las emisiones de CO₂ al hacer la colada
-- La siguiente información se aplica a cada unidad del paquete
-- EXCELENTE PARA LA LIMPIEZA, NO PARA LAS MANOS DE LOS NIÑOS: Mantén Ariel PODS Todo En 1 fuera del alcance de los niños. Visita keepcapsfromkids.eu para obtener más información]
-- Fácil de usar: sin medir ni verter, una tableta de lavado Ariel Todo En 1 PODS es todo lo que necesitas
 - FRESCOR MEJORADO: El detergente en cápsulas Ariel Todo En 1 PODS está diseñado con un frescor mejorado
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

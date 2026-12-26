@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Plantilla OrthoLite
 - Cierre de cordones
-- Máxima comodidad
+- Plantilla OrthoLite
 - Suela de goma para tracción
+- Máxima comodidad
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DQ1BT9R6{{</world>}}

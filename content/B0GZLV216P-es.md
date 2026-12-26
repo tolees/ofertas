@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Floración en primavera y verano; en climas cálidos florece todo el año
+- Empleo: en cultivo de macetas y jardines
 - Siembra en primavera
 - Planta decorativa y florífera en borduras, arriates y macizos
 - La siguiente información se aplica a cada unidad del paquete
-- Empleo: en cultivo de macetas y jardines
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0GZLV216P{{</world>}}

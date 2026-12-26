@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Ajuste: Regular Fit
-- Jersey de punto básico con paneles acanalados en contraste
-- Logotipo bordado en la parte delantera
 - Manga larga con cuello en V
+- Logotipo bordado en la parte delantera
+- Jersey de punto básico con paneles acanalados en contraste
+- Ajuste: Regular Fit
 - Con algodón suave y sostenible
 
 [🛒 Visítala!!!]({{< param buyurl >}})

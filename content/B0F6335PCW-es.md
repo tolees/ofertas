@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ajuste normal
-- Con cordones
 - Detalles de la marca PUMA
-- Suela de goma
 - Material sintético
+- Suela de goma
+- Con cordones
+- Ajuste normal
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F6335PCW{{</world>}}

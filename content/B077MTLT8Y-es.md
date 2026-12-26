@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Revestimiento: sintético
-- Material de la suela: goma
-- Estilo más adecuado para: female
 - Material exterior: cuero
-- Cierre: cordones
 - Tipo de tacón: plano
+- Cierre: cordones
+- Material de la suela: goma
+- Revestimiento: sintético
+- Estilo más adecuado para: female
 - Composición: LEDer
 
 [🛒 Aquí!!!]({{< param buyurl >}})

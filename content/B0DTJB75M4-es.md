@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- El estilo de 5 bolsillos se ajusta ajustado
 - 99 % algodón, 1 % elastano
+- El estilo de 5 bolsillos se ajusta ajustado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DTJB75M4{{</world>}}

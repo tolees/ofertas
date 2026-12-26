@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cómodo
-- Camiseta sin mangas para hombre
-- Cuello redondo y estampado gráfico en la parte frontal
 - Corte normal
 - Características incluyen: tejido en punto jersey de algodón
+- Cómodo
+- Cuello redondo y estampado gráfico en la parte frontal
+- Camiseta sin mangas para hombre
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0825P6VRG{{</world>}}

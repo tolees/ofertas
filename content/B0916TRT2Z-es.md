@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Espuma viscoelástica refrigerada por aire
-- Parte superior/forro de piel sintética
 - Skech-Air
+- Parte superior/forro de piel sintética
+- Espuma viscoelástica refrigerada por aire
 - Antideslizante en condiciones húmedas y secas
 
 [🛒 Visítala!!!]({{< param buyurl >}})

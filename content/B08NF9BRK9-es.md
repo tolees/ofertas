@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Mascarilla que deposita particulas de color para mantener o transformar tu color en casa.
 - Cero daño
 - Coloración temporal
-- Sin amoniaco
+- Mascarilla que deposita particulas de color para mantener o transformar tu color en casa.
 - Duración de 4 a 5 lavados
+- Sin amoniaco
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08NF9BRK9{{</world>}}

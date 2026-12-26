@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Hidratar/humectar; cuidado; con grasas; brillante; rociado
-- Para labios suaves e hidratados
-- Con ácido hialurónico, aceite de jojoba, vitamina E y aceite de meadowfoam
 - Nos oponemos a los experimentos con animales; cosnova aparece internacionalmente con essence y CATRICE tanto en PETA Alemania como en PETA
+- Con ácido hialurónico, aceite de jojoba, vitamina E y aceite de meadowfoam
+- Para labios suaves e hidratados
 - Con un acabado brillante y un toque de color
 - La siguiente información se aplica a cada unidad del paquete
 

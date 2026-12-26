@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Forro textil
-- Cierre con cordones
 - Parte superior en piel de pleno grano
+- Cierre con cordones
+- Forro textil
 - Entresuela y suela de goma
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

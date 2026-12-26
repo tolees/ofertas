@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Suela Sprintplate Fusion para césped natural seco y césped artificial
 - Empeine de Fiberskin con estampado Sprintgrid
-- Horma clásica
 - Forro textil
+- Horma clásica
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DHVXLDSH{{</world>}}

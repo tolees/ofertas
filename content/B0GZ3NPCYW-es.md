@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Bizak Las Guerreras KPOP Prueba o Verdad Juego de Mesa Inspirado en el Fenómeno K-Pop Demon Hunters Retos Preguntas y Pruebas para Fiestas con Amigas +8 Años 64013153'
-date: 2026-12-23 16:51:10
+date: 2026-12-25 09:46:45
 image: 'https://m.media-amazon.com/images/I/41uVpL9L3OL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GZ3NPCYW/?tag=tolees-21'
 descuento: '40.29'
-average: '17.75875'
+average: '17.774444444444445'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

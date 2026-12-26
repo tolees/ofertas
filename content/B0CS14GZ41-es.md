@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Bordado de G-STAR en el pecho
-- Cuello de camisa
 - Cierre de botones
+- Cuello de camisa
 - Puños ajustables con botones
 - Paneles laterales
 

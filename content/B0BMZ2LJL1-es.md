@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Ideal para combinar con vaqueros o pantalones cortos
 - Apto para lavadora
 - Ajuste moderno
-- Ideal para combinar con vaqueros o pantalones cortos
-- Elegante camiseta de agradable mezcla de algodón
 - Cuello de alta calidad
+- Elegante camiseta de agradable mezcla de algodón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BMZ2LJL1{{</world>}}

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Corte : Corte relaxed
 - Cintura : Cintura media
+- Corte : Corte relaxed
 - Artículo : Joggers cortos
 - Modo de vida : Playa
 

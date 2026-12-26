@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Almohada para el talón
 - Slip-Ins integrados
 - Vegano
+- Almohada para el talón
 - Espuma viscoelástica
 
 [🛒 Aquí!!!]({{< param buyurl >}})

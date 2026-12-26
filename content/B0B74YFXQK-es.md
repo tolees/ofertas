@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ajuste regular
 - Tela Suave
+- Ajuste regular
 - Solo hazlo gráficos
 
 [🛒 Comprar!!!]({{< param buyurl >}})

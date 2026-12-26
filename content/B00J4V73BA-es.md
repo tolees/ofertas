@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- 6 botes
 - Pintura acrilica
 - Colores surtidos
+- 6 botes
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00J4V73BA{{</world>}}

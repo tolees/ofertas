@@ -31,10 +31,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - Cierre de cordones
 - Horma clásica
 - Forro textil
-- Mediasuela Cloudfoam
 - Suela de TPU
-- Empeine textil
 - Drop: 6 mm (talón: 34 mm / antepié: 28 mm)
+- Mediasuela Cloudfoam
+- Empeine textil
 - Peso: 278 g (talla 38 2/3)
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

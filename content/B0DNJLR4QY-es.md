@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cintura con cordón y bolsillos laterales
 - Fabricado con materiales duraderos y de calidad
+- Cintura con cordón y bolsillos laterales
 - Con logotipo gráfico de Champion en la pierna
 
 [🛒 Comprar!!!]({{< param buyurl >}})

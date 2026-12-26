@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- 1X disque de jeu
 - Playstation 4 - jeu daventure
 - Plongez et explorez les forêts de varech, les plateaux, les récifs et les systèmes de grottes sinueuses, surveillez votre taux doxygène!
-- 1X disque de jeu
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07JHM1ZK2{{</world>}}

@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Lavable a máquina
 - Exclusiva almohada para el talón que mantiene tu pie en su lugar de forma segura
 - Fabricado con materiales 100 % veganos
+- Lavable a máquina
 - Manos libres para un ajuste fácil
 - Sistema patentado de plantilla Skechers Arch Fit con soporte de arco certificado por podólogos desarrollado con 20 años de datos y 120.000 escaneos de pies sin peso
 

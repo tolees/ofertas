@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Forro sintético
+- Horma clásica
 - Suela de goma
 - Empeine sintético
-- Horma clásica
 - Cierre de cordones
-- Forro sintético
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CQLJL7BM{{</world>}}

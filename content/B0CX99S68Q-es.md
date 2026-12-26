@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Espectaculares combates 3 vs 3
-- Un escenario de la historia exclusivo
 - Increibles características en línea
+- Un escenario de la historia exclusivo
 - Gráficos anime de gran calidad
+- Espectaculares combates 3 vs 3
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CX99S68Q{{</world>}}

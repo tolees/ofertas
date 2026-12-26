@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Corte relajado
-- Manga corta
-- Largo regular
-- Bajo curvado
 - Proporciona comodidad
+- Largo regular
+- Corte relajado
+- Bajo curvado
+- Manga corta
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B082M37NTH{{</world>}}

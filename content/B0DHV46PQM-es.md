@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Suela Controlplate multisuperficie
+- Lengüeta plegable
 - Horma clásica
 - Forro textil
-- Lengüeta plegable
-- Suela Controlplate multisuperficie
 - Empeine Hybridfeel con elementos Strikescale
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

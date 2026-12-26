@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Capsulas sorpresas con un vehículo retrofricción en su interior, cual te tocara - será Mario y su vehículo plateado
 - Producto distribuido oficialmente en España por Bizak; servición de atención al cliente disponible todo el año
-- Vehículos Mario Kart con un mecanismo de retrofricción
-- La siguiente información se aplica a cada unidad del paquete
 - Hay 10 modelos diferentes para coleccionar
+- La siguiente información se aplica a cada unidad del paquete
+- Vehículos Mario Kart con un mecanismo de retrofricción
 - Pequeños vehículos con sus respectivos personajes de Mario Kart; realizados con óptimo nivel de detalle; se desplazan a toda velocidad
 
 [🛒 Visítala!!!]({{< param buyurl >}})

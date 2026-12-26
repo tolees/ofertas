@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tipo elástico: alta elasticidad
 - Composición: 55% algodón, 30% lyocell, 13% poliéster, 2% elastano
-- Instrucciones de cuidado: lavable a máquina
 - Pantalones vaqueros, pantalones largos
 - Ajuste: normal
+- Instrucciones de cuidado: lavable a máquina
+- Tipo elástico: alta elasticidad
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D6NJ98NK{{</world>}}

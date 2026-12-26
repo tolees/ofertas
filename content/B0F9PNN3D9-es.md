@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Fabricado en 100% poliéster para una durabilidad óptima.
-- Ideal para actividades deportivas y entrenamiento.
-- Tecnología Dri-FIT para mantenerte seco.
 - Parte de la colección PARK 26
+- Ideal para actividades deportivas y entrenamiento.
+- Fabricado en 100% poliéster para una durabilidad óptima.
+- Tecnología Dri-FIT para mantenerte seco.
 - Diseñado para brindar comodidad durante el juego.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

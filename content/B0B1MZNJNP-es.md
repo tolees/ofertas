@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Reebok Glide Zapatillas Unisex adulto Ftwr White Cold Grey 2 Ftwr White 45 EU'
-date: 2026-12-05 16:30:24
+date: 2026-12-25 21:54:53
 image: 'https://m.media-amazon.com/images/I/31xTQlzdK5L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0B1MZNJNP-es Reebok Glide Zapatillas Unisex adulto Ftwr White Cold Grey...'
 sku: 'B0B1MZNJNP-es'
 tags: [ '🇪🇸', ]
-actualPrice: 27.5 EUR
+actualPrice: 32.99 EUR
 currency: EUR
-price: 27.5
+price: 32.99
 comparePrice: 70.0 EUR
 prodname: 'Reebok Glide Zapatillas Unisex adulto Ftwr White Cold Grey 2 Ftwr White 45 EU'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0B1MZNJNP/?tag=tolees-21'
-descuento: '60.71'
-average: '27.5'
+descuento: '52.87'
+average: '30.245'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

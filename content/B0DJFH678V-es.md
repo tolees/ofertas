@@ -28,15 +28,15 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Corte clásico con talle medio
-- Tejido transpirable
-- CLIMACOOL
-- Puños y dobladillo de canalé
-- Diseño con bloques de color
-- Chaqueta con bolsillos tipo canguro y pantalón con bolsillos laterales
 - 100% poliéster (reciclado)
-- Cintura elástica con cordón
+- Chaqueta con bolsillos tipo canguro y pantalón con bolsillos laterales
+- CLIMACOOL
 - Cierre de cremallera y cuello alzado
+- Tejido transpirable
+- Cintura elástica con cordón
+- Diseño con bloques de color
+- Puños y dobladillo de canalé
+- Corte clásico con talle medio
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DJFH678V{{</world>}}

@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Al elegir nuestros productos de algodón, estás apoyando nuestra inversión en la iniciativa Better Cotton
 - Diseñada para ofrecer cobertura completa y comodidad
-- Combínala con su sujetador a juego para hacerte con el conjunto completo
 - Braga clásica de rib de algodón y puntilla, con goma personalizada a tono
+- Combínala con su sujetador a juego para hacerte con el conjunto completo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FJ1Y1TTB{{</world>}}

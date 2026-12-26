@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Esposado
+- Uso versátil
 - Alta calidad
 - Parche con logo tejido
 - Calce profundo: un calce más espacioso y de cobertura total
-- Esposado
-- Uso versátil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BGY9SS51{{</world>}}

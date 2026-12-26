@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Material exterior: poliéster
-- Suela: goma
 - Material interior: sintético
+- Material exterior: poliéster
 - Forma del tacón: sin talón
+- Suela: goma
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0B4NWWMP7{{</world>}}

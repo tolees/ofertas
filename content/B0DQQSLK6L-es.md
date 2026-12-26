@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cierre : Cierre de botones
-- Corte : Corte regular
+- Manga : Manga larga
 - Artículo : Camisa
 - Cuello : Cuello de camisa
 - Modo de vida : Tradicional
-- Manga : Manga larga
 - Puños : Puños abotonados
+- Corte : Corte regular
+- Cierre : Cierre de botones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DQQSLK6L{{</world>}}

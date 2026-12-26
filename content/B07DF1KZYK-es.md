@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Vaqueros tobilleros ajustados
-- Vaqueros clásicos de 5 bolsillos
-- Bordes abiertos en la parte inferior
 - Calidad probada
+- Bordes abiertos en la parte inferior
+- Vaqueros clásicos de 5 bolsillos
+- Vaqueros tobilleros ajustados
 - Pierna estrecha y cintura media
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

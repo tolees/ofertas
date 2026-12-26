@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Suela flexible ligera que absorbe los golpes
-- Plantilla acolchada de espuma viscoelástica
 - Suela de tracción flexible
+- Plantilla acolchada de espuma viscoelástica
+- Suela flexible ligera que absorbe los golpes
 - Forro de tela suave para zapatos
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Prenda de vestimenta
-- Para uso diario
 - Tiene destalles distintivos de la marca
+- Para uso diario
+- Prenda de vestimenta
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B019OEKMGE{{</world>}}

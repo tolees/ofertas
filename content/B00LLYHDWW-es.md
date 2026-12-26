@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Descubre todas las marcas de EMP!
-- Camiseta Manga Larga con las siguientes características:
 - Manga larga || Mangas Normales || Cuello Redondo Sin cuello || Material duradero
 - Ajuste : Regular
+- Camiseta Manga Larga con las siguientes características:
+- Descubre todas las marcas de EMP!
 - Básicos, Ropa de Calle
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

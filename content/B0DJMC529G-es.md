@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Fiel a la talla
-- Forro textil
-- Mediasuela Cloudfoam
 - Empeine textil y sintético
+- Forro textil
+- Fiel a la talla
+- Mediasuela Cloudfoam
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DJMC529G{{</world>}}

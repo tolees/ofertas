@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Dynaeuty Kit de Maquillaje Kit de maquillaje todo en uno para mujeres con paleta de sombras de ojos máscara de pestañas lápiz delineador de ojos plantilla para cejas pincel cosmético #01'
-date: 2026-12-10 10:48:13
+date: 2026-12-25 19:33:52
 image: 'https://m.media-amazon.com/images/I/41kFqDkfjdL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

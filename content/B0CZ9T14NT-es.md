@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Corte clásico
-- AEROREADY
 - Material Principal: 100% Poliéster(100% Reciclado)
+- Corte clásico
 - Cintura elástica con cordón
+- AEROREADY
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZ9T14NT{{</world>}}

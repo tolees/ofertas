@@ -1,19 +1,19 @@
 ---
 layout: post
-title: 'Blink Cámara con focos exterior 2K+ última generación : resolución de vídeo 2K 700 lúmenes hasta dos años de autonomía módulo de sincronización básico incluido 1 sistema de cámara'
-date: 2026-12-16 09:19:34
+title: 'Blink Cámara con foco Outdoor 2K+ última gen. con Sync Module Core | Cámara de seguridad inteligente audio bidireccional visión nocturna detección de movimiento compatible con Alexa'
+date: 2026-12-24 23:25:06
 image: 'https://m.media-amazon.com/images/I/21R0AjdrZHL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B0GM3QSWHG-es Blink Cámara con focos exterior 2K+ última generación :...'
+slug: 'B0GM3QSWHG-es Blink Cámara con foco Outdoor 2K+ última gen. con Sync...'
 sku: 'B0GM3QSWHG-es'
 tags: [ '🇪🇸', ]
 actualPrice: 45.99 EUR
 currency: EUR
 price: 45.99
 comparePrice: 114.99 EUR
-prodname: 'Blink Cámara con focos exterior 2K+ última generación : resolución de vídeo 2K 700 lúmenes hasta dos años de autonomía módulo de sincronización básico incluido 1 sistema de cámara'
+prodname: 'Blink Cámara con foco Outdoor 2K+ última gen. con Sync Module Core | Cámara de seguridad inteligente audio bidireccional visión nocturna detección de movimiento compatible con Alexa'
 country: 'es'
 flag: '🇪🇸'
 brand: ''

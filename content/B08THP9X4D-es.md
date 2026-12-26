@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Repelente al agua
-- Llavero con forma de mono de Kipling
 - Correa de cintura ajustable
-- Compartimento principal con cremallera
+- Repelente al agua
 - Logotipo redondo de Kipling
+- Compartimento principal con cremallera
+- Llavero con forma de mono de Kipling
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08THP9X4D{{</world>}}

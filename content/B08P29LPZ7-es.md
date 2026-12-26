@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Antideslizante
 - Espuma viscoelástica
 - EN ISO 20347:2012
 - OB E FO SRC
+- Antideslizante
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08P29LPZ7{{</world>}}

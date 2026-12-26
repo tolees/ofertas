@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Logo J serigrafiado
-- El diseño otorga libertad a los movimientos
 - Pantalón corto con corte en laterales a contraste
+- El diseño otorga libertad a los movimientos
 - Cuenta con cintura ajustable elástica y cordón
 
 [🛒 Aquí!!!]({{< param buyurl >}})

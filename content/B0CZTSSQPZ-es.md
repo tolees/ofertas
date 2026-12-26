@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cintura elástica con cordón
 - Bolsillos frontales
-- Contiene al menos un 70% de material reciclado y renovable
 - 74% algodón / 26% poliéster (reciclado)
 - Corte clásico
+- Contiene al menos un 70% de material reciclado y renovable
+- Cintura elástica con cordón
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZTSSQPZ{{</world>}}

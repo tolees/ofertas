@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Precio mínimo ofrecido por este vendedor en los 30 días anteriores a la oferta: 53.9€
 - Revestimiento: Tela
 - Tipo de tacón: Plano
 - Material de la suela: Goma
-- Precio mínimo ofrecido por este vendedor en los 30 días anteriores a la oferta: 53.9€
 - Material exterior: Cuero
 - Cierre: Cordones
 

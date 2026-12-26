@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Forma: CUADRADO
+- Material: policarbonato
+- Color de lente: Verde polarizado
 - Talla: 54
 - Color: Gris
-- Color de lente: Verde polarizado
-- Material: policarbonato
+- Forma: CUADRADO
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BVKK7866{{</world>}}
