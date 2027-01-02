@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cierre de cordones
+- Empeine sintético
 - Horma clásica
 - Suela de goma
+- Cierre de cordones
 - Forro sintético
-- Empeine sintético
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CYTG211K{{</world>}}

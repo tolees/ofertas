@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello redondo
 - Hecho de algodón puro
 - Impresión llamativa en el pecho y las mangas
 - Camiseta deportiva Lonsdale
+- Cuello redondo
 - Corte regular
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

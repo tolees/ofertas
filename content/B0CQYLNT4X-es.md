@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Temático
 - Cierre adaptable
 - Collab x John Deere
-- Temático
 - John Deere Gore and Strap - Tenis con pared lateral temática
 
 [🛒 Comprar!!!]({{< param buyurl >}})

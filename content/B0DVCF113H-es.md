@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Detalles en glitter
 - Manga: Larga
-- Colección AW25
-- Cuello: Redondo
-- Detalles bordados
+- Detalles en glitter
 - Desigual
+- Cuello: Redondo
+- Colección AW25
+- Detalles bordados
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DVCF113H{{</world>}}

@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Gorra estructurada
-- Pin de metal con el logotipo de PUMA Cat
-- 6 paneles con ojales bordados
 - Corte regular
+- 6 paneles con ojales bordados
+- Pin de metal con el logotipo de PUMA Cat
 - Correa trasera ajustable de
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

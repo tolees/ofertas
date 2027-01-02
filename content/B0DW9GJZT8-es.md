@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cuello: Mao
-- Manga: Larga
 - Fit: Regular
+- Manga: Larga
 - Color: Liso
+- Cuello: Mao
 - Bolsillos delanteros
 - Desigual
 

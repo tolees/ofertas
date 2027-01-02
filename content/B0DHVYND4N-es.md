@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Plantilla OrthoLite
 - Empeine de tejido ripstop con refuerzos
 - Cierre de cordones
 - Horma clásica
+- Plantilla OrthoLite
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DHVYND4N{{</world>}}

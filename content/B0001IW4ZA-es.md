@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bloque de tope de aluminio lacado
-- Para modeladores, manualidades y todos los trabajos ligeros
 - Ajuste manual de la profundidad y la distorsión del hierro
 - Base lacada de negro
+- Bloque de tope de aluminio lacado
+- Para modeladores, manualidades y todos los trabajos ligeros
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0001IW4ZA{{</world>}}

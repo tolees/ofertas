@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Polo informal
 - Instrucciones de cuidado: lavable a máquina
-- Tipo de estiramiento: no elástico
-- Ajuste: regular
 - Composición: 100% algodón
+- Polo informal
+- Ajuste: regular
+- Tipo de estiramiento: no elástico
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D6NHZ9RC{{</world>}}

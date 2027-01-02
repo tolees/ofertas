@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Compatible con Windows 8/10 y con Chrome OS posterior
-- PPP: 1000/1600/2400
-- Ratón óptico inalámbrico Asus MW203 negro
-- Ratón óptico inalámbrico Asus MW203 negro
 - Dimensiones: 10,56x8x4cm - Peso: 96gr - Interfaz: USB - Batería: 1xAA
+- Ratón óptico inalámbrico Asus MW203 negro
+- Compatible con Windows 8/10 y con Chrome OS posterior
+- Ratón óptico inalámbrico Asus MW203 negro
+- PPP: 1000/1600/2400
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B098QRMJLR{{</world>}}

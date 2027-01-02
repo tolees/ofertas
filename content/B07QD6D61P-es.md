@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Descubre los otros productos Party Gifts: Acuarelas, Rotuladores, Lápices
 - Cada set contiene 10 cajas regalo de 4 ceras Giotto
 - Caja regalo idónea para las fiestas para niños
 - Las ceras Giotto son redondas, de colores vivos y cubrientes
+- Descubre los otros productos Party Gifts: Acuarelas, Rotuladores, Lápices
 - Cada caja se puede personalizar con el nombre del invitado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

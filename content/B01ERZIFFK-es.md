@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Modelo con un diseño simple
 - Producto adecuado para los días de verano
 - Ofrece comodidad y libertad de movimiento
-- Modelo con un diseño simple
 - Camiseta de manga corta indicada para deportistas que buscan comodidad y transpirabilidad
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

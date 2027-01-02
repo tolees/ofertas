@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Skech-Air
 - Collab
+- Skech-Air
+- Ajuste de cuña
 - Goldcrown
 - Espuma viscoelástica refrigerada por aire
-- Ajuste de cuña
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DW9GJ4S2{{</world>}}

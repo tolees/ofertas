@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Contiene al menos un 20% de material reciclado
-- Empeine textil y de malla sintética
-- Suela y mediasuela Cloudfoam
 - Sin cordones
 - Horma clásica
+- Suela y mediasuela Cloudfoam
+- Contiene al menos un 20% de material reciclado
+- Empeine textil y de malla sintética
 - Forro textil
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

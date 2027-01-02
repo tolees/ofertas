@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Memoria de 3 llaves, marcadores de coma de 3 dígitos y clave para cambiar signo +
-- Pantalla lc de 12 dígitos, solar funcionamiento con batería
-- Cálculo porcentual profesional y margen de beneficio a través de la tecla
 - Tecla de retroceso, raíz cuadrada y clave de doble cero
+- Memoria de 3 llaves, marcadores de coma de 3 dígitos y clave para cambiar signo +
+- Cálculo porcentual profesional y margen de beneficio a través de la tecla
+- Pantalla lc de 12 dígitos, solar funcionamiento con batería
 - Cálculo de tiempo y cálculo de impuestos
 
 [🛒 Comprar!!!]({{< param buyurl >}})

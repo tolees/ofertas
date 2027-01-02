@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Moderno logo de Columbia
 - Camiseta para hombre, Adecuada para usar a diario
-- Contenido: 1x Columbia Hombre Camiseta, M Rapid Ridge Graphic, Color: Negro (Black, C Sportswear Explorer), Talla: M, Art.: 1888813
-- Disponible en diversos y elegantes colores
 - Confort óptimo gracias al material de jersey 100% algodón
+- Disponible en diversos y elegantes colores
+- Contenido: 1x Columbia Hombre Camiseta, M Rapid Ridge Graphic, Color: Negro (Black, C Sportswear Explorer), Talla: M, Art.: 1888813
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0D4F9MSM2{{</world>}}

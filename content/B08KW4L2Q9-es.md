@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Raincoat
-- Detail
-- materialFabricComposition: Outer: 100% Polyester; Lining: 100% Polyester
 - Care Label:
+- Raincoat
+- materialFabricComposition: Outer: 100% Polyester; Lining: 100% Polyester
 - Hood with String Regulation
+- Detail
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08KW4L2Q9{{</world>}}

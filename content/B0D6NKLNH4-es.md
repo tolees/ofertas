@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tipo de estiramiento: baja elasticidad
 - Ajuste: recto regular
 - Instrucciones de cuidado: apto para lavadora
+- Tipo de estiramiento: baja elasticidad
 - Composición: 98 por ciento de algodón y 2 por ciento de elastano
 - Jeans Pantalones Largos
 

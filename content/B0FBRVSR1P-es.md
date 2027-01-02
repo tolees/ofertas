@@ -29,11 +29,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - 🖥️ Compatibilidad total – Soporte para Intel LGA 1700/1200/115X y AMD AM5/AM4, preparado para el futuro.
-- 🔇 Silencio garantizado – Ventiladores PWM de alto rendimiento con bajo nivel de ruido, incluso bajo carga.
 - 🤍 Diseño blanco premium – Perfecto para configuraciones blancas, setups minimalistas o estéticos.
-- 🔧 Instalación sencilla y sin complicaciones – Diseño modular optimizado para un montaje rápido en cualquier chasis.
-- ❄️ Máxima eficiencia térmica – Radiador de 360 mm con excelente capacidad de disipación para CPUs de alto rendimiento.
 - 🌈 Iluminación ARGB espectacular – Tres ventiladores con efectos personalizables compatibles con Mystic Light.
+- 🔇 Silencio garantizado – Ventiladores PWM de alto rendimiento con bajo nivel de ruido, incluso bajo carga.
+- ❄️ Máxima eficiencia térmica – Radiador de 360 mm con excelente capacidad de disipación para CPUs de alto rendimiento.
+- 🔧 Instalación sencilla y sin complicaciones – Diseño modular optimizado para un montaje rápido en cualquier chasis.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FBRVSR1P{{</world>}}

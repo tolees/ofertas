@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Horma clásica
-- Cierre de cordones
-- Suela de goma
 - Parte superior de piel sintética
-- Forro textil
+- Suela de goma
+- Cierre de cordones
+- Horma clásica
 - Puntera reforzada
+- Forro textil
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0C3JQW4NT{{</world>}}

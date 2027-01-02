@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Cierre de botones
 - Cuello de camisa
 - Bolsillos cargo en el pecho
-- Cierre de botones
 - Cómoda tela elástica
 
 [🛒 Visítala!!!]({{< param buyurl >}})

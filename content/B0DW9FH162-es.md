@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Vegano
-- Espuma viscoelástica refrigerada por aire
-- Glide-Step
 - Lavable a máquina
+- Glide-Step
+- Espuma viscoelástica refrigerada por aire
+- Vegano
 - Slip-Ins
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Cadera: ajustada Piernas: X-slim fit
 - Tela vaquera súper suave
 - Composición del material: 72% algodón, 26% poliéster, 2% elastano
 - Cintura ajustable
-- Cadera: ajustada Piernas: X-slim fit
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08NPXX3ZV{{</world>}}

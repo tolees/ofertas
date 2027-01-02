@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Gel corporal Probiotic Aloe Vera Probiotic con Prebióticos, Probióticos y Aloe Vera
 - Acción: Calmante e hidratante
+- Gel corporal Probiotic Aloe Vera Probiotic con Prebióticos, Probióticos y Aloe Vera
 - Contiene 750 ml
-- Piel limpia, fresca y calmada tras cada ducha. Alivia la tirantez y mejora el confort cutáneo
 - Gel corporal con Prebióticos y Probióticos que fortalecen la barrera cutánea, y Aloe Vera, que calma, regenera y aporta hidratación ligera
+- Piel limpia, fresca y calmada tras cada ducha. Alivia la tirantez y mejora el confort cutáneo
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0GK2ZBD48{{</world>}}

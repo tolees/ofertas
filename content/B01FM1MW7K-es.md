@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- No deja marcas
-- Contiene cera de carnauba
-- Recomendado para usar sobre: carrocería, aluminios y fibra de carbono
-- Envase en spray para una cómoda aplicación
 - Deja un acabado brillante
+- No deja marcas
+- Recomendado para usar sobre: carrocería, aluminios y fibra de carbono
+- Contiene cera de carnauba
+- Envase en spray para una cómoda aplicación
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B01FM1MW7K{{</world>}}

@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Con logotipo discreto
 - Combina perfectamente con cualquiera de estos vaqueros
+- Con logotipo discreto
 - La camiseta básica perfecciona
 
 [🛒 Visítala!!!]({{< param buyurl >}})

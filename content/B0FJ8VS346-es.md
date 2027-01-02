@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Un ajuste cómodo
-- Manga larga
 - Botón a presión y cierre con cremallera
+- Manga larga
 - Diseño con capucha
 - Diseño sin relleno
 

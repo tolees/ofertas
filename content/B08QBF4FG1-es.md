@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Estilo retro
 - Diseño ligero
 - zapatos de skate
+- Estilo retro
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B08QBF4FG1{{</world>}}

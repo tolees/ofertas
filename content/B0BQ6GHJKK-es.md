@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- deportes casuales
 - Camiseta deportiva
+- deportes casuales
 - logotipo de Nike
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

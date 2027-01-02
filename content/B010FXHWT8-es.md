@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Chubasquero con capucha integrada, protección para la cremallera en el cuello
 - Bolsillos laterales sin cremallera
 - Ideal para la practica de cualquier modalidad bajo la lluvia
+- Chubasquero con capucha integrada, protección para la cremallera en el cuello
 - Adecuado para la práctica de deporte a nivel profesional
 
 [🛒 Aquí!!!]({{< param buyurl >}})

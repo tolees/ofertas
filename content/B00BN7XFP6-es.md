@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Limpia, refresca y suaviza; mantiene intacta la fisiología propia de la zona íntima gracias a su pH fisiológico y sus agentes celulósicos protectores
-- Más que higiene, protección
-- Testado dermatológicamente
 - Gel-crema fisiológico para la higiene íntima diaria de la piel más delicada
+- Más que higiene, protección
+- Limpia, refresca y suaviza; mantiene intacta la fisiología propia de la zona íntima gracias a su pH fisiológico y sus agentes celulósicos protectores
+- Testado dermatológicamente
 - Protege, hidrata y regula el pH de la zona íntima
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

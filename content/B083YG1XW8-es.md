@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Camiseta básico
-- Estilo informal
-- Ajuste regular
 - Medidas: tamaño estándar
+- Ajuste regular
+- Estilo informal
+- Camiseta básico
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B083YG1XW8{{</world>}}

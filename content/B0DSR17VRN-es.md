@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Punto redondo
-- Sin tacon
 - Cierre con tirador
+- Sin tacon
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DSR17VRN{{</world>}}

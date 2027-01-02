@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cuentan con un diseño ligero
 - Ofrecen una comodidad óptima
+- Cuentan con un diseño ligero
 - Detalles distintivos de la marca
 
 [🛒 Aquí!!!]({{< param buyurl >}})

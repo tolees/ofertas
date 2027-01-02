@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Force Feedback perfecto y súper fluido. Sensibles realistas y sin latencia.
-- Compatibilidad con PC (Windows XP/Vista/7/8) y Xbox One.
-- Tecnología H.E.A.R.T HallEffect AccuRate Technology, que incorpora un sensor magnético sin contactos. La precisión no disminuye con el tiempo.
 - Sistema Thrustmaster Quick Release: permite cambiar rápidamente los volantes de carreras.
+- Compatibilidad con PC (Windows XP/Vista/7/8) y Xbox One.
+- Force Feedback perfecto y súper fluido. Sensibles realistas y sin latencia.
+- Tecnología H.E.A.R.T HallEffect AccuRate Technology, que incorpora un sensor magnético sin contactos. La precisión no disminuye con el tiempo.
 - BASE FORCE FEEDBACK DE 900° CON MOTOR BRUSHLESS DE CLASE INDUSTRIAL.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

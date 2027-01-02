@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Entresuela resistente de goma
-- Parte superior en piel
-- Suela exterior de goma muy resistente al desgaste
 - Sensación suave
 - REEBOK CLUB C 85 FTWWHT/CHALK/KINBLU 39 UNISEX
+- Suela exterior de goma muy resistente al desgaste
+- Entresuela resistente de goma
+- Parte superior en piel
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CB8MY81G{{</world>}}

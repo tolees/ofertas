@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Instrucciones de cuidado: lavable a máquina
 - Ajuste: corte regular
+- Instrucciones de cuidado: lavable a máquina
 - Camiseta informal
 - Composición: 100% algodón
 - Color: blanco

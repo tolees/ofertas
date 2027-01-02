@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Punto simple
-- Cuello redondo
-- Ajuste estándar
 - Largo estándar
+- Ajuste estándar
+- Punto simple
 - Manga corta
+- Cuello redondo
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D2FG8S8G{{</world>}}

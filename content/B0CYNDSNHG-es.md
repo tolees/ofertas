@@ -32,8 +32,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - Horma clásica
 - Lengüeta perforada
 - Cierre de cordones
-- Suela para césped natural seco/multisuperficie
 - Forro textil
+- Suela para césped natural seco/multisuperficie
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CYNDSNHG{{</world>}}

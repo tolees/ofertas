@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Empeine de piel y material sintético
 - Plantilla textil
+- Empeine de piel y material sintético
 - Suela de goma
 - Horma clásica
 - Cordones

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuello : De cuello vuelto
-- Artículo : Jersey de punto
 - Corte : Corte knit
+- Artículo : Jersey de punto
+- Cuello : De cuello vuelto
 - Manga : Manga larga
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tiene mangas largas
-- Con puños de canalé para un óptimo ajuste
 - Sudadera con cremallera y canesú en contraste
+- Con puños de canalé para un óptimo ajuste
+- Tiene mangas largas
 - Presenta el logotipo bordado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

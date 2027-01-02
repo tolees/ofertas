@@ -31,8 +31,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 - Tecnología GORE WINDSTOPPER: cortaviento, repelente al agua y extremadamente transpirable
 - GORE M GORE WINDSTOPPER Base Layer Camiseta, Talla: M, Color: Negro, 100024
 - Protección eficaz contra el frío gracias a los insertos GORE WINDSTOPPER, Material elástico fino y suave, Sección de la espalda alargada
-- Ligera camiseta interior de hombre para cualquier condición meteorológica
 - Talle recto
+- Ligera camiseta interior de hombre para cualquier condición meteorológica
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B075S3RRBQ{{</world>}}

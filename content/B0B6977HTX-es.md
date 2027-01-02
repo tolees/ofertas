@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Prenda para mujeres adultas
-- Tiene detalles distintivos de la marca
 - Camiseta de uso diario
+- Tiene detalles distintivos de la marca
+- Prenda para mujeres adultas
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0B6977HTX{{</world>}}

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Plantilla textil
 - Suela de goma
 - Líneas y proporciones voluminosas en el tallo
-- Plantilla textil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D2KNZ1JR{{</world>}}

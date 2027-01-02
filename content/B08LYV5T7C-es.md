@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tejido de punto técnico
 - Protector de mentón
+- Tejido de punto técnico
 - Artículos entregados: 1x Helly Hansen Womens W Crew Fleece Jacket - Fleece RED XS
 - CREMALLERA YKK
 - Cuello alto para mayor confort

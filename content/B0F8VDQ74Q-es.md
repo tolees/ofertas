@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Mediasuela de EVA para una amortiguación superior y una comodidad duradera.
 - Parte superior de malla transpirable para mantener los pies frescos y secos.
+- Mediasuela de EVA para una amortiguación superior y una comodidad duradera.
 - Suela de goma para una tracción óptima en diversas superficies.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Material exterior: sintético
-- Material interior: sintético
-- Cierre: pull-on
-- Suela: goma
 - Forma del tacón: plano
+- Cierre: pull-on
+- Material interior: sintético
+- Material exterior: sintético
+- Suela: goma
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07STWSW1S{{</world>}}

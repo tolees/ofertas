@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ofrecen comodidad y libertad de movimiento
 - Pierna recta
+- Ofrecen comodidad y libertad de movimiento
 - Estilo de 5 bolsillos
 
 [🛒 Aquí!!!]({{< param buyurl >}})

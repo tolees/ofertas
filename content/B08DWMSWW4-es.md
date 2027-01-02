@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Entresuela acolchada de aire Skech-Air
-- Diseño deportivo con cordones
 - Parte de malla y sintética
+- Diseño deportivo con cordones
 - Skechers Plantilla acolchada de espuma viscoelástica
 
 [🛒 Comprar!!!]({{< param buyurl >}})

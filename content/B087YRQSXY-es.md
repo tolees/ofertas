@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- La mampara es hecha en policarbonato en lugar de acrílico porque el policarbonato tiene capacidad para soportar altas temperaturas térmicas, tiene más resistencia, durabilidad y calidad.
-- Mampara protectora para mostrador de policarbonato transparente de 3mm.
+- Incluye componentes de soporte.
 - Peso: 3500gr.
 - De fácil colocación e instalación.
-- Incluye componentes de soporte.
+- La mampara es hecha en policarbonato en lugar de acrílico porque el policarbonato tiene capacidad para soportar altas temperaturas térmicas, tiene más resistencia, durabilidad y calidad.
+- Mampara protectora para mostrador de policarbonato transparente de 3mm.
 - Sirve para mantener la distancia de seguridad entre el cliente y el vendedor.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- De alta calidad
-- Marca : stabilo
-- Trazo : 0,4 mm
 - Tipo : de fibra
+- De alta calidad
+- Trazo : 0,4 mm
+- Marca : stabilo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B01MYQYOSL{{</world>}}

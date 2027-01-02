@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Tipo de producto: cinta laminada
-- Muy útil para la oficina
-- De la marca Brother
 - De color negro sobre claro
+- De la marca Brother
+- Muy útil para la oficina
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B004YJLVI8{{</world>}}

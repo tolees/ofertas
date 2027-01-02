@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Levi s 724 High Rise Straight Vaqueros Mujer Blue Wave Rinse 30W / 30L'
-date: 2026-12-31 10:31:47
+date: 2027-01-01 11:01:32
 image: 'https://m.media-amazon.com/images/I/31KFdCHExhL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Tul Blanco Cenefa de Boda Filtrado de luz Cortina Transparente | Tul Blanco Cenefa de Boda tamaño Amplio Material Premium instalación sin Herramientas Ambiente onírico'
-date: 2026-12-31 08:36:16
+date: 2027-01-01 08:40:44
 image: 'https://m.media-amazon.com/images/I/41Rv0sTSe2L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Acabado con pierna acampanada
 - Tiro alto que se ajusta a la cintura
 - Este producto es original Levis
+- Acabado con pierna acampanada
 - Para esos días en los que un jean ceñido no funciona
 
 [🛒 Comprar!!!]({{< param buyurl >}})

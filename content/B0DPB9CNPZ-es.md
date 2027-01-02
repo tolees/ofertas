@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Estilo informal
-- Adecuado para uso diario
 - Jersey de manga larga
+- Adecuado para uso diario
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DPB9CNPZ{{</world>}}

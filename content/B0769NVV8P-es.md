@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- materialFabricComposition: 100% Viscose
+- Long Sleeves
 - Faux leather jacket
 - Care Label:
-- Long Sleeves
-- materialFabricComposition: 100% Viscose
 - Reverse
 
 [🛒 Aquí!!!]({{< param buyurl >}})

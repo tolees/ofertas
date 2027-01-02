@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Scratch
-- piel
 - Plano
+- piel
 - Medio
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Amortiguación de la entresuela ABZORB
 - Parte superior de malla
+- Amortiguación de la entresuela ABZORB
 - Logotipo "N" de TPU impreso
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

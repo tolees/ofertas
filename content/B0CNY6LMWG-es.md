@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Talla: 31 EU
-- Tipo de producto: ZAPATOS
-- Color: negro
 - Marca: Skechers
+- Color: negro
+- Talla: 31 EU
 - Diseño liviano
+- Tipo de producto: ZAPATOS
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CNY6LMWG{{</world>}}

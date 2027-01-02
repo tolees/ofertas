@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- La marca es Milan
 - No permite impresión
-- El tipo de alimentación es Pilas
-- El número de dígitos es 10, el formato es pequeño
 - No es científica
+- El número de dígitos es 10, el formato es pequeño
+- La marca es Milan
+- El tipo de alimentación es Pilas
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B01BVFIPY0{{</world>}}

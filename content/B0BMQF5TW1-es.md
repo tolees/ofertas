@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Armani Exchange
-- Piel sintética
-- 1/23 PRIMAVERA VERANO 2023
-- Bolsa de compras
 - Blanco
+- Armani Exchange
+- Bolsa de compras
+- 1/23 PRIMAVERA VERANO 2023
+- Piel sintética
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BMQF5TW1{{</world>}}

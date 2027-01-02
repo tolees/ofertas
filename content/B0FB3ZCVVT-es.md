@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Horma clásica
-- Cordones
-- Suela de goma
-- Empeine sintético y textil
 - Forro textil
+- Suela de goma
+- Horma clásica
+- Empeine sintético y textil
+- Cordones
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FB3ZCVVT{{</world>}}

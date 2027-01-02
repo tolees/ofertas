@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tejido suave transpirable
-- Malla en las pantorrillas
 - Ofrece comodidad y libertad de movimiento
+- Malla en las pantorrillas
+- Tejido suave transpirable
 - Cintura ancha elástica
 
 [🛒 Aquí!!!]({{< param buyurl >}})

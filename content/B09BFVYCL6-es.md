@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cierre con cordones
 - Parte superior en piel
+- Cierre con cordones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09BFVYCL6{{</world>}}

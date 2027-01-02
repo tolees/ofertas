@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Detalles DC Shoe
 - Lengüeta acolchada y entrada para mayor comodidad.
-- Perfil DC "Pill Pattern".
-- Material exterior de piel.
 - Transpirable gracias a las perforaciones.
+- Material exterior de piel.
+- Detalles DC Shoe
+- Perfil DC "Pill Pattern".
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00HO5P0B8{{</world>}}

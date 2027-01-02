@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Padded carry handles, detachable shoulder strap
-- Dell Ecoloop Pro Sleeve 11-14 CV5423
 - Weather resistant, luggage pass through
+- Dell Ecoloop Pro Sleeve 11-14 CV5423
+- Padded carry handles, detachable shoulder strap
 - Organizer, front zippered pocket
 
 [🛒 Comprar!!!]({{< param buyurl >}})

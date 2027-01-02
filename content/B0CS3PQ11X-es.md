@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Artículo : Vestido camisero
-- Manga : Manga corta
-- Mangas : Mangas dobladas
 - Puños : Puños doblados
 - Bolsillos : Bolsillos en la pechera
-- Cierre : Cierre de botones
 - Cuello : Cuello de tortuga
+- Cierre : Cierre de botones
+- Artículo : Vestido camisero
+- Mangas : Mangas dobladas
+- Manga : Manga corta
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CS3PQ11X{{</world>}}

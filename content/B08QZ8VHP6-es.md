@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tiene logotipo de la marca impreso en el pecho
 - Tela suave
+- Tiene logotipo de la marca impreso en el pecho
 - Ajuste regular
 - Capucha con cordón
 

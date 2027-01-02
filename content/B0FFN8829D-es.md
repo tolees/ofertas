@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Etiqueta tejida en la lengüeta
 - Marca "New Balance" en el cuello del talón
 - punta perforada
-- Etiqueta tejida en la lengüeta
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FFN8829D{{</world>}}

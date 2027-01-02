@@ -28,16 +28,16 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Protección contra los rayos UVA / UVB
-- Formato Loción: 180 ml
 - Mezcla irresistible de frutas tropicales y vitaminas C y e
-- Resistente al agua
 - Proporciona antioxidantes que nutren la piel, una textura ligera y un aroma tropical a coco
-- Recomendado por la Asociación Contra el Cáncer de Piel
-- con la garantía de calidad de Hawaiian Tropic
 - Protección Alta: SPF 30
-- Fórmula “Ultra Radiance” con un triple enriquecimiento para la piel: protege, suaviza, deja la piel rica y radiante
 - Crema solar protectora apta para todo tipo de pieles
+- Fórmula “Ultra Radiance” con un triple enriquecimiento para la piel: protege, suaviza, deja la piel rica y radiante
+- Protección contra los rayos UVA / UVB
+- con la garantía de calidad de Hawaiian Tropic
+- Formato Loción: 180 ml
+- Resistente al agua
+- Recomendado por la Asociación Contra el Cáncer de Piel
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B01D9RP6QS{{</world>}}

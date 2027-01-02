@@ -28,15 +28,15 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Mediasuela Cloudfoam
-- Suela Adiwear
-- Drop: 9 mm (talón: 31 mm / antepié: 22 mm)
-- Forro textil
 - Peso: 245 g (talla 38 2/3)
+- Forro textil
+- Empeine de malla
+- Mediasuela Cloudfoam
+- Drop: 9 mm (talón: 31 mm / antepié: 22 mm)
 - Plantilla OrthoLite
+- Suela Adiwear
 - Horma clásica
 - Cierre de cordones
-- Empeine de malla
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CKS28F4B{{</world>}}

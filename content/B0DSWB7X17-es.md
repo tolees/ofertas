@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Bragueta de cremallera
+- Cinco bolsillos
 - Etiqueta de G-STAR en la parte trasera, hecha de un tejido de papel que imita a la piel
 - Una mirada original
-- Cinco bolsillos
 - Proporciona comodidad
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Altura: 30 cm, Ancho: 62 cm, Fondo: 29 cm
 - Correas para hombros desmontables, con asas de transporte que permiten colgarla del hombro
-- Gran compartimento principal y bolsillo interior con cremallera para guardar más cosas
 - Fabricada 100% en poliéster y con un auténtico tacto vaquero
+- Gran compartimento principal y bolsillo interior con cremallera para guardar más cosas
+- Altura: 30 cm, Ancho: 62 cm, Fondo: 29 cm
 - Altura: 30 cm, Ancho: 62 cm, Fondo: 29 cm
 
 [🛒 Comprar!!!]({{< param buyurl >}})

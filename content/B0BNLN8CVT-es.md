@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Bloqueo de color en las mangas
-- Cuello redondo
 - PUMA Logotipo de gato en el pecho derecho
+- Cuello redondo
 - Corte regular
 
 [🛒 Aquí!!!]({{< param buyurl >}})

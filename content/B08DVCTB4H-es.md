@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tecnología Milwaukee
 - Alto rendimiento para el hogar o comerciante
+- Tecnología Milwaukee
 - Construcción ligera de tan solo 0,8 kg
 
 [🛒 Comprar!!!]({{< param buyurl >}})

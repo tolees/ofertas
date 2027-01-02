@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Revestimiento: Tela
 - Material de la suela: Goma
 - Material exterior: Lona
-- Anchura del zapato: Normal
+- Composición: Lona
+- Revestimiento: Tela
 - Cierre: Cordones
 - Tipo de tacón: Plano
-- Composición: Lona
+- Anchura del zapato: Normal
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0087W6SOA{{</world>}}

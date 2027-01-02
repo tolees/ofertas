@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Talla única
-- Clásico diseño de gorro de pesca
 - 100% algodón
+- Clásico diseño de gorro de pesca
+- Talla única
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DHCW24FV{{</world>}}

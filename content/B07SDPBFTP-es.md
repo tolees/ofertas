@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Este producto es original Levis
 - Ofrecen una comodidad óptima
-- Un básico veraniego
 - Pierna recta
+- Un básico veraniego
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07SDPBFTP{{</world>}}

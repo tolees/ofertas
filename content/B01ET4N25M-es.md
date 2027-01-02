@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Waterproof, windproof and breathable
 - Helly Tech construction
+- Waterproof, windproof and breathable
 - Packable hood
 - Primaloft Black Eco 60g quilted insulation coat
 

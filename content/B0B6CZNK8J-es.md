@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- HH Quick Dry
 - HH Max-Vent
 - HH Pro-Guard
-- HH Quick Dry
 - HH Power-Stride
 
 [🛒 Aquí!!!]({{< param buyurl >}})

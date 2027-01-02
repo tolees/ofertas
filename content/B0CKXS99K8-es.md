@@ -28,16 +28,16 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Peso: 324 g (talla 42 1/2)
-- Suela Adiwear
-- Empeine de malla
-- Forro textil
 - Drop: 10 mm (talón: 35 mm / antepié: 25 mm)
-- Drop de la mediasuela: 10 mm (talón: 35 mm, antepié: 25 mm)
+- Cierre de cordones
+- Forro textil
+- Mediasuela Bounce 2.0
 - Plantilla OrthoLite
 - Horma clásica
-- Mediasuela Bounce 2.0
-- Cierre de cordones
+- Suela Adiwear
+- Drop de la mediasuela: 10 mm (talón: 35 mm, antepié: 25 mm)
+- Empeine de malla
+- Peso: 324 g (talla 42 1/2)
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CKXS99K8{{</world>}}

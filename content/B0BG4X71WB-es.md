@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte entallado
 - Dobladillo redondeado
+- Corte entallado
 - Bordado gráfico GANT en el pecho
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

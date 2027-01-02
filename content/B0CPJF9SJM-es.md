@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Plantilla cómoda con amortiguación
 - Media suela contorneada con absorción de impactos
+- Plantilla cómoda con amortiguación
 - Presentan detalles distintivos de la marca
 
 [🛒 Comprar!!!]({{< param buyurl >}})

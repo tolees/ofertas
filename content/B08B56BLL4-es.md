@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Asiento basculable
 - Ruedas de nailon y base de metal
 - Reposabrazos ajustable 4D
-- Asiento basculable
 - Pistón de clase 4
 - Materiales premium y extra suaves
 

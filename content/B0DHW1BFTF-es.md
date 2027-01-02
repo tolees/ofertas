@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Forro textil
 - Cierre de cordones
 - Horma clásica
+- Forro textil
 - Empeine textil con puntera reforzada
 - Mediasuela de EVA
 

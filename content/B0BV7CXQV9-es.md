@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Caramelos de goma
 - Deliciosas piezas con formas de dinosaurios
+- Caramelos de goma
 - Irresistible mix de sabores
 
 [🛒 Comprar!!!]({{< param buyurl >}})

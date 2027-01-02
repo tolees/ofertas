@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Jeans Pantalones Largos
-- Ajuste: Slim Tapered
-- Tipo de estiramiento: baja elasticidad
-- Instrucciones de cuidado: apto para lavadora
 - Composición: 99 por ciento algodón 1 por ciento elastano
+- Ajuste: Slim Tapered
+- Instrucciones de cuidado: apto para lavadora
+- Tipo de estiramiento: baja elasticidad
+- Jeans Pantalones Largos
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D6NK4KRW{{</world>}}

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- pH 5.5
 - CAMOMILA Y VITAMINA E
+- pH 5.5
 - Champú + acondicionador
 - Con ALOE VERA,
 

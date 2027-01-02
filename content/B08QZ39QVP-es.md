@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Zip entero
 - Cuello alto con capucha
 - Dos bolsillos laterales abiertos
+- Zip entero
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08QZ39QVP{{</world>}}

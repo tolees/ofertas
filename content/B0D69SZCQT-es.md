@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre con cordón
 - Suela de goma muy resistente a la abrasión Forro textil
 - Entresuela de EVA
+- Cierre con cordón
 - Parte superior de piel
 
 [🛒 Comprar!!!]({{< param buyurl >}})

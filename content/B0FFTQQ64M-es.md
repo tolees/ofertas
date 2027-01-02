@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Hecho de algodón con un ala curvada y una correa trasera ajustable para un ajuste personalizado
-- Pepe Jeans Logotipo bordado en la parte delantera en un tono claro, añadiendo un toque distintivo y elegante
 - Gorra estilo béisbol
+- Pepe Jeans Logotipo bordado en la parte delantera en un tono claro, añadiendo un toque distintivo y elegante
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FFTQQ64M{{</world>}}

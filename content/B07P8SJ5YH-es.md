@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Ideal para ocasiones especiales, aporta confianza inmediata.
 - LOREAL PARIS Accord Parfait Liquid Concealer 1RIvoire Rosé 68 Ml – Other Beauty auténtico y reconocido.
-- LOREAL PARIS colonia original con calidad garantizada.
 - Presentación versátil de alta calidad, fácil de usar y llevar contigo.
+- LOREAL PARIS colonia original con calidad garantizada.
 - Disfruta de una experiencia de energía con cada aplicación.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Diseño ligero
 - Skech-Air
+- Diseño ligero
 - MF refrigerado por aire
 
 [🛒 Visítala!!!]({{< param buyurl >}})

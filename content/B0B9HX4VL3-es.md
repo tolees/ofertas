@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Gran selección de colores
-- 100% vegano, 100% reciclable, sin ftalatos
 - Antideslizante
+- Gran selección de colores
 - El clásico separador de dedos de nuestra colección
+- 100% vegano, 100% reciclable, sin ftalatos
 - Bandera brasileña en la correa
 
 [🛒 Aquí!!!]({{< param buyurl >}})

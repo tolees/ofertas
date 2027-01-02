@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tecnología Freshrite Polygiene que evita el mal olor
-- Cuello redondo
-- Corte clásico
-- Tejido Twistknit
 - 100% poliéster (71% reciclado)
 - Contiene al menos un 70% de material reciclado y renovable
+- Tejido Twistknit
+- Cuello redondo
+- Tecnología Freshrite Polygiene que evita el mal olor
 - Protección contra los rayos UV
+- Corte clásico
 - Refuerzos bajo las sisas
 - Material de secado rápido
 

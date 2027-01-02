@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- No pintable
-- Resistente a los productos de limpieza comunes
 - Fácil aplicación y larga duración
+- No pintable
 - La siguiente información se aplica a cada unidad del paquete
 - Resistente al moho, al agua, a agentes atmosféricos y a rayos UV
+- Resistente a los productos de limpieza comunes
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CN2YBDGG{{</world>}}

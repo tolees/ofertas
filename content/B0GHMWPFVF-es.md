@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Balsamo labial 12 lip balm con glicerina para labios agrietados y secos bálsamo labial nutritivo con una fórmula rica para un cuidado rápido y duradero hidratación intensiva 5g regalo mujer'
-date: 2026-12-27 16:34:57
+date: 2027-01-01 14:10:30
 image: 'https://m.media-amazon.com/images/I/51y3qunGunL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

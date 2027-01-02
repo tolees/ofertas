@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Logitech G G923 Racing Wheel and Pedals para PC - Negro | TRUEFORCE 1000 Hz pedales de alta respuesta doble embrague de arranque revestimiento de cuero auténtico'
-date: 2026-12-27 13:42:15
+date: 2027-01-01 00:20:22
 image: 'https://m.media-amazon.com/images/I/31BVstutJ0L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0HBX91GYB/?tag=tolees-21'
 descuento: '35.72'
-average: '193.32333333333335'
+average: '189.99'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

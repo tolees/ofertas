@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - El material ofrece una comodidad óptima
-- Diseño ligero
-- Material resistente y duradero
 - Marca del producto: Helly Hansen
+- Material resistente y duradero
+- Diseño ligero
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B094NZ8SMB{{</world>}}

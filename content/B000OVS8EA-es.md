@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'L Oréal Paris Color Riche Barra de Labios Satinada 303 Rose Tendre'
-date: 2026-09-17 06:18:11
-image: 'https://m.media-amazon.com/images/I/21BS7AiQFIL._SL500_._SL400_.jpg'
+title: 'L Oréal Paris Color Riche Barra de Labios Satinada 303 Rose Tendre | Color Intenso y Modulable con Aceite de Argán y Vitamina E Fórmula Hidratante Aplicación Suave Cómodo Color Riche'
+date: 2027-01-01 09:01:05
+image: 'https://m.media-amazon.com/images/I/21Ijzf2w--L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
 slug: 'B000OVS8EA-es L Oréal Paris Color Riche Barra de Labios Satinada 303...'
 sku: 'B000OVS8EA-es'
 tags: [ '🇪🇸', ]
-actualPrice: 9.15 EUR
+actualPrice: 8.67 EUR
 currency: EUR
-price: 9.15
+price: 8.67
 comparePrice: 15.01 EUR
-prodname: 'L Oréal Paris Color Riche Barra de Labios Satinada 303 Rose Tendre'
+prodname: 'L Oréal Paris Color Riche Barra de Labios Satinada 303 Rose Tendre | Color Intenso y Modulable con Aceite de Argán y Vitamina E Fórmula Hidratante Aplicación Suave Cómodo Color Riche'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B000OVS8EA/?tag=tolees-21'
-descuento: '39.04'
-average: '10.323606557377'
+descuento: '42.24'
+average: '10.271111111111065'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

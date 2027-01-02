@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tortitas de arroz con Chocolate Blanco y trocitos de Frutos Rojos (14unidades)
 - Cada paquete contiene 4 Sobres con 2 Tortitas en cada uno
+- Tortitas de arroz con Chocolate Blanco y trocitos de Frutos Rojos (14unidades)
 - 78kcal por Tortita
 - Cada caja contiene 14 paquetes
 

@@ -28,16 +28,16 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Lado de montaje: derecha
-- Funciones iluminación: 3 - Con luz intermitente/Con luz de freno/Con luz trasera
-- La siguiente información se aplica a cada unidad del paquete
+- sin lámparas
+- Encaja, p.e. Fendt (verifique la aplicación exacta del vehículo) - Tipo de luces: Halógena - Tipo de lámpara: P21W/R10W
+- Tipo de lámpara: P21W/R10W, Con junta, luz trasera y luz de freno rojas, luz indicadora amarilla, 2 tornillos de fijación B3.9 x 16
 - El piloto trasero tiene 3 funciones lumínicas: luz de freno / luz trasera / luz indicadora
 - Piloto indicador de parada trasera para montaje horizontal en superficie (derecha) - Con aprobación ECE
-- Cantidad funciones iluminación: 3
+- Funciones iluminación: 3 - Con luz intermitente/Con luz de freno/Con luz trasera
+- La siguiente información se aplica a cada unidad del paquete
 - Homologación: E1 53253, E1 130
-- Tipo de lámpara: P21W/R10W, Con junta, luz trasera y luz de freno rojas, luz indicadora amarilla, 2 tornillos de fijación B3.9 x 16
-- Encaja, p.e. Fendt (verifique la aplicación exacta del vehículo) - Tipo de luces: Halógena - Tipo de lámpara: P21W/R10W
-- sin lámparas
+- Lado de montaje: derecha
+- Cantidad funciones iluminación: 3
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CPHWJG7J{{</world>}}

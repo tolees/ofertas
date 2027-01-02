@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Empeine Hybridfeel con elementos Strikescale
 - Forro textil
-- Horma clásica
 - Suela Controlplate multisuperficie
+- Empeine Hybridfeel con elementos Strikescale
+- Horma clásica
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DHW9ZTH2{{</world>}}

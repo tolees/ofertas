@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Material Principal: 100% Algodón / Parte Del Cordoncillo: 95% Algodón / 5% Elastano
+- Logo de 3 bandas en pecho
 - Corte clásico
 - Cuello redondo
-- Logo de 3 bandas en pecho
-- Material Principal: 100% Algodón / Parte Del Cordoncillo: 95% Algodón / 5% Elastano
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZP4DGJ4{{</world>}}

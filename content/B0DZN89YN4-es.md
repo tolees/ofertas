@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Auriculares internos ligeros con diafragma de 13,5 mm, 18 Hz-20 kHz, tapones de silicona, diversos colores
-- Diafragma de neodimio (13,5 mm)
+- Disponible en varios colores
 - Rango de frecuencia: 18 Hz a 22 kHz
 - La siguiente información se aplica a cada unidad del paquete
-- Disponible en varios colores
+- Diafragma de neodimio (13,5 mm)
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DZN89YN4{{</world>}}

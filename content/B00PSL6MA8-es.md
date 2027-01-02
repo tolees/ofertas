@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Básicos, Ropa casual, Ropa de Calle
 - Camiseta con las siguientes características:
 - Camiseta || Ajuste normal || Cuello Redondo || Material duradero
 - Ajuste : Regular
+- Básicos, Ropa casual, Ropa de Calle
 - Descubre todas las marcas de EMP!
 
 [🛒 Aquí!!!]({{< param buyurl >}})

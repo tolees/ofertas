@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Front pleat details
 - Ruffles on pockets
+- Front pleat details
 - Tie at waist
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

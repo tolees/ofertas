@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Con pierna recta
 - Diseño suave y cómodo
+- Con pierna recta
 - Detalles distintivos de la marca
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

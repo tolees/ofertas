@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Cierre: de cordones
 - Tipo de puntera: redondeada
 - Tipo de talón: plano
-- Cierre: de cordones
 - Piel GripControl Pro que ofrece un control decisivo sobre el balón
 - Ancho: estándar
 

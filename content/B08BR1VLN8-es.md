@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Combínala con lo que quieras para un estilo atemporal
 - Pestañas ajustables en la parte posterior de la cinturilla
+- Combínala con lo que quieras para un estilo atemporal
 - Este producto es original Levis
 
 [🛒 Aquí!!!]({{< param buyurl >}})

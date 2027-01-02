@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- 100% poliéster (reciclado)
-- Cierre de cremallera y cuello alzado
-- Puños y dobladillo con ribete elástico
-- Corte clásico
 - Bolsillos laterales con cremallera
+- Corte clásico
+- Cierre de cremallera y cuello alzado
+- 100% poliéster (reciclado)
+- Puños y dobladillo con ribete elástico
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CYY6K9W3{{</world>}}

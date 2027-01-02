@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Logotipo de la marca
 - Slip On
+- Logotipo de la marca
 - Punta redondeada
 
 [🛒 Aquí!!!]({{< param buyurl >}})

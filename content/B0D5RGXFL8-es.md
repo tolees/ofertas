@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Mejora tu experiencia deportiva
 - Producto deportivo
+- Mejora tu experiencia deportiva
 - Cómodo de usar
 
 [🛒 Aquí!!!]({{< param buyurl >}})

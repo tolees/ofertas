@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Cuello del mismo tejido
-- Material que capilariza el sudor y se seca rápidamente
 - Solapa de 3 botones
 - La tecnología antiolores previene el crecimiento de microbios responsables de olor
+- Material que capilariza el sudor y se seca rápidamente
 - Tejido texturizado suave, ligero y transpirable
 
 [🛒 Aquí!!!]({{< param buyurl >}})

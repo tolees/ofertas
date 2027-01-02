@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Pretina Ancha
-- Estiramiento
 - Paquete Triple
+- Estiramiento
+- Pretina Ancha
 - Conjunto De Calzoncillos Boxer
 
 [🛒 Visítala!!!]({{< param buyurl >}})

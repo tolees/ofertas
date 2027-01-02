@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Suela ligera con tacos
-- Diseño de corte bajo
 - Bastidor de soporte que estabiliza el pie
+- Diseño de corte bajo
+- Suela ligera con tacos
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CKJ8JQVQ{{</world>}}

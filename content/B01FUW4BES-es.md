@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Tejido suave 100% algodón
 - Contiene 3 pares de ropa interior
 - Cintura clásica con logotipo de Emporio Armani
-- Tejido suave 100% algodón
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B01FUW4BES{{</world>}}

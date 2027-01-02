@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Suela exterior: EVA texturizada para mayor agarre
 - Plantilla: EVA preformada
+- Suela exterior: EVA texturizada para mayor agarre
 - Material exterior: cinta EVA preformada con efecto 3D y logotipo Roxy repetitivo
 
 [🛒 Visítala!!!]({{< param buyurl >}})

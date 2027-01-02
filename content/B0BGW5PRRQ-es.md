@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cuello, puños y bajo acanalados
+- 80 % algodón/20 % poliéster
 - Lavar a máquina en agua fría con prendas de colores similares. No usar lejía. Secar en secadora a baja temperatura. No planchar. No utilizar suavizantes. No limpiar en seco
 - Tejido Fleece de mezcla de algodón ultrasuave con interior cepillado para una mayor calidez
-- 80 % algodón/20 % poliéster
 - Este diseño resulta perfecto para cualquier actividad, ya que es cálido, ligero y cómodo, y cuenta con un interior supersuave
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

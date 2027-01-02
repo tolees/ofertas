@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Revestimiento de poliuretano
-- 100% cuero
 - Hebilla de metal
+- 100% cuero
+- Revestimiento de poliuretano
 - Ancho ajustable
 
 [🛒 Aquí!!!]({{< param buyurl >}})

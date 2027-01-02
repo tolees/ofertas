@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Textura cremosa y suave
+- Larga duración, hasta 8h
 - Tecnología Color Protect para un color inalterable
 - Color intenso
-- Larga duración, hasta 8h
-- Textura cremosa y suave
 - Comodidad
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Los leggings son un poco más cortos y terminan claramente por encima del tobillo
-- Urban Classics Logotipo de la marca
 - La cintura elástica
+- Urban Classics Logotipo de la marca
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B083MCMNV3{{</world>}}

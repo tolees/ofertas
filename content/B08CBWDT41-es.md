@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Sin bolsillos
 - Ofrece comodidad y libertad de movimiento
 - Cuenta con el logotipo bordado
+- Sin bolsillos
 - Mallas deportivos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

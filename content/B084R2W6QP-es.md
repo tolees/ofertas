@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Hecho con tela reciclada
 - Tela duradera de tacto suave
-- Detalles de la marca PUMA
 - Resistente al cloro para una larga duración y resistencia
+- Detalles de la marca PUMA
+- Hecho con tela reciclada
 - La base adecuado para look
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

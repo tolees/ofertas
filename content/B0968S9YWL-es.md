@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Color liso
-- Costuras en el dobladillo, cuello y puños
-- Manga larga
 - Jersey para mujer de la marca danesa PIECES
+- Costuras en el dobladillo, cuello y puños
 - Hombros superpuestos
+- Color liso
 - Cuello redondo
+- Manga larga
 - Ajuste informal
 
 [🛒 Comprar!!!]({{< param buyurl >}})

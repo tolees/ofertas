@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Permite al usuario sentirse cómodo
 - Mochila ligera y elegante
+- Permite al usuario sentirse cómodo
 - Correa ajustable para un ajuste clásico
 - Fácil y cómodo de usar
 

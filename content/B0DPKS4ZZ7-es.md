@@ -28,13 +28,13 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Plano tipo de tacón
-- No Strap
 - Casual
-- Cordones cierre
-- no es resistente al agua
+- Plano tipo de tacón
 - Caucho de goma
+- No Strap
+- no es resistente al agua
 - material de suela: Caucho
+- Cordones cierre
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DPKS4ZZ7{{</world>}}

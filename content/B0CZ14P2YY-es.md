@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Oftalmológicamente testado, dermatológicamente testado = formulado para reducir al mínimo el riesgo de alergias
-- Su fórmula especial resistente al agua permanece inalterada hasta 10 horas y se difumina inmediatamente después de la aplicación
-- Una textura muy fundente con un efecto de delineador de ojos líquido para un lápiz de prestaciones sorprendentes
-- Lápiz para la parte externa del ojo con una mina intensa y deslizable de larga duración
 - La textura se funde al contacto con la piel, aportando un trazo brillante e intenso
+- Lápiz para la parte externa del ojo con una mina intensa y deslizable de larga duración
+- Una textura muy fundente con un efecto de delineador de ojos líquido para un lápiz de prestaciones sorprendentes
+- Su fórmula especial resistente al agua permanece inalterada hasta 10 horas y se difumina inmediatamente después de la aplicación
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CZ14P2YY{{</world>}}

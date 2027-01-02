@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ideal para alisar materiales y limpiar todos los tapetes de corte
 - El complemento ideal para las máquinas de corte Cricut
-- Ideal para proyectos de vinilo adhesivo, papel, vinilo termoadhesivo y mucho más
 - 1 rasqueta extragrande
+- Ideal para alisar materiales y limpiar todos los tapetes de corte
+- Ideal para proyectos de vinilo adhesivo, papel, vinilo termoadhesivo y mucho más
 - Aplica el material a superficies más grandes con facilidad
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

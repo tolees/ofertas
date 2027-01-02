@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Fuente rectangular de vidrio templado blanco transparente, modelo IRRESISTIBLE
 - Dimensiones del producto: 39x24.5x6.9 cm
 - Apta para horno, frigorífico, congelador, microondas y lavavajillas. Soporta hasta 300 grados Celsius
+- Fuente rectangular de vidrio templado blanco transparente, modelo IRRESISTIBLE
 - Material saludable e higiénico para la cocina de todos los días
 
 [🛒 Comprar!!!]({{< param buyurl >}})

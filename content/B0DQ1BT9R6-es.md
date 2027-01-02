@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Suela de goma para tracción
 - Cierre de cordones
 - Máxima comodidad
-- Suela de goma para tracción
 - Plantilla OrthoLite
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

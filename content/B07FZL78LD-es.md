@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Autonomía ilimitada
-- Suela de cerámica para un mayor deslizamiento
-- Función eco para limitar el consumo
 - Centro de planchado a vapor con bomba de 6,5 bar
 - Orificios concentrados por toda la superficie de la plancha para una erogación de vapor más uniforme
 - Temperatura de la plancha regulable
+- Suela de cerámica para un mayor deslizamiento
+- Autonomía ilimitada
+- Función eco para limitar el consumo
 - Depósito extraíble
 
 [🛒 Aquí!!!]({{< param buyurl >}})

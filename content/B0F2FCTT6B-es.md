@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Plantilla de espuma con memoria
-- Suela de goma
-- Cordones
 - Empeine de material sintético
+- Suela de goma
+- Plantilla de espuma con memoria
+- Cordones
 - Horma clásica
 - Plantilla textil
 

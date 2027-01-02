@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bolsillos delanteros
-- Cuello: Mao
 - Manga: Larga
 - Color: Liso
 - Fit: Regular
+- Bolsillos delanteros
 - Desigual
+- Cuello: Mao
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DW9GR514{{</world>}}

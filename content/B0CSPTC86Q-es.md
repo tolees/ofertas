@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Fabricado con un mínimo de 20% de materiales reciclados y otros tejidos sostenibles
-- Corte recto
 - Estilo de tiro regular
+- Corte recto
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CSPTC86Q{{</world>}}

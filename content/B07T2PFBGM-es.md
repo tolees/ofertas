@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Coated leather leggings
 - Tight leggings
+- Coated leather leggings
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07T2PFBGM{{</world>}}

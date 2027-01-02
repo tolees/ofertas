@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Suelas flexibles y mayor comodidad
 - CHROME FREE INTERIOR
 - REMOVABLE MICROFIBER INSOLE
 - Forro de Microfibra
+- Suelas flexibles y mayor comodidad
 - Familia con tacón de bloque y suela softlight, que le proporciona una ligereza y flexibilidad máxima.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

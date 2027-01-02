@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - teamCUP - Pantalones casuales
-- Nombre de la categoría de productos: Fútbol para hombre largo
-- Número de modelo del producto: 657988
 - Marca del producto: PUMA
+- Número de modelo del producto: 657988
+- Nombre de la categoría de productos: Fútbol para hombre largo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0B4KGX6SC{{</world>}}

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela de goma cosida
-- Parte superior sintética suave
-- Cordones
-- Horma clásica
 - La parte superior contiene al menos un 50% de material reciclado
+- Horma clásica
+- Cordones
+- Parte superior sintética suave
+- Suela de goma cosida
 - Suela de goma
 - Forro textil
 

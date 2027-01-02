@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Lavable a máquina
 - Entresuela que absorbe los golpes
+- Lavable a máquina
 - Suela de tracción flexible
 
 [🛒 Aquí!!!]({{< param buyurl >}})

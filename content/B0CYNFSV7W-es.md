@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Cierre de cordones
 - Suela para césped artificial
 - Horma clásica
-- Cierre de cordones
 - Empeine Hybridfeel con inserciones Strikescale
 
 [🛒 Visítala!!!]({{< param buyurl >}})

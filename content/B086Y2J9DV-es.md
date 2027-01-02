@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Cuello alto con cierre a presión
-- Corte cuadrado
 - Chaqueta de forro polar
-- Corte Color-Block
 - Ajuste regular
+- Corte cuadrado
+- Corte Color-Block
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B086Y2J9DV{{</world>}}

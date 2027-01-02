@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Se puede lavar en lavavajillas
 - Tipo de producto: vaso térmico
+- Se puede lavar en lavavajillas
 - Es fabricado de acero inoxidable
 
 [🛒 Visítala!!!]({{< param buyurl >}})

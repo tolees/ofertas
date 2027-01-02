@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Talla única
 - Puño con vuelta
+- Talla única
 - 100 % acrílico
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Omni-Wick.
 - Ventilado.
+- Omni-Wick.
 - Soporte para caña.
 - Secado rápido.
 

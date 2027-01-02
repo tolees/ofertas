@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Espuma viscoelástica refrigerada por aire
 - Suela de tracción flexible
+- Espuma viscoelástica refrigerada por aire
 - Parte superior de punto y ribete de jersey
 
 [🛒 Visítala!!!]({{< param buyurl >}})

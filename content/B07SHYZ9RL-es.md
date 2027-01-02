@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Pantalón de chandal
 - Dos bolsillos
-- Cintura elástico con cordones de ajuste
 - 40% poliéster
+- Pantalón de chandal
+- Cintura elástico con cordones de ajuste
 - Bajos elásticos
 - 60% algodón
 

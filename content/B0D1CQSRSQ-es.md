@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Adecuado para climas fríos
 - Tiene detalles distintivos de la marca "Helly Hansen"
+- Adecuado para climas fríos
 - Ropa de abrigo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Entresuela Croslite con protección para los dedos y tracción
 - Correa ajustable para un ajuste seguro
-- Iconic Crocs Comfort: comodidad ligera y flexible
-- Pestañas fáciles de poner
-- Estilo atrevido y divertido
 - Puertos de agua para drenaje
+- Iconic Crocs Comfort: comodidad ligera y flexible
+- Estilo atrevido y divertido
+- Entresuela Croslite con protección para los dedos y tracción
+- Pestañas fáciles de poner
 - Parte superior de malla resistente al agua que protege de los residuos
 
 [🛒 Visítala!!!]({{< param buyurl >}})

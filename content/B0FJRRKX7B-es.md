@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Cierre de botones
 - Una mirada original
+- Cuello de polo
 - Largo regular
 - Un ajuste cómodo
-- Cuello de polo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FJRRKX7B{{</world>}}

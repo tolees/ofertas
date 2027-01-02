@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Presenta un estilo casual
 - Ofrece comodidad y libertad de movimiento
+- Presenta un estilo casual
 - Cuenta con un diseño ligero
 
 [🛒 Aquí!!!]({{< param buyurl >}})

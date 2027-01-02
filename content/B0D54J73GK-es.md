@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cuello redondo
-- Puños y dobladillo acanalados
 - Lavado a máquina
 - 94% algodón 4% poliamida 2% elastano
 - Un suéter versátil para todos los días
 - Con nuestro famoso logotipo Housemark
+- Cuello redondo
 - Ajuste estándar
+- Puños y dobladillo acanalados
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D54J73GK{{</world>}}

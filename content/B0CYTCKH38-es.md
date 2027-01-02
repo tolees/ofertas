@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Empeine sintético
-- Forro textil
-- Cierre de cordones
-- Horma clásica
 - Plantilla de EVA
+- Horma clásica
+- Cierre de cordones
+- Forro textil
+- Empeine sintético
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CYTCKH38{{</world>}}

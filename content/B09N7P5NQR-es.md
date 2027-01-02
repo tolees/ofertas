@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Flexibilidad
 - Revestimiento: Sintético
-- Transpirable
 - Material exterior: Sintético
+- Transpirable
 - Fácil de llevar para un confort optimo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

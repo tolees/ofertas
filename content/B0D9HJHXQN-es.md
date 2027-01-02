@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Capucha ajustable
+- Puños elásticos
 - Dobladillo ajustable
 - Bolsillo en el pecho
 - Nuestro forro WindWall combina permeabilidad al aire con un interior polar súper cálido
-- Puños elásticos
-- Capucha ajustable
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D9HJHXQN{{</world>}}

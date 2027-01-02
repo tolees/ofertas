@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Bota baja
-- Puma Detalles de la marca
 - Plantilla Softfoam Plus
+- Puma Detalles de la marca
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D1YRSK8P{{</world>}}

@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cuello redondo
 - Manga corta
+- Cuello redondo
 - Adecuada para uso diario
 
 [🛒 Visítala!!!]({{< param buyurl >}})

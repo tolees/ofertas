@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 100% poliéster (reciclado)
 - AEROREADY
-- Cuello redondo de canalé
 - Corte clásico
+- Cuello redondo de canalé
 - Logotipo del equipo Mercedes - AMG Petronas Formula One Team
+- 100% poliéster (reciclado)
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DB5XS286{{</world>}}

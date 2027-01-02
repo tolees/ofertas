@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cordon interior para ajuste óptimo
 - Pantalón largo deportivo
 - Tiene detalles distintivos de la marca
+- Cordon interior para ajuste óptimo
 - Sin bolsillos
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

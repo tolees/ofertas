@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela de goma de gofre
 - Parte superior de gamuza resistente
-- Tiradores de talón para facilitar la entrada
 - Zapato de caña baja reeditado de los años 90
+- Suela de goma de gofre
+- Tiradores de talón para facilitar la entrada
 - Lengüeta y tobillo hinchados y banda lateral con molde 3D hinchado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

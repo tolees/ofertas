@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Para anotaciones y planificación diaria
-- Cuaderno en blanco
 - Para tomar notas
+- Cuaderno en blanco
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DR2G1PSM{{</world>}}

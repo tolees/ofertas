@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Camisa de manga larga
 - Tecnología Dri-Fit
+- Camisa de manga larga
 - Ajuste estándar
 
 [🛒 Comprar!!!]({{< param buyurl >}})

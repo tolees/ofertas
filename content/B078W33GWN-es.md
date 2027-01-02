@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Revestimiento: Tela
+- Material exterior: Cuero
+- Composición: textil
 - Anchura del zapato: Regular
 - Tipo de tacón: Plano
 - Cierre: Cordones
-- Composición: textil
-- Material exterior: Cuero
+- Revestimiento: Tela
 - Material de la suela: Goma
 
 [🛒 Aquí!!!]({{< param buyurl >}})

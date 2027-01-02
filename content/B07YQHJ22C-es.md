@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cordones de Zapatos
 - Suave de Llevar
+- Cordones de Zapatos
 - Importado
 
 [🛒 Visítala!!!]({{< param buyurl >}})

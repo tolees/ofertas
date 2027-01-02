@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Juego creativo inspirado en Montessori para niños y niñas de preescolar a partir de 3 años
-- Incluye 42 bloques de formas y una bandeja con directrices para ayudar a los niños y niñas a clasificar las formas en sus ranuras correspondientes
 - Puzle de madera para niños con diseño divertido del espacio exterior con bloques de formas apilables
+- Incluye 42 bloques de formas y una bandeja con directrices para ayudar a los niños y niñas a clasificar las formas en sus ranuras correspondientes
+- Juego creativo inspirado en Montessori para niños y niñas de preescolar a partir de 3 años
 - Ayuda a desarrollar la motricidad fina, las capacidades de resolución de problemas y la imaginación
 - Está hecho con madera de bosques sostenibles con certificación del Forest Stewardship Council
 

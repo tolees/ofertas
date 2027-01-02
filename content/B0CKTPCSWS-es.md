@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte entallado
 - 93% algodón / 7% elastán
+- Corte entallado
 - Cintura elástica a la vista
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

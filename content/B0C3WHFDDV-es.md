@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Parte superior de ripstop con refuerzos sintéticos
+- Mediasuela de EVA ligera
+- Compra 1 talla más grande
 - La parte superior contiene al menos un 50% de material reciclado
 - Suela Traxion
-- Compra 1 talla más grande
-- Mediasuela de EVA ligera
 - Forro textil
 
 [🛒 Aquí!!!]({{< param buyurl >}})

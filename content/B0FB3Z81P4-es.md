@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Empeine sintético y textil
 - Forro textil
+- Empeine sintético y textil
 - Horma clásica
 - Cordones
 

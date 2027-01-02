@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Imantador de puntas MagBoost E-03442 Paquete de 2'
-date: 2026-12-27 08:20:16
+date: 2027-01-01 13:20:27
 image: 'https://m.media-amazon.com/images/I/51xtraEkdhL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

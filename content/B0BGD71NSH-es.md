@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Estética vintage
-- Forro textil
 - Cierre: Cordones
-- Material exterior: Cuero
+- Forro textil
 - Ajuste regular
+- Material exterior: Cuero
+- Estética vintage
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BGD71NSH{{</world>}}

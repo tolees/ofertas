@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Caramelos de goma
-- Irresistible sabor a melocotón
 - Deliciosas piezas en forma de melocotones recubiertos de azúcar
+- Irresistible sabor a melocotón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0C13TLTT1{{</world>}}

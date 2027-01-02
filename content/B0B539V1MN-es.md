@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela exterior: suela exterior de goma
 - Plantilla: goma estructurada con impresión gráfica y purpurina
+- Suela exterior: suela exterior de goma
 - Material exterior: exterior de TPU con material superior de purpurina inyectada y pin con logotipo de Roxy
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

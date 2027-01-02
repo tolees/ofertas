@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Artículo : Jeans de corte slim
-- Cintura : Tiro bajo
-- Bolsillos : Bolsillos traseros, Bolsillo relojero, Bolsillos delanteros
-- Cierre : Bragueta de botones
 - Corte : Vaqueros ajustados con talla media, muslo fino, rodilla fina, apertura ajustada en la pierna
+- Cintura : Tiro bajo
+- Artículo : Jeans de corte slim
+- Bolsillos : Bolsillos traseros, Bolsillo relojero, Bolsillos delanteros
 - Klavado/acabado : Rasgaduras abiertas
+- Cierre : Bragueta de botones
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CNS3SC2X{{</world>}}

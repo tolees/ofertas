@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Red
 - Zapatillas deportivas
+- Red
 - Detalle
 - Composición: 100% malla
 

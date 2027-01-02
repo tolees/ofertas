@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Durabilidad con material sostenible
-- Cuello estilo polo
-- Polo de corte entallado
-- Tiene detalles distintivos de la marca
 - Con camiseta clásica de piqué
 - JACK & JONES apoya la iniciativa Better Cotton usando algodón orgánico o reciclado
+- Tiene detalles distintivos de la marca
+- Durabilidad con material sostenible
+- Polo de corte entallado
+- Cuello estilo polo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B083Z3TN4T{{</world>}}

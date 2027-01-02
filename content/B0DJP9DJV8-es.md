@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Contiene al menos un 50% de material reciclado y renovable
 - Talla única
+- Contiene al menos un 50% de material reciclado y renovable
 - Visera curvada de tamaño medio
 
 [🛒 Aquí!!!]({{< param buyurl >}})

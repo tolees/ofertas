@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Auténtica mezclilla rígida media
 - 100% algodón
+- Auténtica mezclilla rígida media
 - Una chaqueta clásica de camionero en un ajuste regular
 
 [🛒 Aquí!!!]({{< param buyurl >}})

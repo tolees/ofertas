@@ -28,14 +28,14 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Dockers Herren Easy Khaki Classic fit PANTS
+- Wrinkle-free stretch cotton blend fabric
+- Zip fly
+- Classic fit
 - Refined chino pants with no wrinkle technology
+- Built with our All Motion Comfort Waistband
 - Easy Khaki Classic fit
 - Welt pockets
-- Built with our All Motion Comfort Waistband
-- Zip fly
-- Dockers Herren Easy Khaki Classic fit PANTS
-- Classic fit
-- Wrinkle-free stretch cotton blend fabric
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B06XNVR8RT{{</world>}}

@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Punta redonda
 - Logotipo de la marca
+- Punta redonda
 - Cómodos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Pantalón corto
 - Contiene detalles distintivos de la marca "Levis"
+- Pantalón corto
 - Para uso diario
 
 [🛒 Aquí!!!]({{< param buyurl >}})

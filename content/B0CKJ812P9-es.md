@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Drop del talón a los dedos: 12 mm
 - Recomendado para: pronadores neutros
-- Tipo de superficie: Correr por carretera
-- Exterior de malla reciclada
 - Cierre de cordones
+- Drop del talón a los dedos: 12 mm
+- Exterior de malla reciclada
+- Tipo de superficie: Correr por carretera
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CKJ812P9{{</world>}}

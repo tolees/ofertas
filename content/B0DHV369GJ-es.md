@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Horma clásica
 - Forro textil
-- Empeine sintético con textura Strikeprint
 - Suela para césped natural seco / multisuperficie
+- Empeine sintético con textura Strikeprint
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DHV369GJ{{</world>}}

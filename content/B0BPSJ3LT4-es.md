@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Para pieles grasas, con imperfecciones y mixta
-- Limpiador facial de grano fino a base de enzimas con un ligero efecto exfoliante
 - Aplicar mañana y noche
+- Limpiador facial de grano fino a base de enzimas con un ligero efecto exfoliante
 - Su uso regular, deja la piel con un aspecto radiante y unos poros visiblemente afinados
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Cuello : Cuello redondo
+- Corte : Corte relaxed
+- Artículo : Sudadera
 - Mangas : Sisa en disminución
 - Estampado : Estampa en la parte delantera del producto, Estampado con pigmentos para un acabado delicado en los tejidos más ligeros
-- Artículo : Sudadera
-- Corte : Corte relaxed
 - Manga : Manga larga
-- Cuello : Cuello redondo
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F443QJ3X{{</world>}}

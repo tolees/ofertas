@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Vela aromática
 - Sensación cálida en el ambiente
+- Vela aromática
 - Adecuado para regalar
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Marca Tombow
 - Nombre del modelo 942045
 - Con un diseño moderno y elegante
+- Marca Tombow
 - Producto de la marca Tombow
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Logo de la marca en el frente
+- Pantalón corto deportivo
 - Diseño ajustado
 - Fabricado en poliéster y elastano
-- Pantalón corto deportivo
-- Logo de la marca en el frente
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B09X753QKG{{</world>}}

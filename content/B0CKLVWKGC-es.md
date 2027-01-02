@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Mediasuela con amortiguación
-- Horma clásica
 - Suela de goma vulcanizada
+- Empeine de ante
 - Suela de goma vulcanizada
 - Contiene al menos un 20% de material reciclado
-- Empeine de ante
+- Mediasuela con amortiguación
 - Forro textil
 - Cierre de cordones
+- Horma clásica
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CKLVWKGC{{</world>}}

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Puntera reforzada
 - Parte superior en ante y nailon
-- Tobillo y lengüeta acolchados
 - Cierre con cordones
+- Tobillo y lengüeta acolchados
+- Puntera reforzada
 - Con detalles distintivos de la marca
 
 [🛒 Visítala!!!]({{< param buyurl >}})

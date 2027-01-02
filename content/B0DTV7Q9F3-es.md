@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Fit: Utility
-- Con capucha
-- Bolsillos frontales
 - Manga: Larga
-- Color: Liso
 - Desigual
+- Con capucha
+- Color: Liso
+- Fit: Utility
+- Bolsillos frontales
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DTV7Q9F3{{</world>}}

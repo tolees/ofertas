@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tobillo acolchado
 - Etiqueta tejida en la lengüeta
 - Parte superior de cuero
+- Tobillo acolchado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CH1YHTFS{{</world>}}

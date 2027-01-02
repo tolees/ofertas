@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Tommy Jeans Tjm Original Rib Longsleeve Tee Dm0dm04409 Camiseta Blanco Classic White XXL Hombre'
-date: 2026-12-30 10:00:53
+date: 2027-01-01 03:07:38
 image: 'https://m.media-amazon.com/images/I/31kldjt4+9L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0776SRKQB/?tag=tolees-21'
 descuento: '53.30'
-average: '24.766666666666666'
+average: '22.65'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

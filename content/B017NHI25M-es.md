@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Combina polímeros protectores y agentes acondicionadores para un cabello suave y flexible
-- Fórmula ligera e invisible apta para todo tipo de cabello
 - Marca: ghd
+- Fórmula ligera e invisible apta para todo tipo de cabello
 - Crea una capa protectora en la superficie del cabello para prepararlo para el peinado diario con calor
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

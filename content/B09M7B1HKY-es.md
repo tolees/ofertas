@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tejido doble resistente
-- Mangas cortas con ángulos característicos
-- Tejido duradero de doble punto
 - Cuello deportivo con inserto frontal
 - Tecnología Beecool
+- Mangas cortas con ángulos característicos
+- Tejido doble resistente
+- Tejido duradero de doble punto
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09M7B1HKY{{</world>}}

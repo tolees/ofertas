@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Un ajuste cómodo
-- Cuello de polo
-- Proporciona comodidad
 - Cierre de botones
+- Un ajuste cómodo
+- Proporciona comodidad
 - Una mirada original
+- Cuello de polo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07KFJ8R9D{{</world>}}

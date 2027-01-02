@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Amortiguación ultraligera
 - Mstrike
 - Plantilla Goga Mat refrigerada por aire
+- Amortiguación ultraligera
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CPJSW9BC{{</world>}}

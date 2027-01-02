@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Para felinos
 - Alimentos para mascotas
+- Para felinos
 - Contiene pescado blanco
 
 [🛒 Aquí!!!]({{< param buyurl >}})

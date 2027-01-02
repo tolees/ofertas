@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- 100% poliéster (reciclado)
 - Pantalón: Cintura elástica con cordón
 - Corte clásico con talle medio
+- 100% poliéster (reciclado)
 - Chaqueta y pantalón: Puños y dobladillo de canalé
-- Cierre de cremallera y cuello alzado
 - Chaqueta y pantalón: Bolsillos frontales
+- Cierre de cremallera y cuello alzado
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CZPP7YJL{{</world>}}

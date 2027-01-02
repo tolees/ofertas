@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Colores surtidos
-- Material compuesto
 - Marca: Epson
+- Colores surtidos
 - Para colorear las impresiones
+- Material compuesto
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00KRW6EFQ{{</world>}}

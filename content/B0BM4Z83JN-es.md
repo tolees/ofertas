@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Material interior: N/A
 - Parte superior: cuero
+- Suela: poliuretano termoplástico
 - Forma del tacón: sin tacón
 - Cierre: cremallera
-- Material interior: N/A
-- Suela: poliuretano termoplástico
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BM4Z83JN{{</world>}}

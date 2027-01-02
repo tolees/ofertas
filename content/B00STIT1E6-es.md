@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Camiseta con las siguientes características:
-- Ajuste : Regular
 - Descubre todas las marcas de EMP!
+- Ajuste : Regular
 - Camiseta || Mangas Raglan || Cuello Redondo Sin cuello || Material duradero
+- Camiseta con las siguientes características:
 - Básicos, Ropa de Calle
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

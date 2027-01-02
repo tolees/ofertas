@@ -28,13 +28,13 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Puños : Puños acanalados
+- Corte : Corte regular
 - Cuello : Cuello alto
 - Manga : Manga larga
-- Puños : Puños acanalados
-- Artículo : Jersey de punto
-- Corte : Corte regular
 - Cierre : Cremallera de un cuarto
 - Modo de vida : Tradicional
+- Artículo : Jersey de punto
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09JSNW672{{</world>}}

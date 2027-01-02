@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Parte superior de piel sintética
-- Forro textil
-- Horma clásica
-- Cierre autoadherente
 - Suela de goma que no deja marcas
+- Parte superior de piel sintética
+- Cierre autoadherente
+- Horma clásica
+- Forro textil
 - La parte superior contiene al menos un 50% de material reciclado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

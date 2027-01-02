@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Material exterior: Sintético
 - Composición: Sintético
 - Revestimiento: Sintético
-- Material exterior: Sintético
 - Cierre: Cremallera
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Con un acabado brillante y un toque de color
-- Para labios suaves e hidratados
 - Nos oponemos a los experimentos con animales; cosnova aparece internacionalmente con essence y CATRICE tanto en PETA Alemania como en PETA
-- Hidratar/humectar; cuidado; con grasas; brillante; rociado
 - Con ácido hialurónico, aceite de jojoba, vitamina E y aceite de meadowfoam
+- Hidratar/humectar; cuidado; con grasas; brillante; rociado
+- Para labios suaves e hidratados
+- Con un acabado brillante y un toque de color
 - La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

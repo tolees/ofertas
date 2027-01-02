@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- protector de nieve antideslizante, inserción de malla, vario
 - 10.000 mm de columna de agua, repelente al agua, cortaviento
+- Impregnación sin PFA, buena para usted y el medio ambiente
+- Transpirable, permeabilidad al vapor de agua 3.000 g/m²/24 h
+- protector de nieve antideslizante, inserción de malla, vario
 - Capucha ajustable, dobladillo ajustable
 - Chaqueta acolchada de invierno para niños con degradado de c
-- Transpirable, permeabilidad al vapor de agua 3.000 g/m²/24 h
-- Impregnación sin PFA, buena para usted y el medio ambiente
 - puños ajustables con puños de lycra
 
 [🛒 Comprar!!!]({{< param buyurl >}})

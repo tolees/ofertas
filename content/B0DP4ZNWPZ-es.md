@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Desodorante en aerosol con fórmula que brinda 72 horas de protección
-- Protección imparable contra el sudor y el mal olor
-- Pack Ahorro: Desodorante Aerosol Protección Avanzada 72h Rexona Cotton Dry Antitranspirante para mujer 200ml x2
-- Desodorante antitranspirante con Nonstop Protection
-- Elige tu protección en cada momento; rexona no te abandona
-- Desodorante antitranspirante con tecnología Motionsense que se activa con el movimiento
 - La siguiente información se aplica a cada unidad del paquete
+- Desodorante antitranspirante con Nonstop Protection
+- Pack Ahorro: Desodorante Aerosol Protección Avanzada 72h Rexona Cotton Dry Antitranspirante para mujer 200ml x2
+- Desodorante antitranspirante con tecnología Motionsense que se activa con el movimiento
+- Desodorante en aerosol con fórmula que brinda 72 horas de protección
+- Elige tu protección en cada momento; rexona no te abandona
+- Protección imparable contra el sudor y el mal olor
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DP4ZNWPZ{{</world>}}

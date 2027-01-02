@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - 93% algodón / 7% elastano
-- Escote hondo
 - Corte ajustado
+- Escote hondo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZP4BBVY{{</world>}}

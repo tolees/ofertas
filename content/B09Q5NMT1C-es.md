@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Aporta hidratación a la piel
 - Contiene antioxidantes
-- Vitamina E
 - Ácidos esenciales
+- Vitamina E
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09Q5NMT1C{{</world>}}

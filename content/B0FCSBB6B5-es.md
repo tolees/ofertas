@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Placa metálica con la marca
 - __Tejido:__ doble gasa de algodón
-- Corte holgado
 - Cuello con base
+- Corte holgado
 - Placa metálica con la marca
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Sony INZONE H5 Auriculares inalámbricos Gaming 360 Spatial Sound 28 H | Inalámbrico 2.4GHz 360 Spatial Sound batería 28H micrófono IA reductor de ruido PC/PlayStation5 – Negro'
-date: 2026-12-19 15:04:01
+date: 2027-01-01 11:26:52
 image: 'https://m.media-amazon.com/images/I/31NYkST39-L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CJ3H9XD9/?tag=tolees-21'
 descuento: '40.27'
-average: '96.692499999999939'
+average: '95.837777777777717'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

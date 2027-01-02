@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cómodo de llevar
 - Mejora tu experiencia deportiva
+- Cómodo de llevar
 - Pantalones deportivos
 
 [🛒 Visítala!!!]({{< param buyurl >}})

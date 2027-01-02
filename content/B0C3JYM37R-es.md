@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Horma clásica
 - Forro textil
-- Mediasuela Cloudfoam
-- Parte de malla
 - Cierre de cordones
+- Horma clásica
+- Parte de malla
+- Mediasuela Cloudfoam
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0C3JYM37R{{</world>}}

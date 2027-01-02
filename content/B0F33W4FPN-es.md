@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela de goma
-- Cordones
-- Horma clásica
 - Plantilla textil
-- Empeine de ante y material sintético
+- Cordones
+- Suela de goma
+- Horma clásica
 - Logotipos de adidas
+- Empeine de ante y material sintético
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F33W4FPN{{</world>}}

@@ -28,13 +28,13 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Material de la suela: Sintético
 - Material exterior: Cuero sintético
-- Tipo de tacón: Plano
-- Cierre: Cordones
-- Revestimiento: Tela
 - Composición: Malla
 - Tipo de talla: Grande
+- Material de la suela: Sintético
+- Cierre: Cordones
+- Tipo de tacón: Plano
+- Revestimiento: Tela
 - Anchura del zapato: Medio
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,14 +28,14 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Puños de canalé
-- Cierre de cordones
 - Bolsillos tipo cargo
-- Bolsillos laterales
-- Corte clásico
+- Puños de canalé
 - Perneras ajustadas
-- 70% algodón / 30% poliéster (reciclado)
+- Corte clásico
+- Cierre de cordones
 - Contiene al menos un 70% de material reciclado y renovable
+- 70% algodón / 30% poliéster (reciclado)
+- Bolsillos laterales
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZXS5T1Q{{</world>}}

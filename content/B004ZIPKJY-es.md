@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Exterior: 100% poliamida
-- Un polo de manga corta de buen rendimiento para cualquier actividad con material de secado rápido
 - Este polo de rendimiento de manga corta para hombre con material de secado rápido es óptimo para los días activos; uno de nuestros polos técnicos más vendidos; el tejido Tactel te mantiene fresco y seco durante cualquier actividad sin dejar de lucir un aspecto impecable
-- Tira en el cuello
-- Artículos entregados: 1x Helly Hansen Hombre Polo Driftline,2XL,Negro
+- Exterior: 100% poliamida
 - Corte recto - Tactel de secado rápido
+- Artículos entregados: 1x Helly Hansen Hombre Polo Driftline,2XL,Negro
+- Un polo de manga corta de buen rendimiento para cualquier actividad con material de secado rápido
+- Tira en el cuello
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B004ZIPKJY{{</world>}}

@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Puntera clásica en forma de T
-- Horma clásica
 - Suela de goma
-- Empeine de piel sintética y ante
-- Cierre de cordones
 - Forro textil
+- Cierre de cordones
+- Empeine de piel sintética y ante
+- Horma clásica
+- Puntera clásica en forma de T
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DK51TLGL{{</world>}}

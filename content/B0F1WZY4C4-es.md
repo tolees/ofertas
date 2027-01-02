@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Cordones
 - Empeine: Otros Materiales / Textil
 - Horma clásica
-- Cordones
 - Forro Y Plantilla: Textil
 - Suela: Otros Materiales
 

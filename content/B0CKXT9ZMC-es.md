@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Empeine sintético
-- Horma clásica
+- Forro textil
 - Forro textil
 - Cierre con correas autoadherentes
-- Forro textil
+- Horma clásica
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CKXT9ZMC{{</world>}}

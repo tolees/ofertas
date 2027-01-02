@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre de Cremallera
-- Lavar a mano
-- Manga larga
 - 100% Compuesto
+- Cierre de Cremallera
+- Manga larga
+- Lavar a mano
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0B59PS3P3{{</world>}}

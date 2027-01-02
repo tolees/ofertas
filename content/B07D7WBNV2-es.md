@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cuello en U
 - Manga larga
 - Ajuste regular
+- Cuello en U
 - 5% elastano
 
 [🛒 Visítala!!!]({{< param buyurl >}})

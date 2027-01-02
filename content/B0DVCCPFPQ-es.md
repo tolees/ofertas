@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello: Redondo
 - Desigual
-- Colección AW25
 - Manga: Larga
 - Detalles en glitter
+- Cuello: Redondo
+- Colección AW25
 - Detalles bordados
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

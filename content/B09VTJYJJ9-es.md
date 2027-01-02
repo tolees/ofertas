@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Schott NYC de calidad desde 1913
-- Manga larga
 - Casual
 - Cremallera
+- Manga larga
+- Schott NYC de calidad desde 1913
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09VTJYJJ9{{</world>}}

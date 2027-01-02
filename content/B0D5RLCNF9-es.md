@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Talla: 43
 - Informales Hombre
-- Forro de Textil. Exterior de Textil. Tipo de construcción: Pegado. Fabricado en Vietnam.
-- marca HEY DUDE
+- Talla: 43
 - color GRIS
+- marca HEY DUDE
 - modelo PAUL CANVAS
+- Forro de Textil. Exterior de Textil. Tipo de construcción: Pegado. Fabricado en Vietnam.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D5RLCNF9{{</world>}}

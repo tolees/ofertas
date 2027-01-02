@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Forro de malla
-- N/D
-- Corte clásico
-- Tiro medio
 - Puños elásticos
+- Corte clásico
+- Forro de malla
 - 100% poliéster (reciclado)
+- Tiro medio
+- N/D
 - Cintura elástica con cordón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

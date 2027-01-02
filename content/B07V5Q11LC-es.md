@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Repele el agua
 - 20 cm de alto x 25 cm de ancho x 13,5 cm de profundidad
 - Bolsa de almuerzo mediana aislada con funda para carrito
 - 0,26 kg de peso y 8 L de volumen
+- Repele el agua
 - 62 % poliéster, 38 % poliéster reciclado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- - Tipo de piedra: Circón
-- Material
 - Piedra
 - - Producto: Cadena de cuello
+- - Tipo de piedra: Circón
 - Otros detalles
+- Material
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B075JJBTYM{{</world>}}

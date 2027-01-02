@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Detalles de la marca Puma
-- Nivel de amortiguación medio
 - Bota baja
+- Nivel de amortiguación medio
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F63RQPFQ{{</world>}}

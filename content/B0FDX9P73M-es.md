@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Logo multicolor
 - Llano
+- Logo multicolor
 - Logotipo bordado en 3D
 - 100% algodón
 

@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Horma clásica
 - Suela de goma
 - Mediasuela Cloudfoam
-- Cierre de cordones
-- Horma clásica
-- Empeine de malla con refuerzos de piel sintética
 - Forro textil
+- Empeine de malla con refuerzos de piel sintética
+- Cierre de cordones
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D47MRBR4{{</world>}}

@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Horma clásica
 - Plantilla textil
 - Empeine textil y de piel
+- Horma clásica
 - Cierre de cordones
 - Suela de goma
 

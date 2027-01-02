@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Polo de rendimiento de manga corta confeccionado con tejido Tactel de secado rápido
-- Exterior: 100% poliamida
 - Artículos entregados: 1x Helly Hansen Mujer Polo Tech Crew,S,Blanco
+- Exterior: 100% poliamida
 - Este polo de rendimiento de manga corta para hombre con material de secado rápido es óptimo para los días activos; uno de nuestros polos técnicos más vendidos; el tejido Tactel te mantiene fresco y seco durante cualquier actividad sin dejar de lucir un aspecto impecable
 
 [🛒 Visítala!!!]({{< param buyurl >}})

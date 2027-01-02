@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Material exterior: piel
 - Suela: goma
+- Material exterior: piel
 - Material interior: sintético
 - Cordones
 

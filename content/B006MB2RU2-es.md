@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Posición de escurrido del aceite
-- Totalmente desmontable
-- Resistencia sumergida
-- Decoración en inox en el panel de control
-- Capacidad: 4 l para 2 kg patatas
 - Piloto luminoso y regulador de temperatura
+- Resistencia sumergida
+- Capacidad: 4 l para 2 kg patatas
+- Totalmente desmontable
+- Decoración en inox en el panel de control
+- Posición de escurrido del aceite
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B006MB2RU2{{</world>}}

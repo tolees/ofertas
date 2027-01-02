@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Con capucha
-- Manga: Larga
-- Desigual
 - Cintura con goma ajustable
+- Manga: Larga
+- Con capucha
+- Desigual
 - Color: Liso
 - Acabado metalizado
 

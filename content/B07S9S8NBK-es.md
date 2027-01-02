@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Logotipo de PUMA N° 1 en la correa
 - Suela de EVA inyectada para mayor suavidad y amortiguación.
+- Logotipo de PUMA N° 1 en la correa
 - Correa sintética acolchada
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Tres pares por paquete
-- Amortiguación en la planta, el talón y la puntera
 - Costuras anatómicas en la puntera
-- Refuerzo en el arco plantar
 - Puños de canalé
+- Refuerzo en el arco plantar
+- Amortiguación en la planta, el talón y la puntera
 - Largo hasta el tobillo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

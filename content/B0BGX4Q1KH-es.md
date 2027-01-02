@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tres pares por paquete
 - 57% algodón / 37% poliéster reciclado / 3% elastodieno / 2% elastán / 1% nailon reciclado
 - No asoman por encima de la zapatilla
+- Tres pares por paquete
 - Puntera sin costuras
 - Refuerzo en el arco plantar
 

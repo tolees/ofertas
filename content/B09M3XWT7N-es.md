@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Material sostenible
 - Lavado a maquina
+- Material sostenible
 - Ajuste regular en la cintura
 - Vaqueros acampanados
 

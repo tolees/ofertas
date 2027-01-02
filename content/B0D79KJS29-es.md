@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Amortiguación de gel para una comodidad duradera
 - Suela diseñada específicamente para pistas de pádel
+- Amortiguación de gel para una comodidad duradera
 - Ideal para jugadores habituales de pádel.
 - Parte superior duradera con refuerzos laterales
 - Soporte para movimientos laterales intensos

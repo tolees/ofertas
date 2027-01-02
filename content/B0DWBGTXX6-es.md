@@ -29,11 +29,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cintura elástica
-- Fit: Regular
-- Desigual
 - Tejido elástico
-- Estampado Arty
 - Largo: Midi
+- Desigual
+- Fit: Regular
+- Estampado Arty
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DWBGTXX6{{</world>}}

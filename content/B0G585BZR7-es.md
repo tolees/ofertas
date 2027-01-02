@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- ESPECIFICACIONES: Caja empotrar para mecanismos | 67x45 mm | Triple
+- FACILIDAD: Nuestras cajas de registro especiales para paredes de pladur aseguran un perfecto acabado y una instalación rápida, sencilla y segura.
+- RECOMENDACIONES: Si no supiesen instalarlo, aconsejamos que contacten con un electricista certificado
 - SEGURIDAD: Cumplen la normativa para su aplicación en tablero hueco con una resistencia al hilo incandescente igual o superior a los 850ºC.
 - La siguiente información se aplica a cada unidad del paquete
-- ESPECIFICACIONES: Caja empotrar para mecanismos | 67x45 mm | Triple
 - LIBRE DE HALÓGENOS: Su superficie destaca por ser libre de halógenos, por su resistencia al fuego y su capacidad para no propagarlo en caso de incendio.
-- RECOMENDACIONES: Si no supiesen instalarlo, aconsejamos que contacten con un electricista certificado
-- FACILIDAD: Nuestras cajas de registro especiales para paredes de pladur aseguran un perfecto acabado y una instalación rápida, sencilla y segura.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0G585BZR7{{</world>}}

@@ -28,14 +28,14 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Cierre de cordones
 - Mediasuela de EVA LIGHTMOTION
 - Empeine de tejido ripstop con refuerzos
-- Peso: 430,1 g (talla 38 2/3)
-- Suela con compuesto de caucho Continental
-- Corte clásico
 - Plantilla OrthoLite y membrana de GORE-TEX
 - Desnivel de la mediasuela: 12 mm (talón: 32 mm, antepié: 20 mm)
-- Cierre de cordones
+- Corte clásico
+- Suela con compuesto de caucho Continental
+- Peso: 430,1 g (talla 38 2/3)
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DHVRP37B{{</world>}}

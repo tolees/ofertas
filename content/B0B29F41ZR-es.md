@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Altura del paquete del artículo: 110 mm
-- Peso del paquete del artículo: 0.195 kg
-- Ancho del paquete del artículo: 205 mm
 - Longitud del paquete del artículo: 300 mm
+- Ancho del paquete del artículo: 205 mm
+- Peso del paquete del artículo: 0.195 kg
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0B29F41ZR{{</world>}}

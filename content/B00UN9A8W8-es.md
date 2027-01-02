@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cremallera completa
-- Logos bordados
 - 100% nylon
 - Bolsillos laterales
+- Logos bordados
 - Capucha oculta
+- Cremallera completa
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00UN9A8W8{{</world>}}

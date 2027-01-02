@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Forro sintético
+- Horma clásica
+- Suela de goma
 - Cierre de cordones
 - Empeine sintético
-- Suela de goma
-- Horma clásica
-- Forro sintético
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CYTCH4F4{{</world>}}

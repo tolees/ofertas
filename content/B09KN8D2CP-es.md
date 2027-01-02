@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Patrón: el diseño de la marca es visible
 - Temporada: clima frío
 - Código de vestimenta: informal
-- Patrón: el diseño de la marca es visible
 - Cómodo y práctico
 
 [🛒 Visítala!!!]({{< param buyurl >}})

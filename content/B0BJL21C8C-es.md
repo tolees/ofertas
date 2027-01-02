@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tirador de tela en el talón
-- Horma clásica
-- Parte de nobuk sintético
 - Suela de goma de aspecto vulcanizado
+- Tirador de tela en el talón
+- Parte de nobuk sintético
+- Horma clásica
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BJL21C8C{{</world>}}

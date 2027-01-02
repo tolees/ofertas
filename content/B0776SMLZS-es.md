@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Logotipo bordado en el pecho
-- Punto de puro algodón orgánico
-- Cuello redondo
 - Detalles distintivos de Tommy Jeans
 - Diseño ajustado
+- Logotipo bordado en el pecho
+- Cuello redondo
+- Punto de puro algodón orgánico
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0776SMLZS{{</world>}}

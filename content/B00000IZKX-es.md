@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Solo hay una marca Slinky original.
 - Incluye un Slinky clásico de metal.
-- Se estira, se contonea, camina y se sacude.
-- Un juguete divertido para niños a partir de 5 años.
 - 7 cm de diámetro.
+- Un juguete divertido para niños a partir de 5 años.
+- Se estira, se contonea, camina y se sacude.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00000IZKX{{</world>}}

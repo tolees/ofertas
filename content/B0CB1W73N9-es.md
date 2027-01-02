@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Manga larga con cierre de cremallera
 - Lengüetas en los hombros con botones a presión
-- Cuello de solapa con cierre a presión
 - Bolsillos con cremallera en la cintura
+- Cuello de solapa con cierre a presión
+- Manga larga con cierre de cremallera
 - Proporciona comodidad
 
 [🛒 Comprar!!!]({{< param buyurl >}})

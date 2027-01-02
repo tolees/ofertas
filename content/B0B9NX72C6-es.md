@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tela: construcción plisada de 2 capas
 - Artículos entregados: 1 camiseta Helly Hansen W HH Lifa Active Solen - SS Baselayer Blanco M
 - Tela: resistencia natural al olor
 - Tela: excelente gestión de la humedad
+- Tela: construcción plisada de 2 capas
 - Tela: polipropileno hidrofóbico
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

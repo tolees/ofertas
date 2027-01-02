@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- El icónico bolígrafo Jotter con un cuerpo más grande, perfecto para todos aquellos que disfrutan de la comodidad que ofrece un bolígrafo de mayor tamaño
+- Equipado con tecnología de tinta Quinkflow para una escritura más fluida, limpia y homogénea
 - Cuerpo lacado en azul mate Primrose, inspirado en Londres
 - Este bolígrafo ligero y simplificado cuenta con un diseño retráctil que permite su apertura con un característico clic
-- Equipado con tecnología de tinta Quinkflow para una escritura más fluida, limpia y homogénea
-- El icónico bolígrafo Jotter con un cuerpo más grande, perfecto para todos aquellos que disfrutan de la comodidad que ofrece un bolígrafo de mayor tamaño
 - Producto presentado en un inconfundible estuche de regalo Parker
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

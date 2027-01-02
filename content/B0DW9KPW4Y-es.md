@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Color: Liso
-- Fit: Flare
 - Desigual
-- Largo: Largo
+- Fit: Flare
+- Color: Liso
 - Bolsillos delanteros y traseros
+- Largo: Largo
 - Regular Waist
 
 [🛒 Comprar!!!]({{< param buyurl >}})

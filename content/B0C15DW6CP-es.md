@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Peso ligero
 - Detalle del logotipo
+- Peso ligero
 - Espuma viscoelástica
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

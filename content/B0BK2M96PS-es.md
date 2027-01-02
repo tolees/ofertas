@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Grosor de la suela: 30 mm
-- Drop: 0 mm
-- Amortiguación: adecuado
-- Suela: FootPod
-- Palas: malla técnica
-- Peso: 278 g / 9,8 oz
 - Entresuela: Altra EGO MAX
+- Palas: malla técnica
+- Suela: FootPod
+- Drop: 0 mm
+- Peso: 278 g / 9,8 oz
+- Amortiguación: adecuado
+- Grosor de la suela: 30 mm
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BK2M96PS{{</world>}}

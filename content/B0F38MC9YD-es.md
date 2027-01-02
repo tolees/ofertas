@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela de goma
-- Empeine de piel sintética con refuerzos de ante
 - Forro de malla
+- Empeine de piel sintética con refuerzos de ante
+- Suela de goma
 - Cierre de cordones
 - Horma clásica
 

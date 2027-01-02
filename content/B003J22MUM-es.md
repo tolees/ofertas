@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- espacio para etiquetado
-- con capacidad para 300 fotos en el formato 10x15 cm
-- álbum para enchufar de gran valor
-- con cuero artificial de alta calidad
 - con el bolsillo archivo para un CD o las tiras de negativos
+- con capacidad para 300 fotos en el formato 10x15 cm
+- con cuero artificial de alta calidad
 - gofrado adicional
+- espacio para etiquetado
+- álbum para enchufar de gran valor
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B003J22MUM{{</world>}}

@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Raised embroidery on centre front
-- Cotton twill fabric
 - Adjustable plastic snap closure
+- Cotton twill fabric
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0C8YWS1QT{{</world>}}

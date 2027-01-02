@@ -29,11 +29,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Desigual
+- Cuello: Redondo
 - Estampado de Mickey Mouse
 - Confeccionado con materiales sostenibles
 - Maga: Corta
 - Estampado Arty
-- Cuello: Redondo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DW9HBS74{{</world>}}

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Horma estándar
 - Plantilla extraíble
 - Suelas flexibles y mayor comodidad
 - Softlight
+- Horma estándar
 - Botas para mujer
 
 [🛒 Visítala!!!]({{< param buyurl >}})

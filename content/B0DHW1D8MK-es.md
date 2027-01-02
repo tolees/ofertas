@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Empeine de tejido ripstop con refuerzos
+- Plantilla OrthoLite
 - Cierre de cordones
 - Horma clásica
-- Plantilla OrthoLite
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DHW1D8MK{{</world>}}

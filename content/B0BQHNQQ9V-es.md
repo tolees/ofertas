@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Puntera sin costuras
 - Largo hasta el tobillo
+- 51% algodón / 46% poliéster reciclado / 2% elastán / 1% nailon
+- Puntera sin costuras
 - Refuerzo en el arco plantar
 - Tres pares por paquete
-- 51% algodón / 46% poliéster reciclado / 2% elastán / 1% nailon
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BQHNQQ9V{{</world>}}

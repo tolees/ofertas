@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Horma clásica
-- Empeine de material sintético
-- Suela de goma
-- Cordones
 - Plantilla textil
 - Plantilla de espuma con memoria
+- Horma clásica
+- Empeine de material sintético
+- Cordones
+- Suela de goma
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F2F9LSRF{{</world>}}

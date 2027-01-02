@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Diseño estrecho y compacto para un manejo optimo y seguro
 - Carcasa de engranaje de metal para mayor durabilidad de la herramienta
+- Diseño estrecho y compacto para un manejo optimo y seguro
 - Plataforma powershare: batería extraíble e intercambiable con todas las herramientas eléctricas y de jardín de la gama 20v de worx
 - Bloqueo del husillo para facilitar el cambio de disco
 - Empuñadura auxiliar de 2 posiciones para mayor comodidad de agarre

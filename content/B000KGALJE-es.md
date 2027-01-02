@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Tu complemento especial para repostería
 - 0.5 litro de capacidad, lleva varios sistemas de medida: pintas, litros, cups
-- Jarra medidora de vidrio templado, con asa y pico vertedero
 - Apta para frigorífico, congelador, microondas y lavavajillas
+- Jarra medidora de vidrio templado, con asa y pico vertedero
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B000KGALJE{{</world>}}

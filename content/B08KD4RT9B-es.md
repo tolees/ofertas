@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cárdigan
-- Botones
-- Tejido grueso
 - holgado
+- Botones
+- Cárdigan
+- Tejido grueso
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08KD4RT9B{{</world>}}

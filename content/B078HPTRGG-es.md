@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Long Sleeve
 - Rib knit cuffs
 - Loose Fit
 - Rib knit crew neck
-- Long Sleeve
 - Chest pocket
 
 [🛒 Aquí!!!]({{< param buyurl >}})

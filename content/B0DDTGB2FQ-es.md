@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Goldcrown
 - Skech-Air
 - MF refrigerado por aire
-- Ajuste de cuña
 - Collab
+- Goldcrown
+- Ajuste de cuña
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DDTGB2FQ{{</world>}}

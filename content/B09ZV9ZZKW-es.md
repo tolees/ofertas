@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Color: negro
 - Tipo de producto: teléfono celular
 - Contenido del envío: 1 unidad
-- Color: negro
 - Memoria: 64 GB
 
 [🛒 Comprar!!!]({{< param buyurl >}})

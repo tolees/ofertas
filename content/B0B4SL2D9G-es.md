@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Número de artículo: 100501-666
 - Material: algodón
 - Basic T-Shirt
+- Número de artículo: 100501-666
 - Color del fabricante: gris pastel
 - Logotipo básico
 

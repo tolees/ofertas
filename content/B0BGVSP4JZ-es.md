@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Lo hacemos con innovación de rendimiento y zapatos, camisas y herramientas digitales que cambian el juego y empujan los límites de lo que creías posible
-- Forro polar de mezcla de algodón ultrasuave con interior cepillado para mayor calidez
-- Puños acanalados, cuello y dobladillo inferior
 - Under Armour La misión de la camiseta es simple: hacerte mejor
+- Lo hacemos con innovación de rendimiento y zapatos, camisas y herramientas digitales que cambian el juego y empujan los límites de lo que creías posible
+- Puños acanalados, cuello y dobladillo inferior
+- Forro polar de mezcla de algodón ultrasuave con interior cepillado para mayor calidez
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BGVSP4JZ{{</world>}}

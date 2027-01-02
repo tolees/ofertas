@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Plegable
-- Fondo
 - Los productos Lastolite by Manfrotto se han trasladado a la marca Manfrotto. Puede recibir la versión Lastolite de Manfrotto o Manfrotto, pero el producto es exactamente el mismo
+- Fondo
+- Plegable
 - Doble cara
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

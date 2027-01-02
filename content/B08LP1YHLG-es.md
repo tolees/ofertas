@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Artículos entregados: 1x Helly Hansen Unisex Sea Gear Beanie - Beanies OFFWHITE STD
-- Un gorro de inspiración retro
 - Gorro Sea Gear
+- Artículos entregados: 1x Helly Hansen Unisex Sea Gear Beanie - Beanies OFFWHITE STD
 - tejido gofrado
 - Logotipo de equipo de mar
+- Un gorro de inspiración retro
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B08LP1YHLG{{</world>}}

@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Calibre fino
+- costuras decorativas en los puños
+- cuello de punto acanalado
 - Jersey de puro algodón peinado
 - escote redondo
-- costuras decorativas en los puños
 - Logotipo de Tommy Hilfiger
-- cuello de punto acanalado
-- Calibre fino
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F4QMTQPZ{{</world>}}

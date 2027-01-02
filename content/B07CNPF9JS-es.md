@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Carpeta separadora de polipropileno con rayado vertical
+- Tamaño folio con 13 posiciones
 - Con etiquetas para los visores: abecedario, meses y personalizable
 - Color azul con cierre de gomas
 - Con tarjetero interior y tarjeta
-- Tamaño folio con 13 posiciones
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07CNPF9JS{{</world>}}

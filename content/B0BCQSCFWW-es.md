@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ajuste estándar
 - Dobladillo trasero caído
 - Diseño moderno
 - Mangas ajustadas
+- Ajuste estándar
 - Gráfico serigrafiado a base de agua
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

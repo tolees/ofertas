@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - 0,3 l.
-- Cuerpo de plástico.
-- Apta para lavavajillas.
 - Banda de silicona para un agarre seguro.
 - Cuerpo de plástico transparente sin BPA que te ayuda a llevar un seguimiento de tu consumo de líquido.
+- Apta para lavavajillas.
+- Cuerpo de plástico.
 - Doble pared.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

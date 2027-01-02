@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- De manga corta
 - Transpirable y cómodo
 - Con logotipo
-- Fabricado con algodón orgánico
-- De manga corta
 - JACK & JONES apoya la iniciativa Better Cotton usando algodón orgánico o reciclado
+- Fabricado con algodón orgánico
 - Durabilidad con material sostenible
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -1,19 +1,19 @@
 ---
 layout: post
-title: 'Nueva Amazon Alexa Tablet 11 8 GB de RAM 128 GB espectacular pantalla 2.5K de 11″ batería para todo el día con Google Play diseñada para Alexa+ Grafito'
-date: 2026-12-18 15:55:43
+title: 'Amazon Alexa Tablet 11 novedad 8 GB de RAM 128 GB Grafito | Pantalla 2 5K de 11″ Batería para todo el día Con Google Play Diseñada para Alexa+'
+date: 2027-01-01 15:17:42
 image: 'https://m.media-amazon.com/images/I/31g8z4+1FFL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B0F5FDF1D8-es Nueva Amazon Alexa Tablet 11 8 GB de RAM 128 GB...'
+slug: 'B0F5FDF1D8-es Amazon Alexa Tablet 11 novedad 8 GB de RAM 128 GB Grafito...'
 sku: 'B0F5FDF1D8-es'
 tags: [ '🇪🇸', ]
 actualPrice: 229.0 EUR
 currency: EUR
 price: 229.0
 comparePrice: 379.99 EUR
-prodname: 'Nueva Amazon Alexa Tablet 11 8 GB de RAM 128 GB espectacular pantalla 2.5K de 11″ batería para todo el día con Google Play diseñada para Alexa+ Grafito'
+prodname: 'Amazon Alexa Tablet 11 novedad 8 GB de RAM 128 GB Grafito | Pantalla 2 5K de 11″ Batería para todo el día Con Google Play Diseñada para Alexa+'
 country: 'es'
 flag: '🇪🇸'
 brand: ''

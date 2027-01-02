@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Con cordones
-- Material sintético
-- Detalles de la marca PUMA
 - Ajuste normal
+- Material sintético
+- Con cordones
+- Detalles de la marca PUMA
 - Suela de goma
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

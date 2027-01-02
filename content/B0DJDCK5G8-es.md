@@ -31,8 +31,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 - Material principal: tejido spacer
 - Con capucha
 - Manga larga
-- Corte: normal
 - Largo: normal
+- Corte: normal
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DJDCK5G8{{</world>}}

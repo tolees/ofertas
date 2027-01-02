@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Comodidad
 - Suela de CMEVA moldeada
+- Comodidad
 - Ligeras
 
 [🛒 Aquí!!!]({{< param buyurl >}})

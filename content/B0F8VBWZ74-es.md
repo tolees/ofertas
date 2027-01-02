@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Diseño transpirable para una mejor ventilación
 - Tecnología GEL para una amortiguación óptima
+- Diseño transpirable para una mejor ventilación
 - Suela de goma para un excelente agarre en superficies interiores
 
 [🛒 Comprar!!!]({{< param buyurl >}})

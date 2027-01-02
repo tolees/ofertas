@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Estilo de manga corta: Ideal para el uso diario y climas cálidos.
-- Tela de algodón elástico: Fabricada con 95% algodón y 5% elastano para comodidad, flexibilidad y retención de forma.
 - Colección Pepe Jeans London: Parte de la colección SS27, combinando estilo esencial con comodidad diaria.
 - Cuello redondo clásico: Escote atemporal para un estilo versátil.
+- Tela de algodón elástico: Fabricada con 95% algodón y 5% elastano para comodidad, flexibilidad y retención de forma.
 - Diseño Slim Fit: Silueta ceñida para un aspecto favorecedor y moderno.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

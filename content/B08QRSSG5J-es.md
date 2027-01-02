@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Triciclo evolutivo
 - Cubierta desmontable y lavable
 - Parasol 360º y reposapiés
+- Certificado por la norma EN 1888-1 para cochecitos y sillas de paseo
 - 2 años de garantía. Fabricado en España.
+- Barra de dirección intuitiva
 - Ruedas silenciosas y freno
 - Arnés de seguridad
-- Barra de dirección intuitiva
-- Triciclo evolutivo
-- Certificado por la norma EN 1888-1 para cochecitos y sillas de paseo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B08QRSSG5J{{</world>}}

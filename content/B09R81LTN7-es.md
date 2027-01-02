@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Forro transpirable de poliéster reciclado
 - Planta acolchada
+- Forro transpirable de poliéster reciclado
 - Materiales reciclados
 
 [🛒 Visítala!!!]({{< param buyurl >}})

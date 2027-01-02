@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Este pack de dardos es un enorme almacén de munición
 - Pack de 50 dardos de repuesto
 - Dardos de espuma con punta redondeada
 - Estarás siempre preparado para todas tus batallas Nerf
-- Este pack de dardos es un enorme almacén de munición
 - Regalo navideño al estilo Nerf: Este recambio de dardos de espuma Nerf es una gran idea de regalo de Navidad, Papá Noel y Reyes Magos
 
 [🛒 Comprar!!!]({{< param buyurl >}})

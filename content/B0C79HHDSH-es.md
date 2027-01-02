@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Pure Micro N Café Latte
 - Lencería
 - Para mujer
+- Pure Micro N Café Latte
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0C79HHDSH{{</world>}}

@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Zapatilla unisex Low top piel canvas fabricada en 100% algodón con efecto lavado.
 - El lavado y tintado hacen que toda la zapatilla adquiera el color en toda su superficie.
 - Plantilla de alta confortabilidad.
+- Zapatilla unisex Low top piel canvas fabricada en 100% algodón con efecto lavado.
 - Talonera de ante con El Ganso bordado.
 - Lleva suela de goma natural vulcanizada, cordones en crudo y tiene nuestro logo bordado a contraste.
 

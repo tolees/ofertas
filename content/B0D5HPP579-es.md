@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ajuste relajado
-- Detalles distintivos de la marca
 - Con un tejido ligero
+- Detalles distintivos de la marca
+- Ajuste relajado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D5HPP579{{</world>}}

@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Sneakers Hombre
-- Forro de Textil. Exterior de Sintético. Tipo de construcción: Pegado. Fabricado en Vietnam.
 - Talla: 45
+- Sneakers Hombre
 - color GRIS
 - modelo 232698S
+- Forro de Textil. Exterior de Sintético. Tipo de construcción: Pegado. Fabricado en Vietnam.
 - marca SKECHERS
 
 [🛒 Visítala!!!]({{< param buyurl >}})

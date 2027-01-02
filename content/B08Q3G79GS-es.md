@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Estilo: tallado.
+- Ajuste: ajustado
 - Camisa lisa con cuello pequeño
 - Brand: Tom Tailor
-- Ajuste: ajustado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08Q3G79GS{{</world>}}

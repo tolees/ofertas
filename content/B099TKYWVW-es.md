@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Entresuela de EVA
 - Punta de goma asimétrica
 - Parte superior de gamuza y malla sin respaldo
-- Entresuela de EVA
 - Logotipo N de gran tamaño
 - Suela ondulada a gran escala con texto de la marca
 

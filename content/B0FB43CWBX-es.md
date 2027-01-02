@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Deportiva cómoda y amortiguada
 - Realza los looks informales de la temporada cálida
+- Deportiva cómoda y amortiguada
 - Suave y ligera
 
 [🛒 Aquí!!!]({{< param buyurl >}})

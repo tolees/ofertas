@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Desigual Abrigo Niña Rojo 13/14'
-date: 2026-12-31 09:18:37
+date: 2027-01-01 09:33:00
 image: 'https://m.media-amazon.com/images/I/31NZyWf7r5L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

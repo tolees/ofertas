@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Regleta enchufe con 5 tomas
 - Potencia Máxima: 3.500W
-- Corriente Máxima: 16A // Tensión: 230V
 - Regleta enchufe con interruptor
+- Corriente Máxima: 16A // Tensión: 230V
 - Longitud del cable: 1,5 metros
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

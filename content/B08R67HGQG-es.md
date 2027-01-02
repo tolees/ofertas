@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Estuche con 10 rotuladores de colores surtidos
-- Rotuladores de caligrafía metálicos de alta calidad
-- Se puede limpiar fácilmente con un paño húmedo
 - Ideal para diario, álbumes de recortes, tarjetas y manualidades en general
+- Se puede limpiar fácilmente con un paño húmedo
+- Rotuladores de caligrafía metálicos de alta calidad
 - Para escribir y decorar en papel claro y oscuro, así como en cartón
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Con gancho para colgar
+- Tabla de planchar plegable
 - Medidas: 73.5 X 31.5 cm
 - Funda de algodón, espuma y muletón
-- Tabla de planchar plegable
 - Con malla metálica que permite una correcta transpiración del vapor
 
 [🛒 Visítala!!!]({{< param buyurl >}})

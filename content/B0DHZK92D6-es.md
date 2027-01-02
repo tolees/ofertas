@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - CLIMAWARM+
 - Membrana impermeable
-- Empeine de tejido ripstop con refuerzos sintéticos
 - Corte clásico
+- Empeine de tejido ripstop con refuerzos sintéticos
 - Cierre de cordón elástico con tiras de velcro
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

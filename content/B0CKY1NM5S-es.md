@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Forro textil
-- Amortiguación LIGHTMOTION
 - Horma clásica
-- Suela Adiwear
+- Amortiguación LIGHTMOTION
+- Forro textil
 - Empeine de malla con mezcla de materiales
 - Cierre de cordones con detalles textiles
 - Refuerzo de goma en el talón
+- Suela Adiwear
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CKY1NM5S{{</world>}}

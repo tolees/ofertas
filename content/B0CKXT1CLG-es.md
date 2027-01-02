@@ -29,15 +29,15 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - RAIN.RDY
-- Horma clásica
-- Contiene al menos un 20% de material reciclado y renovable
-- Lengüeta reforzada
-- Suela Traxion
-- Drop: 9 mm (talón: 26 mm / antepié: 17 mm)
-- Mediasuela de EVA
-- Empeine textil con puntera reforzada
-- Cierre de cordones
 - Peso: 330 g (talla 38 2/3)
+- Suela Traxion
+- Horma clásica
+- Cierre de cordones
+- Lengüeta reforzada
+- Mediasuela de EVA
+- Drop: 9 mm (talón: 26 mm / antepié: 17 mm)
+- Empeine textil con puntera reforzada
+- Contiene al menos un 20% de material reciclado y renovable
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CKXT1CLG{{</world>}}

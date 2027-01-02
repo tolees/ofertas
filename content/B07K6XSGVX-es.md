@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Con un discreto logo en el pecho
+- Modelo casual
 - Este producto es original Levis
 - Elaborada en punto suave
-- Modelo casual
-- Con un discreto logo en el pecho
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07K6XSGVX{{</world>}}

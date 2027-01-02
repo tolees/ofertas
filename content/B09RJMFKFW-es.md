@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Mango largo
 - algodón
 - Lavar a máquina
-- Mango largo
 - Enhebrar
 
 [🛒 Comprar!!!]({{< param buyurl >}})

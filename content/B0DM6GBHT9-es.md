@@ -29,12 +29,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Casual
-- material de suela: Caucho
-- Cordones cierre
-- Material interno: sintético
-- Plano tipo de tacón
-- Sin tiras.
 - no es resistente al agua
+- Sin tiras.
+- material de suela: Caucho
+- Plano tipo de tacón
+- Material interno: sintético
+- Cordones cierre
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DM6GBHT9{{</world>}}

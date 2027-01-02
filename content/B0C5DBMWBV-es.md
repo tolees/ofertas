@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bragueta con botón y cremallera
 - Logotipo de la marca
+- Bragueta con botón y cremallera
 - Estilo de cinco bolsillos
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

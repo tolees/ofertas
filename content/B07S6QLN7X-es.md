@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'adidas Hombre Strutter Shoes Ftwr White/Core Black/Active Red 43 1/3 EU'
-date: 2026-12-27 09:12:10
+date: 2027-01-01 10:51:32
 image: 'https://m.media-amazon.com/images/I/31A1ehK35zL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07S6QLN7X/?tag=tolees-21'
 descuento: '53.94'
-average: '40.13666666666667'
+average: '39.902608695652177'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

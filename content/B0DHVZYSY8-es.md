@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Contiene al menos un 20% de material reciclado
+- Forro textil
 - Empeine sintético
 - Compra 1 talla más grande
-- Forro textil
-- Contiene al menos un 20% de material reciclado
 - Mediasuela Cloudfoam
 - Suela sintética
 

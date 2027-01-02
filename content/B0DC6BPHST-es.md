@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Rejuvenecido
-- Pantalones chinos
 - Composición: 64% viscosa, 31% poliéster, 5% elastano
+- Pantalones chinos
+- Rejuvenecido
 - Cierre de gancho y ojal con cremallera
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

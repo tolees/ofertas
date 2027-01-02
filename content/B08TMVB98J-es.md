@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre: botones
-- Ajuste: Slim Fit
-- Material elástico
 - Una pieza fresca de verano para cualquier hombre, los pantalones cortos para hombre con aspecto vaquero
+- Material elástico
+- Cierre: botones
 - Modelo clásico de 5 bolsillos
+- Ajuste: Slim Fit
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08TMVB98J{{</world>}}

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Logotipo del equipo Mercedes - AMG Petronas Formula One Team
-- 100% poliéster (reciclado)
-- Cierre ajustable
 - Paneles traseros y laterales de malla
+- 100% poliéster (reciclado)
+- Logotipo del equipo Mercedes - AMG Petronas Formula One Team
+- Cierre ajustable
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DB2F2ZTV{{</world>}}

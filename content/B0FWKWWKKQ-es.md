@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'adidas Unisex niños Tensaur Sport 3.0 Girls Kids Shoes Silver Met./Violet/FTWR White 29 EU'
-date: 2026-12-31 09:36:22
+date: 2027-01-01 09:52:43
 image: 'https://m.media-amazon.com/images/I/31yN4oGI3uL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

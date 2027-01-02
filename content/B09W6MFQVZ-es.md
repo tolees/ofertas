@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Marca: FILA
 - Fila
+- Marca: FILA
 - Fabricante: FILA
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

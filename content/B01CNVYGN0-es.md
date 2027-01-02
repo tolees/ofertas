@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Aporta cuerpo
+- Combínalo con el champú Dark Oil, el acondicionador Dark Oil y la mascarilla Dark Oil de Sebastian Professionals
 - Suaviza el cabello hasta 48 horas
-- Contiene aceites de sándalo, cedro y argán
 - Aplicar sobre el cabello seco o húmedo
 - Brillo sin apelmazar
 - Aceite de peinado ligero
-- Combínalo con el champú Dark Oil, el acondicionador Dark Oil y la mascarilla Dark Oil de Sebastian Professionals
-- Aporta cuerpo
+- Contiene aceites de sándalo, cedro y argán
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B01CNVYGN0{{</world>}}

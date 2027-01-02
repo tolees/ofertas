@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Corte : Corte relaxed
 - Artículo : Joggers cortos
 - Cintura : Cintura media
 - Modo de vida : Playa
+- Corte : Corte relaxed
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F43WYQML{{</world>}}

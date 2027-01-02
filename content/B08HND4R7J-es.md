@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Producto de calidad óptima
-- Cuidado personal
 - Complementa la alimentación habitual
+- Cuidado personal
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08HND4R7J{{</world>}}

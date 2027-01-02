@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Material de calidad
 - Tiene el logo distintivo de la marca
+- Material de calidad
 - Ropa deportiva cómoda de llevar
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

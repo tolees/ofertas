@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cerrado alto
 - Composición: 100% poliéster
 - Chaleco
+- Cerrado alto
 - Sin mangas
 
 [🛒 Comprar!!!]({{< param buyurl >}})

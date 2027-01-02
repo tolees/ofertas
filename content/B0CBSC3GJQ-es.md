@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Manga : Manga larga
-- Artículo : Sudadera con capucha
-- Forro : Interior de la capucha forrado con el tejido del cuerpo
-- Corte : Corte relaxed
 - Cuello : Capucha
-- Mangas : Sisa en disminución
 - Estampado : Estampado de goma para un tacto suave
+- Artículo : Sudadera con capucha
+- Corte : Corte relaxed
+- Forro : Interior de la capucha forrado con el tejido del cuerpo
+- Manga : Manga larga
+- Mangas : Sisa en disminución
 - Bolsillos : Bolsillo canguro
 
 [🛒 Aquí!!!]({{< param buyurl >}})

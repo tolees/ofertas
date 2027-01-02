@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - ANCHO
-- MUJER
-- MARINO
-- V-26
 - SANDALIAS PLANAS
+- MARINO
+- MUJER
+- V-26
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FNY6JQCC{{</world>}}

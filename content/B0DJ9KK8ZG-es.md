@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Puntera en T y talón de gamuza
 - Suela de goma
 - Ancho regular
 - Tira PUMA Formstrip en los lados laterales
 - Cierre de cordones
+- Puntera en T y talón de gamuza
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DJ9KK8ZG{{</world>}}

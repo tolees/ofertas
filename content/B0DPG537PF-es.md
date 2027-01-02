@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Sintético
 - Lavar a máquina
+- Sintético
 - Comodidad óptima
 
 [🛒 Visítala!!!]({{< param buyurl >}})

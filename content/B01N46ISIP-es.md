@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Colores diversos
 - Tamaños diversos
+- Colores diversos
 - Material: 100% poliéster
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

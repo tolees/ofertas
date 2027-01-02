@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Camiseta de algodón orgánico suave con un llamativo logotipo HH en el pecho
 - Artículos entregados: 1x Helly Hansen Hombre Camiseta HH Box,S,Negro
-- Exterior: 100% algodón
 - Esta camiseta con logo es suave; queda bien tanto fuera como en casa
+- Exterior: 100% algodón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B094WB2SK6{{</world>}}

@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuello : Cuello levantado
-- Artículo : Chaqueta softshell
-- Bolsillos : Bolsillo en el pecho con cierre de cremallera, Bolsillos frontales con cierre de botón
 - Detalles : Insignia
-- Puños : Puños acanalados
-- Modo de vida : Al aire libre
+- Cuello : Cuello levantado
+- Bolsillos : Bolsillo en el pecho con cierre de cremallera, Bolsillos frontales con cierre de botón
 - Largo/talla : Corto
 - Manga : Manga larga
+- Puños : Puños acanalados
+- Artículo : Chaqueta softshell
+- Modo de vida : Al aire libre
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F444YZGM{{</world>}}

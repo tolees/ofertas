@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cuello redondo
-- Manga corta
 - Una mirada original
 - Aberturas laterales
+- Manga corta
 - Proporciona comodidad
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

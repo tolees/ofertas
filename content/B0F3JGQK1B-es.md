@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Capucha
 - Material Principal: 70% Algodón / 30% Poliéster(100% Reciclado)
-- Tejido de felpa
 - Corte estándar
+- Tejido de felpa
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F3JGQK1B{{</world>}}

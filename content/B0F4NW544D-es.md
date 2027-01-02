@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Forro que elimina la humedad
 - Bolsillos laterales
+- Forro que elimina la humedad
 - Cremallera en la parte delantera
 
 [🛒 Comprar!!!]({{< param buyurl >}})

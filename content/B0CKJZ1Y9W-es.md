@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Disponen de una suave amortiguación
 - Con una plantilla cómoda
+- Disponen de una suave amortiguación
 - Presentan un estilo informal
 
 [🛒 Comprar!!!]({{< param buyurl >}})

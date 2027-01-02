@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Detalles refinados
 - Máxima comodidad
+- Detalles refinados
 - Ergonómico
 
 [🛒 Aquí!!!]({{< param buyurl >}})

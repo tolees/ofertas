@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cierre con cordones
 - Adecuadas para uso diario
+- Cierre con cordones
 - Estilo deportivo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

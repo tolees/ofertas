@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela flexible
-- Tipo de cierre: elástico.
 - Estilo versátil.
 - La suela no deja huella.
+- Tipo de cierre: elástico.
+- Suela flexible
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07SW1KBDP{{</world>}}

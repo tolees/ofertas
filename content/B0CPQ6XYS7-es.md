@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Presentan un estilo informal
 - Impermeables y transpirables
+- Presentan un estilo informal
 - Con un forro cálido
 
 [🛒 Visítala!!!]({{< param buyurl >}})

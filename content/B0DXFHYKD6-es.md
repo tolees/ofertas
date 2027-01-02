@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 5-Year Warranty
 - Ease-of-use Flat Cable
+- 5-Year Warranty
 - Compact Chassis design 140mm x 150mm x 86mm
 - 550W 80 PLUS BRONZE Certified Power Supply
 

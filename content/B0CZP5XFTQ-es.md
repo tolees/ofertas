@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello redondo
 - 100% algodón
+- Cuello redondo
 - Corte entallado
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

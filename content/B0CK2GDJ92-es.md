@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'PLAYMOBIL myLife 71509 Casa pequeña un hogar Familiar diverso y amueblado con Accesorios detallados una casa en Miniatura con jardín Juegos sostenibles para niños a Partir de 4 años'
-date: 2026-12-29 21:44:19
+date: 2027-01-01 15:26:51
 image: 'https://m.media-amazon.com/images/I/41s04ReMAmL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CK2GDJ92/?tag=tolees-21'
 descuento: '50.01'
-average: '47.421875'
+average: '46.596111111111114'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

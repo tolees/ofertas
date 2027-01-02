@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Con la marca característica de Levis
 - Una prenda supersuave con cuello en pico que combina bien con todo
+- Con la marca característica de Levis
 - LEVIS TAB: Existen diferentes variaciones de la conocida lengüeta roja. Todos los productos son originales de Levis, no importa si pone LEVIS, Levis, no está escrito o es de otro color.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

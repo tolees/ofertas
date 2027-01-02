@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Mejora tu aspecto
 - Material de calidad
+- Mejora tu aspecto
 - Sencillo de usar
 
 [🛒 Comprar!!!]({{< param buyurl >}})

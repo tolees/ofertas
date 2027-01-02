@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- El largo hasta la rodilla ofrece una cobertura ideal.
 - Detalles del producto La tecnología Nike Dri-FIT absorbe el sudor para una rápida evaporación.
+- El largo hasta la rodilla ofrece una cobertura ideal.
 - Confeccionado con tecnología transpirable que ofrece comodidad y mantiene tu piel siempre seca.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

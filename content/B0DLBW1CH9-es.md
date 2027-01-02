@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Detailed outsole with TPU shank.
 - Bold PU overlays, mesh underlays.
+- Detailed outsole with TPU shank.
 - Diseño contemporáneo con una sensación de 00s.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

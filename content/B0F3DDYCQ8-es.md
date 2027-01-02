@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tejido de punto
 - Cintura alta
 - Corte ajustado
 - 77% poliéster (100% reciclado), 23% elastano
+- Tejido de punto
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F3DDYCQ8{{</world>}}

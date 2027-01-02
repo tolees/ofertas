@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Diseñado para: running
-- Pronación: neutra
-- Cierre: cordones
 - Promedio de kilómetros: 800 km
+- Pronación: neutra
+- Diseñado para: running
 - Ajuste: estándar
+- Cierre: cordones
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FV93JJQZ{{</world>}}

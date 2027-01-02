@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Empeine de piel
 - Suela de goma duradera
-- Perfil de corte bajo
 - Logotipo de archivo y caja de ventana
+- Perfil de corte bajo
+- Empeine de piel
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DMPKL6TT{{</world>}}

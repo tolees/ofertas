@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Instrucciones de cuidado: lavable a máquina
+- Cierre: cremallera y botón
 - Composición: 77% algodón 21 por ciento poliéster 2 por ciento elastano
 - Jeans Pantalones Largos
-- Cierre: cremallera y botón
 - Ajuste: Slim Fit
 
 [🛒 Aquí!!!]({{< param buyurl >}})

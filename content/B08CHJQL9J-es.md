@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Fácil encontrar tu tono y que haga match con tu labial
-- Perfilador de labios en forma de lápiz
 - Textura deslizante
+- Perfilador de labios en forma de lápiz
+- Fácil encontrar tu tono y que haga match con tu labial
 - No transfiere
 - Hasta 8 h de color
 

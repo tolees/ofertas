@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Acabado: Combo
-- Color: Plata
-- Material: Acero inoxidable Acero inoxidable
 - Talla: 8 ,9 ,10 ,11 ,12
+- Material: Acero inoxidable Acero inoxidable
+- Color: Plata
+- Acabado: Combo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D8QCPJQ9{{</world>}}

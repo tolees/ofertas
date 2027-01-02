@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Camiseta deportiva
-- deportes casuales
 - logotipo de Nike
+- deportes casuales
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BQ6JC2R9{{</world>}}

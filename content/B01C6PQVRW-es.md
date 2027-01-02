@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Juegos de acción y reflejos
 - 2-5 jugadores
+- Juegos de acción y reflejos
 - Tiempo de reproducción: 20+ minutos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

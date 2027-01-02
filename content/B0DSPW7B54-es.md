@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Capucha con ajuste de un punto
+- Porcentaje de poliéster reciclado
+- Cremallera frontal resistente al agua
 - GORE-TEX laminado de 2 capas con membrana ePE libre de PFC
 - 2 bolsillos frontales con cremallera
-- Cremallera frontal resistente al agua
-- Porcentaje de poliéster reciclado
-- Capucha con ajuste de un punto
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DSPW7B54{{</world>}}

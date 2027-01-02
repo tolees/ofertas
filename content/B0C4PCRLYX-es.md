@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Duradera
 - Diseño:
+- Duradera
 - Buena relación calidad-precio
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cintura elástica con revestimiento y cordón interior
-- Bolsillos laterales abiertos
 - Material que capilariza el sudor y se seca rápidamente
 - Tejido ligero para una comodidad y durabilidad superiores
+- Bolsillos laterales abiertos
+- Cintura elástica con revestimiento y cordón interior
 - Bajo con abertura lateral
 
 [🛒 Comprar!!!]({{< param buyurl >}})

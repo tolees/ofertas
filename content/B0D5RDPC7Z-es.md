@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tiene detalles distintivos de la marca "Under Armour"
 - Para uso diario
+- Tiene detalles distintivos de la marca "Under Armour"
 - Pantalón corto
 
 [🛒 Visítala!!!]({{< param buyurl >}})

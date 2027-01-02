@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Suela firme
-- ¡Nota! Es pequeño. Según los datos de devolución, te recomendamos una talla más. (Si por lo contrario usas talla 40, mejor pide 40 2/3)
 - Parte superior textil revestida
 - Construcción sin cordones
 - Corte regular
+- Suela firme
+- ¡Nota! Es pequeño. Según los datos de devolución, te recomendamos una talla más. (Si por lo contrario usas talla 40, mejor pide 40 2/3)
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0C3WK9Z7R{{</world>}}

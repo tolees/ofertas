@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- 70% algodón / 30% poliéster (reciclado)
-- Pantalón: cintura elástica
-- Sudadera: cuello redondo
-- Corte clásico
 - Contiene al menos un 70% de material reciclado y renovable
+- 70% algodón / 30% poliéster (reciclado)
+- Sudadera: cuello redondo
+- Pantalón: cintura elástica
+- Corte clásico
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CZPNWMM3{{</world>}}

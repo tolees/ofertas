@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Parte superior sintética
 - Solapa del talón de ante
 - Cierre de encaje
-- Parte superior sintética
 - Perforación en la puntera
 - Silueta de bota baja
 

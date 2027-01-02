@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cuello : Cuello de camisa
-- Cierre : Cierre de botones
-- Corte : Corte slim
 - Modo de vida : Tradicional
+- Cuello : Cuello de camisa
+- Corte : Corte slim
 - Artículo : Camisa
+- Cierre : Cierre de botones
 - Manga : Manga larga
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Brennenstuhl Bremounta regleta de 5 Tomas con función de Carga USB | Regleta múltiple con Tomas de Corriente orientadas a 90° Regleta con Interruptor opción de fijación y Cable de 3 m Negro'
-date: 2026-12-28 13:21:00
+date: 2027-01-01 14:20:05
 image: 'https://m.media-amazon.com/images/I/31qiTekf5xL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07K77MPZZ/?tag=tolees-21'
 descuento: '58.42'
-average: '14.180000000000055'
+average: '14.009000000000048'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

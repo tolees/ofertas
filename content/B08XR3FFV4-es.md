@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Dermatológicamente testado
 - Modo de empleo: Aplicar generosamente en cara, cuello y escote antes de salir de casa o de cualquier exposición solar; renovar regularmente durante la exposición
-- Proteccion solar: 50.0 sun protection factor
+- Foto-maquillaje en emulsión con color indicado para la zona de rostro, cuello y escote de alta fotoprotección facial
 - Difumina imperfecciones y evita la acumulación del producto gracias a sus pigmentos siliconados
 - Producto formulado sin perfume, sin parabenos; no comedogénico
-- Foto-maquillaje en emulsión con color indicado para la zona de rostro, cuello y escote de alta fotoprotección facial
+- Dermatológicamente testado
+- Proteccion solar: 50.0 sun protection factor
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08XR3FFV4{{</world>}}

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Sacapuntas doble
 - Almacenamiento integrado
-- Práctico
-- Modelo preciso
 - Para lápices formato estándar y formato jumbo
+- Sacapuntas doble
+- Modelo preciso
+- Práctico
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07PFKM9DQ{{</world>}}

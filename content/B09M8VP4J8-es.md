@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Chaqueta de corte regular
-- Detalles plisados en las mangas
 - Blazer para mujer de la marca danesa PIECES
+- Detalles plisados en las mangas
 - Manga de 3/4
 - Composición: 79% poliéster, 16% viscosa, 5% elastano, forro: 100% poliéster
+- Chaqueta de corte regular
 - Con un tejido ligero
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Duración de los globos de látex sin HiFloat: 8-10 horas. Duración con Hifloat: hasta 2 días
-- Capacidad para aplicar a 100 globos de 11 pulgadas.
-- Vaselina para aplicar a globos de látex con helio.
 - Reduce la porosidad de los globos de látex aumentando su duración con helio.
+- Capacidad para aplicar a 100 globos de 11 pulgadas.
+- Duración de los globos de látex sin HiFloat: 8-10 horas. Duración con Hifloat: hasta 2 días
+- Vaselina para aplicar a globos de látex con helio.
 - Incluye aplicador.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

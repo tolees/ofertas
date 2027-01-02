@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Tejido con textura
+- Cuello: Redondo
 - Fit: Regular
 - Manga: Larga
-- Cuello: Redondo
-- Tejido con textura
 - Color: Liso
 
 [🛒 Aquí!!!]({{< param buyurl >}})

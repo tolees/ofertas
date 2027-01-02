@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Inserción acanalada y pespunte bordado en la parte delantera
-- Medio puño, acanalado
 - Etiqueta de G-STAR Originals tejida en la parte trasera
+- Medio puño, acanalado
+- Inserción acanalada y pespunte bordado en la parte delantera
 - Cuello acanalado
 - Bordado de G-STAR en el pecho
 

@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Incluye todas las expansiones y actualizaciones en una edición definitiva
-- Combate más fluido y ágil
-- Mejores texturas, efectos de iluminación y campo de visión
-- Correcciones surgidas de la comunidad y mayor estabilidad
 - Interfaz moderna y compatibilidad completa con mandos
+- Mejores texturas, efectos de iluminación y campo de visión
+- Combate más fluido y ágil
+- Correcciones surgidas de la comunidad y mayor estabilidad
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FTZNSH4T{{</world>}}

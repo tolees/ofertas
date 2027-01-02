@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Puños acanalados, dobladillo y escote
-- Gant bordado gráfico en el pecho
 - Cuello redondo
 - Corte estándar
+- Gant bordado gráfico en el pecho
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CRL4LS2F{{</world>}}

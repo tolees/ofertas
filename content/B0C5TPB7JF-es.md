@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Ligeras
 - Detalle del logotipo
+- Ligeras
 - Espuma viscoelástica
 
 [🛒 Visítala!!!]({{< param buyurl >}})

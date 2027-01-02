@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Rayas en grosgrain en el talón
 - Tobillo acolchado
 - Etiqueta del logo en la lengüeta
 - Zapatillas de Reebok diseñadas para el deporte
-- Rayas en grosgrain en el talón
 - Suela gruesa de goma
 - Tejido transpirable
 

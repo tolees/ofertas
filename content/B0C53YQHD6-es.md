@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Forro textil
 - Horma clásica
-- Parte de piel revestida
 - Mediasuela con amortiguación
+- Parte de piel revestida
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0C53YQHD6{{</world>}}

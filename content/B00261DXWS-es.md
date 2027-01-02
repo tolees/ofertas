@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Secado rápido
-- Ventilado
-- Soporte para caña.
 - Protección solar Omni-Shade UPF 40
+- Ventilado
 - Omni-Wick elimina la humedad del cuerpo para que el sudor se evapore rápidamente.
+- Secado rápido
+- Soporte para caña.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00261DXWS{{</world>}}

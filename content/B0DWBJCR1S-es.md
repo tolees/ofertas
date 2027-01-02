@@ -29,11 +29,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Desigual
-- Color: Liso
 - Tejido ligero
-- Fit: Regular
 - Manga: Larga
 - Cuello: Redondo
+- Fit: Regular
+- Color: Liso
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DWBJCR1S{{</world>}}

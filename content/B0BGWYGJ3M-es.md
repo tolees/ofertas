@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Fabricada en material cómodo
 - Ofrece libertad de movimiento
+- Fabricada en material cómodo
 - Camisetas de running para hombre
 
 [🛒 Aquí!!!]({{< param buyurl >}})

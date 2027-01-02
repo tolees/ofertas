@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Roxy logo
 - Slip-on design
+- Roxy logo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07MHY4LQS{{</world>}}

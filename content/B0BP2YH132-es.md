@@ -28,15 +28,15 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Pernera de corte medio
 - Tejido Infinitex Fitness Eco resistente al cloro
-- 78% nailon (reciclado) / 22% elastán
 - Tejido ultraplano y suave
-- Forro de punto
+- 78% nailon (reciclado) / 22% elastán
+- Espalda con escote medio
+- Pernera de corte medio
 - Compra 1 talla más grande
 - Espalda con escote medio
 - Tejido ultraplano y suave
-- Espalda con escote medio
+- Forro de punto
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BP2YH132{{</world>}}

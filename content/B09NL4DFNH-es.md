@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela de goma
-- Forro textil
 - Horma clásica
+- Forro textil
+- Suela de goma
 - Parte superior de piel sintética
 - Mediasuela con amortiguación para una pisada más cómoda
 

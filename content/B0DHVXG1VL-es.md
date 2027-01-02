@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Forro textil
-- Cierre de cordones
-- Puntera clásica en forma de T
-- Suela de goma
 - Contiene al menos un 20% de material reciclado
+- Forro textil
+- Puntera clásica en forma de T
+- Cierre de cordones
+- Suela de goma
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DHVXG1VL{{</world>}}

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Etiqueta de tela
 - Bordado del logo Arch Billabong en el pecho
+- Etiqueta de tela
 - __Tejido:__ polar con doble tinte de 280 g/m2, fabricado con algodón y poliéster reciclados
 - __Detalles:__ cara interior cepillada
 

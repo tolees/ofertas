@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Artículo: JADON BLACK SMOOTH
+- Material: piel
 - Color: Negro
 - Estación: Otoño/Invierno
-- Material: piel
 - Designer: DR. MARTENS
 
 [🛒 Aquí!!!]({{< param buyurl >}})

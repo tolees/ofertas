@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Mid waist
 - Las perneras se estrechan del muslo a los bajos
-- Una mirada original
-- Proporciona comodidad
 - Cinturilla ajustada
+- Proporciona comodidad
+- Mid waist
+- Una mirada original
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B01HZUURXM{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Braun Recortadora Corporal Hombre Series 5 BG5555 Gris | Afeitadora Corporal Masculina para Pieles Sensibles 7 Accesorios de Rasurado 100 Min de Uso Resistente al Agua'
-date: 2026-12-31 13:55:51
+date: 2027-01-01 14:35:48
 image: 'https://m.media-amazon.com/images/I/41i3Y1HBLtL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DQWQVY3G/?tag=tolees-21'
 descuento: '37.58'
-average: '54.593999999999866'
+average: '54.302499999999881'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

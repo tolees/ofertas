@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Elegante silueta de dos correas
 - Base ligera Croslite
+- Elegante silueta de dos correas
 - Revolucionario paseo ligero
 
 [🛒 Visítala!!!]({{< param buyurl >}})

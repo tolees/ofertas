@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Estilo deportivo
 - Pantalón corto
 - Para uso diario
-- Estilo deportivo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0C37HLGPD{{</world>}}

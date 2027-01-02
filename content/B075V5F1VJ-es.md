@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - GORE C5 Optiline Maillot, Talla: XL, Color: negro/blanco, 100164
-- Ligero maillot de hombre para ciclistas en condiciones climáticas calurosas
 - Talle recto/Corte específico para ciclismo
+- Ligero maillot de hombre para ciclistas en condiciones climáticas calurosas
 - Bolsillo trasero con 3 compartimentos, Pequeño bolsillo trasero con cremallera, Adecuado para llevar con mochila
 - Tejidos GORE Selected Fabrics: Altamente transpirables con rápida evacuación del sudor
 

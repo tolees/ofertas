@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Parte superior sintética ligera
 - Ajuste normal
+- Parte superior sintética ligera
 - Puntera redonda
 - Detalles de la marca
 

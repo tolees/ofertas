@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Entresuela de espuma
 - Cuello acolchado
 - Parte superior de cuero
+- Entresuela de espuma
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DP2X4DWW{{</world>}}

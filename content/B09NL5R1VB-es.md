@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Plantilla de EVA
 - Parte superior de piel sintética
+- Plantilla de EVA
 - Forro textil
 - Suela de goma
 - Horma clásica

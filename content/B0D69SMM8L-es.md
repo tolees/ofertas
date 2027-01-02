@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre con cordón
 - Suela de goma muy resistente a la abrasión Forro textil
-- Parte superior de piel
 - Entresuela de EVA
+- Cierre con cordón
+- Parte superior de piel
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D69SMM8L{{</world>}}

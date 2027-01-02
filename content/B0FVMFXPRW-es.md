@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'adidas Mujer Stadium Mesh Pants Dark Blue L'
-date: 2026-12-13 14:06:21
+date: 2027-01-01 15:29:27
 image: 'https://m.media-amazon.com/images/I/31YtDwjb0aL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0FVMFXPRW-es adidas Mujer Stadium Mesh Pants Dark Blue L'
 sku: 'B0FVMFXPRW-es'
 tags: [ '🇪🇸', ]
-actualPrice: 22.19 EUR
+actualPrice: 14.55 EUR
 currency: EUR
-price: 22.19
+price: 14.55
 comparePrice: 75.0 EUR
 prodname: 'adidas Mujer Stadium Mesh Pants Dark Blue L'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FVMFXPRW/?tag=tolees-21'
-descuento: '70.41'
-average: '22.19'
+descuento: '80.60'
+average: '18.37'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

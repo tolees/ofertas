@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Horma clásica
-- Empeine de material sintético tipo cinta
 - Suela sintética; forro de material sintético
 - Estructura sin cordones
+- Horma clásica
+- Empeine de material sintético tipo cinta
 - Plantilla suave Cloudfoam
 
 [🛒 Visítala!!!]({{< param buyurl >}})

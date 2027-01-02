@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Simple Joys by Carter s Bebé-Niños short Not Applicable Azul Khaki/Navy Talla del fabricante: 5T'
-date: 2026-12-27 22:57:38
+date: 2027-01-01 15:00:54
 image: 'https://m.media-amazon.com/images/I/41XnVVL-D1L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B075XRJR19/?tag=tolees-21'
 descuento: '69.71'
-average: '11.670666666666651'
+average: '11.330588235294105'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

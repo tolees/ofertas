@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material interior: piel
-- Forma del talón: plano
-- Cierre: goma
 - Material exterior: sintético
+- Material interior: piel
+- Cierre: goma
+- Forma del talón: plano
 - Talla del zapato: Medium
 - Cuero: Cuero
 

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material: algodón
-- Unisex
-- Ojales bordados
 - Cierre de velcro
 - Seis paneles
+- Material: algodón
+- Ojales bordados
+- Unisex
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B01CCL0A4A{{</world>}}

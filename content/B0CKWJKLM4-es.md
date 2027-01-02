@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Logotipo N grande
 - entresuela de EVA
+- Logotipo N grande
 - Parte superior de gamuza y malla sin estructura
 
 [🛒 Comprar!!!]({{< param buyurl >}})

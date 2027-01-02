@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - 93% algodón / 7% elastano
-- Corte ajustado
 - Cintura elástica
+- Corte ajustado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D19YQYRK{{</world>}}

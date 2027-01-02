@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Acabado metalizado
-- Color: Liso
 - Cierre: de Cremallera
 - Bolsillo exterior
+- Color: Liso
 - Logo efecto 3D
 
 [🛒 Visítala!!!]({{< param buyurl >}})

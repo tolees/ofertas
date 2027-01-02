@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Pantalones chinos de la marca JACK & JONES
-- Tejido cómodo
-- Corte delgado en el muslo sin que quede demasiado apretado
-- Hecho de material duradero y ligero
 - Forma de pierna cónica
+- Hecho de material duradero y ligero
+- Corte delgado en el muslo sin que quede demasiado apretado
+- Tejido cómodo
 - JACK & JONES apoya la iniciativa Better Cotton usando algodón orgánico o reciclado
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

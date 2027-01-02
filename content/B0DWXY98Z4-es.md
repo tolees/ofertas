@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Conviértete en héroe
-- Alzaos juntos
 - Enfréntate a la noche
+- Alzaos juntos
+- Conviértete en héroe
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DWXY98Z4{{</world>}}

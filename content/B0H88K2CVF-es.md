@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Miquelrius - Agenda 2027 Día por Página Tapa Rígida Español Blue Sea | Inglés y Portugués 15 5 x 21 3 cm Cierre Elástico Portabolígrafos 2 Marcapáginas Bolsillo Interior'
-date: 2026-12-24 10:59:53
+date: 2027-01-01 11:05:22
 image: 'https://m.media-amazon.com/images/I/414yMU1Q9KL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

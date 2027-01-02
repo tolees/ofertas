@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cintura elástica con cordón para un ajuste óptimo
-- Hecho de 100 poliéster
 - Tiene detalles distintivos de la marca
+- Hecho de 100 poliéster
 - Pantalón pirata de equipamiento
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

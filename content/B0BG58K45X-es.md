@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Chino
 - Número de modelo: 1505222
+- Chino
 - Cierre: gancho y ojal
 - Alto porcentaje de algodón
 

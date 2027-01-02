@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tejido oxford en 100% algodón
-- Camisa casual de manga larga
-- Ajuste regular
 - Ligera
+- Camisa casual de manga larga
+- Tejido oxford en 100% algodón
+- Ajuste regular
 - Botón crudo y logotipo de springfield a juego bordados
 
 [🛒 Visítala!!!]({{< param buyurl >}})

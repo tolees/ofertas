@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Mannschaft: default
-- Extras: default
-- Futter: default
 - Ausschnitt: default
+- Futter: default
 - Gattung: Socken
+- Extras: default
+- Mannschaft: default
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0C5JTY9GJ{{</world>}}

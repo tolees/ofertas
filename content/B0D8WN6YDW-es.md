@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Proporciona comodidad
-- Cuello e inserción acanalados
 - Bordado de G-STAR RAW en el pecho
+- Cuello e inserción acanalados
 - Aberturas laterales
+- Proporciona comodidad
 - Etiqueta de G-STAR Originals tejida en la costura lateral inferior
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

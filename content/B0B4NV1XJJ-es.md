@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Sin tacón
 - poliéster
-- Enhebrar
 - Caucho
+- Enhebrar
 - Sintético
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

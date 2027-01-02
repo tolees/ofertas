@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Material principal: felpa
 - Corte: normal
+- Material principal: felpa
 - Manga larga
 - Con capucha
 - Largo: normal

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'maysida Caja registradora de Madera para niños 3-5 años con escáner y Sonido Incluye Monedas Tarjeta Cesta y Comida de Juguete. Regalo Ideal para cumpleaños y Navidad'
-date: 2026-12-24 09:19:00
+date: 2027-01-01 10:26:26
 image: 'https://m.media-amazon.com/images/I/51tbKTS+fbL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

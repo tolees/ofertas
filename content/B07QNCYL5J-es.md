@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Mandos ciclismo unisex adulto
-- Material duro shimano
-- Accesorios shimano
 - Mando izdo; altus 2/3v; c/opt.marchas (slm315lb)
+- Accesorios shimano
+- Material duro shimano
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B07QNCYL5J{{</world>}}

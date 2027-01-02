@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Número de páginas impresas: 5000
-- 5000 lados
-- Dispositivos compatibles: ET7700
-- Color magenta
 - Producto de alta calidad marca epson
+- Dispositivos compatibles: ET7700
+- 5000 lados
+- Color magenta
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0754K4TGZ{{</world>}}

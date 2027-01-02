@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cómodo cuello redondo.
-- Disponible en varios colores y diseños
 - Camisetas versátiles para cualquier ocasión
 - Hecho de materiales suaves y duraderos.
+- Disponible en varios colores y diseños
+- Cómodo cuello redondo.
 - Ideal para combinar con vaqueros o pantalones cortos.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

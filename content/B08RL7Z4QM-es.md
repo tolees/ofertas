@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Bolsillos: bolsillos de acceso lateral
 - Longitud : longitud de 33 cm
-- Slip interior de malla
 - Bolsillos traseros
+- Slip interior de malla
 - tejido reciclado: tejido reciclado Super Suede
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 55% leather+35% textile+10% TPU
 - Zapatillas casual para hombre
+- 55% leather+35% textile+10% TPU
 - AMARILLO
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Cuello acanalado
 - Un aspecto original
-- Etiqueta tejida G-Star Originals en la parte inferior de la costura lateral
 - Un ajuste cómodo
 - G-Star RAW bordado en el pecho
+- Etiqueta tejida G-Star Originals en la parte inferior de la costura lateral
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DSWFXPYW{{</world>}}

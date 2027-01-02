@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello alto y cierre con cremallera
-- Mangas caídas y volumen
-- Sudadera de media cremallera
 - Sudadera de corte recto
+- Sudadera de media cremallera
+- Cuello alto y cierre con cremallera
 - Manga larga
+- Mangas caídas y volumen
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FCSN15NP{{</world>}}

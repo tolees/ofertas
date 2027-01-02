@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Nuestro planeta importa: contenido reciclado
 - Skechers Plantilla acolchada de espuma viscoelástica refrigerada por aire
-- Resistente al agua
 - Fabricado con materiales 100 % veganos
+- Resistente al agua
 - Tecnología Breathe Easy
 
 [🛒 Aquí!!!]({{< param buyurl >}})

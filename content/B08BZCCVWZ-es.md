@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Gris
 - Talla: UE 39
-- Marca: Mishansha
-- Tipo de producto: BOTAS
 - Mishansha Botas clásicas para hombre Botas de moto impermeables Gris 39
+- Tipo de producto: BOTAS
+- Marca: Mishansha
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08BZCCVWZ{{</world>}}

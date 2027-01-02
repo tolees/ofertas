@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Empeine de piel y material sintético
-- Horma clásica
 - Suela de goma
-- Cordones
 - Forro textil
+- Cordones
+- Horma clásica
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FT3Y9HVQ{{</world>}}

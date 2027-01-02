@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material de la suela: Caucho
-- Composición: Textil
+- Material exterior: Lona
 - Tipo de tacón: Plano
 - Anchura del zapato: Normal
-- Material exterior: Lona
 - Revestimiento: Tela
 - Cierre: Cordones
+- Material de la suela: Caucho
+- Composición: Textil
 - Tipo de talla: Talla estándar
 
 [🛒 Comprar!!!]({{< param buyurl >}})

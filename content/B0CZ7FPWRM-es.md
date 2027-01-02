@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - 70% algodón / 30% poliéster (reciclado)
 - Puños y dobladillo de canalé
-- Capucha
 - Corte clásico
 - Bolsillos frontales
+- Capucha
 - Contiene al menos un 70% de material reciclado y renovable
 
 [🛒 Visítala!!!]({{< param buyurl >}})

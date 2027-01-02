@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte holgado
 - Chaqueta con capucha
 - Manga larga
+- Corte holgado
 - Composición: 61% poliéster, 39% algodón
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

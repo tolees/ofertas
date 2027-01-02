@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- La suela permite que los pies respiren de forma natural
 - Rápido y fácil de poner
+- La suela permite que los pies respiren de forma natural
 - Plantilla extraíble
 
 [🛒 Visítala!!!]({{< param buyurl >}})

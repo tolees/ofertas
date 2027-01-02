@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Algodón suave
 - Calcetines versátiles
+- Algodón suave
 - Costura de los dedos plana para evitar la irritación
 - Contiene tela reciclada
 - Pack de 3 unisex

@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Familiarización con la música
 - Ejercita el ritmo y la imaginación
 - Favorece la desinhibición
-- Familiarización con la música
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B00C77H2EG{{</world>}}

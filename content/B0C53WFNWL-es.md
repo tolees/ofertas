@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Parte de piel revestida
-- Forro textil
-- Mediasuela con amortiguación
 - Horma clásica
+- Parte de piel revestida
+- Mediasuela con amortiguación
+- Forro textil
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C53WFNWL{{</world>}}

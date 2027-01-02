@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- JACK & JONES apoya la iniciativa Better Cotton usando algodón orgánico o reciclado
-- Composición del material: 60% algodón, 20% viscosa, 20% nailon
-- Ajuste cómodo
 - Ajuste: holgado
+- Composición del material: 60% algodón, 20% viscosa, 20% nailon
 - Durabilidad con material sostenible
+- JACK & JONES apoya la iniciativa Better Cotton usando algodón orgánico o reciclado
+- Ajuste cómodo
 - Prenda de diseño ligero de la marca Jack&Jones para moda masculina
 
 [🛒 Visítala!!!]({{< param buyurl >}})

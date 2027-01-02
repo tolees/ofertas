@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Empeine: Cuero / Otros Materiales
-- Cordones
 - Suela: Otros Materiales
-- Horma clásica
+- Empeine: Cuero / Otros Materiales
 - Forro Y Plantilla: Otros Materiales / Textil
+- Horma clásica
+- Cordones
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F2GKDM17{{</world>}}

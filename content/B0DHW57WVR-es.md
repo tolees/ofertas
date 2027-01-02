@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Empeine de Fiberskin con estampado Sprintgrid
-- Horma clásica
-- Cordones
 - Forro textil
+- Horma clásica
 - Suela Sprintplate 360 multisuperficie
+- Empeine de Fiberskin con estampado Sprintgrid
+- Cordones
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DHW57WVR{{</world>}}

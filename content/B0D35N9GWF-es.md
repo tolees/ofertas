@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Longitud corta
-- Para mujeres de la marca danesa. VERO MODA
 - Cremallera
 - Cuello de banda
+- Para mujeres de la marca danesa. VERO MODA
 - Ideal para los días en los que todavía está fresco y demasiado caliente
 
 [🛒 Comprar!!!]({{< param buyurl >}})

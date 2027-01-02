@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Suela de tracción flexible
-- Forro de tela suave para zapatos
 - Plantilla acolchada de espuma viscoelástica
+- Forro de tela suave para zapatos
+- Suela de tracción flexible
 - Suela flexible ligera que absorbe los golpes
 
 [🛒 Aquí!!!]({{< param buyurl >}})

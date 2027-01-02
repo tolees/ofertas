@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Composición: 100% algodón
-- Instrucciones de cuidado: lavable a máquina
 - Camiseta
+- Instrucciones de cuidado: lavable a máquina
+- Composición: 100% algodón
 - Ajuste: regular
 - Tipo de estiramiento: no elástico
 

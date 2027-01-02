@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Apto para lavavajillas
 - Acabado brillante
+- Apto para lavavajillas
 - Acero inoxidable 18/10
 
 [🛒 Visítala!!!]({{< param buyurl >}})

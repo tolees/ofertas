@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Microburbujas DMX en la entresuela
 - Calzado deportivo de la marca Reebok
 - Práctico y cómodo
-- Microburbujas DMX en la entresuela
 - Zapatillas deportivas para tenis
 
 [🛒 Aquí!!!]({{< param buyurl >}})

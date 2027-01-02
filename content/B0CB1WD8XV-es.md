@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Zapatillas cómodas.
-- Veganas.
-- Aptas para lavadora.
 - Espuma con memoria de forma.
+- Veganas.
+- Zapatillas cómodas.
+- Aptas para lavadora.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CB1WD8XV{{</world>}}

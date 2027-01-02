@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Chaqueta de longitud estándar
-- Cierre de cremallera
 - Diseño con capucha
-- Ajuste estándar
+- Chaqueta de longitud estándar
 - Tejido de punto plano
+- Cierre de cremallera
+- Ajuste estándar
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DJDHYVGK{{</world>}}

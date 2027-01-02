@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Más manejables
-- Metálicos
 - Duraderos
+- Metálicos
+- Más manejables
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00EPF4FPW{{</world>}}

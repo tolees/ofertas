@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Campo de visión diagonal de 180°. Con revestimiento UMC anti-reflectante
 - Objetivo fotográfico para Micro 4/3 (Silver)
+- Campo de visión diagonal de 180°. Con revestimiento UMC anti-reflectante
+- Para cámaras compactas sin espejo de tipo Micro Cuatro Tercios, ojo de pez
 - Enfoque manual
 - Parasol integrado
-- Para cámaras compactas sin espejo de tipo Micro Cuatro Tercios, ojo de pez
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0060G3OTW{{</world>}}

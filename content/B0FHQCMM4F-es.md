@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Jada Toys Set 6 Figuras Metal Stitch 4 cm. Diorama con Stitch en Diferentes Poses + Angel. A Partir de 8 Años 9336325314R00'
-date: 2026-12-31 00:13:38
+date: 2027-01-01 09:32:49
 image: 'https://m.media-amazon.com/images/I/41MsUzGddqL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

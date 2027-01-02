@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Puño alto, botones a presión
 - Cierre de botones a presión
-- Cuello de camisa
+- Puño alto, botones a presión
 - Panel en los hombros, costura con forma en vertical
 - Bolsillos con cierre de botón a presión en el pecho
+- Cuello de camisa
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CB1YY2SY{{</world>}}

@@ -31,8 +31,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 - Corte ajustado
 - Sin mangas
 - Detalles de la marca PUMA
-- Tejido interlock
 - Largo estándar
+- Tejido interlock
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DJRL3J9H{{</world>}}

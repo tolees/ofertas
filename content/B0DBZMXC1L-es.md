@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Cierre de cordones
 - Horma comfort
-- Zapatillas unisex
 - Plantilla extraíble
+- Zapatillas unisex
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DBZMXC1L{{</world>}}

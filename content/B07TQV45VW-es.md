@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Sin cierre
 - Sintético
 - Goma
+- Sin cierre
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B07TQV45VW{{</world>}}

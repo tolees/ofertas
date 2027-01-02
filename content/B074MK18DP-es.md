@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Set de dos bolis de colores alegres
 - Con tinta negra y azul
-- Tienen un diseño elegante
 - Ideal como regalo
+- Tienen un diseño elegante
 - Se deslizan cómodamente sobre el papel
 
 [🛒 Aquí!!!]({{< param buyurl >}})

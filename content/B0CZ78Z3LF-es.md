@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Corte ajustado
+- Pernera de corte medio
 - Tejido Infinitex
 - 78% poliamida (reciclada) / 22% elastano
 - Forro en la entrepierna
-- Pernera de corte medio
-- Corte ajustado
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CZ78Z3LF{{</world>}}

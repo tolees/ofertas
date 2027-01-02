@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela de goma Cold Cement
+- Cordones
 - Horma clásica
 - Empeine de piel
-- Cordones
+- Suela de goma Cold Cement
 - Plantilla textil sintética
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

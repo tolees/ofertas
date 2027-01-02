@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Forro de malla
+- Silueta para correr de perfil bajo
 - Suela de goma que no deja marcas
 - Parte superior sintética y lengüeta con superposiciones sintéticas.
 - entresuela de EVA
-- Forro de malla
-- Silueta para correr de perfil bajo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BLCJLJL9{{</world>}}

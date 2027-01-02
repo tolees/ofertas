@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Colores vivos y cubrientes
 - Ceras redondas y envueltas individualmente con papel protector
-- Fórmula lavable de manos y de la mayor parte de tejidos y superficies no porosas
-- 12 tonalidades
 - Lavables de tejidos y superficies no porosas
+- 12 tonalidades
+- Colores vivos y cubrientes
+- Fórmula lavable de manos y de la mayor parte de tejidos y superficies no porosas
 - La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

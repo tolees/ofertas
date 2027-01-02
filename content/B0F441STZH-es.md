@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cuello : Polo
-- Detalles : Detalles de bordado
+- Manga : Manga corta
 - Artículo : Polo
 - Corte : Corte regular
-- Manga : Manga corta
+- Detalles : Detalles de bordado
 - Cierre : Cierre de botones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

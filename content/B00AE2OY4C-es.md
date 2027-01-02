@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'TATAY Tupper Hermético Top Flex 10x10x16 5 cm Plástico Libre de BPA | Tupper Hermético | Capacidad 1 L | Lavavajillas Microondas Nevera y Congelador | Cierre Hermético | Tapa a Presión Blanco'
-date: 2026-12-02 21:11:44
+date: 2027-01-01 08:26:41
 image: 'https://m.media-amazon.com/images/I/21-O0WnHveL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

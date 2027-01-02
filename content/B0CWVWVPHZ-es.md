@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Slip-Ins
 - Flex
-- Ultra Go
 - Almohada para el talón
+- Ultra Go
 - MF refrigerado por aire
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

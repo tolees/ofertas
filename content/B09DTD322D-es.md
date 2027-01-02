@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Camisa Oxford clásica con bolsillo en el pecho
-- Corte ajustado
 - Cuello de camisa
+- Camisa Oxford clásica con bolsillo en el pecho
 - Con botones
+- Corte ajustado
 - Manga larga
 
 [🛒 Visítala!!!]({{< param buyurl >}})

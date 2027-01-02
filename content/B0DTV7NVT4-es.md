@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Múltiples bolsollos
 - Con capucha
-- Manga: Larga
+- Color: Liso
+- Múltiples bolsollos
 - Fit: Utility
 - Desigual
-- Color: Liso
+- Manga: Larga
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DTV7NVT4{{</world>}}

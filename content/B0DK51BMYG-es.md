@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela de goma
 - Clásica puntera con forma de T
-- Empeine de piel sintética y ante
 - Cierre de cordones
+- Suela de goma
 - Horma clásica
+- Empeine de piel sintética y ante
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DK51BMYG{{</world>}}

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Horma clásica
 - Cordones
+- Horma clásica
 - Plantilla textil sintética
 - Empeine de piel
 - Suela de goma Cold Cement

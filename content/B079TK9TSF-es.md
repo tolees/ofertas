@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Calidad Alemana
-- Colores pastel
 - Tecnología Anti-Secado STABILO: 4 horas destapado sin secarse
 - Modelo plano de bolsillo, ideal para la generacióm móbil
+- Colores pastel
 - 2 anchos de trazo: 2 y 5 mm
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Pierna afilada para un ajuste óptimo en la cintura
 - 98% algodón, 2% elastano
+- Pierna afilada para un ajuste óptimo en la cintura
 - Auténtico denim elástico azul medio
 
 [🛒 Aquí!!!]({{< param buyurl >}})

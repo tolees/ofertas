@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Parte de malla
 - Horma clásica
+- Parte de malla
 - Mediasuela Cloudfoam
 - Forro textil
 

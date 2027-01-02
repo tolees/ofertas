@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Forro textil
-- Horma clásica
-- Suela específica para campos de césped artificial de 2.ª y 3.ª generación
 - Empeine de Fiberskin con estampado Sprintgrid
+- Suela específica para campos de césped artificial de 2.ª y 3.ª generación
+- Horma clásica
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DHSPQBGH{{</world>}}

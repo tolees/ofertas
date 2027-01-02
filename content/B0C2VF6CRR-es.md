@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela ligera de TPU con tacos cónicos
-- Plantilla ligera y extraíble
 - Construcción de punto de corte bajo sin cordones
+- Plantilla ligera y extraíble
+- Suela ligera de TPU con tacos cónicos
 - Resistencia al estiramiento
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

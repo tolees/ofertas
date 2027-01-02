@@ -28,16 +28,16 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Forro textil
-- Herramienta adiFIT(R) de medición para un ajuste preciso impreso en la plantilla
-- Contiene al menos un 20% de material reciclado
-- Horma clásica
-- Empeine de ripstop con refuerzos sintéticos
 - Suela Traxion
+- Empeine de ripstop con refuerzos sintéticos
+- Horma clásica
+- Contiene al menos un 20% de material reciclado
+- Drop: 8 mm (talón: 20 mm / antepié: 12 mm)
 - Peso: 193,25 g
 - Membrana impermeable RAIN.RDY
+- Forro textil
 - Cierre de cordones
-- Drop: 8 mm (talón: 20 mm / antepié: 12 mm)
+- Herramienta adiFIT(R) de medición para un ajuste preciso impreso en la plantilla
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CKXX3LB2{{</world>}}

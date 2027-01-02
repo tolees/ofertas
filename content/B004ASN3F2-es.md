@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- La parte transparente del estuche se puede utilizar como paleta y es muy fácil de limpiar
 - Pigmentos de calidad superior, óptimos para trabajos de ilustración
 - Témperas en tubo de 12 ml de pura creatividad
+- La parte transparente del estuche se puede utilizar como paleta y es muy fácil de limpiar
 - De textura extra fina, disponible en 12 colores luminosos muy cubrientes y de óptimo rendimiento
 
 [🛒 Visítala!!!]({{< param buyurl >}})

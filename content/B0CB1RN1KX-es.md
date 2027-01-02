@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Skechers Plantilla de confort acolchada de espuma viscoelástica refrigerada por aire
 - Suela de tracción súper flexible
+- Skechers Plantilla de confort acolchada de espuma viscoelástica refrigerada por aire
 - Empeine de punto diseñado
 - Entresuela ligera que absorbe los golpes
 

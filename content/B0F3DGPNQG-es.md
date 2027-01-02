@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Visera curvada de tamaño medio
-- Contiene al menos un 50% de material reciclado y renovable
 - 100% algodón
+- Contiene al menos un 50% de material reciclado y renovable
 - Talla única
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Suela de goma
 - Empeine de ante y material sintético
-- Plantilla textil
 - Horma clásica
+- Plantilla textil
+- Suela de goma
 - Cordones
 
 [🛒 Aquí!!!]({{< param buyurl >}})

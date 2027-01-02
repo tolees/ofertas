@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Botones más grandes a partir de la talla 4 XL
-- Cuello abotonado
 - Ajuste moderno
+- Cuello abotonado
 - Mezcla de lino fresco
 
 [🛒 Visítala!!!]({{< param buyurl >}})

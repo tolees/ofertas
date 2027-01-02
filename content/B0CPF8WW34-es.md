@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- La siguiente información se aplica a cada unidad del paquete
-- Tiene una cintura elástica
-- Fabricados de poliéster 100%
-- Cuenta con la tecnología DRY Mix que aleja el sudor de la piel
 - Ideal para la práctica de deporte a nivel profesional
+- Fabricados de poliéster 100%
+- Tiene una cintura elástica
+- Cuenta con la tecnología DRY Mix que aleja el sudor de la piel
+- La siguiente información se aplica a cada unidad del paquete
 - Logotipo de Joma en la pierna izquierda
 
 [🛒 Comprar!!!]({{< param buyurl >}})

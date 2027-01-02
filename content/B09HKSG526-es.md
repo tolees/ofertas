@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Puños de canalé
-- Bolsillos en las costuras laterales
-- Puños de canalé
 - Perneras ajustadas
-- 70% algodón / 30% poliéster (reciclado)
 - Corte clásico con cintura de talle medio
+- Bolsillos en las costuras laterales
+- 70% algodón / 30% poliéster (reciclado)
+- Puños de canalé
 - Apoya a Better Cotton Initiative
+- Puños de canalé
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09HKSG526{{</world>}}

@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Cuello con base
+- Placa metálica con la marca
 - Corte holgado
-- Placa metálica con la marca
-- Placa metálica con la marca
 - __Tejido:__ doble gasa de algodón
+- Placa metálica con la marca
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FCS9JDL7{{</world>}}

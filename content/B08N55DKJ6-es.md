@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- CONTENIDO DEL SET: 251 piezas, cubos MathLink, tarjetas de actividades, guía multilingüe. Material resistente, sin necesidad de pilas.
-- DE LEARNING RESOURCES: Productos educativos de calidad que inspiran el aprendizaje práctico y el desarrollo de habilidades esenciales.
 - JUEGO MANIPULATIVO PARA MOTRICIDAD: Conectar cubos desarrolla coordinación mano-ojo y habilidades motoras finas mientras aprenden jugando.
-- APRENDIZAJE DE NÚMEROS Y SUMA: Los niños exploran conceptos básicos de matemáticas contando y sumando con los personajes Numberblocks y cubos MathLink.
+- DE LEARNING RESOURCES: Productos educativos de calidad que inspiran el aprendizaje práctico y el desarrollo de habilidades esenciales.
 - ACTIVIDADES GUIADAS EN TARJETAS: Incluye tarjetas ilustradas con ejercicios que refuerzan lógica, secuencias y reconocimiento numérico.
+- APRENDIZAJE DE NÚMEROS Y SUMA: Los niños exploran conceptos básicos de matemáticas contando y sumando con los personajes Numberblocks y cubos MathLink.
+- CONTENIDO DEL SET: 251 piezas, cubos MathLink, tarjetas de actividades, guía multilingüe. Material resistente, sin necesidad de pilas.
 - IDEAL PARA AULA Y CASA: Diseñado para aprendizaje práctico en entornos educativos y en familia, fomentando la curiosidad por las matemáticas.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

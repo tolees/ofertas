@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - 90% algodón / 10% elastano
-- Cintura elástica
 - Corte ajustado
+- Cintura elástica
 - Talle alto
 
 [🛒 Aquí!!!]({{< param buyurl >}})

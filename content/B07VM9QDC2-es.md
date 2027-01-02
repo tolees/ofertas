@@ -28,14 +28,14 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Dimensiones (L x H x P): 20 x 38 x 17 cm
-- Vaso graduado, capacidad 1,5 l
-- Alimentación: AC 220-240 V ~ 50/60 Hz
+- Dispositivo de seguridad
 - Peso: 1,6 litros
+- Alimentación: AC 220-240 V ~ 50/60 Hz
+- 2 velocidades + pulsos
+- Dimensiones (L x H x P): 20 x 38 x 17 cm
 - Pies antideslizantes
 - 4 cuchillas de acero inoxidable
-- Dispositivo de seguridad
-- 2 velocidades + pulsos
+- Vaso graduado, capacidad 1,5 l
 - Potencia: 500 W
 
 [🛒 Visítala!!!]({{< param buyurl >}})

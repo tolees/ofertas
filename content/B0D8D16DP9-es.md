@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Pantalón
 - Corte normal
 - Composición: 100% poliéster
-- Pantalón
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D8D16DP9{{</world>}}

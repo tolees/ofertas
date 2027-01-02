@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suave tejido vaquero de punto
 - Bolsillos practicos
+- Suave tejido vaquero de punto
 - Cadera: Corte slim
 - Cintura regulable
 

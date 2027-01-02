@@ -31,8 +31,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 - Una mirada original
 - Proporciona comodidad
 - Cuello acanalado
-- Un ajuste cómodo
 - Bordado de G-STAR en el pecho
+- Un ajuste cómodo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CB1Z2BFT{{</world>}}

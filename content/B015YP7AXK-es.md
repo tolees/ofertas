@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Beurer MP 100 Estación profesional de manicura/pedicura eléctrica 10 accesorios de zafiro y fieltro torno de uñas con tapa del polvo de las uñas hasta 20.000 revoluciones por minuto'
-date: 2026-12-29 11:40:12
+date: 2027-01-01 11:23:10
 image: 'https://m.media-amazon.com/images/I/41C-dVGtxGL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B015YP7AXK/?tag=tolees-21'
 descuento: '41.15'
-average: '99.0675'
+average: '99.169999999999988'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

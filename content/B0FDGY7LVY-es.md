@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Bandolera extraíble
 - Acabado granulado
+- Bandolera extraíble
 - Cierre de cremallera
 
 [🛒 Visítala!!!]({{< param buyurl >}})

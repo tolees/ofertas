@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Pintalabios Rimmel London
-- Rimmel Lasting Finish barra de labios 002 (53338)
 - Pintalabios maquillaje mujer
+- Rimmel Lasting Finish barra de labios 002 (53338)
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B01LTHKXMM{{</world>}}

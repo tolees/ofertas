@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Lightweight fabric
 - An original look
-- Graphic detail on chest
-- Provides comfort
 - Single pack
+- Provides comfort
+- Graphic detail on chest
+- Lightweight fabric
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D1Y56T9D{{</world>}}

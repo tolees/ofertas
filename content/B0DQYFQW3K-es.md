@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Composición: 48 por ciento algodón 48 por ciento modal 4 por ciento elastano
-- Ajuste: Slim
 - Camiseta
-- Tipo de estiramiento: no elástico
+- Composición: 48 por ciento algodón 48 por ciento modal 4 por ciento elastano
 - Instrucciones de cuidado: lavable a máquina
+- Tipo de estiramiento: no elástico
+- Ajuste: Slim
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DQYFQW3K{{</world>}}

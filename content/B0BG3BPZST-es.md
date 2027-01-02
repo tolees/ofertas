@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Longitud estándar
 - Ajuste regular
 - Aspecto elegante
-- Longitud estándar
 - Ofrece la máxima comodidad
 - Aspecto clásico y elegante
 

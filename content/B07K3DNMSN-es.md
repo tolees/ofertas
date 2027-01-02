@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Diseño colorido
-- Material: porcelana, apto para microondas y lavavajillas
-- Diseño: Paw Patrol
 - Taza para niños
+- Diseño: Paw Patrol
+- Material: porcelana, apto para microondas y lavavajillas
+- Diseño colorido
 - Capacidad: aprox. 200 ml
 
 [🛒 Aquí!!!]({{< param buyurl >}})

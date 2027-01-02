@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Tapa abatible transparente abierta con solo presionar un botón
-- Boca con tapón a rosca
 - A prueba de derrames
+- Boca con tapón a rosca
 - Botella de agua
 
 [🛒 Comprar!!!]({{< param buyurl >}})

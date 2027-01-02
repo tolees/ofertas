@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Un aspecto original
 - Un ajuste cómodo
 - Etiqueta tejida G-Star Originals en la parte inferior de la costura lateral
 - Cuello acanalado
+- Un aspecto original
 - G-Star Estampado RAW en el pecho
 
 [🛒 Comprar!!!]({{< param buyurl >}})

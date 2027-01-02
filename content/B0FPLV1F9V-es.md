@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cada mes tiene un divertido diseño que, junto al mensaje que aparece en cada uno de ellos, representará a una ciudad o país turístico con algunos de sus elementos más característicos representados.
-- Certificado FSC, lo que garantiza que ha sido fabricado con papel proveniente de bosques gestionados de forma responsable.
 - Ideal como regalo o autorregalo irresistible
 - Incluye además 4 hojas de pegatinas, 1 bloc de notas adhesivas y 7 blocs de marcapáginas adhesivos.
+- Cada mes tiene un divertido diseño que, junto al mensaje que aparece en cada uno de ellos, representará a una ciudad o país turístico con algunos de sus elementos más característicos representados.
+- Certificado FSC, lo que garantiza que ha sido fabricado con papel proveniente de bosques gestionados de forma responsable.
 - Calendario de sobremesa para el año 2026.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

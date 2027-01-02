@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Extremos de las mangas con vuelta fija
 - Cuello acanalado
+- Extremos de las mangas con vuelta fija
 - Bordado de G-Star RAW en el pecho
 - Etiqueta de G-Star RAW tejida en la costura lateral inferior
 - Bajo curvado

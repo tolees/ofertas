@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Detalles bordados
 - Manga: Larga
-- Desigual
-- Cierre: de Botón
+- Detalles bordados
 - Bolsillos delanteros
 - Color: Multicolor
+- Cierre: de Botón
+- Desigual
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DW9J7FT7{{</world>}}

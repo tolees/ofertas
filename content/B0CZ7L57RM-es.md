@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Bolsillos laterales con cremallera
-- Cintura elástica con cordón
-- Puños con cordón elástico ajustable
-- Corte clásico
 - 87% poliéster (reciclado) / 13% elastano
+- Puños con cordón elástico ajustable
+- Cintura elástica con cordón
+- Corte clásico
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CZ7L57RM{{</world>}}

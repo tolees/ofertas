@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Puma Tira de forma en los lados medial y lateral
 - Ojales de doble capa
-- Perforaciones en la puntera
 - Material de aspecto de cuero envejecido en la parte superior
+- Perforaciones en la puntera
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BLCLYDWQ{{</world>}}

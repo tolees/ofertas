@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Máximo confort
-- Omini Kappa
-- Ideal para juego y entrenamiento
 - Pantalón baloncesto
+- Omini Kappa
+- Máximo confort
+- Ideal para juego y entrenamiento
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07P7K7YD3{{</world>}}

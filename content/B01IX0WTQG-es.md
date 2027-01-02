@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Algodón suave y natural en combinación con LYCRA de alta calidad
 - 8 Pack de bragas de cintura muy cómodas
+- Algodón suave y natural en combinación con LYCRA de alta calidad
 - Cintura y perneras finas con encaje elegante
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

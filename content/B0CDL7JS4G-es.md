@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Detalles: logotipo
-- Mangas: mangas largas, con puños acanalados
 - Ajuste: corte regular
 - Longitud de la espalda: en talla L aprox. 72 cm
+- Mangas: mangas largas, con puños acanalados
+- Detalles: logotipo
 - Escote: cuello redondo, cuello con ribete acanalado
 
 [🛒 Comprar!!!]({{< param buyurl >}})

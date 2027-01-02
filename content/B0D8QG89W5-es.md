@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Color: dorado
 - Tipo de cierre: a presión
 - Acabado: pulido
-- Color: dorado
 - Material: acero inoxidable
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

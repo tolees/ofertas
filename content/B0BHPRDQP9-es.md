@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuello redondo
 - Ruffle Edges
+- Cuello redondo
 - Camiseta de manga corta
 
 [🛒 Comprar!!!]({{< param buyurl >}})

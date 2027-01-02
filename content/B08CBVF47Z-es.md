@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Sudadera abierta con cremallera, incluye canalé en bajo y puños
-- Pantalón pitillo con bolsillos
 - Chándal con detalle de cortes a contraste en mangas y piernas
 - Ofrece comodidad y libertad de movimiento
+- Sudadera abierta con cremallera, incluye canalé en bajo y puños
+- Pantalón pitillo con bolsillos
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08CBVF47Z{{</world>}}

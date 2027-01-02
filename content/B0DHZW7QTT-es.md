@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Suela de goma
 - Horma clásica
 - Cordones
 - Empeine textil y de piel
+- Suela de goma
 - Forro textil
 
 [🛒 Visítala!!!]({{< param buyurl >}})

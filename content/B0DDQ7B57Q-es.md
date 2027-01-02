@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - - Aloe Vera.
+- - Protege la piel.
 - La siguiente información se aplica a cada unidad del paquete
 - - Vitamina E.
-- - Protege la piel.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DDQ7B57Q{{</world>}}

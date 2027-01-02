@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Parte superior de ante
 - Ofrece comodidad
+- Parte superior de ante
 - Zapatilla deportiva clásica
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Hecho de tela ligera y transpirable
-- Ideal para deportes y actividades informales.
 - Parte de la colección Nike Park 26
+- Ideal para deportes y actividades informales.
 - Diseño clásico de cuello polo
+- Hecho de tela ligera y transpirable
 - Fácil de combinar con diferentes conjuntos
 
 [🛒 Aquí!!!]({{< param buyurl >}})

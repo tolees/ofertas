@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Apósitos adhesivos CALLICIDAS para proteger y tratar los callos, callosidades y ojos de gallo.
 - ELIMINA suavemente la callosidad gracias a su pastilla de ÁCIDO SALICÍLICO.
-- PROTEGE y evita las presiones dolorosas y la fricción con el zapato gracias a su DISCO ANTI-PRESIÓN.
+- Apósitos adhesivos CALLICIDAS para proteger y tratar los callos, callosidades y ojos de gallo.
 - SE MANTIENE sobre la callosidad durante todo el día gracias a su SOPORTE ADHESIVO.
+- PROTEGE y evita las presiones dolorosas y la fricción con el zapato gracias a su DISCO ANTI-PRESIÓN.
 - Caja de 12 apósitos callicidas 2 x 7 cm.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

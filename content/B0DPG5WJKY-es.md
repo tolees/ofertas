@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Ajuste: __ Comfort Fit
+- Material: algodón, reciclado, poliéster, 280 g/m2
 - Hood with Drawcord
 - Rib 1 x 1 en cuffs and Bottom Hem
-- Material: algodón, reciclado, poliéster, 280 g/m2
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DPG5WJKY{{</world>}}

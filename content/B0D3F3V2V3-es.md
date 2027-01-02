@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Botones decorativos en el escote
-- Cuello en V
 - Jersey de manga larga
 - Corte ajustado
+- Cuello en V
+- Botones decorativos en el escote
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D3F3V2V3{{</world>}}

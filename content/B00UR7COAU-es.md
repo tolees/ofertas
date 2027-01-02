@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Vaqueros Mujer || Merch para fans y divertido || Patrón: Liso
-- Medidas: tamaño estándar
 - Básicos, Ropa casual, Ropa de Calle
 - Descubre todas las marcas de EMP!
+- Medidas: tamaño estándar
+- Vaqueros Mujer || Merch para fans y divertido || Patrón: Liso
 - Tejanos con las siguientes características:
 
 [🛒 Visítala!!!]({{< param buyurl >}})

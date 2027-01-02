@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Una mirada original
-- Tela gruesa
 - Cuello alzado
+- Una mirada original
 - Proporciona comodidad
 - Cierre de cremallera
+- Tela gruesa
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D8WPGQKB{{</world>}}

@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Escote redondeado
-- Tejido suave y fresco
 - AEROREADY
+- Tejido suave y fresco
 - Corte ajustado
 - 91% poliéster (reciclado) / 9% elastano
 

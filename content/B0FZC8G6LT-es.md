@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tamaño compacto ideal para lo esencial del día a día.
 - Tela repelente al agua
+- Tamaño compacto ideal para lo esencial del día a día.
 - La tela repelente al agua mantiene el contenido protegido de la lluvia ligera.
 - Elegante diseño estampado de hojas en tonos negros y grises.
 - EK30Y|30 años

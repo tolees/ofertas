@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cinta distintiva en el interior del cuello
 - Tommy Hilfiger Marca:
-- Jersey de algodón puro
 - Cuello redondo
+- Jersey de algodón puro
+- Cinta distintiva en el interior del cuello
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F4KKQSZG{{</world>}}

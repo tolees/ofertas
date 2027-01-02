@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre de cordones
 - Puma Tira en el lateral
+- Cierre de cordones
 - Superposiciones de gamuza
 
 [🛒 Comprar!!!]({{< param buyurl >}})

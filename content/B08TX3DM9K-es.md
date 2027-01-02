@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre: Botón
-- Lavar a máquina
-- Corte bota
-- 99% Algodón, 1% Elástico
 - Tipo: vaquero de campana azul oscuro lavado, ajustado y ceñido en la parte superior, de talle bajo.
+- Lavar a máquina
+- 99% Algodón, 1% Elástico
+- Cierre: Botón
+- Corte bota
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08TX3DM9K{{</world>}}

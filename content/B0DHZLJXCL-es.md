@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Membrana impermeable
+- Corte clásico
 - Empeine de tejido ripstop con refuerzos sintéticos
 - Cierre de cordón elástico con tiras de velcro
 - CLIMAWARM+
-- Corte clásico
-- Membrana impermeable
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DHZLJXCL{{</world>}}

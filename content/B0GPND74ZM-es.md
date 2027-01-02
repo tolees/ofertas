@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- BERLÍN PEQUEÑO NECESER
-- PESO: 0,252 KG
-- 100% poliéster
-- BOLSA
 - BERLÍN PEQUEÑAS NECESIDADES
+- PESO: 0,252 KG
+- BOLSA
+- BERLÍN PEQUEÑO NECESER
+- 100% poliéster
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0GPND74ZM{{</world>}}

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Colección primavera-verano
-- Color: Azul
 - Pantalón denim de la colección mujer
+- Color: Azul
+- Colección primavera-verano
 - Hecho en: China
 - 99 % algodón, 1 % elastano
 

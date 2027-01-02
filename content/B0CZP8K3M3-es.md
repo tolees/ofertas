@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Hombros con la costura caída
 - Cierre de cremallera y capucha ajustable con cordón
-- Corte clásico
 - 55% algodón / 36% poliéster (reciclado) / 9% viscosa
+- Corte clásico
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CZP8K3M3{{</world>}}

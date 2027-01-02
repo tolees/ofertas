@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Estampado de logo en el pecho
 - Cuenta con un estilo casual
+- Estampado de logo en el pecho
 - Ajuste cómodo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

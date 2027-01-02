@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Ajuste: estándar
 - Tipo de talón: plano
-- Cierre: de cordones
 - Tipo de puntera: redondeada
+- Cierre: de cordones
 - Recomendado para: pisada neutra
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

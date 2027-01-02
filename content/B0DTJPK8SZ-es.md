@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- 85 % poliuretano, 15 % gamuza de vaca
 - Ojal y zorro personalizados, cuello y talón de color de contraste, cómoda plantilla termoformada y extraíble, logotipo clásico en el lateral
+- 85 % poliuretano, 15 % gamuza de vaca
 - Kenton Court W - Tenis básicos vulcanizados de corte bajo con parte superior clásica, cuello acolchado y de color
 
 [🛒 Aquí!!!]({{< param buyurl >}})

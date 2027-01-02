@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Punto 53% poliéster reciclado / 47% acrílico
+- Diseño clásico
 - Borde con vuelta
 - Tacto suave
-- Diseño clásico
+- Punto 53% poliéster reciclado / 47% acrílico
 - Talla única
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

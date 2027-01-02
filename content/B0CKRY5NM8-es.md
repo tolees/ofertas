@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Elevación de gas nivel 4
-- Producto de alta calidad con peso recomendado hasta 130kg
-- Las almohadillas son extraíbles
 - Base de nailon de alta calidad (350mm)
 - Reposabrazos fijos
 - Altura e inclinación ajustables
+- Las almohadillas son extraíbles
+- Producto de alta calidad con peso recomendado hasta 130kg
+- Elevación de gas nivel 4
 - Giro de 360 grados con base sólida sobre 5 ruedas
 
 [🛒 Aquí!!!]({{< param buyurl >}})

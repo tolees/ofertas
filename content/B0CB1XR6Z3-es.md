@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Proporciona comodidad
+- Proporciona comodidad
 - Bolsillos insertados
 - Bolsillos de solapa 3D en la parte delantera con cierre de velcro
-- Proporciona comodidad
 - Una mirada original
 
 [🛒 Aquí!!!]({{< param buyurl >}})

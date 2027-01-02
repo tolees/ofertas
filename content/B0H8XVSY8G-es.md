@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'EA SPORTS FC 27 Ultimate Edition PCWin | Codigo de descarga inmediato EA App | Videojuegos | Castellano'
-date: 2026-12-12 08:29:26
+date: 2027-01-01 07:46:40
 image: 'https://m.media-amazon.com/images/I/410pmhpNiKL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

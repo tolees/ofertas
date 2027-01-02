@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Punto jersey de algodón ligero
 - Corte normal, clásico, cómodo
 - Bajo en curva y mangas enrollables
 - Cuello con escote redondo abierto
 - Punto canalé en el cuello
-- Punto jersey de algodón ligero
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0825PNSCF{{</world>}}

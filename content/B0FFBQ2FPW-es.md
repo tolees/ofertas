@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Fabricado con materiales reciclados**
 - Dermatológicamente testada
-- Un Eau de Parfum calmante y duradero que se ha demostrado que transmite energía positiva*.
 - * 86 % de opiniones favorables en una prueba de consumo de 99 participantes.
+- Fabricado con materiales reciclados**
 - Con aceites naturales esenciales.
 - ** 96 % de tapón PCR, 25 % de vidrio PCR, cartón FSC
+- Un Eau de Parfum calmante y duradero que se ha demostrado que transmite energía positiva*.
 - Fórmula vegana
 - Con notas de madera de cachemira y carbón salado.
 

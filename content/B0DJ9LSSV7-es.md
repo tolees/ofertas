@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Herramientas elevadas
 - Capas superpuestas de gamuza
+- Herramientas elevadas
 - Parte superior textil
 - Suela de goma
 

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Material sólido y resistente
 - El diseño del producto permite apilar y anidar.
 - diseñado para su almacenamiento de oficina
-- Material sólido y resistente
 - caja transparente para ver el contenido sin tener que abrirlo.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

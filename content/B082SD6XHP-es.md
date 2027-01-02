@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Parte superior sintética
-- Solapa del talón de ante
-- Silueta de bota baja
-- Cierre de encaje
 - Perforación en la puntera
+- Parte superior sintética
+- Silueta de bota baja
+- Solapa del talón de ante
+- Cierre de encaje
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B082SD6XHP{{</world>}}

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cuello alto
+- Patrón todo over
 - Dobladillo recto
 - Cierre de cremallera
 - Bolsillo tipo canguro
-- Patrón todo over
+- Cuello alto
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BN5LL3P8{{</world>}}

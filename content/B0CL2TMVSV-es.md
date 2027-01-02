@@ -28,15 +28,15 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- AEROREADY
+- 85% poliéster (reciclado) / 15% elastán
+- Elegante tejido Adiflex con fibra LYCRA ADAPTIV
 - Bolsillos laterales
 - Detalles reflectantes
 - Corte ajustado
 - Detalles reflectantes
-- 85% poliéster (reciclado) / 15% elastán
-- Elegante tejido Adiflex con fibra LYCRA ADAPTIV
-- Bolsillos laterales
+- AEROREADY
 - Talle alto
+- Bolsillos laterales
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CL2TMVSV{{</world>}}

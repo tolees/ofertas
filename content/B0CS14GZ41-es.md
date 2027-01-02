@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Paneles laterales
 - Cierre de botones
 - Cuello de camisa
 - Puños ajustables con botones
+- Paneles laterales
 - Bordado de G-STAR en el pecho
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

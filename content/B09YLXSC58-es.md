@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Crema nutritiva con aceite de argán para pieles secas que necesitan regenerarse
 - Para el cuidado intensivo de la piel
 - El cuidado facial puede aplicarse como crema de día, cuidado de noche o como cuidado 24h
-- Crema nutritiva con aceite de argán para pieles secas que necesitan regenerarse
 - Aplicar en rostro, cuello y escote
 
 [🛒 Aquí!!!]({{< param buyurl >}})

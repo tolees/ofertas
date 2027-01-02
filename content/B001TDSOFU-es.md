@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Es apto para todos los tipos de piel
 - Matiza la piel y fija el maquillaje sin aportar color
 - Con pigmentos que reflejan la luz e ocultan las imperfecciones
-- Es apto para todos los tipos de piel
 - Polvo compacto translucido para un acabado delicado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

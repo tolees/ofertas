@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Diafragmas de neodimio (9 mm)
-- Parte posterior de goma autoadhesiva después de la humidificación
-- Rango de frecuencia 8 Hz-22 kHz
 - Disponible en diversos colores
+- Rango de frecuencia 8 Hz-22 kHz
+- Parte posterior de goma autoadhesiva después de la humidificación
+- Diafragmas de neodimio (9 mm)
 - Auriculares internos ligeros con diafragma de 9 mm, 8 Hz-22 kHz, tapones de silicona, diversos colores
 
 [🛒 Visítala!!!]({{< param buyurl >}})

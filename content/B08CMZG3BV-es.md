@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Pull On
 - Suela: goma
 - Material exterior: sintético
+- Pull On
 - Material interior: sintético
 
 [🛒 Aquí!!!]({{< param buyurl >}})

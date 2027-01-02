@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello acanalado
 - Estampado de G-STAR en la parte delantera
 - Una mirada original
+- Cuello acanalado
 - Etiqueta de G-STAR Originals tejida en la costura lateral inferior
 - Proporciona comodidad
 

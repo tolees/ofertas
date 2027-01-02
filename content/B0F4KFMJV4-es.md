@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Cinta distintiva en el interior del cuello
-- Cuello redondo
-- Cuello, puños y dobladillo de punto acanalado
 - Tejido texturizado
+- Cuello, puños y dobladillo de punto acanalado
+- Cuello redondo
 - Algodón peinado puro
 
 [🛒 Comprar!!!]({{< param buyurl >}})

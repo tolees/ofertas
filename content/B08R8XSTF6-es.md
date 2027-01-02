@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Inset pockets
-- Provides comfort
-- An original look
 - Back pocket
+- Provides comfort
+- Inset pockets
 - Drawstring closure
+- An original look
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B08R8XSTF6{{</world>}}

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Base ligera Croslite
 - Revolucionaria espuma Lite Ride
 - Silueta de dos correas con dos puntos de ajuste
-- Base ligera Croslite
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F9XGZMVF{{</world>}}

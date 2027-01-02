@@ -31,8 +31,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 - Las lentes espejadas realzan la modernidad de este modelo
 - Resina de origen vegetal, una alternativa más limpia que los plásticos estándar
 - Ajuste global y tamaños s disponibles
-- La montura RXable se puede utilizar con lentes graduadas
 - Forma cuadrada unisex que crea un aspecto distintivo
+- La montura RXable se puede utilizar con lentes graduadas
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CDCGB44D{{</world>}}

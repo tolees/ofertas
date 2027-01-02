@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - 100% poliéster (reciclado)
 - Cintura elástica con cordón
-- Bolsillos frontales
 - Corte clásico
+- Bolsillos frontales
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZPNQVXZ{{</world>}}

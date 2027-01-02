@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Gattung: Ball
-- Ballgewicht: Standard (420-450g)
-- Ausschnitt: default
 - Futter: default
 - Extras: default
+- Ballgewicht: Standard (420-450g)
+- Ausschnitt: default
+- Gattung: Ball
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CKTFFHKB{{</world>}}

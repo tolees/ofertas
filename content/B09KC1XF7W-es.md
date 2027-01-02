@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cuello en V
-- Inserciones de encaje con borde festoneado en el escote, en la espalda y en las mangas
-- Manga corta
 - Corte recto
+- Cuello en V
+- Manga corta
+- Inserciones de encaje con borde festoneado en el escote, en la espalda y en las mangas
 - El modelo mide 1 m75 y lleva una talla S/36
 
 [🛒 Visítala!!!]({{< param buyurl >}})

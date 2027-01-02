@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- a la moda
 - bailarina plana con perfodados y tachas
+- a la moda
 - flexible y ligero
 - Material : piel
 

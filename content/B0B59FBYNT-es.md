@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Diseño ligero que ofrece comodidad
-- Tejido suave y ligero
-- Pantalón corto deportivo
 - Ortega libertad de movimientos
+- Diseño ligero que ofrece comodidad
+- Pantalón corto deportivo
+- Tejido suave y ligero
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0B59FBYNT{{</world>}}

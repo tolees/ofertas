@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Grado de dureza: B
-- Grosor: 2 mm
-- Cuerpo hexagonal con ranuras ergonómicas para el agarre
 - Para dibujar, escribir y esbozar
+- Grosor: 2 mm
+- Grado de dureza: B
 - Con pinza de sujeción resistente
+- Cuerpo hexagonal con ranuras ergonómicas para el agarre
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0007OECAI{{</world>}}

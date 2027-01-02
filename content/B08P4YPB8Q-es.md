@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Maybelline New York Lash Sensational Sky High Volumen y Longitud Negro | Cepillo Flexible Longitud sin Límites Volumen Redefinido Pestañas Definidas Uso Diario Lash Sensational Sky High'
-date: 2026-12-28 21:25:39
+date: 2027-01-01 14:42:32
 image: 'https://m.media-amazon.com/images/I/21RYpSVVCVL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B08P4YPB8Q-es Maybelline New York Lash Sensational Sky High Volumen y...'
 sku: 'B08P4YPB8Q-es'
 tags: [ '🇪🇸', ]
-actualPrice: 8.07 EUR
+actualPrice: 5.93 EUR
 currency: EUR
-price: 8.07
+price: 5.93
 comparePrice: 12.99 EUR
 prodname: 'Maybelline New York Lash Sensational Sky High Volumen y Longitud Negro | Cepillo Flexible Longitud sin Límites Volumen Redefinido Pestañas Definidas Uso Diario Lash Sensational Sky High'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08P4YPB8Q/?tag=tolees-21'
-descuento: '37.88'
-average: '7.2879591836734434'
+descuento: '54.35'
+average: '7.2697315436241352'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

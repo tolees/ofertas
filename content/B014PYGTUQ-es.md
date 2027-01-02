@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Patrón de captación cardioide: captura tu voz con un sonido claro y enfocado para streaming, podcasting, broadcasting, llamadas de Skype y reuniones de Zoom
 - Cápsula de condensador personalizada: gracias a la cápsula de condensador personalizada de Blue, el micrófono Snowball iCE ofrece un audio cristalino que dista mucho de tu micro del ordenador
+- Patrón de captación cardioide: captura tu voz con un sonido claro y enfocado para streaming, podcasting, broadcasting, llamadas de Skype y reuniones de Zoom
 - Tripié ajustable de escritorio: permite colocar el micro de condensador en relación con la fuente de sonido, lo que mejora la calidad del sonido y ahorra espacio en el escritorio para la emisión
 - Solo enchufar y listo en Mac y PC para empezar a grabar y transmitir al instante
 - Certificado para Skype y Discord: ya sea para entrevistas por Skype, partidas en directo en Twitch o comunicarte en todo el mundo. Se te escuchará alto y claro en las principales plataformas de VOIP

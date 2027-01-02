@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Desigual
 - Cuello: Redondo
-- Tejido con textura
 - Fit: Regular
+- Desigual
+- Tejido con textura
 - Manga: Larga
 - Fit: Regular
 

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- 20 m
 - Cables ópticos
-- RJ45
 - Ethernet
+- 20 m
+- RJ45
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BZ54B8S2{{</world>}}

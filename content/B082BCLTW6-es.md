@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tecnología LED más novedosa y sostenible, no incluye bombilla normal
 - Ángulo de apertura: 115
-- El producto tiene la fuente de luz extraíble; estos productos pueden desmontarte para revisar de forma separada la fuente de luz contenida
+- Tecnología LED más novedosa y sostenible, no incluye bombilla normal
 - Tipo de protección: ip65
+- El producto tiene la fuente de luz extraíble; estos productos pueden desmontarte para revisar de forma separada la fuente de luz contenida
 - Características del producto: óptima eficacia luminosa, hasta 120 lm/W
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

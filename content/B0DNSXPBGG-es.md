@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Amortiguación ligera de EVA
-- Parte superior transpirable
-- Comodidad cotidiana
 - Suela duradera para correr en carretera
+- Parte superior transpirable
+- Amortiguación ligera de EVA
+- Comodidad cotidiana
 - Excelente relación calidad-precio
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

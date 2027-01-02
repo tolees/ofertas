@@ -28,16 +28,16 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Deporte: Fútbol
 - Suela: AG
-- Instrucciones de lavado: Humedecer con un paño, limpiar con un cepillo suave con jabón neutro y aclarar de nuevo con un paño. Dejar secar al sol.
-- Tallaje correcto, elige tu talla habitual
-- Composición: 85% Piel sintética + 15% Textil
-- Tipo de cierre: Cordones
-- Público: Unisex
-- Tecnologías: Estrobel, MG Outsole, Polyurethane, Pro Lace
 - Color: Negro Negro
+- Tallaje correcto, elige tu talla habitual
+- Tipo de cierre: Cordones
+- Deporte: Fútbol
+- Público: Unisex
+- Composición: 85% Piel sintética + 15% Textil
+- Tecnologías: Estrobel, MG Outsole, Polyurethane, Pro Lace
 - Material de la suela: TPU
+- Instrucciones de lavado: Humedecer con un paño, limpiar con un cepillo suave con jabón neutro y aclarar de nuevo con un paño. Dejar secar al sol.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DXRPYRLL{{</world>}}

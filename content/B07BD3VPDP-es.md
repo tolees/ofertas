@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Best for oily to normal skin: neem oil provides hydration for skin and soothes it with all of its earthy properties.
 - Regulates excess oil production.
 - Made with natural herbal ingredients.
+- Best for oily to normal skin: neem oil provides hydration for skin and soothes it with all of its earthy properties.
 - Dermatologically tested.
 - Cools and soothes the skin.
 

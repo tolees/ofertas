@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Hecho de una suave mezcla de algodón
 - Sudadera sencilla de cuello redondo
 - Cuello redondo clásico
-- Hecho de una suave mezcla de algodón
 - Estilo polar
 
 [🛒 Visítala!!!]({{< param buyurl >}})

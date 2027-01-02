@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Camiseta de manga corta
 - 100% algodón
+- Camiseta de manga corta
 - Logotipo bordado en el pecho
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

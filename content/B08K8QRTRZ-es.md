@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Composición: 79% poliéster, 16% viscosa, 5% elastano, forro: 100% poliéster
 - Blazer para mujer de la marca danesa PIECES
-- Manga de 3/4
-- Chaqueta de corte regular
 - Con un tejido ligero
 - Detalles plisados en las mangas
-- Composición: 79% poliéster, 16% viscosa, 5% elastano, forro: 100% poliéster
+- Manga de 3/4
+- Chaqueta de corte regular
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08K8QRTRZ{{</world>}}

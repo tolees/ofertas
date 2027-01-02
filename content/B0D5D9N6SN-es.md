@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello y lengüeta acolchados
 - Clip de talón de TPU
 - Logotipo en el talón y ventana de la marca
+- Cuello y lengüeta acolchados
 - Reebok
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

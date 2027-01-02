@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Corte : Corte slim
 - Cierre : Bragueta con cremallera
-- Artículo : Pantalones chinos
 - Bolsillos : Bolsillos traseros, Bolsillos delanteros
+- Corte : Corte slim
+- Artículo : Pantalones chinos
 - Cintura : Tiro bajo
 
 [🛒 Aquí!!!]({{< param buyurl >}})

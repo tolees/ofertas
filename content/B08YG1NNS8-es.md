@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Packaging de lujo con cuerpo de cristal transparente y tapón dorado.
 - Transferproof, manteniendo el color intacto todo el día.
+- Packaging de lujo con cuerpo de cristal transparente y tapón dorado.
 - Fórmula líquida mate con colores intensos y efecto tattoo de hasta 24 horas.
 - Aplicador fino ultra preciso para delinear y rellenar con exactitud.
 - Acabado aterciopelado que brinda comodidad sin resecar los labios.

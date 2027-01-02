@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Fórmula vegana: este corrector es vegano y libre de crueldad.
-- Cobertura completa: proporciona una cobertura completa para igualar el tono de la piel y ocultar imperfecciones.
 - Para todos los tonos de piel: funciona bien en tonos de piel claros, medios y oscuros.
+- Cobertura completa: proporciona una cobertura completa para igualar el tono de la piel y ocultar imperfecciones.
+- Fórmula vegana: este corrector es vegano y libre de crueldad.
 - Larga duración: la fórmula está diseñada para permanecer en su lugar durante horas sin arrugas ni decoloración.
 - Acabado mate: crea un acabado mate suave que se mezcla sin problemas.
 

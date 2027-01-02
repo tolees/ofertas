@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Capucha con cordón
 - Motivo de letras TRUE
 - Tela de sudadera suave y confortable
-- Capucha con cordón
 - Dos bolsillos
 - Aberturas laterales para una mayor libertad de movimiento
 

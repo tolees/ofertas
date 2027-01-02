@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Horma clásica
-- Puntera Adituff
-- Diseño transpirable
-- Cierre de cordones
 - Empeine de piel sintética y malla
+- Puntera Adituff
+- Cierre de cordones
+- Diseño transpirable
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CYZZTL4G{{</world>}}

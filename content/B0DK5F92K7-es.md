@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Cierre de botones, botón a presión debajo
 - Bolsillos en el pecho con solapa y botones a presión
 - Panel en los hombros, trabilla añadida
 - Cuello de camisa
 - Lengüetas en las mangas, que permiten enrollar las mangas para acortarlas.
-- Cierre de botones, botón a presión debajo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DK5F92K7{{</world>}}

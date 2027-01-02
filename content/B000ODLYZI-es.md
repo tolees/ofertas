@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Willow Tree Figura de Madre con Hijo Home Deco Enesco'
-date: 2026-12-27 08:51:54
+date: 2027-01-01 03:49:34
 image: 'https://m.media-amazon.com/images/I/317TDPVWT4L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B000ODLYZI/?tag=tolees-21'
 descuento: '35.08'
-average: '35.305'
+average: '34.894285714285715'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

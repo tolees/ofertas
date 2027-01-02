@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Mono de peluche de Kipling
 - Acabado repelente al agua
 - Asa superior
 - Correas ajustables
-- Mono de peluche de Kipling
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B083YCBNZJ{{</world>}}

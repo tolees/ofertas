@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Color: negro.
-- La siguiente información se aplica a cada unidad del paquete
-- Marca: Home Discount.
 - Tamaño del producto: 80 x 32 x 24 cm aprox.
+- La siguiente información se aplica a cada unidad del paquete
+- Color: negro.
 - Instrucciones de limpieza: limpiar con un paño seco.
 - Material: madera.
+- Marca: Home Discount.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F67GKPF1{{</world>}}

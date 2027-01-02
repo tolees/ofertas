@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Fabricado con algodón orgánico
 - Cuello redondo
+- Fabricado con algodón orgánico
 - De manga corta
 - Hecho de un tejido de punto ligero
 

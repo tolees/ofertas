@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Una mirada original
-- Cuello acanalado
 - Proporciona comodidad
 - Bordado de G-Star RAW en el pecho
+- Cuello acanalado
+- Una mirada original
 - Puños y cintura acanalados
 
 [🛒 Comprar!!!]({{< param buyurl >}})

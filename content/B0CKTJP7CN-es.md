@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Número de modelo: 084335
-- PUMA Orbita 6 MS
 - Color: Puma White-puma Black
+- PUMA Orbita 6 MS
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CKTJP7CN{{</world>}}

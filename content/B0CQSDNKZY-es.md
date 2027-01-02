@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Detalles de perforaciones en la puntera
-- Talón y lengüeta acolchados Aplicación con el logotipo en la lengüeta
 - Entresuela de EVA Suela serrada en goma
+- Talón y lengüeta acolchados Aplicación con el logotipo en la lengüeta
 - Logotipo estampado en el talón y el panel lateral
 - Reebok REEBOK GLIDE GREY 3/TIZA/VECTOR NAVY Unisex Zapatillas de Correr
 

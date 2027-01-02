@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Cintura elástica con cordón
+- Corte clásico
 - AEROREADY
 - Material Principal: 100% Poliéster(100% Reciclado)
-- Corte clásico
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZ9VLZFJ{{</world>}}

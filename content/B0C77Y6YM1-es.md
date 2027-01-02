@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Rayas laterales
+- Trabilla en el talón
 - Puntera perforada
 - Un modelo distintivo
-- Trabilla en el talón
 - Logotipo en el talón deportivo inspirado en los archivos
-- Rayas laterales
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0C77Y6YM1{{</world>}}

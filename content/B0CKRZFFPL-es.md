@@ -28,16 +28,16 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Horma clásica
-- Peso: 324 g (talla 42 1/2)
+- Empeine de malla
 - Drop: 10 mm (talón: 35 mm / antepié: 25 mm)
-- Suela Adiwear
+- Horma clásica
+- Drop de la mediasuela: 10 mm (talón: 35 mm, antepié: 25 mm)
 - Plantilla OrthoLite
+- Suela Adiwear
+- Forro textil
 - Cierre de cordones
 - Mediasuela Bounce 2.0
-- Empeine de malla
-- Drop de la mediasuela: 10 mm (talón: 35 mm, antepié: 25 mm)
-- Forro textil
+- Peso: 324 g (talla 42 1/2)
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CKRZFFPL{{</world>}}

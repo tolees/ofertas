@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Suela acanalada.
 - Talón rígido.
+- Suela acanalada.
 - Punta redondeada y suave.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

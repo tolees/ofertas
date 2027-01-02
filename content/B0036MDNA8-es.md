@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Figuras para jugar y coleccionar y descubrir el mundo
-- Pintadas a mano
-- Modelo 53012
 - Replicas de animales reales que desarrollan la imaginación de los niños
+- Modelo 53012
+- Pintadas a mano
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0036MDNA8{{</world>}}

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- 100 % poliéster (100 % reciclado)
 - Corte clásico
+- 100 % poliéster (100 % reciclado)
 - Tejido de punto doble
 
 [🛒 Comprar!!!]({{< param buyurl >}})

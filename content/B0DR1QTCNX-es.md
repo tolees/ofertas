@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Composición: 99 por ciento algodón 1 por ciento elastano
 - Instrucciones de cuidado: lavable a máquina
 - Jeans Pantalones Largos
-- Composición: 99 por ciento algodón 1 por ciento elastano
 - Tipo de estiramiento: baja elasticidad
 - Ajuste: recto regular
 

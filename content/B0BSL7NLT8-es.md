@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Raqueta de deporte
 - Forma redonda
+- Raqueta de deporte
 - Para un juego cómodo y sencillo
 
 [🛒 Aquí!!!]({{< param buyurl >}})

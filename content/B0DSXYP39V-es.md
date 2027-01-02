@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Adecuado para uso diario
-- Manga larga
 - Cuello redondo
+- Manga larga
+- Adecuado para uso diario
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DSXYP39V{{</world>}}

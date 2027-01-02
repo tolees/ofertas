@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte: normal
-- Manga corta
 - Largo: corto
+- Manga corta
+- Corte: normal
 - Cuello: cuello redondo
 - Material principal: punto simple
 

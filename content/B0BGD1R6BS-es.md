@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cuello y lengüeta acolchados en el tobillo
 - Plantilla moldeada
 - Logotipo impreso en el panel del talón y ventana
 - Pestaña con logotipo impreso en la lengüeta
-- Cuello y lengüeta acolchados en el tobillo
 - Paneles de cuero y gamuza
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

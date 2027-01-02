@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre con cordones
-- Suela Softlight
 - Plantilla extraible
-- Altura de 3 cm
 - Forro textil
+- Altura de 3 cm
+- Suela Softlight
+- Cierre con cordones
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BTT8DT79{{</world>}}

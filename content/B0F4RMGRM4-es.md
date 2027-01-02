@@ -29,11 +29,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Tejido de punto
-- 100% algodón
 - Pequeño logotipo debajo
-- Cuello redondo
 - Corte clásico
+- 100% algodón
 - Gran inscripción de inspiración universitaria en el pecho
+- Cuello redondo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F4RMGRM4{{</world>}}

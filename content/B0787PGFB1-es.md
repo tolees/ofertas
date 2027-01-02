@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tipo de tacón: Plano
-- Material exterior: Espuma
 - Material de la suela: EVA
-- Composición: Sintético
 - Cierre: Sin cordones
+- Material exterior: Espuma
 - Revestimiento: Sin forro
+- Composición: Sintético
+- Tipo de tacón: Plano
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0787PGFB1{{</world>}}

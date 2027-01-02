@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Suela: 70% EVA, 30% goma
-- Material superior: cuero de vaca
 - Color: multicolor
+- Material superior: cuero de vaca
+- Suela: 70% EVA, 30% goma
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CJ3BCBSW{{</world>}}

@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Repele el agua
-- 100% poliamida
 - Estuche para bolígrafo
+- Repele el agua
 - 10 cm de alto x 23 cm de ancho x 7 cm de profundidad
 - Peso de 0,13 kg y volumen de 1 litro
+- 100% poliamida
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07V3M67NP{{</world>}}

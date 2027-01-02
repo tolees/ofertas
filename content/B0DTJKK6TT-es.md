@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Camiseta de manga corta con cuello redondo
 - Pepe Jeans Logotipo en la parte delantera
+- Camiseta de manga corta con cuello redondo
 - 100 % algodón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

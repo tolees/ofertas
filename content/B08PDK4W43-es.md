@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Hombre UA ABC Camo Boxed Logo Short Sleeve
 - 1361673-011-XS
+- Hombre UA ABC Camo Boxed Logo Short Sleeve
 - Hombres
 
 [🛒 Aquí!!!]({{< param buyurl >}})

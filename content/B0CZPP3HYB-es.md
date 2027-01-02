@@ -29,12 +29,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Puños y dobladillo de canalé
-- Cintura elástica con cordón
 - Cierre de cremallera y cuello alzado
-- 100% poliéster (reciclado)
 - Corte clásico
-- Tiro medio
 - Bolsillos frontales en la chaqueta y el pantalón
+- 100% poliéster (reciclado)
+- Cintura elástica con cordón
+- Tiro medio
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CZPP3HYB{{</world>}}

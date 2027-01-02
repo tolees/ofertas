@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Silueta sencilla
 - REEBOK REEBOK COURT CLEAN FTWWHT/FTWWHT/BLACK 45.5 UNISEX
 - Un modelo imprescindible para diario
-- Silueta sencilla
 - Logotipo en el talón en bajo relieve
 
 [🛒 Aquí!!!]({{< param buyurl >}})

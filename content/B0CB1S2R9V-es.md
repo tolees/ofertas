@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tacón de 1,27 cm
 - Parte superior de malla diseñada con cordones frontales
 - Lavable a máquina
 - Entresuela Flex Lite que absorbe los golpes
+- Tacón de 1,27 cm
 - Suela de tracción súper flexible
 
 [🛒 Comprar!!!]({{< param buyurl >}})

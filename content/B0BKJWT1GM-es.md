@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Corte regular
 - Hecho de algodón puro
 - Cuello redondo clásico
-- Dos camisetas en un práctico paquete doble de Lonsdale
-- Corte regular
 - Impresiones diferentes
+- Dos camisetas en un práctico paquete doble de Lonsdale
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BKJWT1GM{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Amazon Kindle Colorsoft modelo de 2024 16 GB Negro | Pantalla a color Da vida a las portadas y al contenido Ahora con subrayado en color Sin publicidad'
-date: 2026-12-31 10:23:04
+date: 2027-01-01 13:50:41
 image: 'https://m.media-amazon.com/images/I/41yUCN-AcRL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CX8MQF7R/?tag=tolees-21'
 descuento: '45.33'
-average: '186.62094202898572'
+average: '186.29778571428591'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

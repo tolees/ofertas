@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cremallera completa
 - Una cómoda prenda de sherpa
+- Cremallera completa
 - Con un diseño de cremallera integral
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

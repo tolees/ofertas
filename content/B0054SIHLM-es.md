@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Fabricado en francia
-- Facil de limpiar
 - 41cl
 - Apto frigorífico
+- Facil de limpiar
 - No microondas
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tiene detalles distintivos de la marca "Puma"
 - Para uso diario
+- Tiene detalles distintivos de la marca "Puma"
 - Prenda de vestimenta
 
 [🛒 Visítala!!!]({{< param buyurl >}})

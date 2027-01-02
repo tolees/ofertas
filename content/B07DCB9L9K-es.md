@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- V33, el origen de tus proyectos
 - PROTECCIÓN ANTI MANCHAS y anti grasa
 - MICROPOSO: deja respirar la madera; aplicación y mantenimiento fácil; preserva el aspecto natural de la madera
-- Alta resistencia al agua clorada y los rayos UV
 - Aspecto: Mate, Secado entre dos capas: 15 min, Secado completo: 24h, herramientas: pincel, trapo, Limpieza : Aguarrás
+- Alta resistencia al agua clorada y los rayos UV
+- V33, el origen de tus proyectos
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07DCB9L9K{{</world>}}

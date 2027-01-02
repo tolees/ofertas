@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela de goma
 - Entresuela sintética
+- Suela de goma
 - Empeine de piel
 
 [🛒 Comprar!!!]({{< param buyurl >}})

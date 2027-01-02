@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Amplia libertad de movimiento
-- Detalles distintivos de la marca
 - Tejido ligero y suave
+- Detalles distintivos de la marca
+- Amplia libertad de movimiento
 - Camiseta de manga corta de 100% algodón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

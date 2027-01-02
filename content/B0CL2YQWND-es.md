@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Espalda en forma de X
-- Espalda con escote medio
 - Tejido Infinitex Fitness Eco resistente al cloro
+- 78% poliéster (reciclado) / 22% elastán
 - Diseño ligero
 - Compra una talla más grande
-- 78% poliéster (reciclado) / 22% elastán
+- Espalda en forma de X
+- Espalda con escote medio
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CL2YQWND{{</world>}}

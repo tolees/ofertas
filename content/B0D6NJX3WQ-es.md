@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Instrucciones de cuidado: apto para lavadora
+- Jeans Pantalones Largos
 - Composición: 99 por ciento algodón 1 por ciento elastano
 - Ajuste: recto regular
 - Tipo de estiramiento: baja elasticidad
-- Jeans Pantalones Largos
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D6NJX3WQ{{</world>}}

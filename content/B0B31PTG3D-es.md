@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Forro textil
+- Horma clásica
+- Parte de piel sintética
 - Suela de goma que no deja marcas
 - Cierre de cordones
-- Horma clásica
-- Forro textil
-- Parte de piel sintética
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0B31PTG3D{{</world>}}

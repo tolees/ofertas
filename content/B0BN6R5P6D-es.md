@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Transpirable
 - Cierre: goma
+- Transpirable
 - Piel: charol
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

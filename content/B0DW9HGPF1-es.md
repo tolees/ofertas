@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Estampado Arty
 - Sin mangas
 - Confeccionado con materiales sostenibles
 - Desigual
+- Estampado Arty
 - Detalle 3D con cordón bordado
 - Cuello: Redondo
 

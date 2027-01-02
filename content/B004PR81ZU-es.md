@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Maletín.
 - Peso 5 1 kg.
 - Porta-herramientas sds-max.
+- Maletín.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B004PR81ZU{{</world>}}

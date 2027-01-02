@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Composición: 67 por ciento algodón 32 por ciento lyocell 1 por ciento elastano
-- Ajuste: recto regular
-- Instrucciones de cuidado: apto para lavadora
 - Pantalón Largo
 - Tipo de estiramiento: baja elasticidad
+- Ajuste: recto regular
+- Instrucciones de cuidado: apto para lavadora
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D6NJGDCD{{</world>}}

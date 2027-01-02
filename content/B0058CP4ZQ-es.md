@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Su aplicador preciso ayuda a definir una línea perfecta
-- Consigue un delineado glamuroso con el mínimo esfuerzo
-- Fórmula resistente, no transfiere ni mancha
 - Delineador de color intenso que dura horas y horas
 - Consigue una mirada de escándalo
+- Su aplicador preciso ayuda a definir una línea perfecta
+- Fórmula resistente, no transfiere ni mancha
+- Consigue un delineado glamuroso con el mínimo esfuerzo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0058CP4ZQ{{</world>}}

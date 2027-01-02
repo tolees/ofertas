@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Proporciona un maquillaje óptimo
 - Fácil de aplicar
+- Proporciona un maquillaje óptimo
 - Producto de calidad óptima
 
 [🛒 Aquí!!!]({{< param buyurl >}})

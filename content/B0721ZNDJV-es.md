@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tipo de tacón: Plano
-- Revestimiento: Tela
-- Material de la suela: Goma
 - Material exterior: Cuero
+- Revestimiento: Tela
+- Tipo de tacón: Plano
 - Cierre: Cordones
+- Material de la suela: Goma
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0721ZNDJV{{</world>}}

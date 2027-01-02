@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Pantalón: Cintura elástica con cordón
 - Chaqueta y pantalón: Bolsillos frontales
-- Cierre de cremallera y cuello alzado
 - 100% poliéster (reciclado)
 - Corte clásico con talle medio
+- Pantalón: Cintura elástica con cordón
 - Chaqueta y pantalón: Puños y dobladillo de canalé
+- Cierre de cremallera y cuello alzado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZPNC164{{</world>}}

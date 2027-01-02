@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Lavar a mano
 - 100% Compuesto
+- Lavar a mano
 - Manga larga
 - Para hombres
 

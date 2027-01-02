@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Acabado: pulido
-- Tipo de cierre: no se aplica
-- Color: oro rosa
-- Material: Acero inoxidable
 - Medidas: longitud: 21.5 x 20 x 6
+- Material: Acero inoxidable
+- Color: oro rosa
+- Tipo de cierre: no se aplica
+- Acabado: pulido
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08PZJY9FV{{</world>}}

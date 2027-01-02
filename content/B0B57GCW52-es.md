@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Desigual Leggings Bubble para Niñas, Azul, M
-- Tipo de producto: PANTALONES
 - Marca: Desigual
 - Tamaño: 8 años
+- Tipo de producto: PANTALONES
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0B57GCW52{{</world>}}

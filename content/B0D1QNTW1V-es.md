@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- zapato bajo
 - marca converse
+- zapato bajo
 - Parte superior de cuero
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

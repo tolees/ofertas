@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Bolsillos delanteros profundos
 - Fabricado con materiales duraderos y de calidad
+- Bolsillos delanteros profundos
 - Con un logotipo gráfico en la parte delantera
 
 [🛒 Visítala!!!]({{< param buyurl >}})

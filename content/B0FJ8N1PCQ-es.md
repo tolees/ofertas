@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cierre de clip
-- Parte delantera con paneles
-- Espalda de malla transpirable
 - Tira ajustable con cierre de clip
+- Espalda de malla transpirable
+- Parte delantera con paneles
 - Etiqueta G-STAR Originals en la parte delantera
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

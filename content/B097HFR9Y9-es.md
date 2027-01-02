@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Fabricado con algodón orgánico
-- Manga larga
-- Calidad elástica y suave
 - Durabilidad con material sostenible
+- Calidad elástica y suave
+- Manga larga
+- Fabricado con algodón orgánico
 - Camiseta para hombre de la marca danesa JACK & JONES
 
 [🛒 Comprar!!!]({{< param buyurl >}})

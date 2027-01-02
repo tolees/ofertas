@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cuello barco
+- Acabado sedoso
 - Textura acanalada
 - Algodón puro
-- Acabado sedoso
+- Cuello barco
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F4QMR5X8{{</world>}}

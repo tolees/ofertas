@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Jeans Pantalones Largos
-- Tipo de estiramiento: baja elasticidad
-- Ajuste: recto regular
-- Instrucciones de cuidado: lavable a máquina
 - Composición: 99 por ciento algodón 1 por ciento elastano
+- Ajuste: recto regular
+- Tipo de estiramiento: baja elasticidad
+- Instrucciones de cuidado: lavable a máquina
+- Jeans Pantalones Largos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DR1NN6FT{{</world>}}

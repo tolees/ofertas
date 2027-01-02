@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Marca británica para el cuidado de la piel y spa, con terapias y productos clínicamente testados para la cara y el cuerpo
-- Volumen: 8 ml
-- Para todos los tipos de piel
 - Limpia, acondiciona y suaviza
 - Envuelve a diario tu cuerpo con esta crema; Deja la piel suave, flexible y con una elegante fragancia
+- Volumen: 8 ml
+- Para todos los tipos de piel
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B00LUTZN2A{{</world>}}

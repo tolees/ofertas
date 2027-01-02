@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Diseñado por Jim Shore.
 - Figura tradicional de Disney.
-- Caja de regalo de marca.
 - Hecha y pintada a mano.
 - Patrón inspirado en el pueblo con colores intensos.
+- Diseñado por Jim Shore.
+- Caja de regalo de marca.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B083SJJX93{{</world>}}

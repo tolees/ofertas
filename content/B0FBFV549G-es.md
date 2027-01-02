@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- NEXT - la marca inglesa para el hogar y la familia
-- Básicos encantadores
 - Prácticos multipacks
 - Looks de tendencia
+- Básicos encantadores
+- NEXT - la marca inglesa para el hogar y la familia
 - Siempre fáciles de conjuntar y combinar
 
 [🛒 Comprar!!!]({{< param buyurl >}})

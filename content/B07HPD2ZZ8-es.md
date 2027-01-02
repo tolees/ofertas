@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Unique Disruptor square lace loops
-- Zapatillas Bulky
 - Estilo clásico mini-me contemporáneo
+- Zapatillas Bulky
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07HPD2ZZ8{{</world>}}

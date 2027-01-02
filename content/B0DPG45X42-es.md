@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cuello:
-- Quiksilver Label at Sleeve Hem
 - Tejido: algodón jersey, [160 g/m2]
+- Quiksilver Label at Sleeve Hem
+- Cuello:
 - Imprimir en Chest
 
 [🛒 Visítala!!!]({{< param buyurl >}})

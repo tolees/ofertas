@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Cierre de joyería: hebilla
 - Plataforma Logo
-- Tipo de joyería - Pulsera
 - Color de la joyería de plata
+- Tipo de joyería - Pulsera
 - Material de joyería: acero inoxidable
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Manga corta
-- Diseño gráfico en la parte posterior
 - Cuello redondo
-- Una mirada original
+- Diseño gráfico en la parte posterior
 - Un ajuste cómodo
+- Una mirada original
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FJRMVSV2{{</world>}}

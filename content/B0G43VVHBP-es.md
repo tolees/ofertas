@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Barbie Style Muñeco Ken Fashionistas 252 | Muñeco rubio con pantalones cortos naranjas de lunares y camisa amarilla +3 años JJN66'
-date: 2026-12-28 02:44:20
+date: 2027-01-01 08:46:07
 image: 'https://m.media-amazon.com/images/I/31NxoInEiZL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0G43VVHBP/?tag=tolees-21'
 descuento: '49.97'
-average: '8.405'
+average: '8.2757142857142867'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

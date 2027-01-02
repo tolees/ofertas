@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Colección primavera-verano
-- Color: Gris
+- Camiseta sin manga de la colección mujer
 - Hecho en: Marruecos
 - 80 % viscosa, 20 % poliéster
-- Camiseta sin manga de la colección mujer
+- Color: Gris
+- Colección primavera-verano
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FGPVY2XV{{</world>}}

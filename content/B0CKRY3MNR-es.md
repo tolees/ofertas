@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Horma clásica
-- Empeine sintético
-- Cierre con correas autoadherentes
-- Suela de goma
-- Forro textil
 - Compra una talla más pequeña
+- Suela de goma
+- Horma clásica
+- Forro textil
+- Cierre con correas autoadherentes
+- Empeine sintético
 - Forro textil
 
 [🛒 Aquí!!!]({{< param buyurl >}})

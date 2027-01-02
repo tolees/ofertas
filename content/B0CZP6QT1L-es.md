@@ -29,11 +29,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - 55% algodón / 36% poliéster (reciclado) / 9% viscosa
-- Cierre de cremallera y capucha ajustable con cordón
-- Bolsillos frontales
 - Puños y dobladillo de canalé
-- Corte clásico
 - Contiene al menos un 70% de material reciclado y renovable
+- Bolsillos frontales
+- Cierre de cremallera y capucha ajustable con cordón
+- Corte clásico
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZP6QT1L{{</world>}}

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Costuras cómodas
 - Tejido suave y transpirable
+- Costuras cómodas
 - Ofrece comodidad y libertad de movimiento
 - Tiene detalles distintivos de la marca
 

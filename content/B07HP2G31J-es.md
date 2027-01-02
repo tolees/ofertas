@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Descubre todas las marcas de EMP!
 - Chaleco || Ajuste normal || Color intenso || Material duradero
+- Ajuste : Normal
 - Básicos, Festival
 - Chaleco con las siguientes características:
-- Ajuste : Normal
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07HP2G31J{{</world>}}

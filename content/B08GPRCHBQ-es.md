@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Material exterior: lona
 - Material interior: sintético
+- Material exterior: lona
 - Sole: goma
 - Cordones
 

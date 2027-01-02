@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bolsillos estándar con solapas adicionales en la parte trasera
-- Classic Heritage diseño
 - Cierre de botón y volar
 - Pantalón Chino pantalones de Dockers
+- Classic Heritage diseño
 - Pierna Slim Fit
+- Bolsillos estándar con solapas adicionales en la parte trasera
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00RE6K10W{{</world>}}

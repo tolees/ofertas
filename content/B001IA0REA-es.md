@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Fabricado con madera certificada fsc
 - Diseño de rayas blancas
 - Gama de 24 colores
 - Calidad alemana
-- Fabricado con madera certificada fsc
 - Forma hexagonal clásica
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

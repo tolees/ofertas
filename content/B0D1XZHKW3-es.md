@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- An original look
 - G-Star label at the back
 - 5 pockets
 - Provides comfort
-- An original look
 - Zip fly
 
 [🛒 Aquí!!!]({{< param buyurl >}})

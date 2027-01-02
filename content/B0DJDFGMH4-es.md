@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Talle: media
-- Bolsillos: bolsillos laterales
-- Material principal: felpa
-- Largo: normal
 - Corte: holgado
+- Bolsillos: bolsillos laterales
+- Talle: media
+- Largo: normal
+- Material principal: felpa
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DJDFGMH4{{</world>}}

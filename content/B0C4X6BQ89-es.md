@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Pantalones chinos
 - Corte ajustado
-- Cremallera
 - Composición: 64% viscosa, 31% poliéster, 5% elastano
+- Cremallera
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0C4X6BQ89{{</world>}}

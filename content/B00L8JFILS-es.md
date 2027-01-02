@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Álbum XL Acuarela 300 g/m², de calidad óptima para el estudiante
-- Este papel presenta un grano fino y es libre de ácido
 - Ideal para una amplia variedad de técnicas húmedas
 - Tamaño A4 (30 Hojas)
+- Este papel presenta un grano fino y es libre de ácido
 - Su formulación en superficie asegura una excelente capacidad de borrado en húmedo
+- Álbum XL Acuarela 300 g/m², de calidad óptima para el estudiante
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00L8JFILS{{</world>}}

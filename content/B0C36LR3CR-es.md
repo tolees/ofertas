@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- manga corta
-- Corte holgado
-- Composición: 100% algodón
 - Camiseta
+- manga corta
+- Composición: 100% algodón
+- Corte holgado
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C36LR3CR{{</world>}}

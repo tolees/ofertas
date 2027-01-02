@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Para uso diario
-- Sombrero de vestimento
 - Contiene detalles distintivos de la marca "Levis"
+- Sombrero de vestimento
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DHW55VMS{{</world>}}

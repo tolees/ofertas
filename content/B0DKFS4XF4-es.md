@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Corte en una característica mezclilla elástica lavada en auténtico gris medio
 - 93 % algodón, 5 % poliéster, 2 % elastano
+- Corte en una característica mezclilla elástica lavada en auténtico gris medio
 - Este ajuste fácil a través de los muslos y un recto en la pierna es un verdadero favorito de los clientes con detalles atemporales de cinco bolsillos
 
 [🛒 Comprar!!!]({{< param buyurl >}})

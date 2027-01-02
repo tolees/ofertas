@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tirantes ajustables de cincha de correas
 - Un compartimento principal
 - Poliéster reciclado 600 Denier
+- Tirantes ajustables de cincha de correas
 - Bolsillo delantero con cremallera
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

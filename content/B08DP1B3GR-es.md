@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Pie desmontable de acero inoxidable con cuchilla de acero inoxidable
-- Potencia de 500 vatios y 12.000 rpm, color negro mate y acabado cepillado
 - Vaso de 700 ml, recipiente para picar de 500 ml y varillas batidoras
+- Potencia de 500 vatios y 12.000 rpm, color negro mate y acabado cepillado
 - Piezas aptas para el lavavajillas
 - Dos velocidades para mayor versatilidad
 

@@ -28,15 +28,15 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre : Cierre de cremallera
-- Artículo : Abrigo de lana
-- Bolsillos : Bolsillos delanteros
-- Manga : Manga larga
 - Largo/talla : Corto
+- Bolsillos : Bolsillos delanteros
 - Cuello : Cuello levantado
-- Acolchado : Acolchado de plumón de fibra sintética para una mayor sensación de suavidad y calidez
+- Cierre : Cierre de cremallera
 - Funcionalidad : Resistente al viento
+- Artículo : Abrigo de lana
+- Manga : Manga larga
 - Forro : Forro de poliéster para mayor comodidad
+- Acolchado : Acolchado de plumón de fibra sintética para una mayor sensación de suavidad y calidez
 - Puños : Puños con ribetes elásticos
 
 [🛒 Visítala!!!]({{< param buyurl >}})

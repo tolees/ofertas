@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Tiene detalles distintivos de la marca
-- Cintura elástica ajustable con cordón
-- Ofrece comodidad y libertad de movimiento
 - Pantalones largos deportivos
+- Ofrece comodidad y libertad de movimiento
+- Cintura elástica ajustable con cordón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00LQUU706{{</world>}}

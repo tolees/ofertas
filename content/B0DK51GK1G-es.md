@@ -30,10 +30,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Horma clásica
 - Empeine de piel sintética y ante
-- Clásica puntera con forma de T
-- Suela de goma
-- Forro textil
 - Cierre de cordones
+- Suela de goma
+- Clásica puntera con forma de T
+- Forro textil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DK51GK1G{{</world>}}

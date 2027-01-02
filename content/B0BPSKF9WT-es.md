@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Largo hasta el tobillo
 - Refuerzo en el arco plantar
-- Seis pares por paquete
 - Costuras anatómicas en la puntera
+- Largo hasta el tobillo
+- Seis pares por paquete
 - Amortiguación en la planta, el talón y la puntera
 
 [🛒 Comprar!!!]({{< param buyurl >}})

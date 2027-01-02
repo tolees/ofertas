@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Material exterior: Ante
-- Material de la suela: EVA
 - Cierre: Sin Cordones
+- Material de la suela: EVA
+- Material exterior: Ante
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00C5NGA86{{</world>}}

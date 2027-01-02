@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Carrete de bobinado
 - Para instalar en la pared
+- Carrete de bobinado
 - Carrete para manguera
 
 [🛒 Visítala!!!]({{< param buyurl >}})

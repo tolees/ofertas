@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Deportiva cómoda y amortiguada
 - Realza los looks informales de la temporada cálida
+- Deportiva cómoda y amortiguada
 - Suave y ligera
 
 [🛒 Comprar!!!]({{< param buyurl >}})

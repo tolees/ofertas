@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'adidas Unisex adulto Linear Crew Cushioned Socks 3 Pairs Medium Grey Heather / White / Black 42-45'
-date: 2026-06-04 19:53:45
-image: 'https://m.media-amazon.com/images/I/31Q9GsnI7wL._SL500_._SL400_.jpg'
+title: 'adidas Unisex adulto Linear Crew Cushioned 3 Pair Pack Socks Medium Grey Heather/White/Black 42-45'
+date: 2027-01-01 14:34:59
+image: 'https://m.media-amazon.com/images/I/31LH56MAdvL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B0BP8B9NM2-es adidas Unisex adulto Linear Crew Cushioned Socks 3 Pairs...'
+slug: 'B0BP8B9NM2-es adidas Unisex adulto Linear Crew Cushioned 3 Pair Pack...'
 sku: 'B0BP8B9NM2-es'
 tags: [ '🇪🇸', ]
-actualPrice: 6.49 EUR
+actualPrice: 5.99 EUR
 currency: EUR
-price: 6.49
+price: 5.99
 comparePrice: 10.0 EUR
-prodname: 'adidas Unisex adulto Linear Crew Cushioned Socks 3 Pairs Medium Grey Heather / White / Black 42-45'
+prodname: 'adidas Unisex adulto Linear Crew Cushioned 3 Pair Pack Socks Medium Grey Heather/White/Black 42-45'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BP8B9NM2/?tag=tolees-21'
-descuento: '35.10'
-average: '6.49'
+descuento: '40.10'
+average: '6.3233333333333341'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
@@ -28,11 +28,6 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- 75% algodón / 22% poliéster reciclado / 2% elastán / 1% nailon reciclado
-- Tres pares por paquete
-- Amortiguación en la puntera y el talón
-- Largo clásico
-- Puños de canalé
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BP8B9NM2{{</world>}}

@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Suela de goma
+- Cierre de cordones
+- Horma clásica
 - Empeine sintético
 - El empeine contiene al menos un 50% de material reciclado
-- Cierre de cordones
 - Forro sintético
-- Horma clásica
-- Suela de goma
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CDQBKYXP{{</world>}}

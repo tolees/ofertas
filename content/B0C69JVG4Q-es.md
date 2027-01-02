@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Material exterior: piel
-- Material interior: sintético
-- Forma del tacón: plano
 - Cierre: cordones
+- Forma del tacón: plano
+- Material interior: sintético
 - Suela: goma
 
 [🛒 Comprar!!!]({{< param buyurl >}})

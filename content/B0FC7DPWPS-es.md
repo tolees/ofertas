@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Puños ajustables.
-- Plegable en el bolsillo de la mano.
 - Omni-Tech impermeable/transpirable con costuras totalmente selladas.
-- Bolsillos con cremallera.
+- Plegable en el bolsillo de la mano.
 - Dobladillo ajustable con cordón.
+- Puños ajustables.
+- Bolsillos con cremallera.
 - Capucha ajustable integrada.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Rib 1 x 1 con collar
 - Cuello:
-- Tela de algodón orgánico [160 g/m2]
 - Chest embroidery
+- Tela de algodón orgánico [160 g/m2]
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DPG49WNR{{</world>}}

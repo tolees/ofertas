@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cierre de cordones
 - Horma clásica
-- Suela de goma; forro textil
 - Plantilla ligera de EVA Adibouncy
 - Parte superior de piel lisa
+- Cierre de cordones
+- Suela de goma; forro textil
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07S8SY4MX{{</world>}}

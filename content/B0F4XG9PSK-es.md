@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Corte clásico
-- Mallas interiores
-- Cintura elástica con cordón
 - Tecnología CLIMA365
-- Tejido ripstop con inserciones de malla
-- 100% poliéster (100% reciclado)
+- Corte clásico
 - Bolsillos laterales con cremallera
+- Tejido ripstop con inserciones de malla
+- Cintura elástica con cordón
+- 100% poliéster (100% reciclado)
+- Mallas interiores
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F4XG9PSK{{</world>}}

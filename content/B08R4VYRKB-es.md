@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'NYX Professional Makeup Ultimate Shadow Palette 40 Sombras de Ojos Utopia | 40 Sombras Cremosas Tonos Súper Saturados Acabados Mate y Metálico Fáciles de Aplicar Looks Infinitos Ultimate Utopia'
-date: 2026-12-26 11:13:10
+date: 2027-01-01 12:52:38
 image: 'https://m.media-amazon.com/images/I/41IEyKVMYxL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08R4VYRKB/?tag=tolees-21'
 descuento: '36.52'
-average: '27.738695652174009'
+average: '27.54840000000009'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

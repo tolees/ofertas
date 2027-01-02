@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Los refrescos con sabores La Casera contienen cero azúcares añadidos
-- El refresco con gas de naranja ideal para cualquier ocasión
-- Bebida ideal para tomar con mucho hielo y una rodaja de limón
-- Refresco con gas de naranja con cero azúcares añadidos
 - Sabor naranja. Una bebida refrescante que combina bien con comidas
+- Bebida ideal para tomar con mucho hielo y una rodaja de limón
+- Los refrescos con sabores La Casera contienen cero azúcares añadidos
+- Refresco con gas de naranja con cero azúcares añadidos
+- El refresco con gas de naranja ideal para cualquier ocasión
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FZLGZFB9{{</world>}}

@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Ajuste: corte normal
+- Cuello: cuello de solapa
 - Forro de poliéster para un uso cómodo
 - Bolsillos: bolsillos delanteros
-- Cuello: cuello de solapa
 - Blazer
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

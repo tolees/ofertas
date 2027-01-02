@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Correa de cintura ajustable
 - Repelente al agua
-- Logotipo redondo de Kipling
 - Compartimento principal con cremallera
 - Llavero con forma de mono de Kipling
+- Logotipo redondo de Kipling
+- Correa de cintura ajustable
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08THP9X4D{{</world>}}

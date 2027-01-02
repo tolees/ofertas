@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Vela costera protección total cintura
-- Construcción de 2 capas: costura completamente sellada
 - Helly Tech Performance fabric - WATERPROOF, windproof and Breathable
+- Construcción de 2 capas: costura completamente sellada
 - Tejido Helly Tech Performance: impermeable, resistente al viento y transpirable
 - Waterproof, windproof and Breathable
+- Vela costera protección total cintura
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B082FP14LZ{{</world>}}

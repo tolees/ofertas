@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- An original look
 - Back welt pockets
+- An original look
 - Side pockets
 - Provides comfort
 - Zip & button closure

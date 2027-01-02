@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello redondo de canalé con pieza triangular insertada
-- Proporciona comodidad
-- Puños acanalados, bajo redondeado
 - Paneles laterales y cintura acanalados
+- Cuello redondo de canalé con pieza triangular insertada
+- Puños acanalados, bajo redondeado
+- Proporciona comodidad
 - Bordado de G-STAR en el pecho
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

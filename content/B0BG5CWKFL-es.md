@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bordado GANT gráfico en el pecho
 - Corte normal
+- Bordado GANT gráfico en el pecho
 - Cuello con cierre de cremallera
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Esmalte de uñas resistente a roturas
-- Acabado brillante y uniforme
-- Aplicación fácil
 - Tono marrón oscuro
+- Aplicación fácil
 - Utiliza tu tono favorito con el Base Coat y Top Coat OPI Nail Lacquer
+- Acabado brillante y uniforme
 - Resultados profesionales
+- Esmalte de uñas resistente a roturas
 - Manicura con hasta 7 días de duración
 
 [🛒 Visítala!!!]({{< param buyurl >}})

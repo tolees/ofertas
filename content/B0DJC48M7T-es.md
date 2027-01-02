@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Puntera redondeada
 - Detalles de la marca Puma
+- Puntera redondeada
 - Ofrece comodidad
 
 [🛒 Visítala!!!]({{< param buyurl >}})

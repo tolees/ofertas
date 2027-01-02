@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Chaqueta y pantalón: Bolsillos frontales
-- Corte clásico con talle medio
 - 100% poliéster (reciclado)
 - Cierre de cremallera y cuello alzado
+- Corte clásico con talle medio
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CZPMWFXN{{</world>}}

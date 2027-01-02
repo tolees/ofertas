@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Provides comfort
-- Button closure
-- A comfortable fit
 - Chest pockets
+- Provides comfort
 - An original look
+- A comfortable fit
+- Button closure
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0C2ZRRT69{{</world>}}

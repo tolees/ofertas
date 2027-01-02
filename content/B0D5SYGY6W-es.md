@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tecnología Natural Rocker
 - Amortiguación ultraligera
+- Tecnología Natural Rocker
 - Máxima amortiguación:
 - Plantilla Air Cooled Goga Mat
 - Zancada suave

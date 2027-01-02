@@ -28,15 +28,15 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Casual
-- Tecnología Dri-Fit
-- Ajuste regular
-- Cierre: Ponerse
-- Manga larga
-- Capucha con cordón
-- Lavar a máquina
-- Ofrece comodidad y libertad de movimiento
 - 82% Algodón, 18% Poliéster
+- Manga larga
+- Tecnología Dri-Fit
+- Casual
+- Lavar a máquina
+- Ajuste regular
+- Capucha con cordón
+- Ofrece comodidad y libertad de movimiento
+- Cierre: Ponerse
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B08QZ7QV1F{{</world>}}

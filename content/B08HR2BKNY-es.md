@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Material Ripstop de alta calidad, forro interior de malla
+- Manga larga
+- Lavado a máquina
+- Chaqueta
 - Cierre: Cremallera
 - Capucha con cordón, mangas con puños
-- Lavado a máquina
-- Manga larga
-- Chaqueta
-- Material Ripstop de alta calidad, forro interior de malla
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08HR2BKNY{{</world>}}

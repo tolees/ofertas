@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Corte: corte muy ceñido
+- Resistente al cloro
 - Protección solar: Protección solar UPF 50
 - Tejido:Tejido resistente al agua fabricado con hilo reciclado
-- Resistente al cloro
 - Absorbe la humedad
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Jersey de manga larga
 - Adecuado para múltiples ocasiones
 - Tiene detalles distintivos de la marca
+- Jersey de manga larga
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F4QNQZWZ{{</world>}}

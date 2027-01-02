@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cintura : Tiro bajo
-- Modo de vida : Tradicional
-- Artículo : Pantalones chinos
-- Corte : Corte slim
-- Bolsillos : Bolsillos traseros, Bolsillos delanteros
-- Detalles de la pierna : Dobladillos arremangados
 - Cierre : Bragueta con cremallera
+- Modo de vida : Tradicional
+- Corte : Corte slim
+- Artículo : Pantalones chinos
+- Bolsillos : Bolsillos traseros, Bolsillos delanteros
+- Cintura : Tiro bajo
+- Detalles de la pierna : Dobladillos arremangados
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CL7GRC5Q{{</world>}}

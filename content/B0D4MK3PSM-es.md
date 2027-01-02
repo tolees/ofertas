@@ -29,11 +29,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Forro textil
-- Suela de goma
-- Cierre de cordones
 - Suela con plataforma
+- Cierre de cordones
 - Horma clásica
 - Plantilla de EVA
+- Suela de goma
 - Empeine sintético
 
 [🛒 Aquí!!!]({{< param buyurl >}})

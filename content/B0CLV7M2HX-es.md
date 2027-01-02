@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cuello de botón hacia abajo
+- Longitud estándar
 - Puños redondeados
 - Ajuste normal
-- Longitud estándar
+- Cuello de botón hacia abajo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CLV7M2HX{{</world>}}

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Mangas cortas: pantalones cortos
 - Impresión suave a mano frontal y trasera
 - Etiqueta de bandera lateral
+- Mangas cortas: pantalones cortos
 - Marca: Pantalla suave y trasera
 
 [🛒 Comprar!!!]({{< param buyurl >}})

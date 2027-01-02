@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cómodo
 - Clásico
 - Cuello redondo y serigrafía estampada en el pecho
 - Corte normal
+- Cómodo
 - Camiseta Para hombre
 
 [🛒 Aquí!!!]({{< param buyurl >}})

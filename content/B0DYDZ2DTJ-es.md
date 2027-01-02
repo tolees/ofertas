@@ -28,13 +28,13 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cárdigan manga larga cuello de solapa
-- Manga larga
-- Apliques solapas con un botón en el pecho
 - Punto aterciopelado
+- Apliques solapas con un botón en el pecho
+- Cárdigan manga larga cuello de solapa
 - Punto fino
-- Cierre de cremallera en la parte delantera
 - Cuello de solapa
+- Cierre de cremallera en la parte delantera
+- Manga larga
 - Corte recto y corto
 
 [🛒 Visítala!!!]({{< param buyurl >}})

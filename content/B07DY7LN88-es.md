@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- __Parte superior: __ Correas de plástico trenzadas
 - __Plantilla: __ Plantilla de EVA suave con letras Roxy grabadas
+- __Parte superior: __ Correas de plástico trenzadas
 - __Suela: __ Suela TPR con detalles ROXY
 
 [🛒 Aquí!!!]({{< param buyurl >}})

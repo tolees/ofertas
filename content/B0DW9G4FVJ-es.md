@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Estampado Arty
-- Desigual
+- Fit: Slim
 - Cuello: Redondo
 - Manga: Corta
-- Fit: Slim
+- Desigual
 - Largo; Midi
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Conservar en un lugar fresco y seco
 - País de origen: España
+- Conservar en un lugar fresco y seco
 - Grasa láctea, leche
 - Azúcar, cacao, jarabe de glucosa, manteca de cacao, grasa láctea, leche desnatada en polvo, suero de leche en polvo, aroma natural de naranja, estabilizante, emulgente, sal
 

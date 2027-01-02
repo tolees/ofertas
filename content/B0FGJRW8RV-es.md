@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Color: Gris oscuro
 - Colección primavera-verano
 - Hecho en: China
 - Sudadera de la colección mujer
+- Color: Gris oscuro
 - 100 % algodón
 
 [🛒 Aquí!!!]({{< param buyurl >}})

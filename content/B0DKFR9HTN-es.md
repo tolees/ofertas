@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Camiseta regular de manga corta
-- Camiseta individual con estampado frontal
 - 100% algodón
+- Camiseta individual con estampado frontal
+- Camiseta regular de manga corta
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DKFR9HTN{{</world>}}

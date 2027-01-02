@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Gama de tonos: desde los neutros a los brillantes y desde los claros a los profundos
 - Paleta de ojos, con 8 tonos
 - Aplicador de doble punta
-- Gama de tonos: desde los neutros a los brillantes y desde los claros a los profundos
 - 4 acabados y infinitos looks
 - Nueva fórmula suave y cremosa
 

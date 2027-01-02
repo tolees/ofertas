@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Modo de vida : Playa, Fiesta
 - Artículo : Camisa
-- Corte : Corte relaxed
 - Manga : Manga corta
+- Corte : Corte relaxed
+- Modo de vida : Playa, Fiesta
 - Cuello : Cuello cubano
 - Cierre : Cierre de botones
 

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Caucho
-- Tanga
 - Adjuntar
+- Caucho
 - Sintético
+- Tanga
 - Punta redonda
 
 [🛒 Comprar!!!]({{< param buyurl >}})

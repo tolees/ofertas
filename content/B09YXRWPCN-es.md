@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Franja característica de PUMA en los lados medial y lateral
+- Logotipo de PUMA Cat en el talón
 - Entresuela de goma
 - Suela de goma
 - Superior de cuero
-- Logotipo de PUMA Cat en el talón
-- Franja característica de PUMA en los lados medial y lateral
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09YXRWPCN{{</world>}}

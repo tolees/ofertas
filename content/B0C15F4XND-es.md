@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Espuma viscoelástica
 - Peso ligero
 - Detalle del logotipo
+- Espuma viscoelástica
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0C15F4XND{{</world>}}

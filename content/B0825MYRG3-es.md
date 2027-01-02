@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cómodo
-- Camiseta Para hombre
-- Cuello redondo y serigrafía en parte delantera
 - Clásico
+- Cómodo
+- Cuello redondo y serigrafía en parte delantera
+- Camiseta Para hombre
 - Corte normal
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Bajo recto con borde acanalado
 - Etiqueta de G-Star Originals tejida en el borde inferior
-- Cuello redondo acanalado
 - Diseño de rayas tejido
 - Manga larga y puños acanalados
-- Bajo recto con borde acanalado
+- Cuello redondo acanalado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CB1XLXBM{{</world>}}

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Características Adicionales: Dos bolsillos para las manos, bolsillo en el muslo y bolsillo trasero con cremallera
 - Logotipo Icónico: Con el logotipo de The North Face en la parte delantera y trasera
 - Never Stop Exploring: Todos los productos The North Face están diseñados para la intemperie, con el foco puesto en la calidad y en el estilo
+- Características Adicionales: Dos bolsillos para las manos, bolsillo en el muslo y bolsillo trasero con cremallera
 - Fácil de Llevar, Fácil de Cuidar: Solo tienes que meterlo en la lavadora con colores similares
 - Un Esencial del Senderismo: Estos pantalones cortos Resolve tienen toda la elasticidad que necesitas para superar laderas rocosas
 

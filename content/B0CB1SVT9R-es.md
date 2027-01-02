@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Parte superior de malla diseñada con cordones frontales
+- Lavable a máquina
+- Suela de tracción súper flexible
 - Entresuela Flex Lite que absorbe los golpes
 - Tacón de 1,27 cm
-- Suela de tracción súper flexible
-- Lavable a máquina
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CB1SVT9R{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'PHILIPS HF3519/01 Despertador de luz con simulación del amanecer Radio FM y lámpara de lectura 5 sonidos naturales Alarma diferida Blanco'
-date: 2026-12-31 11:38:59
+date: 2027-01-01 14:42:24
 image: 'https://m.media-amazon.com/images/I/41fvxxEa7VL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08FHXWZPR/?tag=tolees-21'
 descuento: '41.18'
-average: '108.82333333333332'
+average: '107.56142857142856'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

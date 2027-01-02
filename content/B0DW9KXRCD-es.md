@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cuello: Redondo
-- Fit: Regular
-- Aplique de logo deshilachado
 - Desigual
-- Manga: Corta
 - Color: Liso
+- Aplique de logo deshilachado
+- Fit: Regular
+- Cuello: Redondo
+- Manga: Corta
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DW9KXRCD{{</world>}}

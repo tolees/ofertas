@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LAUNCH Creader E1 Escáner OBD2 Coche máquina Diagnosis Motor EOBD 12V | Lector códigos Error Datos en Vivo Cuadro congelado botón I/M ITV Voltaje batería Pantalla 1 77" menú español sin App'
-date: 2026-12-27 14:23:30
+date: 2027-01-01 12:14:21
 image: 'https://m.media-amazon.com/images/I/41NBvL0mBmL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

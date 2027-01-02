@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'WOLTU 2 Pcs Estantes Flotantes 120cm Blanco Estantería de Pared | MDF Baldas de Madera Colgante Ahorra Espacio Fotos y Organizador para Salón Cocina Baño Oficina'
-date: 2026-12-31 07:49:39
+date: 2027-01-01 14:25:42
 image: 'https://m.media-amazon.com/images/I/31eU8fS3TEL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

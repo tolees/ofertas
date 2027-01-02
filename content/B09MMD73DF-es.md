@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Artículos entregados: 1x Helly Hansen Unisex Sombrero Roam,STD,Azul marino
 - Exterior: 100% poliéster
 - La gorra Roam es óptima para las largas horas que pasas al aire libre; con su ala ancha y su tejido de secado rápido, te ofrece protección frente al sol
+- Artículos entregados: 1x Helly Hansen Unisex Sombrero Roam,STD,Azul marino
 - Un sombrero ajustable de ala ancha óptimo para cualquier aventura
 
 [🛒 Aquí!!!]({{< param buyurl >}})

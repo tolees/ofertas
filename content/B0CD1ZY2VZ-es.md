@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Suela de caucho
 - Plantilla Softlight
 - Interior libre de cromo
+- Suela de caucho
 - Forro de microfibra
 - Cierre de hebilla
 

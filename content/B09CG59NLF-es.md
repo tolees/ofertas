@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bolsillo estilo canguro.
-- Forro polar de punto otomano.
 - Tela de forro polar suave Skech-Sweats.
+- Forro polar de punto otomano.
+- Bolsillo estilo canguro.
 - Fabricada con 70 % de poliéster reciclado.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Las lentes combinan con los colores de la montura.
 - Diseñado con acetato sensible a los rayos UV, el color cambia cuando se expone a la luz ultravioleta.
-- La montura RXable permite la adaptación de lentes graduadas.
-- La sofisticada forma cat-eye proporciona un look femenino y distintivo
+- Las lentes combinan con los colores de la montura.
 - Este modelo es M
+- La sofisticada forma cat-eye proporciona un look femenino y distintivo
+- La montura RXable permite la adaptación de lentes graduadas.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DR34WBKS{{</world>}}

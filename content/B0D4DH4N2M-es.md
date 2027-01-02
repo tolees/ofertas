@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cierre adaptable
 - Luces con botón de encendido/apagado
+- Cierre adaptable
 - Tenis iluminados con correa y suela técnica
 
 [🛒 Visítala!!!]({{< param buyurl >}})

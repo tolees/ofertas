@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Material que capilariza el sudor y se seca rápidamente
-- La tela principal contiene al menos un 30% de poliéster reciclado, excluyendo los adornos y adornos
 - Tejido principal que contiene, al menos, un 30 % de poliéster reciclado, sin incluir ribetes ni adornos
+- La tela principal contiene al menos un 30% de poliéster reciclado, excluyendo los adornos y adornos
 - Tejido UA Tech de secado rápido, ultrasuave y de tacto más natural
 - Cuello de pico
 

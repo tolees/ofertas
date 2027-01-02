@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Luffy
-- Shonen
-- One Piece
 - Zoro
+- One Piece
+- Shonen
 - Manga
 
 [🛒 Visítala!!!]({{< param buyurl >}})

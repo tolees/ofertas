@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tobillo y lengüeta acolchados
 - Puntera reforzada
 - Cierre con cordones
+- Tobillo y lengüeta acolchados
 - Con detalles distintivos de la marca
 - Parte superior en ante y nailon
 

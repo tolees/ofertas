@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Bolsillos laterales abiertos
-- Pantalones cortos de la marca Under Armour
 - Material que capilariza el sudor y se seca rápidamente
 - Con cintura elástica
+- Bolsillos laterales abiertos
+- Pantalones cortos de la marca Under Armour
 - Con el logotipo de la marca visible en el lateral
 
 [🛒 Visítala!!!]({{< param buyurl >}})

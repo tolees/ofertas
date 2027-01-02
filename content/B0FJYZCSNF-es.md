@@ -1,8 +1,8 @@
 ---
 layout: post
 title: 'Cuisinart® Chef’s Classic™ batería de cocina 11 piezas | Inducción | Base de aluminio | Mangos Cool Grip™ | Medición integrada | Lavavajillas | Acero inoxidable'
-date: 2026-12-09 20:16:43
-image: 'https://m.media-amazon.com/images/I/51pNiv55DNL._SL500_._SL400_.jpg'
+date: 2027-01-01 13:05:18
+image: 'https://m.media-amazon.com/images/I/41KC7N5sEqL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FJYZCSNF/?tag=tolees-21'
 descuento: '56.02'
-average: '113.23333333333333'
+average: '112.39999999999999'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

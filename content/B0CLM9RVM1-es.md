@@ -28,15 +28,15 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Instrucciones de cuidado: lavable a máquina
 - Ajuste relajado en muslos y rodillas
 - Ajuste: recto relajado
-- Jean; pantalones; largo
 - Composición: 67% algodón, 32% lyocell, 1% elastano
+- Instrucciones de cuidado: lavable a máquina
 - Apertura regular de la pierna
 - Cierre: cremallera y botón
 - Costuras doradas
 - Número de modelo: L70W
+- Jean; pantalones; largo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CLM9RVM1{{</world>}}

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- La siguiente información se aplica a cada unidad del paquete
-- De la marca Proraso
-- Con Eucalipto y Mentol
 - Hidratante y Tonificante
+- Con Eucalipto y Mentol
+- De la marca Proraso
+- La siguiente información se aplica a cada unidad del paquete
 - Ingredientes naturales
 
 [🛒 Aquí!!!]({{< param buyurl >}})

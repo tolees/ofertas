@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Camisa manga corta
 - corte ajustado
+- Camisa manga corta
 - Tecnología Dri-Fit
 
 [🛒 Comprar!!!]({{< param buyurl >}})

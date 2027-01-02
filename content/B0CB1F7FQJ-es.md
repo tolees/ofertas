@@ -28,15 +28,15 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Ropa EarthWash
-- Tipo de estiramiento: elasticidad media
 - Ajuste: Bootfit
 - Una pierna estrecha desde el muslo hasta la rodilla
-- Composición: 80% algodón, 18% poliéster, 2% elastano
 - Número de modelo: W28BJX386
+- Composición: 80% algodón, 18% poliéster, 2% elastano
+- Tipo de estiramiento: elasticidad media
 - Jeans Pantalones Largos
-- Instrucciones de cuidado: lavable a máquina
+- Ropa EarthWash
 - Tobillo clásico Bootcut
+- Instrucciones de cuidado: lavable a máquina
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CB1F7FQJ{{</world>}}

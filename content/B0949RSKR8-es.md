@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Bolsillos: bolsillo amplio
-- Tejido: Tejido de mezcla de algodón y poliéster [280 g / m2]
-- Corte: corte normal, clásico, cómodo
 - tejido interior: cuerpo con tejido interior de punto jersey
 - Serigrafía en parte delantera
+- Corte: corte normal, clásico, cómodo
+- Tejido: Tejido de mezcla de algodón y poliéster [280 g / m2]
+- Bolsillos: bolsillo amplio
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0949RSKR8{{</world>}}

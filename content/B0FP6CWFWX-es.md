@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Las patillas de goma están realzadas con perfiles de color con el logotipo del cocodrilo tono sobre tono.
 - Ajuste global L con montura RXable que permite la aplicación de lentes graduadas.
-- La combinación de bio inj-g820 y goma inyectada ofrece comodidad y flexibilidad.
 - Las lentes de color añaden un toque contemporáneo y elegante.
+- La combinación de bio inj-g820 y goma inyectada ofrece comodidad y flexibilidad.
 - Este modelo para hombre presenta una forma rectangular para un uso práctico y cómodo.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

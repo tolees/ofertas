@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Corte : Vaqueros ajustados con talla media, muslo fino, rodilla fina, apertura ajustada en la pierna
-- Klavado/acabado : Lavado a la piedra para un acabado desgastado y desteñido
-- Cintura : Tiro bajo
-- Modo de vida : Tradicional
 - Bolsillos : Bolsillos traseros, Bolsillo relojero, Bolsillos delanteros
-- Cierre : Bragueta con cremallera
+- Cintura : Tiro bajo
+- Klavado/acabado : Lavado a la piedra para un acabado desgastado y desteñido
 - Artículo : Jeans de corte slim
+- Cierre : Bragueta con cremallera
+- Modo de vida : Tradicional
+- Corte : Vaqueros ajustados con talla media, muslo fino, rodilla fina, apertura ajustada en la pierna
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DKK5QSG9{{</world>}}

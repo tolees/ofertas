@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Parte superior de nobuk sintético
-- Cierre de cordones
-- Forro textil
-- Mediasuela de aspecto vulcanizado
 - Horma clásica
+- Mediasuela de aspecto vulcanizado
+- Forro textil
+- Cierre de cordones
+- Parte superior de nobuk sintético
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CKY2BV3N{{</world>}}

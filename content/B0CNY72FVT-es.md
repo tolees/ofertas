@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Talla: 30 EU
 - Tipo de producto: ZAPATOS
-- Color: negro
-- Skechers UNO LITE-METALLIC MO Negro 30
 - Marca: Skechers
+- Skechers UNO LITE-METALLIC MO Negro 30
+- Color: negro
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CNY72FVT{{</world>}}

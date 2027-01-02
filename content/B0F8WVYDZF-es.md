@@ -28,15 +28,15 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Material: 95% algodón orgánico, 5% elastano
-- Características: Tirantes ajustables, logotipo distintivo, tejido elástico.
-- Conjunto de dos camisolas en colores contrastantes.
-- Tejido elástico cómodo con mezcla de algodón orgánico
-- Ideal para usar en capas o solo.
 - Silueta delgada y minimalista
-- Color: Crema Cannoli-Negro
-- Correas ajustables para un ajuste personalizado
 - Delicado bordado del logotipo de la firma en el pecho.
+- Conjunto de dos camisolas en colores contrastantes.
+- Características: Tirantes ajustables, logotipo distintivo, tejido elástico.
+- Material: 95% algodón orgánico, 5% elastano
+- Tejido elástico cómodo con mezcla de algodón orgánico
+- Correas ajustables para un ajuste personalizado
+- Ideal para usar en capas o solo.
+- Color: Crema Cannoli-Negro
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F8WVYDZF{{</world>}}

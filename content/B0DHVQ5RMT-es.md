@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Puntera Adituff
+- Mediasuela ligera
+- Horma clásica
 - Empeine textil y sintético
 - Amortiguación Lightstrike
-- Mediasuela ligera
-- Puntera Adituff
 - Suela Adiwear
-- Horma clásica
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DHVQ5RMT{{</world>}}

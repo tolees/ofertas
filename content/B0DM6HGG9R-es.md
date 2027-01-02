@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- 100% Poliéster
 - Hombres - Camiseta de running
+- 100% Poliéster
 - Running
 
 [🛒 Comprar!!!]({{< param buyurl >}})

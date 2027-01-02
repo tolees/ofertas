@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Puños elásticos
 - Cintura media
 - Moderno bañador de Jack & Jones
+- Puños elásticos
 - Calidad de fácil cuidado con poliéster reciclado
 
 [🛒 Visítala!!!]({{< param buyurl >}})

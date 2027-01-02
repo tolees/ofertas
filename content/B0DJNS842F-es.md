@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Producto para el cuidado del cabello
-- Marca: Fructis
-- El producto es fabricado con ingredientes de calidad
 - La siguiente información se aplica a cada unidad del paquete
+- El producto es fabricado con ingredientes de calidad
 - Apto para el uso diario
+- Marca: Fructis
+- Producto para el cuidado del cabello
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DJNS842F{{</world>}}

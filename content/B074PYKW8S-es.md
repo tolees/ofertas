@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Consumo energético muy bajo; ahorra al menos el 80%
-- Tira multicolor controlable
 - Iluminación LED controlable de encendido instantáneo
+- Tira multicolor controlable
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B074PYKW8S{{</world>}}

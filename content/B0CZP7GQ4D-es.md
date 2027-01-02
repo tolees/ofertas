@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bolsillos tipo canguro
-- Contiene al menos un 70% de material reciclado y renovable
-- Puños y dobladillo de canalé
-- Cierre de cremallera y capucha ajustable con cordón
 - 55% algodón / 36% poliéster (reciclado) / 9% viscosa
+- Bolsillos tipo canguro
 - Hombros con la costura caída
+- Cierre de cremallera y capucha ajustable con cordón
 - Dobladillo trasero ligeramente más corto
 - Corte clásico
+- Puños y dobladillo de canalé
+- Contiene al menos un 70% de material reciclado y renovable
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZP7GQ4D{{</world>}}

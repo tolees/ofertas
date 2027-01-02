@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Duraderos y robustos
 - Accesorio de DeWalt
+- Duraderos y robustos
 - Diseñados para los profesionales y las altas demandas
 
 [🛒 Comprar!!!]({{< param buyurl >}})

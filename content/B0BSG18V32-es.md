@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- 3 postales
 - Una carta del mono Wu
 - Una funda especial
+- 3 postales
 - La edición incluye:
 
 [🛒 Visítala!!!]({{< param buyurl >}})

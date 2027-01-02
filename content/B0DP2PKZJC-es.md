@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Detalles buscados
 - Máximo confort
+- Detalles buscados
 - Ergonómico
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Material exterior: sintético
-- Cuero: Cuero
 - Forma del talón: plano
-- Talla del zapato: Medium
-- Material interior: piel
 - Cierre: goma
+- Material interior: piel
+- Cuero: Cuero
+- Material exterior: sintético
+- Talla del zapato: Medium
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B09QLJ378N{{</world>}}

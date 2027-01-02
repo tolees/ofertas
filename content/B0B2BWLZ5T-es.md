@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Prenda confeccionada con TENCEL Lyocell, una fibra suave que se obtiene de madera de origen sostenible
 - Diseñados para lucir piernas
 - Este producto es original Levis
-- Prenda confeccionada con TENCEL Lyocell, una fibra suave que se obtiene de madera de origen sostenible
 - Una silueta bootcut clásica que alarga la pierna
 - Corte ajustado en la cadera y los muslos y tiro alto que te mantiene bien
 

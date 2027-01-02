@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- PEPE JEANS JACKO INDUSTRY GREY Men S
 - Estilo único: destaca con el logotipo frontal impreso de pigmentos en el pecho; este llamativo detalle añade un toque moderno y elegante al diseño clásico de la camiseta, por lo que es una pieza versátil que eleva sin esfuerzo tu armario casual
+- PEPE JEANS JACKO INDUSTRY GREY Men S
 - Esencial versátil: perfecta para cualquier ocasión, esta camiseta es un básico imprescindible en tu armario; su ajuste regular y construcción de alta calidad garantizan un uso favorecedor y duradero, ya sea combinada con jeans para un aspecto relajado o debajo de una chaqueta para mayor estilo
 
 [🛒 Visítala!!!]({{< param buyurl >}})

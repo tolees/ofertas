@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Corte holgado
 - SS RELAXED Fit WESTERN
 - Con bolsillos de estilo occidental
 - Este producto es original Levis
-- Corte holgado
 - Una camisa clásica con aspecto occidental
 
 [🛒 Aquí!!!]({{< param buyurl >}})

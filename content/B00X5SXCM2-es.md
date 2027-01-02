@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - CARACTERÍSTICAS: Entradas pretroqueladas para facilitar la instalación de tubos rígidos y de canal eléctrico.
-- ESTANQUEIDAD IP40: Este producto es perfecto para instalaciones en las que debemos garantizar grados elevados de protección al agua.
-- RECOMENDACIONES: Si no supiesen instalarlo, aconsejamos que contacten con un electricista certificado
 - ESPECIFICACIONES: Armario Nuova superficie | Estanqueidad IP40 | 18 elementos | 195x350x100 mm | Blanco
+- RECOMENDACIONES: Si no supiesen instalarlo, aconsejamos que contacten con un electricista certificado
+- ESTANQUEIDAD IP40: Este producto es perfecto para instalaciones en las que debemos garantizar grados elevados de protección al agua.
 - COLECCIÓN NUOVA: La gama de armarios de empotrar y superficie IP40 Nuova está formada por seis modelos de 4 a 36 módulos con opción puerta opaca y puerta transparente.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

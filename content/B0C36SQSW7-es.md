@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cintura con trabillas para cinturón
 - Tejido de sarga con elástico
+- Cintura con trabillas para cinturón
 - Bolsillos laterales y bolsillo ribeteado en la parte trasera
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Elástico adicional
 - Cinco bolsillos
+- Elástico adicional
 - Vaqueros de corte holgado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

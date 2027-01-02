@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Compatible con filtros de 67mm
-- Para cámaras con sensor Full Frame como APS-C
 - Enfoque manual
-- Con revestimiento UMC anti-reflectante
+- Para cámaras con sensor Full Frame como APS-C
 - Montura para Nikon AE
+- Con revestimiento UMC anti-reflectante
 - Incluye parasol extraíble
+- Compatible con filtros de 67mm
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B00WZ2ZQLE{{</world>}}

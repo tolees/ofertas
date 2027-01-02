@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Moulinex Easy Fry XL Surface Freidora de aire 2200W Doble resistencia | Cocción Uniforme Cesta Ancha 10 Programas Automáticos Diseño Compacto Ventana de Visualización Incluye pinzas AL40OM'
-date: 2026-12-29 16:00:32
+date: 2027-01-01 08:55:51
 image: 'https://m.media-amazon.com/images/I/41iYBy743EL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FX5217CY/?tag=tolees-21'
 descuento: '37.50'
-average: '105.29538461538446'
+average: '104.91642857142843'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

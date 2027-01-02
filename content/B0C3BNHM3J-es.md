@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Corte : Vaqueros holgados de tiro alto, muslo relajado, rodilla holgada, abertura de pierna holgada
-- Bolsillos : Bolsillos traseros, Bolsillo relojero, Bolsillos delanteros
-- Klavado/acabado : Lavado a la piedra para un acabado desgastado y desteñido
 - Cintura : Tiro alto
 - Artículo : Corte loose
+- Bolsillos : Bolsillos traseros, Bolsillo relojero, Bolsillos delanteros
+- Corte : Vaqueros holgados de tiro alto, muslo relajado, rodilla holgada, abertura de pierna holgada
+- Klavado/acabado : Lavado a la piedra para un acabado desgastado y desteñido
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C3BNHM3J{{</world>}}

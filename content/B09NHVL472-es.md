@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Panel acolchado en el tobillo
 - Cierre de cordones
-- Horma clásica
 - Parte superior de piel sintética
 - Forro textil
+- Horma clásica
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09NHVL472{{</world>}}

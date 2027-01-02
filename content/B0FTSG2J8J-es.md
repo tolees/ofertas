@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Empeine de ante
-- Horma clásica
 - Cierre de cordones
+- Horma clásica
+- Empeine de ante
 - Forro textil
 
 [🛒 Aquí!!!]({{< param buyurl >}})

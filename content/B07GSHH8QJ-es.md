@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ángulo de liberación: 10 grados.
-- Cuñas incluidas.
 - Hecho de latón de alta resistencia.
+- Ángulo de liberación: 10 grados.
 - Ajuste de 2 mm izquierdo y derecho.
+- Cuñas incluidas.
 - Patrón de 2 pernos
 
 [🛒 Aquí!!!]({{< param buyurl >}})

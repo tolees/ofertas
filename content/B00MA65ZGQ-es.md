@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Mercancías de la calidad de Duralex
+- Material: vidrio, aptos para lavavajillas
+- Paquete: 6 vidrios
 - La capacidad máxima: 250ml
 - Diámetro: 79mm; altura: 98mm
-- Mercancías de la calidad de Duralex
-- Paquete: 6 vidrios
-- Material: vidrio, aptos para lavavajillas
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00MA65ZGQ{{</world>}}

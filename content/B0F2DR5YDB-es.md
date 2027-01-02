@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Zapatilla deportiva
 - Ligera y confortable
 - Se adapta la forma del pie
+- Zapatilla deportiva
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F2DR5YDB{{</world>}}

@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Aviso: La velocidad máxima requiere overclocking o ajustes en la BIOS del PC. La velocidad y el rendimiento máximos dependen de los componentes del sistema, incluidos la placa base y la CPU
-- Tome el control del software Corsair iCUE y sincronice la iluminación con otros productos Corsair RGB, como sistemas de refrigeración de CPU, teclados y ventiladores
-- RAM rigurosamente seleccionada: Circuitos impresos cuidadosamente seleccionados para un mayor potencial de overclocking
 - Ancho de banda y tiempo de respuesta ajustado: Optimizado para proporcionar el rendimiento más exigente de las placas base Intel y AMD DDR4 más recientes
+- RAM rigurosamente seleccionada: Circuitos impresos cuidadosamente seleccionados para un mayor potencial de overclocking
 - Iluminación RGB dinámica multizona: 10 LED RGB ultra brillantes programables individualmente en cada módulo
+- Tome el control del software Corsair iCUE y sincronice la iluminación con otros productos Corsair RGB, como sistemas de refrigeración de CPU, teclados y ventiladores
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B081XWLQKS{{</world>}}

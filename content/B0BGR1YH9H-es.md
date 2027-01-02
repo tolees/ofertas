@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Pecho delantero de Art Roxy
-- 100% algodón
-- Camiseta de manga corta y cuello redondo
 - Confortable
+- Camiseta de manga corta y cuello redondo
 - estilo surfista y cotidiano
+- 100% algodón
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BGR1YH9H{{</world>}}

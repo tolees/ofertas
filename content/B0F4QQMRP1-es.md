@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Estilo clásico e informal
 - Sudadera con capucha
+- Estilo clásico e informal
 - Bolsillo canguro
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

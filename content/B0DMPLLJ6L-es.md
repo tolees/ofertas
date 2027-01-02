@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Silueta limpia
 - Cierre de cordones
 - Logotipo en relieve en el talón
-- Silueta limpia
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DMPLLJ6L{{</world>}}

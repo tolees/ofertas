@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Jim Shore - Tradiciones de Disney
-- Figura de Campanilla - Sentado en Acebo
 - Número de artículo: 6010874
 - Dimensiones aproximadas: 13 cm de altura
+- Figura de Campanilla - Sentado en Acebo
+- Jim Shore - Tradiciones de Disney
 - Resina de piedra pintada a mano con efecto tallado de madera
 
 [🛒 Visítala!!!]({{< param buyurl >}})

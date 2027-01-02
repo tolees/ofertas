@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Horma clásica
 - Empeine de piel sintética y ante
-- Cierre de cordones
+- Horma clásica
 - Suela de goma
+- Cierre de cordones
 - Clásica puntera con forma de T
 
 [🛒 Aquí!!!]({{< param buyurl >}})

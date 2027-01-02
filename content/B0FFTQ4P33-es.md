@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Pepe jeans Logotipo totalmente bordado en el pecho.
-- Polo de manga corta con doble botón en piqué con tinte de prenda y acabado lavado pesado
 - Media luna de punto único con la marca interior impresa; d.T.M; botones
+- Polo de manga corta con doble botón en piqué con tinte de prenda y acabado lavado pesado
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FFTQ4P33{{</world>}}

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela de tracción flexible
 - Tacón de 1 1/4 pulgadas
-- Parte superior de punto diseñada con cordones decorativos
+- Suela de tracción flexible
 - Skechers Plantilla acolchada de espuma viscoelástica refrigerada por aire
+- Parte superior de punto diseñada con cordones decorativos
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0B3MGD5C5{{</world>}}

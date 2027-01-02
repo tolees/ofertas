@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Long sleeves
 - Slim fit
 - Dockers Herren ULTIMATE SHIRT SLIM SHIRT
-- Ultimate Shirt Slim
+- Long sleeves
 - Mitered patch pocket
+- Ultimate Shirt Slim
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DNMKJPW7{{</world>}}

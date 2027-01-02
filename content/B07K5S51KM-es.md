@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Wibo, Pintalabios - 1 unidad
+- Wibo, Pintalabios - 1 unidad
+- Wibo, Pintalabios - 1 unidad
+- Wibo, Pintalabios - 1 unidad
 - Tipo de piel: todos
-- Wibo, Pintalabios - 1 unidad
-- Wibo, Pintalabios - 1 unidad
-- Wibo, Pintalabios - 1 unidad
 - Wibo, Pintalabios - 1 unidad
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

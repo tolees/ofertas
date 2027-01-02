@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Lavable a máquina
-- Espuma viscoelástica
 - Vegano
 - Slip-Ins
 - Almohada para el talón
+- Espuma viscoelástica
+- Lavable a máquina
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DW9DNG9J{{</world>}}

@@ -28,16 +28,16 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Artículo : Chaqueta
-- Largo/talla : Corto
-- Bolsillos : Bolsillos delanteros
-- Puños : Puños de velcro
-- Manga : Manga larga
-- Modo de vida : Al aire libre
-- Cierre : Cierre con cordón
-- Forro : Forro de poliéster para una sensación cómoda
 - Funcionalidad : Resistente al viento
+- Forro : Forro de poliéster para una sensación cómoda
+- Bolsillos : Bolsillos delanteros
 - Cuello : Capucha con cordón de ajuste
+- Manga : Manga larga
+- Artículo : Chaqueta
+- Cierre : Cierre con cordón
+- Largo/talla : Corto
+- Puños : Puños de velcro
+- Modo de vida : Al aire libre
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F444SSLQ{{</world>}}

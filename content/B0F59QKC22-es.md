@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- 3 pair pack
-- Fácil de usar
 - Tipo de deporte: ropa deportiva atlética
 - Soft fabric
+- Fácil de usar
+- 3 pair pack
 - La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Visítala!!!]({{< param buyurl >}})

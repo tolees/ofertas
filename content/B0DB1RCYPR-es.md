@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Pequeña abertura en la parte trasera con botones de vástago, anchura regulable
-- Anilla llavero en la cintura
 - Cierre con cremallera
 - Bolsillos insertados, bolsillo monedero hacia el interior, bolsillos traseros
+- Anilla llavero en la cintura
+- Pequeña abertura en la parte trasera con botones de vástago, anchura regulable
 - Cremalleras en la espinilla
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

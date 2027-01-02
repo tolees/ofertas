@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Skechers Detalles del logotipo de Arch Fit
 - Tacón de 1 3/4 pulgadas
-- Parte superior de malla diseñada con cordones frontales
 - Suela de tracción flexible
+- Parte superior de malla diseñada con cordones frontales
+- Skechers Detalles del logotipo de Arch Fit
 - Lavable a máquina
 
 [🛒 Aquí!!!]({{< param buyurl >}})

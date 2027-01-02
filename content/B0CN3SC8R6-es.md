@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Combinación superior de malla impermeable/cuero. Construcción de botines de membrana Omni-Tech impermeable y transpirable con costuras selladas
 - Nota: los cordones y cremalleras incorporados en el calzado Columbia Sportswear Company no son impermeables.
-- Forro reflectante Omni-Heat
 - Goma de tracción Omni-Grip que no deja marcas
+- Forro reflectante Omni-Heat
 - Entresuela ligera Techlite para una amortiguación superior de larga duración y alto retorno de energía
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

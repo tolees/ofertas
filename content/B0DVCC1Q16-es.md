@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello: Redondo
+- Largo: Corto
 - Manga: Larga
 - Apliques de lentejuelas
-- Color: Liso
+- Cuello: Redondo
 - Desigual
-- Largo: Corto
+- Color: Liso
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DVCC1Q16{{</world>}}

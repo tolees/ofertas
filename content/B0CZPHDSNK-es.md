@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Contiene al menos un 20% de material reciclado
-- Empeine sintético
 - Cierre de cordones
+- Empeine sintético
+- Contiene al menos un 20% de material reciclado
 - Lengüeta sintética ligera
 - Suela para césped natural seco/multisuperficie
 - Horma clásica

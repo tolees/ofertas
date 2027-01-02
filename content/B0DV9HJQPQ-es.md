@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Costuras posteriores curvadas
 - Este producto no está diseñado para su uso como equipo de protección individual (EPI)
+- Swoosh reflectante
 - Cuerpo: 80 % poliéster/20 % spandex. Paneles: 92 % poliéster/8 % spandex. Malla: 81 % poliéster/19 % spandex. Forro del refuerzo: 100 % poliéster.
 - Cintura de talle medio
-- Swoosh reflectante
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DV9HJQPQ{{</world>}}

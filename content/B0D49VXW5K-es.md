@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bolsa de marca. Love Moschino
 - Diseño elegante y minimalista
+- Bolsa de marca. Love Moschino
 - Adecuado para: situaciones formales e informales
 - Fabricado con materiales sostenibles
 

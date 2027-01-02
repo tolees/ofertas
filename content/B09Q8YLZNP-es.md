@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Proporciona comodidad
-- Etiqueta de G-Star RAW en el lateral
-- Manga larga y puños acanalados
 - Cuello de cisne con pieza triangular de punto insertada
 - Bajo recto con borde acanalado
+- Manga larga y puños acanalados
+- Etiqueta de G-Star RAW en el lateral
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B09Q8YLZNP{{</world>}}

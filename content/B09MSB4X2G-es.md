@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Mattel Games UNO All Wild Juego de Cartas 7+ 2-10 Jugadores | Jugabilidad clásica de UNO pero todas las cartas son comodín para niños adolescentes y noches de juego en familia HHL33'
-date: 2026-12-30 20:32:57
+date: 2027-01-01 08:08:21
 image: 'https://m.media-amazon.com/images/I/51hFpZ7elAL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09MSB4X2G/?tag=tolees-21'
 descuento: '56.80'
-average: '6.8268421052631574'
+average: '6.7444999999999995'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,14 +28,14 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cierre de cremallera y cuello alzado
+- Corte clásico
+- Dobladillo con cordón ajustable
 - Ribetes elásticos en los puños
 - Exterior: 100% poliéster (reciclado)
-- Bolsillos laterales
 - Relleno: acolchado sintético
-- Corte clásico
+- Bolsillos laterales
 - Acabado que repele el agua
-- Cierre de cremallera y cuello alzado
-- Dobladillo con cordón ajustable
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CYXJPC6M{{</world>}}

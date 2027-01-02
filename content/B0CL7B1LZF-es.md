@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello : Capucha
-- Corte : Corte standard
 - Manga : Manga larga
 - Estampado : Estampado de goma para un tacto suave
+- Corte : Corte standard
+- Cuello : Capucha
 - Artículo : Sudadera con capucha
 - Mangas : Sisa en disminución
 

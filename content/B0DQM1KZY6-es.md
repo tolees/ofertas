@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello : Capucha
-- Artículo : Chaqueta
-- Manga : Manga larga
 - Cierre : Cierre de cremallera
-- Puños : Puños acanalados
-- Forro : Forro de poliéster para una sensación cómoda
 - Acolchado : Acolchado ligero y adecuado para las temporadas intermedias
+- Artículo : Chaqueta
+- Forro : Forro de poliéster para una sensación cómoda
+- Cuello : Capucha
+- Manga : Manga larga
+- Puños : Puños acanalados
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DQM1KZY6{{</world>}}

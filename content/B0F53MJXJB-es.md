@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Contiene al menos un 70% de material reciclado y renovable
-- Perneras ajustadas
 - 55% algodón / 36% poliéster (reciclado) / 9% viscosa
-- Puños de canalé
-- Cierre de cordón
 - Corte clásico
+- Puños de canalé
+- Contiene al menos un 70% de material reciclado y renovable
+- Cierre de cordón
+- Perneras ajustadas
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F53MJXJB{{</world>}}

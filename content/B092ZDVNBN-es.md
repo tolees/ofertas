@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Dremel 4250 Herramienta rotativa de 175 W kit de multiherramienta con 35 accesorios motor de 175 W con retroalimentación electrónica velocidad variable de 5000-35 000 rpm'
-date: 2026-12-31 08:02:25
+date: 2027-01-01 09:42:07
 image: 'https://m.media-amazon.com/images/I/41uCoiUdHOS._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B092ZDVNBN/?tag=tolees-21'
 descuento: '36.37'
-average: '79.685111111111112'
+average: '79.272553191489365'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Care Label:
-- materialFabricComposition: 85% Polyester, 15% Cotton
 - Long Sleeves
-- Biker Collar
+- materialFabricComposition: 85% Polyester, 15% Cotton
 - Leather look biker jacket
+- Care Label:
+- Biker Collar
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00V4UVAE0{{</world>}}

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ofrecen una comodidad óptima
 - Con un diseño ligero
+- Ofrecen una comodidad óptima
 - Ajuste regular
 
 [🛒 Comprar!!!]({{< param buyurl >}})

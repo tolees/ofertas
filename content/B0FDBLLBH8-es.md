@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Colección Wild Helanka
 - Braga Hipster
+- Colección Wild Helanka
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FDBLLBH8{{</world>}}

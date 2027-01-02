@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Gorra con visera
 - Accesorio básico y versátil
 - Tiene detalles distintivos de la marca
-- Gorra con visera
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FDGCGGWQ{{</world>}}

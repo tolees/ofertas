@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Entresuela de EVA
-- Suela de goma resistente a la abrasión y forro textil
 - Cierre de cordones
 - Empeine de piel
+- Entresuela de EVA
+- Suela de goma resistente a la abrasión y forro textil
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DMPKNR65{{</world>}}

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Corte entallado
 - 100% poliéster (100% reciclado)
+- Corte entallado
 - Cierre de cremallera
 
 [🛒 Comprar!!!]({{< param buyurl >}})

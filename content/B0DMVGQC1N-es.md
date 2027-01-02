@@ -28,14 +28,14 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Empeine de piel de ante
+- Corte clásico
+- Contiene al menos un 20% de material reciclado
+- Suela de goma
 - Contiene al menos un 20% de material reciclado
 - Forro textil
-- Contiene al menos un 20% de material reciclado
-- Corte clásico
 - Lengüeta abullonada
 - Cierre de cordones
-- Suela de goma
-- Empeine de piel de ante
 - Suela de goma
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuello redondo
-- Una mirada original
 - Diseño gráfico
 - Bajo recto
 - Un ajuste cómodo
+- Una mirada original
+- Cuello redondo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FJS6QVJN{{</world>}}

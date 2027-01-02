@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Hecho de la mejor sarga
 - 5 bolsillos
+- Hecho de la mejor sarga
 - Pantalón casual
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Ajuste de gran tamaño
-- Hombros caídos
 - Logotipo bordado en el pecho
+- Hombros caídos
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0B6JR8Q88{{</world>}}

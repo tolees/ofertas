@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Suela exterior de goma resistente al desgaste que proporciona una respuesta duradera
-- Perforación en la puntera
 - Cuello y lengüeta acolchados en el tobillo
+- Perforación en la puntera
+- Suela exterior de goma resistente al desgaste que proporciona una respuesta duradera
 - Parte superior en piel
 - Puntera reforzada
 

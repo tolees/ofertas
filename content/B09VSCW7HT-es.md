@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Forro: por defecto
-- Extras: por defecto
 - Género: Chaqueta
 - Material 1: poliéster
+- Extras: por defecto
 - Equipo: default
 
 [🛒 Visítala!!!]({{< param buyurl >}})

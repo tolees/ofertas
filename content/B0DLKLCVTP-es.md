@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 100 % poliéster (reciclado)
-- Bolsillos laterales
-- Tiro medio
 - Tejido ligero de secado rápido
-- Calzoncillo interior
 - Corte clásico
+- Bolsillos laterales
+- 100 % poliéster (reciclado)
+- Tiro medio
 - Cintura elástica con cordón interior
+- Calzoncillo interior
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DLKLCVTP{{</world>}}

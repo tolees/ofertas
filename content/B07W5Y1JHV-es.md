@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Nike
-- Sportware
 - Training
+- Sportware
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07W5Y1JHV{{</world>}}

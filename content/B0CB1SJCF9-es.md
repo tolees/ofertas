@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suela flexible de tracción
 - Cómodos
+- Suela flexible de tracción
 - Punta redonda
 
 [🛒 Comprar!!!]({{< param buyurl >}})

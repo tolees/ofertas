@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Trail
 - Zancada suave
 - Repelente al agua
-- Trail
 - Nuestro planeta importa: reciclado
 - Alfombrilla Goga refrigerada por aire
 

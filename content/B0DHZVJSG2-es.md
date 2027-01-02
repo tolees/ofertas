@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Cordones
 - Horma clásica
 - Suela de goma
-- Cordones
 - Forro textil
 - Empeine textil y de piel
 

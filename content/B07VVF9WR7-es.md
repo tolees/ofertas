@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Suela/características: suela de TPU con tecnología Contact Earth para una alta resistencia a la abrasión
-- Correa elástica para un ajuste cómodo
 - Color: negro
 - Costuras alrededor para mayor durabilidad
+- Correa elástica para un ajuste cómodo
 - Parte superior: cuero (piel de vacuno)
 
 [🛒 Visítala!!!]({{< param buyurl >}})

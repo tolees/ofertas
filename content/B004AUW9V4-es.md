@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Fáciles de usar
 - Tienen detalles distintivos de la marca
 - Están hechos de neopreno
+- Fáciles de usar
 - Guantes de entrenamiento de natación
 
 [🛒 Comprar!!!]({{< param buyurl >}})

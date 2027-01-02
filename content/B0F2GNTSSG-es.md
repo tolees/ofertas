@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Empeine de piel
-- Forro de material sintético
-- Cierre de cordones
 - Suela de goma
+- Cierre de cordones
+- Forro de material sintético
+- Empeine de piel
 - Corte clásico
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Empeine Fiberskin sintético
-- Horma clásica
-- Forro textil
 - Suela para césped natural seco/multisuperficie
-- Cierre de cordones
 - Lengüeta perforada
+- Empeine Fiberskin sintético
+- Forro textil
+- Cierre de cordones
+- Horma clásica
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CYNDBCF4{{</world>}}

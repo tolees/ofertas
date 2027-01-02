@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Zancada suave
-- Plantilla Goga Mat refrigerada por aire
 - Mstrike
 - Amortiguación ultraligera
+- Plantilla Goga Mat refrigerada por aire
+- Zancada suave
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DL4P6PLN{{</world>}}

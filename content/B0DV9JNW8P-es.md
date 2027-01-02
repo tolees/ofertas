@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Formato múltiple HDR: existen muchas formas de obtener la mejor calidad de imagen 4K HDR en el televisor: HDR10, HDR HLG, HDR10+, HDR DOLBY VISION. Este televisor TCL es compatible con todas ellas. También es compatible con el modo Filmmaker, que permite una experiencia más cinematográfica al deshabilitar todo el posprocesamiento para que la película o el programa de televisión se muestren tal como lo pretendía el cineasta.
 - Panel HVA: HVA representa la próxima generación de paneles VA. Los paneles HVA ofrecen alto contraste, menor consumo de energía y un ángulo de visión más amplio.
 - QLED: Gracias a la última tecnología QLED, este televisor TCL ofrece colores auténticos con más de mil millones de colores y matices. Experimente una calidad de imagen realista y una gama de colores ultra amplia con colores vivos y un contraste sorprendente.
 - 4K HDR PRO: Combinado con Quantum Dot proporciona una experiencia de alto rango dinámico (HDR) superior que ofrece colores precisos y detalles excepcionales.
+- Formato múltiple HDR: existen muchas formas de obtener la mejor calidad de imagen 4K HDR en el televisor: HDR10, HDR HLG, HDR10+, HDR DOLBY VISION. Este televisor TCL es compatible con todas ellas. También es compatible con el modo Filmmaker, que permite una experiencia más cinematográfica al deshabilitar todo el posprocesamiento para que la película o el programa de televisión se muestren tal como lo pretendía el cineasta.
 - Procesador AiPQTM Pro: el algoritmo TCL habilitado con AiPQ procesa contenidos con calidad 4K estable y alta, movimiento claro y fluido, alto contraste y los detalles más finos.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

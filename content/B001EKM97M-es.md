@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tirantes anchos con diseño de encaje
 - Sujetador confeccionado en encaje de tul y microfibra
+- Tirantes anchos con diseño de encaje
 - Tejido suave al tacto y cómodo
 - Laterales anchos que ofrecen sujeción adicional
 - Cierre de corchete para una sujeción óptima

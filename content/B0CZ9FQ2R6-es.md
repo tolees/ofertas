@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 100 % poliéster (71 % reciclado)
 - Cuello redondo
 - Tecnología transpirable
+- 100 % poliéster (71 % reciclado)
 - Corte clásico
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

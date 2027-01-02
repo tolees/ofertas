@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Logotipo de Swoosh en piel
 - La parte superior de gamuza es ligera y duradera
-- IB2750-001
-- La confección vulcanizada fusiona la suela con la parte superior para ofrecer una sensación flexible y quebrada
-- Suela de goma
 - La entresuela de espuma amortigua cada pisada
+- Logotipo de Swoosh en piel
+- La confección vulcanizada fusiona la suela con la parte superior para ofrecer una sensación flexible y quebrada
+- IB2750-001
+- Suela de goma
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DP7FN5S8{{</world>}}

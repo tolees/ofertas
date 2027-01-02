@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Ajuste elástico
+- Lavable a máquina
 - Espuma viscoelástica refrigerada por aire
 - Slip-Ins
-- Lavable a máquina
 - Vegano
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

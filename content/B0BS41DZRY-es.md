@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Logotipo clásico en el lateral
-- Cuello y talón de color de contraste
 - Ojal y zorro personalizados
+- Cuello y talón de color de contraste
 - Tenis básicos vulcanizados de corte bajo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Verifique el símbolo PAO (Período después de la apertura) que indica el tiempo de caducidad del producto, después de abrir el paquete
-- Fija la base de maquillaje a tu piel para una mayor duración
 - Matifica tu piel
-- Para pieles normales y grasas
 - Luce un acabado mate por más de 12 horas
+- Fija la base de maquillaje a tu piel para una mayor duración
+- Verifique el símbolo PAO (Período después de la apertura) que indica el tiempo de caducidad del producto, después de abrir el paquete
+- Para pieles normales y grasas
 - Controlla brillos y borra poros
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

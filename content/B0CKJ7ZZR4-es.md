@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Presentan detalles distintivos de la marca
 - Suela de perfil bajo con talón redondeado
+- Presentan detalles distintivos de la marca
 - Ofrecen un ajuste cómodo, flexible y ligero
 
 [🛒 Comprar!!!]({{< param buyurl >}})

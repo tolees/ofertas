@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Horma clásica
-- Suela de goma
 - Puntera de ante
+- Suela de goma
 - Panel alrededor del tobillo y forro de malla
 - Empeine de piel sintética
 

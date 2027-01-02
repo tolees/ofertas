@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Para uso diario
 - Pantalón largo
+- Para uso diario
 - Tiene detalles distintivos de la marca "Puma"
 
 [🛒 Comprar!!!]({{< param buyurl >}})

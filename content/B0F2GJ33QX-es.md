@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Amortiguación LIGHTMOTION
 - Plantilla OrthoLite
+- Empeine de malla con refuerzos sintéticos
 - Horma clásica
 - Cierre de cordones
-- Empeine de malla con refuerzos sintéticos
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F2GJ33QX{{</world>}}

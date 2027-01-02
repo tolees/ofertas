@@ -31,8 +31,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 - Ajuste: corte regular
 - Instrucciones de cuidado: lavable a máquina
 - Cierre: cremallera y botón
-- Jeans Pantalones Largos
 - Composición: 99 por ciento algodón 1 por ciento elastano
+- Jeans Pantalones Largos
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CSDPXJW8{{</world>}}

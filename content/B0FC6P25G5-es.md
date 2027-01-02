@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Stretch Oxford Shirt
 - Long sleeves
+- Button-down collar
+- Tapered through the body
+- Fitted in the shoulders
 - Spade patch pocket
 - Slim Fit
-- Fitted in the shoulders
-- Tapered through the body
-- Button-down collar
-- Stretch Oxford Shirt
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FC6P25G5{{</world>}}

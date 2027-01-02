@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Segway-Ninebot Patinete eléctrico Modelo F2 Pro E II para Adultos 25 km/h de Velocidad máxima Largo Alcance de 65 km Suspensión Doble Delantera'
-date: 2026-12-28 23:37:40
+date: 2027-01-01 09:17:21
 image: 'https://m.media-amazon.com/images/I/316TiIpTgKL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

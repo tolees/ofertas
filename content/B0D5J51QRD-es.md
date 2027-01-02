@@ -30,10 +30,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Suela de goma
 - Forro textil
-- Cierre de cordones
-- Horma clásica
 - Empeine de piel y material sintético
 - Empeine perforado
+- Cierre de cordones
+- Horma clásica
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D5J51QRD{{</world>}}

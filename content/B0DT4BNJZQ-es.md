@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- repelentes al agua
+- Bota australiana
 - plantilla acolchada
 - forro pelo
-- Bota australiana
-- repelentes al agua
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DT4BNJZQ{{</world>}}

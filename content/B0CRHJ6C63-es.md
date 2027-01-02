@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'H&S Citrus Fresh Champú Anticaspa para Pelo Graso Aroma a Cítricos 1L | Hasta 100% de Protección contra la Caspa Purifica el Cuero Cabelludo Clínicamente Probado'
-date: 2026-12-23 20:32:15
+date: 2027-01-01 07:20:47
 image: 'https://m.media-amazon.com/images/I/31cTzpmAVNL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CRHJ6C63/?tag=tolees-21'
 descuento: '36.49'
-average: '9.8588461538461232'
+average: '9.743928571428544'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

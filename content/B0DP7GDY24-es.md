@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Fabricado con materiales 100 % veganos
-- Lavable a máquina
-- Malla diseñada con cordones
 - Espuma viscoelástica refrigerada por aire
+- Malla diseñada con cordones
+- Lavable a máquina
 - Ajuste ancho
 
 [🛒 Comprar!!!]({{< param buyurl >}})

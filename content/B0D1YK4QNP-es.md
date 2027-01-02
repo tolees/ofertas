@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Con una suela duradera
 - Detalles distintivos de la marca
+- Con una suela duradera
 - Diseño ligero y cómodo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

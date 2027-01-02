@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Stretch Oxford Shirt
-- Fitted in the shoulders
-- Spade patch pocket
 - Long sleeves
-- Slim Fit
+- Spade patch pocket
 - Button-down collar
+- Fitted in the shoulders
+- Stretch Oxford Shirt
 - Tapered through the body
+- Slim Fit
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FC6P6TY8{{</world>}}

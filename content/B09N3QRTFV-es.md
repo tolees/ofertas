@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Logo impreso en la parte superior y chevrons sur les manches
 - Tissu interlock doux
+- Logo impreso en la parte superior y chevrons sur les manches
 - Demi-zip avant
 
 [🛒 Aquí!!!]({{< param buyurl >}})

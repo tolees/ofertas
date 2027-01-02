@@ -29,11 +29,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - JACK & JONES apoya la iniciativa Better Cotton usando algodón orgánico o reciclado
-- Durabilidad con material sostenible
-- Hecha de mezcla de algodón suave
-- Cárdigan deportivo con logotipo
-- Con capucha
 - Con cremallera
+- Durabilidad con material sostenible
+- Con capucha
+- Cárdigan deportivo con logotipo
+- Hecha de mezcla de algodón suave
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B08X3PCQF6{{</world>}}

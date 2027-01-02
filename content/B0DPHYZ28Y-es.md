@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Entresuela de espuma para amortiguación
 - Parte delantera del pie flexible para mayor comodidad.
+- Entresuela de espuma para amortiguación
 - Parte superior de malla para mayor transpirabilidad.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

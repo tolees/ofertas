@@ -28,13 +28,13 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Aparato con enchufe europeo, enchufe C
-- Cada pastilla dura 10 horas: Para una noche entera de protección, incluso con las ventanas abiertas.
-- Construcción en aluminio: Permite una difusión óptima del componente activo
-- Sistema inoloro sin liquidos
 - Fórmula en pastillas: Insecticida eléctrico protección eficaz contra mosquitos comunes y mosquitos tigre. Elimina y protege
-- Clasificación de acuerdo con el Reglamento (EC) Nº 1272/2008 (CLP)
+- Construcción en aluminio: Permite una difusión óptima del componente activo
 - Uso no profesional
+- Sistema inoloro sin liquidos
+- Aparato con enchufe europeo, enchufe C
+- Clasificación de acuerdo con el Reglamento (EC) Nº 1272/2008 (CLP)
+- Cada pastilla dura 10 horas: Para una noche entera de protección, incluso con las ventanas abiertas.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B082VTLJRN{{</world>}}

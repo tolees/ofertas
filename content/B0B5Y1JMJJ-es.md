@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Color de la lente: ahumado
 - TOM FORD FT0711-N FAUSTO matte black 53
-- Forma: cuadrada
 - Tamaño: 145 mm-20 mm-53 mm
 - Color del marco: negro mate
+- Forma: cuadrada
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0B5Y1JMJJ{{</world>}}

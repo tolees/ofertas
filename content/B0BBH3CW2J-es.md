@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cuello abatible
 - Mezclilla elástica
+- Cuello abatible
 - Se puede cerrar con botones
 - Chaqueta vaquera clásica para mujer de la marca. Only
 - Corte entallado que abraza el cuerpo

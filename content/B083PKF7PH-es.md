@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Interior de malla hecha de poliéster reciclado
 - Estilo icónico de Element
-- Empeine de cuero y ante con suela exterior de goma reciclada
 - Adhesivos al agua
+- Empeine de cuero y ante con suela exterior de goma reciclada
 - Cordones de algodón orgánico
 
 [🛒 Visítala!!!]({{< param buyurl >}})

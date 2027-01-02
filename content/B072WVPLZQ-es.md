@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Carne
-- Sierra
 - Acero
 - Cuchillo
+- Sierra
+- Carne
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B072WVPLZQ{{</world>}}

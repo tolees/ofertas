@@ -1,7 +1,7 @@
 ---
 layout: post
 title: '226ERS BCAA 8:1:1 Recuperador Muscular en Polvo Limón 1 x 300g | aminoácidos 8:1:1 con carga extra de leucina con taurina favorece la recuperación muscular sin gluten sin lactosa vegano'
-date: 2026-12-31 08:03:32
+date: 2027-01-01 10:13:30
 image: 'https://m.media-amazon.com/images/I/31JJxzxwxCL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

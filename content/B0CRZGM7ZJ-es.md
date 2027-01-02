@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Acabado natural brillante y no pegajoso
 - Brillo Labial con la hidratación de un bálsamo labial, dejando un irresistible toque de color
-- Mezcla de activos que hidratan, reconfortan y dejan los labios nutridos, suaves y rellenos al instante
 - Fórmula vegana, sin gluten y sin crueldad
+- Mezcla de activos que hidratan, reconfortan y dejan los labios nutridos, suaves y rellenos al instante
 - Suave aplicador
 
 [🛒 Visítala!!!]({{< param buyurl >}})

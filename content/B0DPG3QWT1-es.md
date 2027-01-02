@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Material: algodón
 - Quiksilver embroidery
 - Collar de autofabric
-- Material: algodón
 - Placket frontal de botón
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

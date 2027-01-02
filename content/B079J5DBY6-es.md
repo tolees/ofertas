@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Tefal Daily Cook - Sartén 20 cm Acero inoxidable | Sartén de 20 cm Mango ergonómico Revestimiento antiadherente Apto inducción Thermo-Signal Cocción uniforme'
-date: 2026-12-28 02:13:25
+date: 2027-01-01 09:09:38
 image: 'https://m.media-amazon.com/images/I/31599PaJIXL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B079J5DBY6/?tag=tolees-21'
 descuento: '37.05'
-average: '18.327578947368515'
+average: '18.30000000000009'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

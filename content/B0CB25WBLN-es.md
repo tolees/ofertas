@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Suela de tracción súper flexible
-- Cordones de entrenamiento ligeros con malla diseñada y parte superior sintética
 - Entresuela acolchada flexible
+- Cordones de entrenamiento ligeros con malla diseñada y parte superior sintética
 - Altura del tacón: 3/4 pulgadas
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

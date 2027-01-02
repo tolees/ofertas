@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Material de calidad
 - Producto deportivo
+- Material de calidad
 - Sencillo de usar
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Aberturas laterales
 - Cierre de botón
-- G-Star Bordado en el pecho
-- Diseño acanalado en el cuello y los dobladillos de las mangas
 - Cuello polo
+- G-Star Bordado en el pecho
+- Aberturas laterales
+- Diseño acanalado en el cuello y los dobladillos de las mangas
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DK5FF8GV{{</world>}}

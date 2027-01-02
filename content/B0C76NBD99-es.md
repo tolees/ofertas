@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Skechers con plantilla de espuma viscoelástica transpirable y cómoda.
 - Acolchado Ultra Go ligero y con buena capacidad de respuesta.
-- Lavar a máquina, secar al aire.
 - Zapatillas Skechers sin cordones, de calzado fácil sin manos.
+- Lavar a máquina, secar al aire.
 - El exclusivo acolchado de la zona del talón mantiene tus pies seguros en su sitio.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

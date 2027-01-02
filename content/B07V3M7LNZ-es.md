@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- 100% poliamida
+- 0,27 kg de peso y 6 L de volumen
 - Fiambrera
 - 20,5 cm de alto x 23 cm de ancho x 12,5 cm de profundidad
-- 0,27 kg de peso y 6 L de volumen
+- 100% poliamida
 - Repele el agua
 
 [🛒 Visítala!!!]({{< param buyurl >}})

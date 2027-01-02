@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Lavable a máquina
 - Amortiguación ultraligera
 - Zancada suave
 - Tecnología Natural Rocker
-- Lavable a máquina
 - Tecnología Goga Mat
 
 [🛒 Visítala!!!]({{< param buyurl >}})

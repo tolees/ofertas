@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tongue y cuello acolchados.
 - Logotipo de la marca.
+- Tongue y cuello acolchados.
 - Chunky Shoe-laces (plus one additional set of contrast colour shoelaces).
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

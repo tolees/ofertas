@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tipo de talla: talla estándar
 - Cierre: Cordones
-- Tipo de tacón: Plano
-- Material de la suela: Caucho
-- Revestimiento: Sintético
+- Tipo de talla: talla estándar
 - Material exterior: Sintético
+- Material de la suela: Caucho
+- Tipo de tacón: Plano
+- Revestimiento: Sintético
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B01LYLWGWL{{</world>}}

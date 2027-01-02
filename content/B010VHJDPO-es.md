@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Gota en la espalda cerrada por un botón
-- Tirantes finos
-- Corte recto
 - Escote americano
+- Tirantes finos
 - Apertura en el escote
+- Corte recto
+- Gota en la espalda cerrada por un botón
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B010VHJDPO{{</world>}}

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material exterior: poliéster
 - Suela: goma
 - No impermeable
+- Material exterior: poliéster
 - Material interior: sintético
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Uso versátil
 - PEPE JEANS RUSPER CLASS COGNAC Ladies 36
+- Uso versátil
 - Estilo contemporáneo
 
 [🛒 Aquí!!!]({{< param buyurl >}})

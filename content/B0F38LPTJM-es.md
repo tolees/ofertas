@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Suela de goma
 - Cierre de cordones
 - Horma clásica
-- Empeine de piel sintética con refuerzos de ante
 - Forro de malla
-- Suela de goma
+- Empeine de piel sintética con refuerzos de ante
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F38LPTJM{{</world>}}

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Material exterior: acetato de etileno-vinilo (EVA)
 - Material interior: sintético
+- Material exterior: acetato de etileno-vinilo (EVA)
 - Tipo de cierre: sin cordones
 - Material único: etilvinilacetato
 

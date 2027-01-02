@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cierre: mosquetón
-- Longitud del collar: 40,6 cm y 6 cm de extensor
-- Decorada con logo Calvin Klein grabado en la barra
-- Collar femenino de Calvin Klein
 - Material: Acero inoxidable pulido con chapado iónico oro amarillo
+- Cierre: mosquetón
+- Collar femenino de Calvin Klein
+- Decorada con logo Calvin Klein grabado en la barra
+- Longitud del collar: 40,6 cm y 6 cm de extensor
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CD7HYL5S{{</world>}}

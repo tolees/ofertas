@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - NEGRO
-- 55% POLYESTER 45% PU
 - Zapatillas casual para hombre
+- 55% POLYESTER 45% PU
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07ZKFHX8B{{</world>}}

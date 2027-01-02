@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Empeine de malla
+- Refuerzo y estabilizador del talón de TPU
+- Suela de goma
+- Horma clásica
 - Forro textil
 - Cierre de cordones
-- Empeine de malla
-- Horma clásica
-- Suela de goma
-- Refuerzo y estabilizador del talón de TPU
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FB41HNRC{{</world>}}

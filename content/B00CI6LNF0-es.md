@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Contiene 100 bolígrafos retráctiles azules
 - La tinta ultrafluida le permite plasmar sin trabas sus ideas y disfrutar del placer de la escritura
-- La punta media de 1 mm distribuye perfectamente la tinta
 - Fiabilidad y fluidez para garantizar líneas limpias de principio a fin
+- La punta media de 1 mm distribuye perfectamente la tinta
 - Gracias al diseño retráctil, no tiene más que hacer clic para empezar a escribir
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

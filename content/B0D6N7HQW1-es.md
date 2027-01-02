@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- TPR antideslizante y flexible
 - Clarks Shoes, Funny Dream, Light Pink Lea, 7,5 (Women)
+- TPR antideslizante y flexible
 - Clarks Cordones con ojales de la marca
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

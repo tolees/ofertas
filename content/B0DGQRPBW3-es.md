@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Longitud en tus pestañas con la Máscara Telescopic Lift Waterproof de LOréal Paris El cepillo flexible contiene cerdas de elastómeros que separa y define las pestañas sin apelmazarlas.
-- Fórmula con fibras de longitud que alarga de la raíz a la punta. Aplicador: Cepillo flexible de alta precisión multigancho con cerdas flexibles de elastómeros y superficie plana para distribuir la fórmula de manera uniforme.
-- La fórmula de fibras alargadoras se desliza suavemente, alargándolas de la raíz a la punta. Definidas o atrevidas.
 - Pestañas definidas, más largas y separadas. Mayor intensidad en cada capa.
+- La fórmula de fibras alargadoras se desliza suavemente, alargándolas de la raíz a la punta. Definidas o atrevidas.
+- Fórmula con fibras de longitud que alarga de la raíz a la punta. Aplicador: Cepillo flexible de alta precisión multigancho con cerdas flexibles de elastómeros y superficie plana para distribuir la fórmula de manera uniforme.
+- Longitud en tus pestañas con la Máscara Telescopic Lift Waterproof de LOréal Paris El cepillo flexible contiene cerdas de elastómeros que separa y define las pestañas sin apelmazarlas.
 - Con la intensidad modulable lo tendrás todo. El cepillo flexible de alta precisión multigancho separa y define cada pestaña, mientras que con la fórmula de fibras alargadoras lograrás unas pestañas hasta un 50% más largas*.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

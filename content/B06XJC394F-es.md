@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Producto adecuado para los días de verano
-- Producto hecho con un material de calidad y resistente
 - Ofrece comodidad y libertad de movimiento
+- Producto hecho con un material de calidad y resistente
 - Camiseta de manga corta indicada para deportistas que buscan comodidad y transpirabilidad
 
 [🛒 Comprar!!!]({{< param buyurl >}})

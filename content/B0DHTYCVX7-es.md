@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Forro textil
 - Empeine de Fiberskin con estampado Sprintgrid
+- Forro textil
 - Suela de goma para campos de moqueta
 - Horma clásica
 

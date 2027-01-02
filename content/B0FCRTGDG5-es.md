@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- __Tejido: __ terry francés de algodón regular con algodón y poliéster reciclados
-- __Corte: __ corte normal, clásico, cómodo
 - Gráfico abullonado en el pecho
+- __Corte: __ corte normal, clásico, cómodo
+- __Tejido: __ terry francés de algodón regular con algodón y poliéster reciclados
 - __Cuello: __ cuello redondo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

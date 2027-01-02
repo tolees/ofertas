@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Material principal: felpa
 - Manga larga
-- Con capucha
-- Corte: normal
 - Largo: normal
+- Material principal: felpa
+- Corte: normal
+- Con capucha
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D2L75XLC{{</world>}}

@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - materialFabricComposition: 82% Cotton, 10% Organic Cotton, 6% Elastomultiester, 2% Elastane
 - Slim Fit
-- Low rise
 - Slim fit jeans
 - Care Label:
+- Low rise
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07FQ49L8G{{</world>}}

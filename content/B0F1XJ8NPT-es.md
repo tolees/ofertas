@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Corte clásico
 - Empeine de piel sintética
 - Plantilla textil
+- Corte clásico
 - Suela de goma
 
 [🛒 Aquí!!!]({{< param buyurl >}})

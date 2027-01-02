@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Artículo : Sudadera con capucha
 - Manga : Manga larga
-- Cuello : Capucha
 - Corte : Corte relaxed
+- Cuello : Capucha
 - Mangas : Sisa en disminución
 - Bolsillos : Bolsillo canguro
 

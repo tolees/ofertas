@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre de cordones
 - Entresuela de EVA
 - Suela de goma resistente a la abrasión y forro textil
+- Cierre de cordones
 - Empeine de piel
 
 [🛒 Aquí!!!]({{< param buyurl >}})

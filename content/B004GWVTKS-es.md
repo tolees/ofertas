@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Buen comportamiento viscosidad-temperatura
-- Excelente protección contra el desgaste
 - Excelente protección anticorrosiva
+- Excelente protección contra el desgaste
 - Disminuye los ruidos de funcionamiento
 
 [🛒 Comprar!!!]({{< param buyurl >}})

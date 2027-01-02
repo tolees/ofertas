@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Material interior: sintético
-- Suela: Caucho
 - Material exterior: poliéster
+- Suela: Caucho
+- Material interior: sintético
 - Forma del tacón: sin tacón
 
 [🛒 Aquí!!!]({{< param buyurl >}})

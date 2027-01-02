@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'L Oréal Paris Accord Parfait Sérum con Color Light Medium 3-4 30ml | Ácido Hialurónico* Glicerina Piel más Lisa y Luminosa Acabado Natural Accord Parfait Serúm'
-date: 2026-12-29 09:19:15
+date: 2027-01-01 15:45:02
 image: 'https://m.media-amazon.com/images/I/31GrhQ7V-qL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B097WJSC59/?tag=tolees-21'
 descuento: '49.00'
-average: '11.038529411764765'
+average: '10.980277777777834'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Material exterior: Sintético
 - Tipo de cierre: Velcro
+- Material exterior: Sintético
 - Tacón: Plano
 
 [🛒 Aquí!!!]({{< param buyurl >}})

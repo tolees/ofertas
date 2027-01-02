@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Puntadas tono-en-tono en los acabados
-- Cuello redondo en contraste
-- Camiseta con texto usado en la parte delantera
 - Corte holgado
+- Camiseta con texto usado en la parte delantera
+- Cuello redondo en contraste
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09RB4MN2C{{</world>}}

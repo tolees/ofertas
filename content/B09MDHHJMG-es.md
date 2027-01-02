@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material: mezcla de algodón y elastano para una máxima comodidad y durabilidad
-- 2 unidades
 - Tejido suave y ligero
-- Diseño danés infantil y juvenil unisex de la marca NAME IT
 - Transpirable
+- Diseño danés infantil y juvenil unisex de la marca NAME IT
+- 2 unidades
+- Material: mezcla de algodón y elastano para una máxima comodidad y durabilidad
 - Cintura elástica
 
 [🛒 Comprar!!!]({{< param buyurl >}})

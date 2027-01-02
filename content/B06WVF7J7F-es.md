@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- En color blanco
 - Sombrero de vestimento
+- En color blanco
 - Para mujeres
 
 [🛒 Visítala!!!]({{< param buyurl >}})

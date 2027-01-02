@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Panel deportivo en la puntera
-- Suela original tipo waffle
 - Cierre de velcro
-- PIEL
 - Brooklyn LS está inspirado en los clásicos de Vans con una influencia de estilo de zapatos de cancha. Incorpora una puntera deportiva y una forma más adaptada a la fila de los ojos.
+- Panel deportivo en la puntera
+- PIEL
+- Suela original tipo waffle
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FYQSZX8P{{</world>}}

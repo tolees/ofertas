@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Artículo : Botas
-- Forro : Forro de microfibra
-- Cierre : Con cordones
 - Puntera : Punta redonda
+- Artículo : Botas
+- Cierre : Con cordones
 - Suela : Suela de goma
+- Forro : Forro de microfibra
 - Largo/talla : Caña alta
 
 [🛒 Aquí!!!]({{< param buyurl >}})

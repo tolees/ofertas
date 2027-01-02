@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Tipo de producto - Moldeador
+- Ingredientes seleccionados
 - Género - Mujer
 - Marca - Wella
-- Ingredientes seleccionados
-- Tipo de producto - Moldeador
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B076JS1JDT{{</world>}}

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Con una amortiguación óptima
 - Detalles distintivos de la marca
+- Con una amortiguación óptima
 - Ligeras y cómodas
 
 [🛒 Comprar!!!]({{< param buyurl >}})

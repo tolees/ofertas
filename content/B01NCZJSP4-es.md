@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Educa - Puzzle de 2000 Piezas para Adultos | Ámsterdam. Incluye Pegamento Fix Puzzle. A Partir de 14 años 17127'
-date: 2026-11-01 07:44:11
+date: 2027-01-01 11:58:26
 image: 'https://m.media-amazon.com/images/I/61BY9RGpAsL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B01NCZJSP4/?tag=tolees-21'
 descuento: '37.79'
-average: '16.3058585858587'
+average: '16.260000000000112'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

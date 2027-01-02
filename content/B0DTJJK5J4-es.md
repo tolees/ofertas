@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Una camisa clásica de corte entallado
 - Tejido fino y ligero en mezclilla gris limpio
+- Una camisa clásica de corte entallado
 - 100 % algodón
 
 [🛒 Comprar!!!]({{< param buyurl >}})

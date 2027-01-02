@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tipo de cierre: control deslizante
 - Medidas: 16.5cm-25 cm
-- Acabado: mate
 - Material: semiprecioso
+- Acabado: mate
+- Tipo de cierre: control deslizante
 - De color negro
 
 [🛒 Visítala!!!]({{< param buyurl >}})

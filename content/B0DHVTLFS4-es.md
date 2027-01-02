@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Suela de goma de aspecto vulcanizado
 - Empeine de nobuk sintético
 - Tirador de tela en el talón
-- Suela de goma de aspecto vulcanizado
-- Cierre de cordones
 - Horma clásica
+- Cierre de cordones
 - La parte superior contiene al menos un 50% de material reciclado
 
 [🛒 Comprar!!!]({{< param buyurl >}})

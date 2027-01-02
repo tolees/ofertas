@@ -1,25 +1,25 @@
 ---
 layout: post
 title: 'PUMA Zapatillas Club Light Unisex 44 White Black Gum Beige'
-date: 2026-11-01 11:45:36
-image: 'https://m.media-amazon.com/images/I/31iLe+DRC9L._SL500_._SL400_.jpg'
+date: 2027-01-01 11:41:26
+image: 'https://m.media-amazon.com/images/I/31O7FvwLnZL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
 slug: 'B0FTMWS7FH-es PUMA Zapatillas Club Light Unisex 44 White Black Gum Beige'
 sku: 'B0FTMWS7FH-es'
 tags: [ '🇪🇸', ]
-actualPrice: 30.95 EUR
+actualPrice: 29.0 EUR
 currency: EUR
-price: 30.95
+price: 29.0
 comparePrice: 54.99 EUR
 prodname: 'PUMA Zapatillas Club Light Unisex 44 White Black Gum Beige'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FTMWS7FH/?tag=tolees-21'
-descuento: '43.72'
-average: '30.95'
+descuento: '47.26'
+average: '29.975'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Suela de goma vulcanizada
-- Empeine de ante
-- Cordones elásticos y correa autoadherente
 - Horma clásica
 - Forro textil
+- Cordones elásticos y correa autoadherente
+- Empeine de ante
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F2FCJTRH{{</world>}}

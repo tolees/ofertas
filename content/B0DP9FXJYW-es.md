@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Quiksilver - Camiseta de Manga Corta básica SS tee Young Azul XS'
-date: 2026-04-05 21:42:28
+date: 2027-01-01 13:42:35
 image: 'https://m.media-amazon.com/images/I/31kqNlgLJSL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0DP9FXJYW-es Quiksilver - Camiseta de Manga Corta básica SS tee Young...'
 sku: 'B0DP9FXJYW-es'
 tags: [ '🇪🇸', ]
-actualPrice: 11.99 EUR
+actualPrice: 11.49 EUR
 currency: EUR
-price: 11.99
+price: 11.49
 comparePrice: 20.0 EUR
 prodname: 'Quiksilver - Camiseta de Manga Corta básica SS tee Young Azul XS'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DP9FXJYW/?tag=tolees-21'
-descuento: '40.05'
-average: '11.99'
+descuento: '42.55'
+average: '11.74'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
@@ -28,9 +28,6 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material muy cómodo, ligero, de secado rápido y duradero
-- Diseño flexible y detalles reflectantes
-- Ajuste regular y relación calidad-precio
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DP9FXJYW{{</world>}}

@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Forro textil
-- Horma clásica
-- Empeine de Fiberskin con estampado Sprintgrid
 - Suela multisuperficie
+- Empeine de Fiberskin con estampado Sprintgrid
+- Horma clásica
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DHSNV5QM{{</world>}}

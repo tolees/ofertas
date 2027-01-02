@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Capucha con cordón ajustable
 - Corte clásico
 - 55% algodón / 36% poliéster (reciclado) / 9% viscosa
-- Capucha con cordón ajustable
 - Bolsillo canguro
 
 [🛒 Comprar!!!]({{< param buyurl >}})

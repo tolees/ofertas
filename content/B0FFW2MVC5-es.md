@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- La siguiente información se aplica a cada unidad del paquete
-- Promueve la prolongación del bronceado.
 - Efecto calmante y refrescante: Calma, refresca y repara intensamente la piel tras la exposición solar devolviéndole su tersura y flexibilidad natural.
-- Apto para todo tipo de pieles.
 - Hidrata intensamente la piel
+- Apto para todo tipo de pieles.
+- Promueve la prolongación del bronceado.
+- La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FFW2MVC5{{</world>}}

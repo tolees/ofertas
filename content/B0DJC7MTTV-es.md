@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Puntera redondeada
 - Detalles de la marca PUMA
+- Puntera redondeada
 - Cierre: Con cordones
 - Ancho estándar
 - Tipo de talón: plano

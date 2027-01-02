@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Apoya a Better Cotton Initiative
 - Bolsillos en las costuras laterales
-- 70% algodón / 30% poliéster (reciclado)
 - Apoya a Better Cotton Initiative
 - Puños de canalé
-- Apoya a Better Cotton Initiative
 - Corte clásico con cintura de talle medio
+- 70% algodón / 30% poliéster (reciclado)
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09HKQSFSH{{</world>}}

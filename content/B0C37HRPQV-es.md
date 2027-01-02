@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Definición, resultado instantáneo, natural, para todos los tipos de piel
-- Con sombreado mate y resaltador brillante
 - Vegano, sin perfume, sin alcohol, sin parabenos, sin micropartículas plásticas, nanopartículas, sin gluten, sin acetona
-- Decimos no a los ensayos con animales. cosnova está enumerado internacionalmente con essence y Catrice tanto en PETA Deutschland como en PETA.
+- Con sombreado mate y resaltador brillante
 - Textura cremosa y fácil de mezclar
+- Decimos no a los ensayos con animales. cosnova está enumerado internacionalmente con essence y Catrice tanto en PETA Deutschland como en PETA.
+- Definición, resultado instantáneo, natural, para todos los tipos de piel
 - Práctico formato de lápiz
 
 [🛒 Visítala!!!]({{< param buyurl >}})

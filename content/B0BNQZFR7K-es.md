@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Accesorios pequeños
 - BILLABONG - Talla única, color gris
 - Carreras
-- Accesorios pequeños
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BNQZFR7K{{</world>}}

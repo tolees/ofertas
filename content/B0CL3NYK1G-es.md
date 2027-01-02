@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte ajustado
 - AEROREADY
-- Diseño estilizado con ajuste de compresión
 - Escote redondeado
+- Diseño estilizado con ajuste de compresión
+- Corte ajustado
 - 73% poliéster (reciclado) / 27% elastano
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

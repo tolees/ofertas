@@ -30,10 +30,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Forro textil
 - Lengüeta perforada
+- Horma clásica
 - Cierre de cordones
 - Suela para césped natural seco/multisuperficie
 - Empeine Fiberskin sintético
-- Horma clásica
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CYNBRVP7{{</world>}}

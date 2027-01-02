@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Proporciona comodidad
 - Bolsillos de parche en la parte trasera
 - Bolsillos insertados con remaches de refuerzo, bolsillo para monedas oculto en el interior de la cinturilla
-- Proporciona comodidad
 - Etiqueta de G-STAR en la parte trasera hecha de un tejido de papel que imita a la piel
 - Bragueta de cremallera
 

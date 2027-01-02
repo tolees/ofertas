@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Tipo de tacón: Plano
+- Cierre: Cordones
+- Material exterior: Cuero
 - Material de la suela: Goma
 - Revestimiento: Tela
-- Material exterior: Cuero
-- Cierre: Cordones
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07BN57XVZ{{</world>}}

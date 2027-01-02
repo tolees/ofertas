@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Media caña
+- Mediasuela REPETITOR
+- Empeine de tela y material sintético
+- Forro textil
 - Talón de TPU
 - Horma clásica
-- Empeine de tela y material sintético
-- Mediasuela REPETITOR
+- Media caña
 - Suela de goma
-- Forro textil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DHW1PHMD{{</world>}}

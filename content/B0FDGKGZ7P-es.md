@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Lavado a máquina
 - Pijama masculino manga corta
-- Material: 100% algodón
 - Colección mix and match green house
+- Material: 100% algodón
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FDGKGZ7P{{</world>}}

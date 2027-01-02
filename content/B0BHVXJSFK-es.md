@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Apta para microondas y lavavajillas
 - Capacidad: 270 ml
 - Alta calidad
-- Apta para microondas y lavavajillas
 - Taza divertida de cerámica con forma de unicornio.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

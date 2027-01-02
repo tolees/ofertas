@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Con una plantilla cómoda
-- Perforaciones en la puntera
 - Logo de la marca en el talón
+- Perforaciones en la puntera
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D2KR8M6X{{</world>}}

@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Manga larga
 - Ajuste holgado
+- Manga larga
 - Cuello redondo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

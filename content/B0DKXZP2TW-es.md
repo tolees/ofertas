@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Parches
+- Cierre de cremallera y botón
 - Tinte de prenda
 - 2 % elastano
-- Cierre de cremallera y botón
 - Composición: 98 % algodón
 
 [🛒 Visítala!!!]({{< param buyurl >}})

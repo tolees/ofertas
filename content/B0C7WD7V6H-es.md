@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Short sleeves
 - V-neck
-- Regular fit
 - Deep V-Neck Tee
+- Regular fit
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0C7WD7V6H{{</world>}}
