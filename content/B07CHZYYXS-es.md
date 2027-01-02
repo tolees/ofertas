@@ -1,0 +1,33 @@
+---
+layout: post
+title: 'Levi s Ss Original Housemark Tee Camiseta Stonewashed Black L para Hombre'
+date: 2026-12-21 12:25:12
+image: 'https://m.media-amazon.com/images/I/31ECfdfCxUL._SL500_._SL400_.jpg'
+comments: true
+category: ofertas
+author: 'tole.es'
+slug: 'B07CHZYYXS-es Levi s Ss Original Housemark Tee Camiseta Stonewashed...'
+sku: 'B07CHZYYXS-es'
+tags: [ '🇪🇸', ]
+actualPrice: 14.44 EUR
+currency: EUR
+price: 14.44
+comparePrice: 25.0 EUR
+prodname: 'Levi s Ss Original Housemark Tee Camiseta Stonewashed Black L para Hombre'
+country: 'es'
+flag: '🇪🇸'
+brand: ''
+buyurl: 'https://www.amazon.es/dp/B07CHZYYXS/?tag=tolees-21'
+descuento: '42.24'
+average: '16.300000000000054'
+---
+
+Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
+
+[![{{< param prodname >}}]({{< param image >}})]({{< param buyurl >}})
+
+🔎:
+
+
+[🛒 Visítala!!!]({{< param buyurl >}})
+{{<world>}}B07CHZYYXS{{</world>}}

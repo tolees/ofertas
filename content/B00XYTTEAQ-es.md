@@ -1,0 +1,33 @@
+---
+layout: post
+title: 'Logitech K400 Teclado Táctil Inalámbrico Plus para TV | Teclado HTPC con Control Multimedia y Panel táctil para TV conectada a PC Windows/Android/Chrome QWERTY Español - Negro'
+date: 2026-12-08 20:29:48
+image: 'https://m.media-amazon.com/images/I/31bL4BiyoNL._SL500_._SL400_.jpg'
+comments: true
+category: ofertas
+author: 'tole.es'
+slug: 'B00XYTTEAQ-es Logitech K400 Teclado Táctil Inalámbrico Plus para TV |...'
+sku: 'B00XYTTEAQ-es'
+tags: [ '🇪🇸', ]
+actualPrice: 24.24 EUR
+currency: EUR
+price: 24.24
+comparePrice: 44.99 EUR
+prodname: 'Logitech K400 Teclado Táctil Inalámbrico Plus para TV | Teclado HTPC con Control Multimedia y Panel táctil para TV conectada a PC Windows/Android/Chrome QWERTY Español - Negro'
+country: 'es'
+flag: '🇪🇸'
+brand: ''
+buyurl: 'https://www.amazon.es/dp/B00XYTTEAQ/?tag=tolees-21'
+descuento: '46.12'
+average: '25.613999999999539'
+---
+
+Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
+
+[![{{< param prodname >}}]({{< param image >}})]({{< param buyurl >}})
+
+ℹ️:
+
+
+[🛒 Accede a la oferta!!]({{< param buyurl >}})
+{{<world>}}B00XYTTEAQ{{</world>}}
